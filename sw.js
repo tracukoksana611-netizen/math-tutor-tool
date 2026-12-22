@@ -1,5 +1,5 @@
 /* Math Tutor Service Worker */
-const CACHE_VERSION = 'v323';
+const CACHE_VERSION = 'v325';
 const BASE = '/math-tutor-tool/';
 const STATIC_CACHE  = `mt-static-${CACHE_VERSION}`;
 const PAGES_CACHE   = `mt-pages-${CACHE_VERSION}`;
@@ -9,8 +9,10 @@ const STATIC_ASSETS = [
   BASE,
   BASE + 'offline.html',
   BASE + 'manifest.json',
-  BASE + 'assets/index-audit-4f078904ed19.js',
-  BASE + 'assets/index-mobile-5fe655d61440.css',
+  BASE + 'assets/index-v325-layout.js',
+  BASE + 'assets/index-v324-layout.css',
+  BASE + 'assets/lesson-v325.js',
+  BASE + 'assets/lesson-v325.css',
 ];
 
 /* ──────────────────────────────────────────── install */
