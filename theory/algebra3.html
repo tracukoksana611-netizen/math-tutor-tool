@@ -320,10 +320,11 @@ section[data-section="6"] mjx-container {
 </section>
 </main>
 <script>
-function check(id,ans,rid){let v=document.getElementById(id).value.trim(),r=document.getElementById(rid);let ok=v===ans;r.className='result '+(ok?'ok':'no');r.textContent=ok?'✓ Правильно!':'Спробуй ще раз.'}
+function readNumeric(v){let s=String(v).trim().replace(/−/g,"-").replace(",",".");if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(s))return NaN;return Number(s)}
+function check(id,ans,rid){let v=document.getElementById(id).value.trim(),r=document.getElementById(rid);let ok=readNumeric(v)===readNumeric(ans);r.className='result '+(ok?'ok':'no');r.textContent=ok?'✓ Правильно!':'Спробуй ще раз.'}
 let randA=2,randB=3;
 function newPower(){randA=1+Math.floor(Math.random()*7);randB=1+Math.floor(Math.random()*7);document.getElementById('randTask').innerHTML=`a<sup>${randA}</sup> · a<sup>${randB}</sup> = a<sup>?</sup>`;document.getElementById('randAns').value='';document.getElementById('randRes').textContent=''}
-function checkRand(){let r=document.getElementById('randRes'),ok=Number(document.getElementById('randAns').value)===randA+randB;r.className='result '+(ok?'ok':'no');r.textContent=ok?'✓ Так! Показники додаємо.':'Ні. При множенні степенів з однаковою основою показники додаємо.'}
+function checkRand(){let r=document.getElementById('randRes'),ok=readNumeric(document.getElementById('randAns').value)===randA+randB;r.className='result '+(ok?'ok':'no');r.textContent=ok?'✓ Так! Показники додаємо.':'Ні. При множенні степенів з однаковою основою показники додаємо.'}
 function grade(){const key={q1:'a',q2:'b',q3:'a',q4:'b',q5:'b',q6:'a',q7:'a',q8:'b'};let s=0,miss=[];for(let q in key){let e=document.querySelector(`input[name="${q}"]:checked`);if(e&&e.value===key[q])s++;else miss.push(q.slice(1))}let t=s===8?'Відмінно!':s>=6?'Дуже добре!':s>=4?'Добре. Повтори складні місця.':'Повернися до теорії й тренажерів.';document.getElementById('score').innerHTML=`<div class="score">Результат: <b>${s}/8</b> · ${t}${miss.length?`<br><span class="mini">Перевір ще питання: ${miss.join(', ')}.</span>`:''}</div>`}
 newPower();
 </script>

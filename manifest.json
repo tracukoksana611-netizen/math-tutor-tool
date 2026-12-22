@@ -3,34 +3,37 @@
   "short_name": "Math Tutor",
   "description": "Інтерактивний застосунок для вивчення математики",
   "lang": "uk",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "/math-tutor-tool/",
+  "scope": "/math-tutor-tool/",
   "display": "standalone",
   "orientation": "portrait-primary",
   "theme_color": "#2563eb",
   "background_color": "#f8fafc",
-  "categories": ["education", "mathematics"],
+  "categories": [
+    "education",
+    "mathematics"
+  ],
   "icons": [
     {
-      "src": "/icons/icon-192.png",
+      "src": "/math-tutor-tool/icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/icon-512.png",
+      "src": "/math-tutor-tool/icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/icon-maskable-192.png",
+      "src": "/math-tutor-tool/icons/icon-maskable-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "maskable"
     },
     {
-      "src": "/icons/icon-maskable-512.png",
+      "src": "/math-tutor-tool/icons/icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

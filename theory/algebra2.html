@@ -39,10 +39,11 @@
 <button type="button" onclick="grade()">Перевірити весь тест</button></form><div id="score" class="r"></div></section>
 </main><footer>Відсотки • Відношення • Пропорції • Складні відсотки</footer>
 <script>
+function readNumeric(v){let s=String(v).trim().replace(/−/g,"-").replace(",",".");if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(s))return NaN;return Number(s)}
 let $=x=>document.getElementById(x);
 slider.oninput=e=>{let v=e.target.value;pt.textContent=v+'%';fill.style.width=v+'%';document.querySelector('.coin').style.background=`conic-gradient(#2563eb 0 ${v}%,#e5e7eb ${v}%)`}
 function bank(){let a=+p0.value,r=+pr.value,n=+ny.value,t=a*Math.pow(1+r/100,n);br.innerHTML=`Через ${n} р.: <b>${t.toFixed(2)} грн</b><br>Прибуток: <b>${(t-a).toFixed(2)} грн</b>`}
-function ck(i,a,r){let e=$(r);if(Math.abs(+$(i).value-a)<.001){e.textContent='✓ Правильно!';e.className='r ok'}else{e.textContent='Спробуй ще раз.';e.className='r bad'}}
+function ck(i,a,r){let e=$(r);if(Math.abs(readNumeric($(i).value)-a)<.001){e.textContent='✓ Правильно!';e.className='r ok'}else{e.textContent='Спробуй ще раз.';e.className='r bad'}}
 let ans=0;function newT(){let w=(Math.floor(Math.random()*8)+2)*50,p=[10,20,25,40,50,60,75][Math.floor(Math.random()*7)];ans=w*p/100;task.textContent=`Знайди ${p}% від ${w}.`;ra.value='';rr.textContent=''}function cr(){ck('ra',ans,'rr')}
 function grade(){let k={q1:'b',q2:'b',q3:'a',q4:'b',q5:'a'},s=0;for(let q in k){let e=document.querySelector(`input[name=${q}]:checked`);if(e&&e.value==k[q])s++}score.textContent=`Результат: ${s}/5. `+(s==5?'Відмінно!':s>=4?'Дуже добре!':'Повтори теорію та спробуй ще раз.')}
 newT();bank();

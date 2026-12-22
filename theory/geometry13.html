@@ -148,7 +148,7 @@ function segmentArea(r,th){return r*r*(th-Math.sin(th))/2}
 function parseNumber(s){
   if(typeof s==="number")return isFinite(s)?s:NaN;
   if(typeof s!=="string")return NaN;
-  var t=s.trim().replace(",",".");
+  var t=s.trim().replace(/−/g,"-").replace(",",".");
   if(!/^[+-]?(\d+\.?\d*|\.\d+)$/.test(t))return NaN;
   var v=Number(t);return isFinite(v)?v:NaN;
 }
@@ -185,7 +185,7 @@ function checkAnswer(input,expected,tol){
   var v=parseNumber(input);
   if(!isFinite(v))return{ok:false,status:"invalid",message:"Це не число. Приклад: 12,57."};
   if(!isFinite(expected))return{ok:false,status:"error",message:"Помилка умови."};
-  if(v>=0&&Math.abs(v-expected)<=tol+1e-12)return{ok:true,status:"correct",value:v,message:"Правильно. Допуск: абсолютна похибка "+f(tol,2)+"."};
+  if((expected>0?v>0:v>=0)&&Math.abs(v-expected)<=tol+1e-12)return{ok:true,status:"correct",value:v,message:"Правильно. Допуск: абсолютна похибка "+f(tol,2)+"."};
   return{ok:false,status:"wrong",value:v,message:"Неправильно (різниця більша за "+f(tol,2)+"). Перевірте формулу та одиниці."};
 }
 /* geometry paths */

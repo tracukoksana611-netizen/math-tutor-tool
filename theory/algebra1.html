@@ -1191,6 +1191,8 @@ function typeset(elements){
   }
 }
 
+function readNumeric(v){let s=String(v).trim().replace(/−/g,"-").replace(",",".");if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(s))return NaN;return Number(s)}
+function escapeAnswer(v){return String(v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
 function norm(s){
   return String(s)
     .trim()
@@ -1399,7 +1401,7 @@ function checkTrainer(i){
 
   }else{
 
-    ok=norm($('#tri'+i).value)===norm(x.input);
+    ok=readNumeric($('#tri'+i).value)===readNumeric(x.input);
 
   }
 
@@ -1505,7 +1507,9 @@ function renderDiv(){
   typeset([divQuestion]);
 }
 
+let divPending=false;
 function answerDiv(answer){
+  if(divPending)return;divPending=true;
 
   const x=divGame[divIndex];
 
@@ -1518,7 +1522,7 @@ function answerDiv(answer){
 
   setTimeout(()=>{
 
-    divIndex=(divIndex+1)%divGame.length;
+    divIndex=(divIndex+1)%divGame.length;divPending=false;
 
     renderDiv();
 
@@ -1610,7 +1614,7 @@ function renderFractionGame(){
         ok?'Правильно! 🌟':'Спробуй скоротити чисельник і знаменник на їхній НСД.';
 
       if(ok){
-
+        $$('input[name=fractionAnswer]').forEach(r=>r.disabled=true);
         setTimeout(()=>{
 
           fractionIndex=
@@ -1863,7 +1867,7 @@ function isCorrect(x,i){
     return !!c && +c.value===x.a;
   }
 
-  return norm($('#tei'+i).value)===norm(x.input);
+  return readNumeric($('#tei'+i).value)===readNumeric(x.input);
 }
 
 function studentAnswer(x,i){
@@ -1875,7 +1879,7 @@ function studentAnswer(x,i){
     return c ? x.o[+c.value] : '—';
   }
 
-  return $('#tei'+i).value || '—';
+  return escapeAnswer($('#tei'+i).value || '—');
 }
 
 function correctAnswer(x){

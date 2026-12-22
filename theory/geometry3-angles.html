@@ -207,13 +207,13 @@
           <svg class="geo" width="200" height="180" viewBox="0 0 200 180">
             <circle cx="100" cy="90" r="70" fill="#e6f9f9" stroke="#2cb5b5" stroke-width="2.5"/>
             <!-- radius -->
-            <line x1="100" y1="90" x2="163" y2="58" stroke="#1a4a8f" stroke-width="2"/>
+            <line x1="100" y1="90" x2="156" y2="48" stroke="#1a4a8f" stroke-width="2"/>
             <text x="130" y="68" font-size="11" fill="#1a4a8f" font-weight="bold">r</text>
             <!-- diameter -->
             <line x1="30" y1="90" x2="170" y2="90" stroke="#e8534a" stroke-width="2" stroke-dasharray="5,2"/>
             <text x="96" y="85" font-size="11" fill="#e8534a" font-weight="bold">d</text>
             <!-- chord -->
-            <line x1="45" y1="130" x2="155" y2="55" stroke="#d4881f" stroke-width="2"/>
+            <line x1="44" y1="132" x2="156" y2="132" stroke="#d4881f" stroke-width="2"/>
             <text x="80" y="104" font-size="10" fill="#d4881f">хорда</text>
             <!-- center -->
             <circle cx="100" cy="90" r="4" fill="#1a4a8f"/>
@@ -234,7 +234,7 @@
             <circle cx="100" cy="90" r="3.5" fill="#1a4a8f"/>
             <circle cx="165" cy="90" r="4" fill="#5b4fcf"/>
             <text x="168" y="94" font-size="10" fill="#5b4fcf">A</text>
-            <text x="168" y="40" font-size="10" fill="#5b4fcf">дотична</text>
+            <text x="112" y="25" font-size="10" fill="#5b4fcf">дотична</text>
           </svg>
           <figcaption>Дотична ⊥ радіусу в точці дотику</figcaption>
         </div>
@@ -274,20 +274,20 @@
 
       <div class="diagram">
         <div class="diag-wrap">
-          <svg class="geo" width="190" height="170" viewBox="0 0 190 170">
+          <svg class="geo" width="190" height="170" viewBox="0 0 190 178">
             <circle cx="95" cy="95" r="68" fill="#f8f9ff" stroke="#2cb5b5" stroke-width="2"/>
             <!-- arc points -->
-            <circle cx="40" cy="140" r="4" fill="#e8534a"/>
-            <circle cx="150" cy="140" r="4" fill="#e8534a"/>
+            <circle cx="40.6" cy="135.8" r="4" fill="#e8534a"/>
+            <circle cx="149.4" cy="135.8" r="4" fill="#e8534a"/>
             <!-- central angle -->
-            <line x1="95" y1="95" x2="40" y2="140" stroke="#1a4a8f" stroke-width="2"/>
-            <line x1="95" y1="95" x2="150" y2="140" stroke="#1a4a8f" stroke-width="2"/>
-            <path d="M 75,105 A 22,22 0 0 1 115,105" fill="none" stroke="#1a4a8f" stroke-width="2"/>
+            <line x1="95" y1="95" x2="40.6" y2="135.8" stroke="#1a4a8f" stroke-width="2"/>
+            <line x1="95" y1="95" x2="149.4" y2="135.8" stroke="#1a4a8f" stroke-width="2"/>
+            <path d="M 77.4,108.2 A 22,22 0 0 0 112.6,108.2" fill="none" stroke="#1a4a8f" stroke-width="2"/>
             <text x="84" y="116" font-size="10" fill="#1a4a8f" font-weight="bold">2α</text>
             <!-- inscribed angle -->
             <circle cx="95" cy="27" r="4" fill="#5b4fcf"/>
-            <line x1="95" y1="27" x2="40" y2="140" stroke="#5b4fcf" stroke-width="1.5"/>
-            <line x1="95" y1="27" x2="150" y2="140" stroke="#5b4fcf" stroke-width="1.5"/>
+            <line x1="95" y1="27" x2="40.6" y2="135.8" stroke="#5b4fcf" stroke-width="1.5"/>
+            <line x1="95" y1="27" x2="149.4" y2="135.8" stroke="#5b4fcf" stroke-width="1.5"/>
             <text x="84" y="50" font-size="10" fill="#5b4fcf" font-weight="bold">α</text>
             <text x="82" y="158" font-size="9" fill="#556">дуга AB</text>
             <text x="34" y="155" font-size="10" fill="#e8534a">A</text>
@@ -307,7 +307,7 @@
             <line x1="95" y1="17" x2="27" y2="85" stroke="#5b4fcf" stroke-width="1.5"/>
             <line x1="95" y1="17" x2="163" y2="85" stroke="#5b4fcf" stroke-width="1.5"/>
             <!-- right angle mark -->
-            <path d="M 88,25 L 95,32 L 102,25" fill="none" stroke="#5b4fcf" stroke-width="2"/>
+            <path d="M 88,24 L 95,31 L 102,24" fill="none" stroke="#5b4fcf" stroke-width="2"/>
             <text x="86" y="46" font-size="10" fill="#5b4fcf" font-weight="bold">90°</text>
             <text x="18" y="90" font-size="10" fill="#d4881f">A</text>
             <text x="165" y="90" font-size="10" fill="#d4881f">B</text>
@@ -323,7 +323,7 @@
         <div class="box-card teal">
           <h4>🔵 Теорема Фалеса</h4>
           <p>Вписаний кут, що спирається на <b>діаметр</b>, є прямим (90°).</p>
-          <p>Якщо AB — діаметр і C — будь-яка точка кола, то ∠ACB = 90°.</p>
+          <p>Якщо AB — діаметр і C — точка кола, відмінна від A і B, то ∠ACB = 90°.</p>
         </div>
         <div class="box-card orange">
           <h4>📐 Кут між дотичною і хордою</h4>
@@ -401,24 +401,24 @@
           <svg class="geo" width="190" height="170" viewBox="0 0 190 170">
             <polygon points="95,12 172,148 18,148" fill="#e6f9f9" stroke="#2cb5b5" stroke-width="2"/>
             <!-- inscribed circle -->
-            <circle cx="95" cy="105" r="44" fill="none" stroke="#5b4fcf" stroke-width="2" stroke-dasharray="5,2"/>
-            <circle cx="95" cy="105" r="3.5" fill="#5b4fcf"/>
+            <circle cx="95" cy="103.110701" r="44.889299" fill="none" stroke="#5b4fcf" stroke-width="2" stroke-dasharray="5,2"/>
+            <circle cx="95" cy="103.110701" r="3.5" fill="#5b4fcf"/>
             <!-- radius mark -->
-            <line x1="95" y1="105" x2="95" y2="149" stroke="#5b4fcf" stroke-width="1.5"/>
+            <line x1="95" y1="103.110701" x2="95" y2="148" stroke="#5b4fcf" stroke-width="1.5"/>
             <text x="97" y="130" font-size="10" fill="#5b4fcf" font-weight="bold">r</text>
             <text x="90" y="103" font-size="10" fill="#5b4fcf">I</text>
           </svg>
           <figcaption>Вписане коло (центр I)</figcaption>
         </div>
         <div class="diag-wrap">
-          <svg class="geo" width="190" height="170" viewBox="0 0 190 170">
+          <svg class="geo" width="190" height="170" viewBox="-5 0 200 190">
             <polygon points="95,12 172,148 18,148" fill="#fff6e6" stroke="#d4881f" stroke-width="2"/>
             <!-- circumscribed circle -->
-            <circle cx="95" cy="90" r="78" fill="none" stroke="#d4881f" stroke-width="2" stroke-dasharray="5,2"/>
-            <circle cx="95" cy="90" r="3.5" fill="#d4881f"/>
-            <line x1="95" y1="90" x2="18" y2="148" stroke="#d4881f" stroke-width="1.5"/>
+            <circle cx="95" cy="101.797794" r="89.797794" fill="none" stroke="#d4881f" stroke-width="2" stroke-dasharray="5,2"/>
+            <circle cx="95" cy="101.797794" r="3.5" fill="#d4881f"/>
+            <line x1="95" y1="101.797794" x2="18" y2="148" stroke="#d4881f" stroke-width="1.5"/>
             <text x="50" y="128" font-size="10" fill="#d4881f" font-weight="bold">R</text>
-            <text x="90" y="88" font-size="10" fill="#d4881f">O</text>
+            <text x="98" y="98" font-size="10" fill="#d4881f">O</text>
           </svg>
           <figcaption>Описане коло (центр O)</figcaption>
         </div>
@@ -665,7 +665,10 @@
 
   function check(){
     if(!el('answer').value.trim())return;
-    const ok=norm(el('answer').value)===norm(quiz[qi].a);
+    const entered=norm(el('answer').value), expected=norm(quiz[qi].a);
+    const numeric=s=>/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(s)?Number(s):NaN;
+    const v=numeric(entered);
+    const ok=entered===expected || (Number.isFinite(v) && (expected==='2√3'?Math.abs(v-2*Math.sqrt(3))<=0.005: v===numeric(expected)));
     if(ok&&!done[qi]){score++;done[qi]=true}
     el('pts').textContent='Бали: '+score;
     el('feedback').className='fb '+(ok?'good':'bad')+' show';
