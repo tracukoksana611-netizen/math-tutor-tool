@@ -1,11 +1,14 @@
 /* Math Tutor Service Worker */
-const CACHE_VERSION = 'v494';
+const CACHE_VERSION = 'v496';
 const BASE = '/math-tutor-tool/';
 const STATIC_CACHE  = `mt-static-${CACHE_VERSION}`;
 const PAGES_CACHE   = `mt-pages-${CACHE_VERSION}`;
 const ASSETS_CACHE  = `mt-assets-${CACHE_VERSION}`;
 
 const STATIC_ASSETS = [
+  BASE + 'assets/navigation-v496.css',
+  BASE + 'nmt-2026.html',
+  BASE + 'nmt-viewer.html',
   BASE + 'school/games.html',
   BASE + 'assets/games-v458.js',
   BASE + 'assets/games-v458.css',
