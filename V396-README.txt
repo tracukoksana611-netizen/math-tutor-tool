@@ -1,0 +1,1 @@
+V396: 235 new individual SVG illustrations, 7 retained reference crops for natural numbers. Per-language order mapped from lesson source. Visuals are vector compositions, not photorealistic. Existing lesson scripts unchanged except version references. Browser testing not performed.

@@ -1,0 +1,62 @@
+/* V451: readable mathematics, scoped to school and teacher documents. */
+body.mt-read451{overflow-wrap:break-word} .mt-read451 main,.mt-read451 section,.mt-read451 .grid>*,.mt-read451 form>*{min-width:0;max-width:100%;box-sizing:border-box}
+.mt-read451 math,.mt-read451 .mt-math399{font-family:math,"Cambria Math","STIX Two Math",serif;font-size:1.15em;line-height:1.5;vertical-align:middle;max-width:100%}
+.mt-read451 .frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.25;margin:.12em .22em;min-width:1em}.mt-read451 .frac>span:first-child{border-bottom:1.5px solid currentColor;padding:0 .2em}.mt-read451 .frac>span:last-child{padding:0 .2em}
+.mt-read451 :is(#solution,#pfb,#tfb,#gfb,#feedback,.mt-equation-line){white-space:pre-line;line-height:1.8;overflow-wrap:anywhere}
+.mt-read451 :is(#solution, #homework details) :is(p,li){display:block;margin:.65em 0;white-space:pre-line}.mt-read451 #homework details ol{display:grid;grid-template-columns:1fr;gap:.45em;list-style:decimal;padding-inline-start:1.8em}.mt-read451 #homework details ol li{display:list-item}
+.mt-read451 :is(.formula,.mt-equation-line,#solution p){overflow-x:auto;max-width:100%}.mt-read451 svg,.mt-read451 img,.mt-read451 iframe{max-width:100%}.mt-read451 button,.mt-read451 select,.mt-read451 input{max-width:100%}.mt-read451 :is(button,input,select,summary,a):focus-visible{outline:3px solid #087f83;outline-offset:3px}
+@media(max-width:600px){.mt-read451 main{padding-inline:12px!important}.mt-read451 main>section,.mt-read451 main>header{padding:16px!important}.mt-read451 :is(.grid,.mt-grid){grid-template-columns:minmax(0,1fr)}.mt-read451 form{display:flex;flex-wrap:wrap;gap:10px}.mt-read451 form input:not([type=checkbox]):not([type=radio]),.mt-read451 form button{width:100%;min-width:0;flex:1 1 100%}.mt-read451 button,.mt-read451 select{min-height:44px;white-space:normal}.mt-read451 .formula{font-size:clamp(18px,5vw,24px)!important;padding:14px!important}.mt-read451 iframe{width:100%}}
+@media print{.mt-read451 math{color:#000}.mt-read451 #homework details{display:block}}
+
+/* V464: readable controls, without altering the answer values or math layout. */
+.mt-read451 :is(#practice,#quiz,#game,#form,#controls,#lab) :is(input,select,button){font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:clamp(16px,1.8vw,20px);line-height:1.45}
+.mt-read451 :is(#practice,#quiz,#game) .formula,.mt-read451 #question{line-height:1.65;overflow-x:auto;max-width:100%;padding-block:.3em}
+.mt-read451 :is(#practice,#quiz,#game,#question,#solution,#sheet) math{font-family:math,"Cambria Math","STIX Two Math",serif;font-weight:400;font-variant-numeric:lining-nums;vertical-align:middle}
+.mt-read451 :is(input,textarea){font-variant-numeric:lining-nums tabular-nums}
+
+/* V465: answer keys only, never the exercise or interactive choice grid. */
+.mt-answer-column{display:block!important;column-count:1!important;column-width:auto!important;min-width:0;max-width:100%;text-align:start;white-space:normal}
+.mt-answer-column> :is(p,div,article,li){float:none!important;clear:both;display:block!important;width:auto!important;max-width:100%;min-width:0;margin:.35em 0!important;padding:.35em 0;white-space:pre-line;overflow-wrap:anywhere;line-height:1.55;break-inside:avoid}
+ol.mt-answer-column{list-style:decimal outside!important;padding-inline-start:1.8em!important}
+ol.mt-answer-column>li{display:list-item!important}
+.mt-answer-column> :is(p,div,article,li)+ :is(p,div,article,li){border-top:1px solid #dce7ef}
+@media print{.mt-answer-column> :is(p,div,article,li){break-inside:avoid;page-break-inside:avoid;margin:2mm 0!important;padding:1mm 0}}
+
+/* V469: narrow screens and A4, independent of successful JS initialization. */
+@media screen and (max-width:600px){
+  main,main>*,.panel,.tile,.task,.controls,.toolbar,.row,.grid>*,.tasks>*{min-width:0;max-width:100%;box-sizing:border-box}
+  main{padding-inline:12px!important}
+  main>section,main>header,.panel{padding:14px!important}
+  :is(.grid,.mt-grid,.tasks){grid-template-columns:minmax(0,1fr)!important}
+  :is(.controls,.toolbar,.row,nav,fieldset){flex-wrap:wrap;min-width:0}
+  :is(.controls,.toolbar,.row,nav,fieldset)>*{min-width:0;max-width:100%}
+  button,select,a.btn{min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere;box-sizing:border-box}
+  a.btn{display:inline-flex;align-items:center}
+  input:not([type=checkbox]):not([type=radio]),textarea,select{font-size:max(16px,1em);max-width:100%;box-sizing:border-box}
+  :is(.formula,.mt-equation-line,#question,#solution){max-width:100%;overflow-x:auto;box-sizing:border-box;overflow-wrap:anywhere}
+  :is(.formula,.mt-equation-line,#question,#solution) math{max-width:none;white-space:nowrap}
+  img,svg,canvas,video,iframe{max-width:100%}
+  img,svg,video{height:auto}
+  .mt-school .mt-exercise-intro{flex-wrap:wrap}
+  .mt-school .mt-exercise-intro>*{min-width:0;max-width:100%}
+  .mt-school #practice nav button[data-mt-level]{flex:1 1 70px;min-width:0}
+}
+@page{size:A4;margin:13mm}
+@media print{
+  html,body{background:white!important;color:black!important;font-size:12pt}
+  main{max-width:none!important;margin:0!important;padding:0!important}
+  main>section,main>header,.panel{box-shadow:none!important;border-radius:0!important}
+  main>section{break-inside:auto!important;page-break-inside:auto!important}
+  h1,h2,h3,summary{break-after:avoid;page-break-after:avoid}
+  :is(.task,.tile,.mt-answer-column>li,.mt-answer-column>p,figure){break-inside:avoid;page-break-inside:avoid}
+  :is(.formula,.mt-equation-line,#solution){overflow:visible!important;max-width:100%;overflow-wrap:anywhere}
+  img,svg{max-width:100%;height:auto}
+  iframe,video,.no-print,body> a[data-mt-generator-nav]{display:none!important}
+  #sheet{padding:0!important}
+  .work{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
+
+/* V474: independent expert assessment remains excluded from print. */
+@media print{#expert-quiz,#expert-game{display:none!important}}
+
+.mt-hw-explanation{font-size:.92em;line-height:1.55;margin-top:.25em;overflow-wrap:anywhere;white-space:pre-line}

@@ -1,0 +1,1 @@
+V395: illustrated catalogue, 11 motifs cropped from user reference, other cards use existing module art; test 15/16, homework 18/24 plus existing expert sections; expanded aquarium; verified video IDs for three modules, bilingual catalogue link everywhere. Browser/video playback not tested. No new independent task types except expanded aquarium wording. NMT unchanged.

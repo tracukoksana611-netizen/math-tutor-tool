@@ -1,0 +1,1 @@
+V380: 29 new bilingual unit-specific expert tasks across five modules (inequalities, linear inequalities, quadratic function, arithmetic and geometric progressions). Existing module-level tasks retained. Numeric validation, separate hints, line breaks. Other modules unchanged in content. No browser test.

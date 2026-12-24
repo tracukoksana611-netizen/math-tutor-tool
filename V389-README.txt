@@ -1,0 +1,1 @@
+V389: functions10, 6 UA + 6 PL lessons; native A/B/C/D practice, game, quiz, homework. PL supplementary. A/B/C vary numeric ranges; D uses distinct multi-step tasks. Teacher expert-homework bank unchanged. Browser not tested. NMT unchanged.

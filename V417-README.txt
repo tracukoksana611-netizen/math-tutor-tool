@@ -1,0 +1,1 @@
+V417: new UA/PL unit-circle lesson, range and numeric controls, point selection, degree/radian conversion, exact special-angle table, 16 tasks. Install over existing site. No new video. Browser not tested.

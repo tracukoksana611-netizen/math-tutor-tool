@@ -59,7 +59,7 @@ function build(){
  load(); updateProgress(); typeset();
 }
 function toggleSolution(i){const d=document.getElementById("sol"+i);d.open=!d.open;if(d.open)typeset();}
-function norm(v){return String(v??"").trim().replace(",",".").replace(/\s/g,"");}
+function norm(v){const s=String(v??'').trim().replace(/[−–—]/g,'-').replace(/,/g,'.');if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(s))return s;const neg=s.startsWith('-');const [rawWhole,rawFrac='']=s.replace(/^[+-]/,'').split('.');const whole=rawWhole.replace(/^0+(?=\d)/,'')||'0';const frac=rawFrac.replace(/0+$/,'');return (neg&&(whole!=='0'||frac)?'-':'')+whole+(frac?'.'+frac:'')}
 function answer(i){
  const t=TASKS[i];
  if(t.type==="short")return norm(document.getElementById("s"+i)?.value);

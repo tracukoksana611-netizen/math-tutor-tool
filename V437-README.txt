@@ -1,0 +1,1 @@
+V437: bilingual oblique-section laboratory, integrated in geometry and stereometry10. Exact edge-plane intersections, planar polygon area. Tested 2100 configurations (plane membership and finite area) and 5 analytic cases. No browser testing. Overlay, not standalone app.

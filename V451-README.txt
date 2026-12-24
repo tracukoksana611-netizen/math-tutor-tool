@@ -1,0 +1,1 @@
+V451: 43 school and 4 teacher pages. Scoped responsive styles, conservative MathML formatting in text-only answer containers, vertically arranged homework answers. Existing NMT bundle unchanged. Browser navigation blocked by administrator; visual verification remains. Install over existing project.

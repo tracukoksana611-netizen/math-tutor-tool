@@ -1,0 +1,1 @@
+V398: typography across 38 school modules, shared exercise CSS and conservative mathematical token styling. Reformulated inequalities prompt UA/PL; mathematical generators and video mapping otherwise unchanged. Browser rendering not tested.

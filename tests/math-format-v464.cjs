@@ -1,0 +1,4 @@
+const assert=require('node:assert/strict');const {format}=require('../assets/math-format-v401.js');
+const cases=[['2^-3','<msup><mn>2</mn><mrow><mo>−</mo><mn>3</mn>'],['3/−5','<mfrac><mn>3</mn><mrow><mo>−</mo><mn>5</mn>'],['x₁+x₂','<msub><mi>x</mi><mn>1</mn>'],['x₁²','<msup><msub>'],['2^12','<msup><mn>2</mn><mn>12</mn>'],['√(x²+1)','<msqrt>'],['1/((x²−9)(x−1))','<mfrac>'],['x+1/x=5','<mfrac><mn>1</mn><mi>x</mi>'],['-1<3','<mo>&lt;</mo>'],['5 / 8','<mfrac><mn>5</mn><mn>8</mn>'],['2^(-3)','<msup>'],['1/2 + 3/4','<mfrac>'],['x₀','<msub>'],['2^+3','<msup>']];for(const [input,expected] of cases)assert(format(input).includes(expected),input);
+for(const input of ['1/2x','1/2 / 3/4','Знайди відповідь','Oblicz wartość','3/4/5'])assert.equal(format(input),input);
+assert.equal(format('<script>alert(1)</script>').includes('<script>'),false); console.log('20 formatting and safety checks passed');

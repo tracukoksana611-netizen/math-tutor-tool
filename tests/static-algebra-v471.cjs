@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict');
+require('../assets/new-bank-v407.js'); require('../assets/unit-bank-v428.js');
+const n=globalThis.MTBank407,u=globalThis.MTUnitBank420;
+const range=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i), sum=a=>a.reduce((s,x)=>s+x,0);let count=0;
+function check(r,expected,id){assert.equal(r[2],expected,id);assert(r[0]&&r[1]&&r[3]&&r[4],id);count++;}
+const simple={fractions:[8-3,24*5/8,18*7/3,15*12/(12-4-3)],rational8:[4,range(-4,4).filter(x=>x*x!==4).length,range(-5,5).filter(x=>(x*x-9)*(x-1)!==0).length,new Set([-2,2,2]).size],inequalities9:[5+2,range(-2,3).length,sum(range(-1,4)),range(0,4).flatMap(a=>range(0,4).filter(b=>b>a)).length],arithmeticprogression9:[7+3*3,(21-9)/3,range(1,20).find(i=>30-3*(i-1)<0),Math.sqrt((24/3)**2-55)]};
+for(const [t,values] of Object.entries(simple)) ['A','B','C','D'].forEach((l,i)=>check(n[t][l][0],values[i],`${t}/${l}`));
+const cases=[['quadratic8',1,'A',0,Math.sqrt(81)],['quadratic8',2,'B',0,49-4*2*3],['quadratic8',4,'D',0,36/4],['quadratic8',4,'D',1,range(-5,10).filter(m=>16-4*m>0).length],['quadratic8',5,'C',0,(-4+Math.sqrt(16+4*96))/2],['vieta8',4,'D',0,(100-16)/4],['vieta8',5,'D',0,7**3-3*10*7],['rational8',0,'D',0,range(-10,10).filter(x=>(x*x-16)*(x*x-1)!==0).length],['arithmeticprogression9',4,'D',0,(155/5-4)/9],['geometricprogression9',4,'D',0,6/24],['systems9',4,'D',0,2*Math.sqrt(25-9)],['proportions',1,'A',0,6*2000/100],['proportions',1,'B',0,3*100000/6],['proportions',3,'C',0,6*10/15],['proportions',3,'D',0,5+(8*15-8*5)/4],['proportions',4,'D',0,100*1.25*.8],['statistics9',1,'C',0,9*8/2],['statistics9',1,'D',0,range(100,999).filter(x=>x%2===0&&/^[0-4]+$/.test(String(x))&&new Set(String(x)).size===3).length],['statistics9',2,'A',0,100*5/20],['statistics9',2,'D',0,range(1,6).flatMap(a=>range(1,6).filter(b=>a+b===8)).length],['statistics9',3,'B',0,4*8-7-9-6]];
+for(const [t,s,l,i,e] of cases)check(u[t][s][l][i],e,`${t}/${s}/${l}/${i}`);
+console.log(`${count} static algebra and arithmetic keys checked against independent computations (UA/PL shared keys).`);

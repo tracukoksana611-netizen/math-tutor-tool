@@ -1,0 +1,7 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+let pages=0;for(const f of fs.readdirSync('school').filter(f=>f.endsWith('.html'))){const s=fs.readFileSync('school/'+f,'utf8');if(!s.includes("T('Відповіді','Odpowiedzi')"))continue;assert(s.includes('mt-hw-explanation'),f);assert(s.includes('mt-answer-column'),f);pages++;}assert.equal(pages,38);
+const s=fs.readFileSync('teacher/homework.html','utf8');const ctx={};vm.createContext(ctx);vm.runInContext(s.slice(s.indexOf("'use strict'"),s.indexOf('function text()'))+';this.make=make;',ctx);
+const nums=s=>s.match(/\d+(?:,\d+)?/g).map(x=>Number(x.replace(',','.')));let count=0;
+for(const l of 'ABC')for(let t=0;t<6;t++)for(let i=0;i<200;i++){const r=ctx.make(t,l),v=nums(r.q),a=nums(String(r.ans));assert(r.s&&r.q);let expected,actual=a[0];switch(t){case 0:expected=v[0]*v[1]+v[2];break;case 1:assert.equal((a[0]*(a[1]?1:1))*v[1]*v[3],(v[0]*v[3]+v[2]*v[1])*(a[1]||1));expected=actual;break;case 2:expected=l==='C'?v[0]*v[1]:v[0]+v[1];break;case 3:expected=(v[2]-v[1])/v[0];break;case 4:expected=v[0]*v[1]/100;break;case 5:expected=v[0]*v[1];break;}assert(Math.abs(actual-expected)<1e-8,JSON.stringify(r));count++;}
+assert(fs.readFileSync('assets/expert-v401.js','utf8').includes('answerColumn.append(el)'));
+console.log(`${pages} homework templates with explanation and column; ${count} teacher generator keys independently recalculated; D answer structure checked`);

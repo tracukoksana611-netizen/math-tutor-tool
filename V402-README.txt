@@ -1,0 +1,1 @@
+V402: Additional practice panel for all 38 modules. Three modes, A/B/C/D, existing task generators and expert bank. First-attempt counter. No new video or independent task templates. Existing v401 assets retained. Browser testing not performed.

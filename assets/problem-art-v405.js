@@ -1,0 +1,9 @@
+(()=>{'use strict';
+const main=document.querySelector('main');if(!main)return;
+const pl=new URLSearchParams(location.search).get('lang')==='pl';
+const rules=[
+['aquarium',/акваріум|akwarium/iu],['pencils',/олівц|ołówk/iu],['map',/альтан|altan|карт[аои].{0,30}парк|map[yą] parku/iu],['books',/бібліотек|bibliotek|читальн|czytelni/iu],['seats',/концертн|koncertow/iu],['marbles',/мішеч|мішок|worecz|worku|кульк|kulk/iu],['frame',/рамку|рамки|ramk/iu],['paper',/аплікац|аркуш кольоров|pracy plastycz|kolorowego papieru/iu],['gift',/подарунок|prezent/iu],['container',/ємність|ємності|pojemnik|zbiornik/iu],['shop',/канцтовар|зошит|zeszyt|sklepie papierniczym/iu],['price',/магазин|знижк|sklep|obniż|podwyż|товар/iu],['travel',/автомобіл|велосипед|поїзд|samochód|samochod|rower|pociąg/iu]];
+const selectors='#practice .formula,#quiz .formula,#game .formula,#variety402 h4,#homework > ol > li,#homework .expert-homework > ol > li,#expert-d > p';
+function paint(){for(const el of main.querySelectorAll(selectors)){if(el.closest('details')||el.getAttribute('role')==='status'||el.dataset.problemArt405)continue;const text=el.textContent;const match=rules.find(r=>r[1].test(text));if(!match)continue;el.dataset.problemArt405=match[0];const fig=document.createElement('figure');fig.className='mt-problem-art';const img=document.createElement('img');img.src='../assets/lesson-art/problem-'+match[0]+'.svg';img.alt='';img.loading='lazy';const cap=document.createElement('figcaption');cap.textContent=pl?'Ilustracja poglądowa — dane liczbowe w treści zadania.':'Умовна ілюстрація — числові дані в умові задачі.';fig.append(img,cap);if(el.tagName==='LI')el.append(fig);else el.after(fig);}}
+paint();let pending=false;new MutationObserver(()=>{if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;paint()})}}).observe(main,{childList:true,subtree:true});
+})();

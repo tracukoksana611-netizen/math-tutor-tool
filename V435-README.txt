@@ -1,0 +1,1 @@
+V435: 14 olympiad answers independently recomputed; 132 parameter model cases checked; 121 JavaScript syntax checks. Clarified sock count and cube face; strict parameter answer validation; corrected unit-circle zero endpoint marker. Browser not tested.

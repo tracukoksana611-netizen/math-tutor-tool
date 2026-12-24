@@ -1,0 +1,1 @@
+V421: 32 trig trainer answers and 64 game values independently verified with SymPy. 63 JavaScript syntax checks passed. Fixed permissive input accepting /2 as zero and hexadecimal notation. Browser not tested. Other banks not independently audited in this version.

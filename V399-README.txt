@@ -1,0 +1,1 @@
+V399: shared local MathML formatter for 38 school modules and expert bank. 10 targeted formatter tests; all inline scripts checked. No generator/answer changes. Unsupported or ambiguous input remains escaped text. Native MathML browser rendering not visually tested; systems and arbitrary LaTeX not fully supported. No new videos in this update.

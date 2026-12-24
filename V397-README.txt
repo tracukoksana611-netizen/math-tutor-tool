@@ -1,0 +1,1 @@
+V397: separated language video mapping; 12 lesson/language mappings, 7 distinct confirmed videos. Other topics explicitly pending. Expert fractions in practice and homework; two rational8 conditions expanded. Browser playback not tested. No new lesson modules.
