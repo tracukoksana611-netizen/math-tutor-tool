@@ -28,7 +28,7 @@ def prepared(path, query, saved):
  html=re.sub(r'(<html\b[^>]*>)',lambda m:m[0]+setup,html,count=1,flags=re.I)
  return html+tail
 
-cases=[('index.html','?mode=school&lang=ua&grade=9','school','ua','9'),('index.html','?mode=school&lang=pl&grade=L2','school','pl','L2'),('index.html','?mode=games&lang=ua&grade=8','games','ua','8'),('index.html','?mode=nmt&lang=pl&grade=L2','nmt','pl','L2'),('school/natural.html','?lang=ua&unit=0','school','ua','5'),('school/divisibility.html','?lang=pl&unit=0','school','pl','6'),('school/generator.html','?lang=pl&grade=L2','generator','pl','L2'),('school/games.html','?lang=ua&grade=7','games','ua','7'),('teacher/index.html','?lang=ua&grade=9','teacher','ua','9'),('teacher/index.html','?lang=pl&grade=L2','teacher','pl','L2'),('teacher/board.html','?lang=pl&grade=L2','teacher','pl','L2'),('teacher/homework.html','?lang=pl&grade=L2','teacher','pl','L2'),('nmt-2026.html','?lang=ua&grade=11','nmt','ua','11'),('nmt-viewer.html','?src=past-nmt/2026/23-travnia.html&lang=ua&grade=11','nmt','ua','11')]
+cases=[('index.html','?mode=school&lang=ua&grade=9','school','ua','9'),('index.html','?mode=school&lang=pl&grade=L2','school','pl','L2'),('school/games.html','?lang=ua&grade=8','games','ua','8'),('index.html','?mode=nmt&lang=pl&grade=L2','nmt','pl','L2'),('school/natural.html','?lang=ua&unit=0','school','ua','5'),('school/divisibility.html','?lang=pl&unit=0','school','pl','6'),('school/generator.html','?lang=pl&grade=L2','generator','pl','L2'),('school/games.html','?lang=ua&grade=7','games','ua','7'),('teacher/index.html','?lang=ua&grade=9','teacher','ua','9'),('teacher/index.html','?lang=pl&grade=L2','teacher','pl','L2'),('teacher/board.html','?lang=pl&grade=L2','teacher','pl','L2'),('teacher/homework.html','?lang=pl&grade=L2','teacher','pl','L2'),('nmt-2026.html','?lang=ua&grade=11','nmt','ua','11'),('nmt-viewer.html','?src=past-nmt/2026/23-travnia.html&lang=ua&grade=11','nmt','ua','11')]
 with sync_playwright() as pw:
  browser=pw.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH','/usr/bin/chromium'),headless=True,args=['--no-sandbox','--disable-dev-shm-usage'])
  results=[]
@@ -40,13 +40,15 @@ with sync_playwright() as pw:
     page.wait_for_selector('#mt-global-nav [data-mode=teacher]',timeout=2500)
     nav=page.locator('#mt-global-nav');state=nav.evaluate('''n=>({count:document.querySelectorAll('#mt-global-nav').length,ctx:[n.dataset.lang,n.dataset.grade],current:n.querySelector('[aria-current=page]')?.dataset.mode, height:n.getBoundingClientRect().height,overflow:n.scrollWidth>n.clientWidth+1,links:[...n.querySelectorAll('[data-mode]')].map(a=>({href:a.getAttribute('href'),w:a.getBoundingClientRect().width,h:a.getBoundingClientRect().height,overflow:a.scrollWidth>a.clientWidth+1}))})''')
     assert state['count']==1 and state['ctx']==[lang,grade] and state['current']==mode,state
-    assert len(state['links'])==6 and not state['overflow'] and all(a['w']>0 and a['h']>=44 and not a['overflow'] for a in state['links']),state
-    for a in state['links']:assert 'lang='+lang in a['href'] and 'grade='+grade in a['href'],a
+    assert len(state['links'])==8 and not state['overflow'] and all(a['w']>0 and a['h']>=44 and not a['overflow'] for a in state['links']),state
+    for a in state['links']:
+     if 'matura-' in a['href']:assert 'lang=pl' in a['href'] and 'grade='+('L4' if lang=='ua' else grade) in a['href'],a
+     else:assert 'lang='+lang in a['href'] and 'grade='+grade in a['href'],a
     if path=='index.html' and mode=='school':
      assert page.locator('#mt-portal [data-grade="'+grade+'"]').get_attribute('aria-pressed')=='true'
      page.locator('#mt-portal [data-lang="'+('pl' if lang=='ua' else 'ua')+'"]').click();new=page.evaluate('MTNavigation.get()');assert new==({'lang':'pl','grade':'L2'} if lang=='ua' else {'lang':'ua','grade':'9'}),new
      page.locator('#mt-portal [data-lang="'+lang+'"]').click();assert page.evaluate('MTNavigation.get()')=={'lang':lang,'grade':grade}
-    if path=='index.html' and mode=='games':assert page.locator('#catalog-grade').input_value()==grade
+    if path=='school/games.html':assert page.locator('#grade').input_value()==grade
     if path.startswith('teacher/'):
      assert page.locator('html').get_attribute('lang')==('pl' if lang=='pl' else 'uk')
     if path=='teacher/index.html':

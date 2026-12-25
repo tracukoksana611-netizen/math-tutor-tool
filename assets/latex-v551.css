@@ -1,0 +1,8 @@
+/* V551 local TeX layout; no duplicate source text and no cropping. */
+.mt551-tex{position:relative;display:inline-block;vertical-align:middle;white-space:nowrap;max-width:100%;margin-inline:.06em;line-height:1.55;font-weight:400;break-inside:avoid;box-sizing:border-box}
+.mt551-tex>mjx-container{display:inline-block!important;max-width:100%;margin:0!important;vertical-align:middle}
+html body .mt551-tex>mjx-container>svg{display:inline-block!important;max-width:100%!important;max-height:none!important;margin:0!important;overflow:visible;vertical-align:middle}
+html body .mt551-tex-source,html body .mt551-tex-source[hidden]{display:none!important}
+@media print{.mt551-tex{color:#111;break-inside:avoid}}
+
+.mt551-tex mjx-assistive-mml{display:none!important}

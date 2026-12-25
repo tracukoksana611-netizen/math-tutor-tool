@@ -1,11 +1,46 @@
 /* Math Tutor Service Worker */
-const CACHE_VERSION = 'v538';
+const CACHE_VERSION = 'v551';
 const BASE = '/math-tutor-tool/';
 const STATIC_CACHE  = `mt-static-${CACHE_VERSION}`;
 const PAGES_CACHE   = `mt-pages-${CACHE_VERSION}`;
 const ASSETS_CACHE  = `mt-assets-${CACHE_VERSION}`;
 
 const STATIC_ASSETS = [
+  BASE + 'assets/catalog-v551-data.js',
+  BASE + 'assets/latex-v551.js',
+  BASE + 'assets/latex-v551.css',
+  BASE + 'assets/vendor/mathjax-tex-svg-v551.js',
+  BASE + 'assets/vendor/MathJax-LICENSE.txt',
+  BASE + 'assets/game-audio-v548.css',
+  BASE + 'assets/game-audio-v548.js',
+  BASE + 'assets/game-ui-v547.css',
+  BASE + 'assets/game-ui-v547.js',
+  BASE + 'assets/visual-v546.css',
+  BASE + 'assets/visual-v546.js',
+  BASE + 'assets/visual-v546/area.svg',
+  BASE + 'assets/visual-v546/circle.svg',
+  BASE + 'assets/visual-v546/cone.svg',
+  BASE + 'assets/visual-v546/cylinder.svg',
+  BASE + 'assets/visual-v546/dice.svg',
+  BASE + 'assets/visual-v546/discount.svg',
+  BASE + 'assets/visual-v546/exp.svg',
+  BASE + 'assets/visual-v546/fraction.svg',
+  BASE + 'assets/visual-v546/ladder.svg',
+  BASE + 'assets/visual-v546/median.svg',
+  BASE + 'assets/visual-v546/parabola.svg',
+  BASE + 'assets/visual-v546/prism.svg',
+  BASE + 'assets/visual-v546/pyramid.svg',
+  BASE + 'assets/visual-v546/similar.svg',
+  BASE + 'assets/visual-v546/sphere.svg',
+  BASE + 'assets/visual-v546/tangent.svg',
+
+  BASE + 'assets/simple-theory-v541-data.js',
+  BASE + 'assets/simple-theory-v542-data.js',
+  BASE + 'assets/simple-theory-v543-data.js',
+  BASE + 'assets/simple-theory-v543.js',
+  BASE + 'assets/simple-theory-v541.js',
+  BASE + 'assets/simple-theory-v541.css',
+  BASE + 'assets/logarithms-guide-v540.webp',
   BASE + 'past-nmt/archive.html',
   BASE + 'assets/performance-v536.js',
   BASE + 'assets/video-v535-data.js',
@@ -717,7 +752,7 @@ const STATIC_ASSETS = [
 /* V536: cache the shell first; remaining listed files are downloaded on demand. */
 const CORE_ASSETS = ['', 'offline.html','manifest.json','assets/performance-v536.js',
   'assets/index-v324-layout.css','assets/lesson-v325.css','assets/lesson-v325.js',
-  'assets/portal-v401.css','assets/portal-v417.js','assets/navigation-v499.js',
+  'assets/portal-v401.css','assets/catalog-v551-data.js','assets/portal-v417.js','assets/navigation-v499.js',
   'assets/navigation-v496.css','assets/typography-v504.css','assets/typography-v504.js',
   'assets/ua-curriculum-v531-data.js','assets/pl-curriculum-v532-data.js',
   'assets/mnemonics-v516.css','assets/mnemonics-v516-data.js','assets/mnemonics-v516.js',

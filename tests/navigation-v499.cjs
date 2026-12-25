@@ -8,6 +8,6 @@ for(const [lang,grade] of [['ua','11'],['pl','T5']])for(const mode of ['home','s
 assert(!valid('ua','T5'));assert(!valid('pl','11'));
 const pages=['index.html','404.html','nmt-2026.html','nmt-viewer.html',...['school','teacher'].flatMap(d=>fs.readdirSync(d).filter(f=>f.endsWith('.html')).map(f=>d+'/'+f))];
 for(const p of pages){const s=fs.readFileSync(p,'utf8');assert.equal((s.match(/navigation-v499\.js/g)||[]).length,1,p);assert(s.includes('navigation-v496.css'),p);}
-const portal=fs.readFileSync('assets/portal-v417.js','utf8');new vm.Script(portal);assert(portal.includes('&grade=${grade}&unit='));assert(portal.includes('window.MTNavigation?.set(lang,grade)'));
+const portal=fs.readFileSync('assets/portal-v417.js','utf8');new vm.Script(portal);assert(portal.includes('new URLSearchParams({lang,grade,topic:m.id,unit:u.id})'));assert(require('../assets/catalog-v551-data.js').ua['9'].every(m=>m.units.every(u=>new URL(u.href,b).searchParams.get('grade')==='9')));assert(portal.includes('window.MTNavigation?.set(lang,grade)'));
 const sw=fs.readFileSync('sw.js','utf8');assert(Number(sw.match(/CACHE_VERSION = 'v(\d+)'/)[1])>=499);assert(sw.includes("BASE + 'assets/navigation-v499.js'"));
 console.log(`V499: ${pages.length} pages, ${cases.length} context cases, 12 destination tests, cache and portal integration`);

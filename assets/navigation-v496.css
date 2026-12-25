@@ -59,3 +59,43 @@
 
 /* V520: eight destinations */
 @media(min-width:761px){#mt-global-nav .mt-global-links{grid-template-columns:repeat(8,minmax(0,1fr));max-width:1080px}}
+
+/* V551: responsive navigation; no fixed min width or oversized row. */
+@media screen {
+  #mt-global-nav{width:100%;max-width:100%;height:auto;min-height:56px;flex:0 0 auto;justify-content:center;gap:8px;position:relative;box-sizing:border-box}
+  #mt-global-nav .mt-global-links{width:100%;max-width:1100px;min-width:0;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;align-items:stretch}
+  #mt-global-nav a{height:auto;min-height:40px;padding:5px 4px;white-space:normal;overflow-wrap:normal;word-break:normal;font-size:clamp(12px,1.15vw,15px);line-height:1.2}
+  #mt-global-nav .mt-global-brand{font-size:15px;flex:0 0 auto}
+  :root{--mt-global-nav-height:0px}
+  @media(max-width:1120px){#mt-global-nav .mt-global-brand{display:none}#mt-global-nav .mt-global-links{grid-template-columns:repeat(4,minmax(0,1fr))}}
+  @media(max-width:370px){#mt-global-nav a{font-size:11px;padding-inline:2px;min-height:38px}}
+  body.mt-school,body:has(#studio521),body:has(#generator526),body:has(#mt-portal){display:block;min-width:0;max-width:100%;margin:0}
+  body.mt-school main,body:has(#studio521) main,body:has(#generator526) main,#mt-portal .wrap{width:100%;min-width:0;max-width:min(100%,1240px);margin-inline:auto;box-sizing:border-box}
+  body.mt-school main>section,body.mt-school main>header{min-width:0;max-width:100%;box-sizing:border-box}
+  body.mt-school #model{max-width:100%;min-width:0;padding:clamp(8px,2vw,16px)}
+  body.mt-school #model svg:not(mjx-container svg){display:block!important;width:min(100%,420px)!important;max-width:100%!important;height:auto!important;max-height:420px;margin:0 auto}
+  body.mt-school #theory input[type=range]{width:min(100%,190px);max-width:100%;margin:4px 8px;vertical-align:middle}
+  body.mt-school #theory label:has(input[type=range]){display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;max-width:100%;min-width:0}
+  #mt-portal .school-topics{grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:16px;align-items:stretch}
+  #mt-portal .school-topics .mt551-lesson{display:flex;flex-direction:column;min-width:0;gap:9px;padding:12px;overflow:visible;justify-content:flex-start}
+  #mt-portal .mt551-lesson .mt-catalog-art{display:block;object-fit:cover;aspect-ratio:2/1;width:100%;height:auto;max-height:164px;border-radius:10px;background:#edf5f5;margin:0}
+  #mt-portal .mt551-lesson strong{font-size:clamp(16px,1.35vw,19px);line-height:1.3;overflow-wrap:break-word}
+  #mt-portal .mt551-lesson .cta{margin-top:auto;white-space:normal;text-align:center;padding:9px;min-height:40px;line-height:1.3}
+  #mt-portal .mt551-actions{display:grid;grid-template-columns:1fr 1fr;gap:6px;min-width:0}
+  #mt-portal .mt551-actions a{border:1px solid #bddcda;color:#155d63;background:#f7fcfc;padding:8px 4px;text-align:center;border-radius:8px;white-space:normal;font-size:13px;font-weight:650}
+}
+@media screen {
+  body.mt-school #model svg:not(mjx-container svg){max-height:420px;object-fit:contain}
+  body.mt-school :is(#theory,#practice,#game,#quiz,#homework,#model,.mt545-worked,.mt541,.mt543){min-width:0;max-width:100%;box-sizing:border-box}
+  body.mt-school :is(#theory,#practice,#game,#quiz,#homework) :is(.formula,.mt545-formula){max-width:100%;white-space:normal;overflow-x:auto;overflow-wrap:break-word}
+  body.mt-school #model > :is(p,div){max-width:100%;min-width:0}
+}
+@media screen{
+#mt-portal .school-topics article.mt551-lesson strong{font-size:clamp(16px,1.4vw,20px);line-height:1.35}
+#mt-portal .school-topics article.mt551-lesson .mt-catalog-art{object-fit:contain;aspect-ratio:2.3/1;background:#fbf6eb}
+.mt551-lesson-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px auto;padding:10px 0;max-width:100%;min-width:0}
+.mt551-lesson-actions a{display:inline-flex;align-items:center;justify-content:center;flex:1 1 190px;background:#ecf8f6;border:1px solid #a6d4cc;color:#175c61;text-decoration:none;padding:10px 12px;border-radius:10px;font-weight:650;font-size:15px;text-align:center;min-height:44px;white-space:normal}
+#mt-portal .mt551-plan{margin:20px 0;border:1px solid #d5e0dc;padding:15px;border-radius:14px;background:#fff}
+#mt-portal .mt551-plan summary{cursor:pointer;font-size:15px;font-weight:650;color:#385969}
+}
+@media print{.mt551-lesson-actions{display:none!important}}
