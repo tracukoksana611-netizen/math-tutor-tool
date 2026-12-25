@@ -1,0 +1,14 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import re
+root=Path(__file__).resolve().parents[1]; raw=(root/'school/generator.html').read_text()
+raw=re.sub(r'<link rel="stylesheet" href="\.\./([^\"]+)">',lambda m:'<style>'+ (root/m[1]).read_text()+'</style>',raw)
+raw=re.sub(r'<script defer src="\.\./([^\"]+)"></script>',lambda m:'<script>'+ (root/m[1]).read_text().replace('</script','<\\/script')+'</script>',raw)
+scripts=re.findall(r'<script>(.*?)</script>',raw,re.S);raw=re.sub(r'<script>.*?</script>','',raw,flags=re.S);raw=raw.replace('</body>',''.join('<script>'+s+'</script>' for s in scripts)+'</body>')
+with sync_playwright() as pw:
+ b=pw.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox']);
+ for w,lang,grade,topic,unit in [(1280,'ua','6','proportions','2'),(390,'pl','L1','plfunctions1','2'),(320,'ua','11','integral11','1')]:
+  page=b.new_page(viewport={'width':w,'height':920}); errors=[];page.on('pageerror',lambda e: errors.append(str(e)));page.set_content(raw,wait_until='domcontentloaded');page.select_option('#lang',lang);page.select_option('#grade',grade);page.select_option('#topic',topic);page.select_option('#unit',unit);page.select_option('#mode','new');page.fill('#count','8');page.select_option('#level','all');page.click('#generate');assert page.locator('#tasks li').count()==8;assert all(page.locator('#notice').inner_text().count(l+': 2')==1 for l in 'ABCD');
+  a=page.locator('#key li').first.evaluate("e=>e.querySelector('math')?.getAttribute('aria-label')||e.textContent");page.locator('#tasks input').first.fill('garbage');page.locator('#tasks form button').first.click();assert page.locator('#tasks .feedback').first.get_attribute('data-ok')=='no';page.locator('#tasks input').first.fill(a);page.locator('#tasks form button').first.click();assert page.locator('#tasks .feedback').first.get_attribute('data-ok')=='yes',(a,errors)
+  page.click('#variantB');assert page.locator('#sheet .g529student').count()==2,page.locator('#variantStatus').inner_text();page.click('#previewSheet');assert page.locator('#sheet').is_visible();assert page.locator('#sheet .g529keys').is_hidden();assert page.locator('#sheet .g529work').count()==16;assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1');page.locator('#printKey').check();assert page.locator('#sheet .g529keys').is_visible();page.emulate_media(media='print');assert page.locator('#generator526').is_hidden();assert page.locator('#sheet .g529keys').is_visible();page.emulate_media(media='screen');page.click('#previewSheet');page.evaluate('window.scrollTo(0,0)');page.screenshot(path=f'/mnt/data/V530-generator-{w}.png');assert not errors,errors;print(f'PASS {w}px {lang} {grade}: 8+8, balanced levels, correct/wrong input, preview, print visibility, no overflow',flush=True);page.close()
+ b.close()

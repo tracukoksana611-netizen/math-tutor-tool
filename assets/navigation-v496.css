@@ -45,3 +45,17 @@
   #mt-global-nav .mt-nav-short { display: inline; }
 }
 @media print { #mt-global-nav { display: none !important; } :root { --mt-global-nav-height: 0px; } }
+
+/* V499: six destinations, compact on desktop and two rows on narrow screens. */
+#mt-global-nav .mt-global-links{grid-template-columns:repeat(6,minmax(0,1fr));max-width:950px}
+#mt-global-nav .mt-global-brand{flex-shrink:0}
+@media(max-width:900px){#mt-global-nav .mt-global-brand{display:none}}
+@media(max-width:600px){:root{--mt-global-nav-height:104px}#mt-global-nav .mt-global-links{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}#mt-global-nav a{font-size:13px}}
+@media print{:root{--mt-global-nav-height:0px}}
+
+/* V519: seven destinations, no clipped labels. */
+@media(min-width:761px){#mt-global-nav .mt-global-links{grid-template-columns:repeat(7,minmax(0,1fr));max-width:980px}}
+@media(max-width:760px){#mt-global-nav .mt-global-links{grid-template-columns:repeat(4,minmax(0,1fr))}#mt-global-nav{height:104px;min-height:104px;flex-basis:104px}:root{--mt-global-nav-height:104px}}
+
+/* V520: eight destinations */
+@media(min-width:761px){#mt-global-nav .mt-global-links{grid-template-columns:repeat(8,minmax(0,1fr));max-width:1080px}}

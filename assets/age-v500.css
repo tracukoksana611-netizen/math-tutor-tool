@@ -1,0 +1,35 @@
+/* V500: age-appropriate themes for grades 5–6 only. */
+body.mt-age500{--theme:#087f83;--tint:#d6f5ee;--warm:#fff1d1;--ink:#203b50;--ui:system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+body.mt-age500[data-age-topic="natural"]{--theme:#087f83;--tint:#d6f5ee;--warm:#fff1d1}
+body.mt-age500[data-age-topic="fractions"]{--theme:#ad6325;--tint:#fff0d6;--warm:#e1f4ec}
+body.mt-age500[data-age-topic="decimals"]{--theme:#3265aa;--tint:#e0efff;--warm:#fcebd4}
+body.mt-age500[data-age-topic="geometry"]{--theme:#7152aa;--tint:#eee5ff;--warm:#dcf5ed}
+body.mt-age500[data-age-topic="divisibility"]{--theme:#176c83;--tint:#e0f3f6;--warm:#e4ecfc}
+body.mt-age500[data-age-topic="fractions6"]{--theme:#a25b27;--tint:#fff0dc;--warm:#e3edf8}
+body.mt-age500[data-age-topic="proportions"]{--theme:#3b7690;--tint:#dfedf9;--warm:#e4f6ed}
+body.mt-age500[data-age-topic="rational"]{--theme:#6756a0;--tint:#ede6fa;--warm:#e3f3fb}
+body.mt-age500[data-age-topic="coordinates"]{--theme:#176f65;--tint:#e1f3eb;--warm:#e4effb}
+@media screen {
+body.mt-school.mt-age500{font:17px/1.6 var(--ui);background-color:#f5f9fb;background-image:radial-gradient(ellipse at 0 0,var(--tint),transparent 46%),radial-gradient(ellipse at 100% 30%,var(--warm),transparent 44%),radial-gradient(circle,#647d8e23 1px,transparent 1.5px);background-size:auto,auto,23px 23px;background-attachment:scroll;color:var(--ink)}
+body.mt-age500[data-age-grade="6"]{background-image:linear-gradient(90deg,#52798a0c 1px,transparent 1px),linear-gradient(#52798a0c 1px,transparent 1px),linear-gradient(125deg,var(--tint),#f7fafc 48%,var(--warm));background-size:27px 27px,27px 27px,auto}
+body.mt-school.mt-age500 main{max-width:1120px;padding:14px clamp(12px,2.4vw,27px) 42px}
+.mt-age500 #hero{border-radius:23px!important;background:linear-gradient(120deg,#fff 3%,var(--tint) 75%,var(--warm))!important;padding:24px clamp(16px,3vw,30px)!important;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);gap:8px 22px;box-shadow:0 10px 24px #26465314!important;border-color:#dbe8ea!important;margin-block:12px!important}
+.mt-age500 #hero h1{font-size:clamp(27px,3.1vw,36px)!important;line-height:1.15;letter-spacing:-.025em}
+.mt-age500 #hero>p{font-size:17px;line-height:1.55;margin-bottom:6px}.mt-age500 #hero>small{font-size:12px;color:var(--theme)}
+.mt-age500 #hero .mt-hero-art{max-width:365px;width:100%;height:auto;max-height:220px;object-fit:contain;filter:none;border-radius:20px}
+.mt-age500 #hero>nav{margin-top:5px;padding-top:10px}.mt-age500 #hero>nav .btn{font-size:14px;min-height:40px;padding:7px 12px;border-radius:10px}.mt-age500 #hero>nav .btn[aria-current=page]{background:var(--theme);border-color:var(--theme)}
+.mt-age500 .mt-jump{margin:12px 0 8px;gap:6px}.mt-age500 .mt-jump a{padding:7px 10px;font-size:13px}
+body.mt-school.mt-age500 main>section{border-radius:20px!important;padding:clamp(16px,2.3vw,24px)!important;margin:13px 0;box-shadow:0 7px 18px #2748560d!important;background:#fff!important;border-top-width:3px!important;scroll-margin-top:calc(var(--mt-global-nav-height,56px) + 10px)}
+.mt-age500 main>section>h2{font-size:clamp(21px,2.2vw,26px)!important;gap:10px;min-height:36px;margin:0 0 12px}.mt-age500 main>section>h2:before{flex-basis:37px;height:37px;background-color:var(--tint);background-size:29px auto;border-radius:10px}
+.mt-age500 h3{font-size:20px!important;margin:17px 0 9px}.mt-age500 h4{font-size:17px!important}.mt-age500 p{margin-block:8px 12px}
+.mt-age500 .formula,.mt-age500 :is(#practice,#game,#quiz,#expert-d) .formula{font-size:clamp(18px,2vw,23px)!important;line-height:1.55!important;padding:13px 16px!important;margin:10px 0!important;border-radius:13px!important;font-weight:600!important}
+.mt-age500 :is(button,input,select,textarea,a.btn,summary){font-size:16px!important;line-height:1.4}.mt-age500 :is(input,button,select,a.btn){min-height:44px}.mt-age500 button,.mt-age500 a.btn{padding:8px 13px;border-radius:10px}
+.mt-age500 #practice nav button[data-mt-level]{font-size:17px!important;min-height:44px;flex:0 1 80px;border-radius:10px}.mt-age500 #practice nav button[data-mt-level]::after{font-size:11px}
+.mt-age500 :is(#practice,#quiz) form input{font-size:17px!important;padding:9px 12px}.mt-age500 :is(#practice,#quiz,#game) button.primary{padding:10px 16px;box-shadow:0 3px 0 #104b45,0 5px 12px #104b4517;border-radius:10px}
+.mt-age500 .mt-exercise-intro{padding:9px 12px;gap:12px;margin:0 0 12px;border-radius:13px}.mt-age500 .mt-exercise-intro img{width:85px;height:65px}.mt-age500 .mt-exercise-intro strong{font-size:18px}.mt-age500 .mt-exercise-intro small{font-size:14px}
+.mt-age500 #model{margin:12px 0;padding:10px}.mt-age500 #model svg{max-width:650px}.mt-age500 .tile{padding:12px}.mt-age500 #homework>ol>li{padding:9px 3px}
+.mt-age500 [id^="expert-"]{font-size:17px}.mt-age500 #expert-d,.mt-age500 #expert-game,.mt-age500 #expert-quiz{padding:16px!important;border-radius:15px!important}
+.mt-age500 math{font-size:1.08em;line-height:1.5}
+@media(max-width:720px){body.mt-school.mt-age500 main{padding:10px 12px 32px}.mt-age500 #hero{grid-template-columns:minmax(0,1fr);padding:17px!important;gap:8px}.mt-age500 #hero .mt-hero-art{grid-column:1;grid-row:auto;max-width:240px;max-height:145px}.mt-age500 #hero h1{font-size:27px!important}.mt-age500 #hero>p{font-size:16px}.mt-age500 #hero>nav{grid-column:1}.mt-age500 .mt-exercise-intro img{width:62px;height:52px}.mt-age500 .mt-exercise-intro strong{font-size:16px}.mt-age500 .mt-exercise-intro small{font-size:13px}.mt-age500 main>section>h2{font-size:21px!important}.mt-age500 main>section{padding:14px!important}.mt-age500 #practice nav button[data-mt-level]{flex:1 1 54px;font-size:16px!important}.mt-age500 #practice nav button[data-mt-level]::after{font-size:10px}}
+}
+@media print{body.mt-age500{background:#fff!important}.mt-age500 #hero .mt-hero-art{display:none!important}}

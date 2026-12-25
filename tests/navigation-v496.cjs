@@ -16,6 +16,6 @@ for(const file of pages){
 const css=fs.readFileSync('assets/navigation-v496.css','utf8');
 assert(css.includes('position: sticky; top: 0'));assert(css.includes('min-height: 44px'));assert(css.includes('@media print'));assert(css.includes('@media (max-width: 520px)'));
 const portal=fs.readFileSync('assets/portal-v417.js','utf8');new vm.Script(portal);assert(portal.includes('base+"index.html"'));
-const sw=fs.readFileSync('sw.js','utf8');new vm.Script(sw);assert(sw.includes("CACHE_VERSION = 'v496'"));
+const sw=fs.readFileSync('sw.js','utf8');new vm.Script(sw);assert(Number(sw.match(/CACHE_VERSION = 'v(\d+)'/)?.[1])>=496);
 for(const f of ['assets/navigation-v496.css','nmt-2026.html','nmt-viewer.html'])assert(sw.includes(`BASE + '${f}'`));
 console.log('V496: 6 navigation entry pages; 24 links; mobile/print styles; service worker; JS syntax OK');

@@ -1,12 +1,283 @@
 /* Math Tutor Service Worker */
-const CACHE_VERSION = 'v496';
+const CACHE_VERSION = 'v538';
 const BASE = '/math-tutor-tool/';
 const STATIC_CACHE  = `mt-static-${CACHE_VERSION}`;
 const PAGES_CACHE   = `mt-pages-${CACHE_VERSION}`;
 const ASSETS_CACHE  = `mt-assets-${CACHE_VERSION}`;
 
 const STATIC_ASSETS = [
+  BASE + 'past-nmt/archive.html',
+  BASE + 'assets/performance-v536.js',
+  BASE + 'assets/video-v535-data.js',
+  BASE + 'assets/video-v535.js',
+  BASE + 'assets/video-v535.css',
+  BASE + 'assets/mnemonic-art-v534/add.svg',
+  BASE + 'assets/mnemonic-art-v534/divide.svg',
+  BASE + 'assets/mnemonic-art-v534/exp.svg',
+  BASE + 'assets/mnemonic-art-v534/log.svg',
+  BASE + 'assets/mnemonic-art-v534/parabola.svg',
+  BASE + 'assets/mnemonic-art-v534/parallelogram.svg',
+  BASE + 'assets/mnemonic-art-v534/pythagoras.svg',
+  BASE + 'assets/mnemonic-art-v534/reduce.svg',
+  BASE + 'assets/mnemonic-art-v534/similarity.svg',
+  BASE + 'assets/mnemonic-art-v534/square-sum.svg',
+  BASE + 'assets/mnemonic-art-v534/symmetry.svg',
+  BASE + 'assets/mnemonic-art-v534/unit-circle.svg',
+
+  BASE + 'assets/pl-curriculum-v532-data.js',
+  BASE + 'assets/pl-curriculum-v532.js',
+  BASE + 'school/pl-curriculum.html',
+  BASE + 'assets/ua-curriculum-v531-data.js',
+  BASE + 'assets/ua-curriculum-v531.js',
+  BASE + 'assets/ua-curriculum-v531.css',
+  BASE + 'school/ua-curriculum.html',
+  BASE + 'assets/worksheet-v529-core.js',
+  BASE + 'assets/worksheet-v529.css',
+  BASE + 'assets/logarithms-v529.css',
+  BASE + 'assets/logarithms-v529.js',
+  BASE + 'assets/logarithms-source-v529.webp',
+  BASE + 'assets/generator-v526-core.js',
+  BASE + 'assets/generator-v527-core.js',
+  BASE + 'assets/generator-v526.js',
+  BASE + 'assets/generator-v526.css',
+  BASE + 'school/senior-games.html',
+  BASE + 'assets/senior-v524.css',
+  BASE + 'assets/senior-v524-data.js',
+  BASE + 'assets/senior-v524.js',
+  BASE + 'assets/game-bank-v521.js',
+  BASE + 'assets/games-v523-art/junior.svg',
+  BASE + 'assets/games-v523-art/middle.svg',
+  BASE + 'assets/games-v523-art/senior.svg',
+
+  BASE + 'assets/games-v521.js',
+  BASE + 'assets/games-v521.css',
+  BASE + 'assets/games-v521-art/junior.svg',
+  BASE + 'assets/games-v521-art/middle.svg',
+  BASE + 'assets/games-v521-art/senior.svg',
+  BASE + 'school/matura-pr.html',
+  BASE + 'assets/matura-pr-v520-data.js',
+  BASE + 'assets/matura-pr-v520.js',
+  BASE + 'assets/matura-pr-v520.css',
+
+  BASE + 'school/matura-pp.html',
+  BASE + 'assets/matura-pp-v519-data.js',
+  BASE + 'assets/matura-pp-v519.js',
+  BASE + 'assets/matura-pp-v519.css',
+  BASE + 'assets/technikum-v518-data.js',
+  BASE + 'assets/technikum-v518.js',
+  BASE + 'school/technumbers1.html',
+  BASE + 'school/techalgebra1.html',
+  BASE + 'school/techfunctions1.html',
+  BASE + 'school/techquadratic2.html',
+  BASE + 'school/techpoly2.html',
+  BASE + 'school/techgeo2.html',
+  BASE + 'school/techexp3.html',
+  BASE + 'school/techanalytic3.html',
+  BASE + 'school/techseq3.html',
+  BASE + 'school/techlimits3.html',
+  BASE + 'school/techcount4.html',
+  BASE + 'school/techprob4.html',
+  BASE + 'school/techstats3.html',
+  BASE + 'school/techsolid4.html',
+  BASE + 'school/techrotate4.html',
+  BASE + 'school/techprobpr4.html',
+  BASE + 'school/techcalc3.html',
+  BASE + 'school/techpractice1.html',
+  BASE + 'school/techpractice2.html',
+  BASE + 'school/techpractice3.html',
+  BASE + 'school/techpractice4.html',
+  BASE + 'school/techpractice5.html',
+  BASE + 'school/techreviewalgebra.html',
+  BASE + 'school/techreviewfunctions.html',
+  BASE + 'school/techreviewgeometry.html',
+  BASE + 'school/techreviewdata.html',
+
+  BASE + 'assets/liceum-v517.js',
+  BASE + 'assets/liceum-v517-data.js',
+  BASE + 'school/plexp3.html',
+  BASE + 'school/planalytic3.html',
+  BASE + 'school/plseq3.html',
+  BASE + 'school/pllimits3.html',
+  BASE + 'school/plcount4.html',
+  BASE + 'school/plprob4.html',
+  BASE + 'school/plstats3.html',
+  BASE + 'school/plsolid4.html',
+  BASE + 'school/plrotate4.html',
+  BASE + 'school/plprobpr4.html',
+  BASE + 'school/plcalc3.html',
+
+  BASE + 'assets/liceum-v516.js',
+  BASE + 'assets/liceum-v516-data.js',
+  BASE + 'school/plnumbers1.html',
+  BASE + 'school/plalgebra1.html',
+  BASE + 'school/plfunctions1.html',
+  BASE + 'school/plquadratic2.html',
+  BASE + 'school/plpoly2.html',
+  BASE + 'school/plgeo2.html',
+
+  BASE + 'assets/mnemonics-v516.css',
+  BASE + 'assets/mnemonics-v516-data.js',
+  BASE + 'assets/mnemonics-v516.js',
+  BASE + 'school/mnemonics.html',
+
+  BASE + 'assets/geometry11-v515-data.js',
+  BASE + 'assets/geometry11-v515.js',
+  BASE + 'school/prisms11.html',
+  BASE + 'school/pyramids11.html',
+  BASE + 'school/cylinder11.html',
+  BASE + 'school/cones11.html',
+  BASE + 'school/balls11.html',
+  BASE + 'school/sections11.html',
+  BASE + 'assets/lesson-art/prisms11-0.svg',
+  BASE + 'assets/lesson-art/prisms11.svg',
+  BASE + 'assets/lesson-art/prisms11-1.svg',
+  BASE + 'assets/lesson-art/pyramids11-0.svg',
+  BASE + 'assets/lesson-art/pyramids11.svg',
+  BASE + 'assets/lesson-art/pyramids11-1.svg',
+  BASE + 'assets/lesson-art/cylinder11-0.svg',
+  BASE + 'assets/lesson-art/cylinder11.svg',
+  BASE + 'assets/lesson-art/cones11-0.svg',
+  BASE + 'assets/lesson-art/cones11.svg',
+  BASE + 'assets/lesson-art/cones11-1.svg',
+  BASE + 'assets/lesson-art/balls11-0.svg',
+  BASE + 'assets/lesson-art/balls11.svg',
+  BASE + 'assets/lesson-art/sections11-0.svg',
+  BASE + 'assets/lesson-art/sections11.svg',
+  BASE + 'assets/lesson-art/sections11-1.svg',
+
+  BASE + 'assets/advanced11-v514.css',
+  BASE + 'assets/advanced11-v514-data.js',
+  BASE + 'assets/advanced11-v514.js',
+
+  BASE + 'assets/geometry10-v513-data.js',
+  BASE + 'assets/geometry10-v513.js',
+  BASE + 'school/linesplanes10.html',
+  BASE + 'school/perpendicular10.html',
+  BASE + 'school/spaceangles10.html',
+  BASE + 'school/spacevectors10.html',
+  BASE + 'assets/lesson-art/linesplanes10.svg',
+  BASE + 'assets/lesson-art/linesplanes10-0.svg',
+  BASE + 'assets/lesson-art/linesplanes10-1.svg',
+  BASE + 'assets/lesson-art/perpendicular10.svg',
+  BASE + 'assets/lesson-art/perpendicular10-0.svg',
+  BASE + 'assets/lesson-art/perpendicular10-1.svg',
+  BASE + 'assets/lesson-art/spaceangles10.svg',
+  BASE + 'assets/lesson-art/spaceangles10-0.svg',
+  BASE + 'assets/lesson-art/spaceangles10-1.svg',
+  BASE + 'assets/lesson-art/spacevectors10.svg',
+  BASE + 'assets/lesson-art/spacevectors10-0.svg',
+  BASE + 'assets/lesson-art/spacevectors10-1.svg',
+
+  BASE + 'assets/grade10-v512-data.js',
+  BASE + 'assets/grade10-v512.js',
+  BASE + 'school/trigfunctions10.html',
+  BASE + 'school/trigeq10.html',
+  BASE + 'school/derivative10.html',
+
+  BASE + 'assets/lesson-art/antiderivative11.svg',
+  BASE + 'assets/lesson-art/card-antiderivative11-0.svg',
+  BASE + 'assets/lesson-art/card-expeq11-0.svg',
+  BASE + 'assets/lesson-art/card-expeq11-1.svg',
+  BASE + 'assets/lesson-art/card-exponential11-0.svg',
+  BASE + 'assets/lesson-art/card-integral11-0.svg',
+  BASE + 'assets/lesson-art/card-integral11-1.svg',
+  BASE + 'assets/lesson-art/card-logarithm11-0.svg',
+  BASE + 'assets/lesson-art/card-logeq11-0.svg',
+  BASE + 'assets/lesson-art/card-logeq11-1.svg',
+  BASE + 'assets/lesson-art/card-probability11-0.svg',
+  BASE + 'assets/lesson-art/card-probability11-1.svg',
+  BASE + 'assets/lesson-art/card-probability11-2.svg',
+  BASE + 'assets/lesson-art/expeq11.svg',
+  BASE + 'assets/lesson-art/exponential11.svg',
+  BASE + 'assets/lesson-art/integral11.svg',
+  BASE + 'assets/lesson-art/logarithm11.svg',
+  BASE + 'assets/lesson-art/logeq11.svg',
+  BASE + 'assets/lesson-art/probability11.svg',
+
+  BASE + 'assets/grade11-v511.css',
+  BASE + 'assets/grade11-v511-data.js',
+  BASE + 'assets/grade11-v511.js',
+  BASE + 'school/exponential11.html',
+  BASE + 'school/logarithm11.html',
+  BASE + 'school/expeq11.html',
+  BASE + 'school/logeq11.html',
+  BASE + 'school/antiderivative11.html',
+  BASE + 'school/integral11.html',
+  BASE + 'school/probability11.html',
+
+  BASE + 'assets/grade10-v510.css',
+  BASE + 'assets/grade10-v510-data.js',
+  BASE + 'assets/grade10-v510.js',
+  BASE + 'assets/grade9-v509.css',
+  BASE + 'assets/grade9-v509-data.js',
+  BASE + 'assets/grade9-v509.js',
+  BASE + 'assets/grade8-v508.css',
+  BASE + 'assets/grade8-v508-data.js',
+  BASE + 'assets/grade8-v508.js',
+  BASE + 'assets/grade7-v507.css',
+  BASE + 'assets/grade7-v507-data.js',
+  BASE + 'assets/grade7-v507.js',
+  BASE + 'assets/grade6-v506.css',
+  BASE + 'assets/grade6-v506-data.js',
+  BASE + 'assets/grade6-v506.js',
+  BASE + 'assets/grade5-v505.css',
+  BASE + 'assets/grade5-v505-data.js',
+  BASE + 'assets/grade5-v505.js',
+  BASE + 'assets/typography-v504.css',
+  BASE + 'assets/typography-v504.js',
+  BASE + 'assets/age-v503.css',
+  BASE + 'assets/age-v503/functions10.svg',
+  BASE + 'assets/age-v503/power10.svg',
+  BASE + 'assets/age-v503/roots10.svg',
+  BASE + 'assets/age-v503/rationalpower10.svg',
+  BASE + 'assets/age-v503/trigcircle10.svg',
+  BASE + 'assets/age-v503/stereometry10.svg',
+  BASE + 'assets/age-v503/distances.svg',
+  BASE + 'assets/age-v503/sphere.svg',
+  BASE + 'assets/age-v503/plane.svg',
+
+  BASE + 'assets/age-v502.css',
+  BASE + 'assets/age-v502/inequalities9.svg',
+  BASE + 'assets/age-v502/linearineq9.svg',
+  BASE + 'assets/age-v502/quadraticfn9.svg',
+  BASE + 'assets/age-v502/quadraticineq9.svg',
+  BASE + 'assets/age-v502/systems9.svg',
+  BASE + 'assets/age-v502/arithmeticprogression9.svg',
+  BASE + 'assets/age-v502/geometricprogression9.svg',
+  BASE + 'assets/age-v502/coordinates9.svg',
+  BASE + 'assets/age-v502/vectors9.svg',
+  BASE + 'assets/age-v502/triangles9.svg',
+  BASE + 'assets/age-v502/polygons9.svg',
+  BASE + 'assets/age-v502/statistics9.svg',
+
+  BASE + 'assets/age-v501.css',
+  BASE + 'assets/age-v501/algebra7.svg',
+  BASE + 'assets/age-v501/equations7.svg',
+  BASE + 'assets/age-v501/functions7.svg',
+  BASE + 'assets/age-v501/geometry7.svg',
+  BASE + 'assets/age-v501/rational8.svg',
+  BASE + 'assets/age-v501/roots8.svg',
+  BASE + 'assets/age-v501/quadratic8.svg',
+  BASE + 'assets/age-v501/vieta8.svg',
+  BASE + 'assets/age-v501/quadrilaterals8.svg',
+  BASE + 'assets/age-v501/similarity8.svg',
+  BASE + 'assets/age-v501/pythagoras8.svg',
+  BASE + 'assets/age-v501/trig8.svg',
+  BASE + 'assets/age-v501/areas8.svg',
+
+  BASE + 'assets/age-v500.css',
+  BASE + 'assets/age-v500/natural.svg',
+  BASE + 'assets/age-v500/fractions.svg',
+  BASE + 'assets/age-v500/decimals.svg',
+  BASE + 'assets/age-v500/geometry.svg',
+  BASE + 'assets/age-v500/divisibility.svg',
+  BASE + 'assets/age-v500/fractions6.svg',
+  BASE + 'assets/age-v500/proportions.svg',
+  BASE + 'assets/age-v500/rational.svg',
+  BASE + 'assets/age-v500/coordinates.svg',
+
   BASE + 'assets/navigation-v496.css',
+  BASE + 'assets/navigation-v499.js',
   BASE + 'nmt-2026.html',
   BASE + 'nmt-viewer.html',
   BASE + 'school/games.html',
@@ -59,6 +330,7 @@ const STATIC_ASSETS = [
   BASE + 'assets/memory-v411.css',
   BASE + 'assets/dynamic-v410.js',
   BASE + 'assets/dynamic-v410.css',
+  BASE + 'assets/lazy-games-v498.js',
   BASE + 'assets/game-quest-v406.js',
   BASE + 'assets/game-quest-v406.css',
   BASE + 'assets/problem-art-v405.js',
@@ -442,13 +714,38 @@ const STATIC_ASSETS = [
 
 ];
 
-/* ──────────────────────────────────────────── install */
+/* V536: cache the shell first; remaining listed files are downloaded on demand. */
+const CORE_ASSETS = ['', 'offline.html','manifest.json','assets/performance-v536.js',
+  'assets/index-v324-layout.css','assets/lesson-v325.css','assets/lesson-v325.js',
+  'assets/portal-v401.css','assets/portal-v417.js','assets/navigation-v499.js',
+  'assets/navigation-v496.css','assets/typography-v504.css','assets/typography-v504.js',
+  'assets/ua-curriculum-v531-data.js','assets/pl-curriculum-v532-data.js',
+  'assets/mnemonics-v516.css','assets/mnemonics-v516-data.js','assets/mnemonics-v516.js',
+  'assets/portal-v328-hero.webp','assets/portal-v328-school.webp','assets/portal-v328-nmt.webp',
+  'assets/portal-v328-games.webp','assets/portal-v328-teacher.webp'
+].map(path => `${BASE}${path}`);
+const OFFLINE_BATCH = 6;
+let offlineJob = null;
+async function downloadOffline(report) {
+  const cache = await caches.open(STATIC_CACHE);
+  let done = 0, failed = 0;
+  for (let i=0;i<STATIC_ASSETS.length;i+=OFFLINE_BATCH) {
+    await Promise.all(STATIC_ASSETS.slice(i,i+OFFLINE_BATCH).map(async path=>{
+      try {
+        if (!(await cache.match(path)) && !(await (await caches.open(ASSETS_CACHE)).match(path))) {
+          await cache.add(new Request(new URL(path,self.location.origin),{cache:'reload'}));
+        }
+      } catch (_) { failed++; }
+      done++;
+    }));
+    report({type:'OFFLINE_PROGRESS',done,total:STATIC_ASSETS.length,failed});
+  }
+  return {type:'OFFLINE_DONE',done,total:STATIC_ASSETS.length,failed};
+}
 self.addEventListener('install', (event) => {
-  event.waitUntil(
-    caches.open(STATIC_CACHE).then((cache) =>
-      cache.addAll(STATIC_ASSETS.map(path => new Request(path, { cache: "reload" })))
-    ).then(() => self.skipWaiting())
-  );
+  event.waitUntil(caches.open(STATIC_CACHE).then(cache =>
+    cache.addAll(CORE_ASSETS.map(path => new Request(new URL(path,self.location.origin), {cache:'reload'})))
+  ).then(() => self.skipWaiting()));
 });
 
 /* ──────────────────────────────────────────── activate */
@@ -555,6 +852,14 @@ self.addEventListener('fetch', (event) => {
 
 /* ──────────────────────────────────────────── messages */
 self.addEventListener('message', (event) => {
+  if (event.data?.type === 'DOWNLOAD_OFFLINE' && event.ports?.[0]) {
+    const port=event.ports[0];
+    if (offlineJob) { port.postMessage({type:'OFFLINE_BUSY'}); return; }
+    const report=data=>{try {port.postMessage(data)} catch (_) {}};
+    offlineJob=downloadOffline(report).then(report).catch(()=>report({type:'OFFLINE_ERROR'})).finally(()=>{offlineJob=null;});
+    event.waitUntil(offlineJob);
+    return;
+  }
   if (event.data?.type === 'SKIP_WAITING') {
     self.skipWaiting();
   }

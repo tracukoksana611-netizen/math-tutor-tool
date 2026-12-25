@@ -1,0 +1,5 @@
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');process.chdir(path.resolve(__dirname,'..'));
+const modules={natural:5,fractions:5,decimals:5,geometry:5,divisibility:6,fractions6:6,proportions:6,rational:6,coordinates:6};
+const css=fs.readFileSync('assets/age-v500.css','utf8'),sw=fs.readFileSync('sw.js','utf8');assert(Number(sw.match(/CACHE_VERSION = 'v(\d+)'/)[1])>=500);
+for(const f of fs.readdirSync('school').filter(n=>n.endsWith('.html'))){const n=f.slice(0,-5),s=fs.readFileSync('school/'+f,'utf8');if(n in modules){assert(s.includes(`data-age-grade="${modules[n]}" data-age-topic="${n}"`));assert.equal((s.match(/age-v500\.css/g)||[]).length,1);const svg=`assets/age-v500/${n}.svg`;assert(fs.readFileSync(svg,'utf8').startsWith('<svg'));assert(sw.includes(`BASE + '${svg}'`));assert(css.includes(`data-age-topic="${n}"`))}else assert(!s.includes('mt-age500'),f);}
+assert(sw.includes("BASE + 'assets/age-v500.css'"));assert(css.includes('@media print'));assert(css.includes('min-height:44px'));console.log('V500: 9 themed modules, 9 vector assets, scope isolation and cache coverage');

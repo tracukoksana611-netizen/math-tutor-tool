@@ -1,0 +1,1298 @@
+[
+  {
+    "module": "divisibility",
+    "unit": 0,
+    "expression": "7*5",
+    "answer": "35"
+  },
+  {
+    "module": "divisibility",
+    "unit": 0,
+    "expression": "len(divisors(18))",
+    "answer": "6"
+  },
+  {
+    "module": "divisibility",
+    "unit": 0,
+    "expression": "42",
+    "answer": "42"
+  },
+  {
+    "module": "divisibility",
+    "unit": 0,
+    "expression": "100//7-19//7",
+    "answer": "12"
+  },
+  {
+    "module": "divisibility",
+    "unit": 0,
+    "expression": "8*9",
+    "answer": "72"
+  },
+  {
+    "module": "divisibility",
+    "unit": 0,
+    "expression": "len(divisors(36))",
+    "answer": "9"
+  },
+  {
+    "module": "divisibility",
+    "unit": 1,
+    "expression": "(5-47%5)%5",
+    "answer": "3"
+  },
+  {
+    "module": "divisibility",
+    "unit": 1,
+    "expression": "3",
+    "answer": "3"
+  },
+  {
+    "module": "divisibility",
+    "unit": 1,
+    "expression": "ceil(100/9)*9",
+    "answer": "108"
+  },
+  {
+    "module": "divisibility",
+    "unit": 1,
+    "expression": "999//lcm(2,5,9)*lcm(2,5,9)",
+    "answer": "990"
+  },
+  {
+    "module": "divisibility",
+    "unit": 1,
+    "expression": "1",
+    "answer": "1"
+  },
+  {
+    "module": "divisibility",
+    "unit": 1,
+    "expression": "1",
+    "answer": "1"
+  },
+  {
+    "module": "divisibility",
+    "unit": 2,
+    "expression": "2",
+    "answer": "2"
+  },
+  {
+    "module": "divisibility",
+    "unit": 2,
+    "expression": "sum(isprime(n) for n in [11,12,13,15,17])",
+    "answer": "3"
+  },
+  {
+    "module": "divisibility",
+    "unit": 2,
+    "expression": "max(n for n in range(2,40) if isprime(n))",
+    "answer": "37"
+  },
+  {
+    "module": "divisibility",
+    "unit": 2,
+    "expression": "sum(n for n in range(20,41) if isprime(n))",
+    "answer": "120"
+  },
+  {
+    "module": "divisibility",
+    "unit": 2,
+    "expression": "4",
+    "answer": "4"
+  },
+  {
+    "module": "divisibility",
+    "unit": 2,
+    "expression": "sum(isprime(n) for n in range(1,21))",
+    "answer": "8"
+  },
+  {
+    "module": "divisibility",
+    "unit": 3,
+    "expression": "3",
+    "answer": "3"
+  },
+  {
+    "module": "divisibility",
+    "unit": 3,
+    "expression": "2",
+    "answer": "2"
+  },
+  {
+    "module": "divisibility",
+    "unit": 3,
+    "expression": "len(factors(120))",
+    "answer": "5"
+  },
+  {
+    "module": "divisibility",
+    "unit": 3,
+    "expression": "2*3*5",
+    "answer": "30"
+  },
+  {
+    "module": "divisibility",
+    "unit": 3,
+    "expression": "max(factors(84))",
+    "answer": "7"
+  },
+  {
+    "module": "divisibility",
+    "unit": 3,
+    "expression": "factors(96).count(2)",
+    "answer": "5"
+  },
+  {
+    "module": "divisibility",
+    "unit": 4,
+    "expression": "gcd(18,24)",
+    "answer": "6"
+  },
+  {
+    "module": "divisibility",
+    "unit": 4,
+    "expression": "lcm(12,15)",
+    "answer": "60"
+  },
+  {
+    "module": "divisibility",
+    "unit": 4,
+    "expression": "gcd(48,36)",
+    "answer": "12"
+  },
+  {
+    "module": "divisibility",
+    "unit": 4,
+    "expression": "lcm(12,18)",
+    "answer": "36"
+  },
+  {
+    "module": "divisibility",
+    "unit": 4,
+    "expression": "gcd(42,56)",
+    "answer": "14"
+  },
+  {
+    "module": "divisibility",
+    "unit": 4,
+    "expression": "lcm(8,14)",
+    "answer": "56"
+  },
+  {
+    "module": "fractions6",
+    "unit": 0,
+    "expression": "2*20//5",
+    "answer": "8"
+  },
+  {
+    "module": "fractions6",
+    "unit": 0,
+    "expression": "3*42//7",
+    "answer": "18"
+  },
+  {
+    "module": "fractions6",
+    "unit": 0,
+    "expression": "35*8//5",
+    "answer": "56"
+  },
+  {
+    "module": "fractions6",
+    "unit": 0,
+    "expression": "7*84//12",
+    "answer": "49"
+  },
+  {
+    "module": "fractions6",
+    "unit": 0,
+    "expression": "4*63//9",
+    "answer": "28"
+  },
+  {
+    "module": "fractions6",
+    "unit": 0,
+    "expression": "44*15//11",
+    "answer": "60"
+  },
+  {
+    "module": "fractions6",
+    "unit": 1,
+    "expression": "F(12,18)",
+    "answer": "2/3"
+  },
+  {
+    "module": "fractions6",
+    "unit": 1,
+    "expression": "F(35,49)",
+    "answer": "5/7"
+  },
+  {
+    "module": "fractions6",
+    "unit": 1,
+    "expression": "F(84,126)",
+    "answer": "2/3"
+  },
+  {
+    "module": "fractions6",
+    "unit": 1,
+    "expression": "F(144,216)",
+    "answer": "2/3"
+  },
+  {
+    "module": "fractions6",
+    "unit": 1,
+    "expression": "F(45,75)",
+    "answer": "3/5"
+  },
+  {
+    "module": "fractions6",
+    "unit": 1,
+    "expression": "F(91,143)",
+    "answer": "7/11"
+  },
+  {
+    "module": "fractions6",
+    "unit": 2,
+    "expression": "lcm(4,6)",
+    "answer": "12"
+  },
+  {
+    "module": "fractions6",
+    "unit": 2,
+    "expression": "lcm(8,12)",
+    "answer": "24"
+  },
+  {
+    "module": "fractions6",
+    "unit": 2,
+    "expression": "2*36//9",
+    "answer": "8"
+  },
+  {
+    "module": "fractions6",
+    "unit": 2,
+    "expression": "lcm(12,18,20)",
+    "answer": "180"
+  },
+  {
+    "module": "fractions6",
+    "unit": 2,
+    "expression": "lcm(14,21)",
+    "answer": "42"
+  },
+  {
+    "module": "fractions6",
+    "unit": 2,
+    "expression": "25",
+    "answer": "25"
+  },
+  {
+    "module": "fractions6",
+    "unit": 3,
+    "expression": "F(1,4)+F(1,6)",
+    "answer": "5/12"
+  },
+  {
+    "module": "fractions6",
+    "unit": 3,
+    "expression": "F(7,8)-F(1,3)",
+    "answer": "13/24"
+  },
+  {
+    "module": "fractions6",
+    "unit": 3,
+    "expression": "2+F(1,3)+1+F(5,6)",
+    "answer": "25/6"
+  },
+  {
+    "module": "fractions6",
+    "unit": 3,
+    "expression": "1-F(2,5)-F(1,6)",
+    "answer": "13/30"
+  },
+  {
+    "module": "fractions6",
+    "unit": 3,
+    "expression": "F(5,12)+F(7,18)",
+    "answer": "29/36"
+  },
+  {
+    "module": "fractions6",
+    "unit": 3,
+    "expression": "3+F(1,4)-1-F(5,6)",
+    "answer": "17/12"
+  },
+  {
+    "module": "fractions6",
+    "unit": 4,
+    "expression": "F(2,3)*F(3,7)",
+    "answer": "2/7"
+  },
+  {
+    "module": "fractions6",
+    "unit": 4,
+    "expression": "F(5,12)*F(18,25)",
+    "answer": "3/10"
+  },
+  {
+    "module": "fractions6",
+    "unit": 4,
+    "expression": "(1+F(1,2))*(2+F(2,3))",
+    "answer": "4"
+  },
+  {
+    "module": "fractions6",
+    "unit": 4,
+    "expression": "F(7,15)*F(25,14)*F(6,5)",
+    "answer": "1"
+  },
+  {
+    "module": "fractions6",
+    "unit": 4,
+    "expression": "F(8,21)*F(7,16)",
+    "answer": "1/6"
+  },
+  {
+    "module": "fractions6",
+    "unit": 4,
+    "expression": "(2+F(1,4))*F(4,9)",
+    "answer": "1"
+  },
+  {
+    "module": "fractions6",
+    "unit": 5,
+    "expression": "F(3,5)/F(2,5)",
+    "answer": "3/2"
+  },
+  {
+    "module": "fractions6",
+    "unit": 5,
+    "expression": "F(7,12)/F(14,9)",
+    "answer": "3/8"
+  },
+  {
+    "module": "fractions6",
+    "unit": 5,
+    "expression": "(2+F(1,4))/(1+F(1,2))",
+    "answer": "3/2"
+  },
+  {
+    "module": "fractions6",
+    "unit": 5,
+    "expression": "F(3,4)/(F(1,2)*F(2,3))",
+    "answer": "9/4"
+  },
+  {
+    "module": "fractions6",
+    "unit": 5,
+    "expression": "F(5,6)/F(10,9)",
+    "answer": "3/4"
+  },
+  {
+    "module": "fractions6",
+    "unit": 5,
+    "expression": "(1+F(2,3))/F(5,9)",
+    "answer": "3"
+  },
+  {
+    "module": "fractions6",
+    "unit": 6,
+    "expression": "F(2,5)*35",
+    "answer": "14"
+  },
+  {
+    "module": "fractions6",
+    "unit": 6,
+    "expression": "F(7,12)*84",
+    "answer": "49"
+  },
+  {
+    "module": "fractions6",
+    "unit": 6,
+    "expression": "F(5,9)*180",
+    "answer": "100"
+  },
+  {
+    "module": "fractions6",
+    "unit": 6,
+    "expression": "240*(1-F(3,8))*(1-F(2,5))",
+    "answer": "90"
+  },
+  {
+    "module": "fractions6",
+    "unit": 6,
+    "expression": "F(3,7)*98",
+    "answer": "42"
+  },
+  {
+    "module": "fractions6",
+    "unit": 6,
+    "expression": "F(4,9)*135",
+    "answer": "60"
+  },
+  {
+    "module": "fractions6",
+    "unit": 7,
+    "expression": "9/F(1,5)",
+    "answer": "45"
+  },
+  {
+    "module": "fractions6",
+    "unit": 7,
+    "expression": "27/F(3,8)",
+    "answer": "72"
+  },
+  {
+    "module": "fractions6",
+    "unit": 7,
+    "expression": "42/F(2,7)",
+    "answer": "147"
+  },
+  {
+    "module": "fractions6",
+    "unit": 7,
+    "expression": "72/(1-F(3,5))",
+    "answer": "180"
+  },
+  {
+    "module": "fractions6",
+    "unit": 7,
+    "expression": "45/F(5,9)",
+    "answer": "81"
+  },
+  {
+    "module": "fractions6",
+    "unit": 7,
+    "expression": "28/F(4,11)",
+    "answer": "77"
+  },
+  {
+    "module": "fractions6",
+    "unit": 8,
+    "expression": "F(12,20)",
+    "answer": "3/5"
+  },
+  {
+    "module": "fractions6",
+    "unit": 8,
+    "expression": "F(300,75)",
+    "answer": "4"
+  },
+  {
+    "module": "fractions6",
+    "unit": 8,
+    "expression": "48*F(5,8)",
+    "answer": "30"
+  },
+  {
+    "module": "fractions6",
+    "unit": 8,
+    "expression": "84*F(7,12)",
+    "answer": "49"
+  },
+  {
+    "module": "fractions6",
+    "unit": 8,
+    "expression": "F(45,60)",
+    "answer": "3/4"
+  },
+  {
+    "module": "fractions6",
+    "unit": 8,
+    "expression": "72*F(2,9)",
+    "answer": "16"
+  },
+  {
+    "module": "proportions",
+    "unit": 0,
+    "expression": "15",
+    "answer": "15"
+  },
+  {
+    "module": "proportions",
+    "unit": 0,
+    "expression": "36",
+    "answer": "36"
+  },
+  {
+    "module": "proportions",
+    "unit": 0,
+    "expression": "15",
+    "answer": "15"
+  },
+  {
+    "module": "proportions",
+    "unit": 0,
+    "expression": "15*F(4,5)-2",
+    "answer": "10"
+  },
+  {
+    "module": "proportions",
+    "unit": 0,
+    "expression": "27",
+    "answer": "27"
+  },
+  {
+    "module": "proportions",
+    "unit": 0,
+    "expression": "28",
+    "answer": "28"
+  },
+  {
+    "module": "proportions",
+    "unit": 1,
+    "expression": "3*500//100",
+    "answer": "15"
+  },
+  {
+    "module": "proportions",
+    "unit": 1,
+    "expression": "F(8*25000,100000)",
+    "answer": "2"
+  },
+  {
+    "module": "proportions",
+    "unit": 1,
+    "expression": "140*100//2000",
+    "answer": "7"
+  },
+  {
+    "module": "proportions",
+    "unit": 1,
+    "expression": "90000/F(9,2)",
+    "answer": "20000"
+  },
+  {
+    "module": "proportions",
+    "unit": 1,
+    "expression": "60",
+    "answer": "60"
+  },
+  {
+    "module": "proportions",
+    "unit": 1,
+    "expression": "F(7,2)",
+    "answer": "7/2"
+  },
+  {
+    "module": "proportions",
+    "unit": 2,
+    "expression": "18*F(5,3)",
+    "answer": "30"
+  },
+  {
+    "module": "proportions",
+    "unit": 2,
+    "expression": "38*F(6,4)",
+    "answer": "57"
+  },
+  {
+    "module": "proportions",
+    "unit": 2,
+    "expression": "45*F(5,3)",
+    "answer": "75"
+  },
+  {
+    "module": "proportions",
+    "unit": 2,
+    "expression": "600*F(14,8)",
+    "answer": "1050"
+  },
+  {
+    "module": "proportions",
+    "unit": 2,
+    "expression": "65*F(9,5)",
+    "answer": "117"
+  },
+  {
+    "module": "proportions",
+    "unit": 2,
+    "expression": "150*F(3,2)",
+    "answer": "225"
+  },
+  {
+    "module": "proportions",
+    "unit": 3,
+    "expression": "4*12//8",
+    "answer": "6"
+  },
+  {
+    "module": "proportions",
+    "unit": 3,
+    "expression": "6*10//4",
+    "answer": "15"
+  },
+  {
+    "module": "proportions",
+    "unit": 3,
+    "expression": "180//90",
+    "answer": "2"
+  },
+  {
+    "module": "proportions",
+    "unit": 3,
+    "expression": "12*15//20",
+    "answer": "9"
+  },
+  {
+    "module": "proportions",
+    "unit": 3,
+    "expression": "4",
+    "answer": "4"
+  },
+  {
+    "module": "proportions",
+    "unit": 3,
+    "expression": "12",
+    "answer": "12"
+  },
+  {
+    "module": "proportions",
+    "unit": 4,
+    "expression": "35",
+    "answer": "35"
+  },
+  {
+    "module": "proportions",
+    "unit": 4,
+    "expression": "240*F(35,100)",
+    "answer": "84"
+  },
+  {
+    "module": "proportions",
+    "unit": 4,
+    "expression": "320*F(15,100)",
+    "answer": "48"
+  },
+  {
+    "module": "proportions",
+    "unit": 4,
+    "expression": "360*F(1,8)",
+    "answer": "45"
+  },
+  {
+    "module": "proportions",
+    "unit": 4,
+    "expression": "81",
+    "answer": "81"
+  },
+  {
+    "module": "proportions",
+    "unit": 4,
+    "expression": "96*F(5,8)",
+    "answer": "60"
+  },
+  {
+    "module": "proportions",
+    "unit": 5,
+    "expression": "18/F(20,100)",
+    "answer": "90"
+  },
+  {
+    "module": "proportions",
+    "unit": 5,
+    "expression": "84/F(35,100)",
+    "answer": "240"
+  },
+  {
+    "module": "proportions",
+    "unit": 5,
+    "expression": "54/F(12,100)",
+    "answer": "450"
+  },
+  {
+    "module": "proportions",
+    "unit": 5,
+    "expression": "204/F(85,100)",
+    "answer": "240"
+  },
+  {
+    "module": "proportions",
+    "unit": 5,
+    "expression": "220",
+    "answer": "220"
+  },
+  {
+    "module": "proportions",
+    "unit": 5,
+    "expression": "300",
+    "answer": "300"
+  },
+  {
+    "module": "proportions",
+    "unit": 6,
+    "expression": "100*F(15,60)",
+    "answer": "25"
+  },
+  {
+    "module": "proportions",
+    "unit": 6,
+    "expression": "100*F(27,120)",
+    "answer": "45/2"
+  },
+  {
+    "module": "proportions",
+    "unit": 6,
+    "expression": "100*F(20,80)",
+    "answer": "25"
+  },
+  {
+    "module": "proportions",
+    "unit": 6,
+    "expression": "100*F(60,250)",
+    "answer": "24"
+  },
+  {
+    "module": "proportions",
+    "unit": 6,
+    "expression": "40",
+    "answer": "40"
+  },
+  {
+    "module": "proportions",
+    "unit": 6,
+    "expression": "100*F(42,48)",
+    "answer": "175/2"
+  },
+  {
+    "module": "proportions",
+    "unit": 7,
+    "expression": "150*F(80,100)",
+    "answer": "120"
+  },
+  {
+    "module": "proportions",
+    "unit": 7,
+    "expression": "240*F(115,100)",
+    "answer": "276"
+  },
+  {
+    "module": "proportions",
+    "unit": 7,
+    "expression": "200*F(9,10)**2",
+    "answer": "162"
+  },
+  {
+    "module": "proportions",
+    "unit": 7,
+    "expression": "500*F(12,10)*F(8,10)",
+    "answer": "480"
+  },
+  {
+    "module": "proportions",
+    "unit": 7,
+    "expression": "270",
+    "answer": "270"
+  },
+  {
+    "module": "proportions",
+    "unit": 7,
+    "expression": "120*F(9,8)",
+    "answer": "135"
+  },
+  {
+    "module": "rational",
+    "unit": 0,
+    "expression": "-4",
+    "answer": "-4"
+  },
+  {
+    "module": "rational",
+    "unit": 0,
+    "expression": "-2+5",
+    "answer": "3"
+  },
+  {
+    "module": "rational",
+    "unit": 0,
+    "expression": "-18+12",
+    "answer": "-6"
+  },
+  {
+    "module": "rational",
+    "unit": 0,
+    "expression": "-8+13-7",
+    "answer": "-2"
+  },
+  {
+    "module": "rational",
+    "unit": 0,
+    "expression": "-6",
+    "answer": "-6"
+  },
+  {
+    "module": "rational",
+    "unit": 0,
+    "expression": "6",
+    "answer": "6"
+  },
+  {
+    "module": "rational",
+    "unit": 1,
+    "expression": "-9",
+    "answer": "-9"
+  },
+  {
+    "module": "rational",
+    "unit": 1,
+    "expression": "F(3,5)",
+    "answer": "3/5"
+  },
+  {
+    "module": "rational",
+    "unit": 1,
+    "expression": "12",
+    "answer": "12"
+  },
+  {
+    "module": "rational",
+    "unit": 1,
+    "expression": "F(7,4)",
+    "answer": "7/4"
+  },
+  {
+    "module": "rational",
+    "unit": 1,
+    "expression": "0",
+    "answer": "0"
+  },
+  {
+    "module": "rational",
+    "unit": 1,
+    "expression": "F(11,4)",
+    "answer": "11/4"
+  },
+  {
+    "module": "rational",
+    "unit": 2,
+    "expression": "abs(-8)",
+    "answer": "8"
+  },
+  {
+    "module": "rational",
+    "unit": 2,
+    "expression": "abs(F(-3,4))",
+    "answer": "3/4"
+  },
+  {
+    "module": "rational",
+    "unit": 2,
+    "expression": "abs(-12)-abs(5)",
+    "answer": "7"
+  },
+  {
+    "module": "rational",
+    "unit": 2,
+    "expression": "9",
+    "answer": "9"
+  },
+  {
+    "module": "rational",
+    "unit": 2,
+    "expression": "F(5,2)+F(3,2)",
+    "answer": "4"
+  },
+  {
+    "module": "rational",
+    "unit": 2,
+    "expression": "abs(3-11)",
+    "answer": "8"
+  },
+  {
+    "module": "rational",
+    "unit": 3,
+    "expression": "max(-3,-8)",
+    "answer": "-3"
+  },
+  {
+    "module": "rational",
+    "unit": 3,
+    "expression": "min(F(-7,10),F(-7,100))",
+    "answer": "-7/10"
+  },
+  {
+    "module": "rational",
+    "unit": 3,
+    "expression": "min(F(-2,3),F(-3,4),F(-1,2))",
+    "answer": "-3/4"
+  },
+  {
+    "module": "rational",
+    "unit": 3,
+    "expression": "len(range(-4,4))",
+    "answer": "8"
+  },
+  {
+    "module": "rational",
+    "unit": 3,
+    "expression": "max(F(-1,4),F(-1,3))",
+    "answer": "-1/4"
+  },
+  {
+    "module": "rational",
+    "unit": 3,
+    "expression": "9",
+    "answer": "9"
+  },
+  {
+    "module": "rational",
+    "unit": 4,
+    "expression": "-7+4",
+    "answer": "-3"
+  },
+  {
+    "module": "rational",
+    "unit": 4,
+    "expression": "F(-35,10)+F(12,10)",
+    "answer": "-23/10"
+  },
+  {
+    "module": "rational",
+    "unit": 4,
+    "expression": "F(-2,3)+F(5,6)",
+    "answer": "1/6"
+  },
+  {
+    "module": "rational",
+    "unit": 4,
+    "expression": "-17+25-8-14",
+    "answer": "-14"
+  },
+  {
+    "module": "rational",
+    "unit": 4,
+    "expression": "-18+7",
+    "answer": "-11"
+  },
+  {
+    "module": "rational",
+    "unit": 4,
+    "expression": "F(-3,4)+F(1,8)",
+    "answer": "-5/8"
+  },
+  {
+    "module": "rational",
+    "unit": 5,
+    "expression": "5-(-8)",
+    "answer": "13"
+  },
+  {
+    "module": "rational",
+    "unit": 5,
+    "expression": "-4-7",
+    "answer": "-11"
+  },
+  {
+    "module": "rational",
+    "unit": 5,
+    "expression": "F(-3,5)-F(-7,10)",
+    "answer": "1/10"
+  },
+  {
+    "module": "rational",
+    "unit": 5,
+    "expression": "F(-24,10)-F(-51,10)-F(38,10)",
+    "answer": "-11/10"
+  },
+  {
+    "module": "rational",
+    "unit": 5,
+    "expression": "-12-(-5)",
+    "answer": "-7"
+  },
+  {
+    "module": "rational",
+    "unit": 5,
+    "expression": "F(4,9)-F(7,6)",
+    "answer": "-13/18"
+  },
+  {
+    "module": "rational",
+    "unit": 6,
+    "expression": "-6*7",
+    "answer": "-42"
+  },
+  {
+    "module": "rational",
+    "unit": 6,
+    "expression": "-8*(-9)",
+    "answer": "72"
+  },
+  {
+    "module": "rational",
+    "unit": 6,
+    "expression": "F(-3,5)*F(10,9)",
+    "answer": "-2/3"
+  },
+  {
+    "module": "rational",
+    "unit": 6,
+    "expression": "-2*(-3)*(-4)*5",
+    "answer": "-120"
+  },
+  {
+    "module": "rational",
+    "unit": 6,
+    "expression": "F(-6,10)*F(-5,10)",
+    "answer": "3/10"
+  },
+  {
+    "module": "rational",
+    "unit": 6,
+    "expression": "F(-7,8)*F(16,21)",
+    "answer": "-2/3"
+  },
+  {
+    "module": "rational",
+    "unit": 7,
+    "expression": "-48//6",
+    "answer": "-8"
+  },
+  {
+    "module": "rational",
+    "unit": 7,
+    "expression": "-72//(-9)",
+    "answer": "8"
+  },
+  {
+    "module": "rational",
+    "unit": 7,
+    "expression": "F(-5,6)/F(10,9)",
+    "answer": "-3/4"
+  },
+  {
+    "module": "rational",
+    "unit": 7,
+    "expression": "0-(-24//6)",
+    "answer": "4"
+  },
+  {
+    "module": "rational",
+    "unit": 7,
+    "expression": "F(-36,10)/F(9,10)",
+    "answer": "-4"
+  },
+  {
+    "module": "rational",
+    "unit": 7,
+    "expression": "F(-7,12)/F(-14,15)",
+    "answer": "5/8"
+  },
+  {
+    "module": "rational",
+    "unit": 8,
+    "expression": "-4+3*5",
+    "answer": "11"
+  },
+  {
+    "module": "rational",
+    "unit": 8,
+    "expression": "-18//(-3)-7",
+    "answer": "-1"
+  },
+  {
+    "module": "rational",
+    "unit": 8,
+    "expression": "F(2,3)-F(1,2)*F(4,5)",
+    "answer": "4/15"
+  },
+  {
+    "module": "rational",
+    "unit": 8,
+    "expression": "-3*(2-5)-24//(-6)",
+    "answer": "13"
+  },
+  {
+    "module": "rational",
+    "unit": 8,
+    "expression": "7-2*(-6)",
+    "answer": "19"
+  },
+  {
+    "module": "rational",
+    "unit": 8,
+    "expression": "-12//3+2*(-5)",
+    "answer": "-14"
+  },
+  {
+    "module": "coordinates",
+    "unit": 0,
+    "expression": "-4",
+    "answer": "-4"
+  },
+  {
+    "module": "coordinates",
+    "unit": 0,
+    "expression": "-3",
+    "answer": "-3"
+  },
+  {
+    "module": "coordinates",
+    "unit": 0,
+    "expression": "-2+5",
+    "answer": "3"
+  },
+  {
+    "module": "coordinates",
+    "unit": 0,
+    "expression": "4-8-5+9",
+    "answer": "0"
+  },
+  {
+    "module": "coordinates",
+    "unit": 0,
+    "expression": "0",
+    "answer": "0"
+  },
+  {
+    "module": "coordinates",
+    "unit": 0,
+    "expression": "3-7",
+    "answer": "-4"
+  },
+  {
+    "module": "coordinates",
+    "unit": 1,
+    "expression": "1",
+    "answer": "1"
+  },
+  {
+    "module": "coordinates",
+    "unit": 1,
+    "expression": "2",
+    "answer": "2"
+  },
+  {
+    "module": "coordinates",
+    "unit": 1,
+    "expression": "3",
+    "answer": "3"
+  },
+  {
+    "module": "coordinates",
+    "unit": 1,
+    "expression": "4",
+    "answer": "4"
+  },
+  {
+    "module": "coordinates",
+    "unit": 1,
+    "expression": "4",
+    "answer": "4"
+  },
+  {
+    "module": "coordinates",
+    "unit": 1,
+    "expression": "2",
+    "answer": "2"
+  },
+  {
+    "module": "coordinates",
+    "unit": 2,
+    "expression": "0",
+    "answer": "0"
+  },
+  {
+    "module": "coordinates",
+    "unit": 2,
+    "expression": "0",
+    "answer": "0"
+  },
+  {
+    "module": "coordinates",
+    "unit": 2,
+    "expression": "0",
+    "answer": "0"
+  },
+  {
+    "module": "coordinates",
+    "unit": 2,
+    "expression": "-3",
+    "answer": "-3"
+  },
+  {
+    "module": "coordinates",
+    "unit": 2,
+    "expression": "4",
+    "answer": "4"
+  },
+  {
+    "module": "coordinates",
+    "unit": 2,
+    "expression": "0",
+    "answer": "0"
+  },
+  {
+    "module": "coordinates",
+    "unit": 3,
+    "expression": "6",
+    "answer": "6"
+  },
+  {
+    "module": "coordinates",
+    "unit": 3,
+    "expression": "5",
+    "answer": "5"
+  },
+  {
+    "module": "coordinates",
+    "unit": 3,
+    "expression": "-4+9",
+    "answer": "5"
+  },
+  {
+    "module": "coordinates",
+    "unit": 3,
+    "expression": "3*(-5)",
+    "answer": "-15"
+  },
+  {
+    "module": "coordinates",
+    "unit": 3,
+    "expression": "-7",
+    "answer": "-7"
+  },
+  {
+    "module": "coordinates",
+    "unit": 3,
+    "expression": "8",
+    "answer": "8"
+  },
+  {
+    "module": "coordinates",
+    "unit": 4,
+    "expression": "abs(5-(-2))",
+    "answer": "7"
+  },
+  {
+    "module": "coordinates",
+    "unit": 4,
+    "expression": "abs(2-(-6))",
+    "answer": "8"
+  },
+  {
+    "module": "coordinates",
+    "unit": 4,
+    "expression": "(4+2)*(3+1)",
+    "answer": "24"
+  },
+  {
+    "module": "coordinates",
+    "unit": 4,
+    "expression": "2*(8+6)",
+    "answer": "28"
+  },
+  {
+    "module": "coordinates",
+    "unit": 4,
+    "expression": "9",
+    "answer": "9"
+  },
+  {
+    "module": "coordinates",
+    "unit": 4,
+    "expression": "25",
+    "answer": "25"
+  }
+]

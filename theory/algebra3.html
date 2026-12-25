@@ -328,4 +328,4 @@ function checkRand(){let r=document.getElementById('randRes'),ok=readNumeric(doc
 function grade(){const key={q1:'a',q2:'b',q3:'a',q4:'b',q5:'b',q6:'a',q7:'a',q8:'b'};let s=0,miss=[];for(let q in key){let e=document.querySelector(`input[name="${q}"]:checked`);if(e&&e.value===key[q])s++;else miss.push(q.slice(1))}let t=s===8?'Відмінно!':s>=6?'Дуже добре!':s>=4?'Добре. Повтори складні місця.':'Повернися до теорії й тренажерів.';document.getElementById('score').innerHTML=`<div class="score">Результат: <b>${s}/8</b> · ${t}${miss.length?`<br><span class="mini">Перевір ще питання: ${miss.join(', ')}.</span>`:''}</div>`}
 newPower();
 </script>
-</body></html>
+</body><link rel="stylesheet" href="/math-tutor-tool/assets/typography-v504.css"><script defer src="/math-tutor-tool/assets/typography-v504.js"></script></html>

@@ -1,0 +1,26 @@
+/* V504: shared typography, screen only; mathematical layout and print preserved. */
+@media screen {
+html[data-mt-font] {--mt-scale:1;--mt-text:calc(17px * var(--mt-scale));--mt-h1:calc(clamp(27px,3.2vw,34px) * var(--mt-scale));--mt-h2:calc(clamp(21px,2.4vw,25px) * var(--mt-scale));--mt-h3:calc(20px * var(--mt-scale));--mt-formula:calc(clamp(18px,2vw,22px) * var(--mt-scale));--mt-control:calc(16px * var(--mt-scale));--mt-answer:calc(16px * var(--mt-scale))}
+html[data-mt-font="compact"]{--mt-scale:.9}html[data-mt-font="large"]{--mt-scale:1.15}
+html[data-mt-font][data-mt-font-scope="shell"]{font-size:calc(16px * var(--mt-scale))}
+html[data-mt-font][data-mt-font-scope="static"] body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important;font-size:var(--mt-text)!important;line-height:1.55}
+html[data-mt-font][data-mt-font-scope="static"] body :is(main,header,section,.hero) :is(p,li,label):not(.mt-answer-column *){font-size:inherit}
+html[data-mt-font][data-mt-font-scope="static"] body :is(h1,#hero h1,.hero h1,main header h1){font-size:var(--mt-h1)!important;line-height:1.18!important;letter-spacing:-.02em}
+html[data-mt-font][data-mt-font-scope="static"] body :is(h2,main section h2,main>section>h2){font-size:var(--mt-h2)!important;line-height:1.3!important}
+html[data-mt-font][data-mt-font-scope="static"] body :is(h3,main h3){font-size:var(--mt-h3)!important;line-height:1.35!important}
+html[data-mt-font][data-mt-font-scope="static"] body h4{font-size:var(--mt-text)!important}
+html[data-mt-font][data-mt-font-scope="static"] body :is(.formula,#question,.mt-equation-line,#theory .formula,#practice .formula,#quiz .formula,#game .formula,#expert-d .formula){font-size:var(--mt-formula)!important;line-height:1.55!important;max-width:100%;min-width:0;overflow-x:auto;box-sizing:border-box}
+html[data-mt-font][data-mt-font-scope="static"] body :is(button,input,select,textarea,summary,a.btn,a.cta,#practice nav button[data-mt-level],#practice form input,#quiz form input,#hero>nav .btn){font-family:system-ui,-apple-system,"Segoe UI",sans-serif!important;font-size:var(--mt-control)!important;line-height:1.4;max-width:100%;box-sizing:border-box}
+html[data-mt-font][data-mt-font-scope="static"] body :is(button,select,a.btn,a.cta){min-height:44px;white-space:normal}
+html[data-mt-font] .mt-answer-column{font-size:var(--mt-answer)!important;line-height:1.45!important;column-count:1!important;display:block!important}
+html[data-mt-font] .mt-answer-column> :is(p,li,div,article){font-size:inherit!important;line-height:1.45!important;margin:.2em 0!important;padding:.18em 0!important;white-space:pre-line;overflow-wrap:anywhere}
+html[data-mt-font] ol.mt-answer-column>li{display:list-item!important}
+/* Do not resize individual math glyphs, fractions, superscripts or SVG labels. */
+html[data-mt-font] #mt-type504{box-sizing:border-box;display:flex;flex:0 0 auto;align-items:center;justify-content:flex-end;gap:6px;flex-wrap:wrap;width:100%;padding:5px max(12px,calc((100% - 1060px)/2));background:#f5fbfb;border-bottom:1px solid #d5e8e8;color:#234957;font:600 13px/1.3 system-ui,sans-serif;position:relative;z-index:2;margin:0}
+html[data-mt-font] #mt-type504 button{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:38px!important;min-width:44px;height:auto;padding:6px 12px!important;margin:0!important;border:1px solid #b8d5d7!important;border-radius:8px!important;background:white!important;color:#20545a!important;font:600 14px/1.25 system-ui,sans-serif!important;box-shadow:none!important;cursor:pointer}
+html[data-mt-font] #mt-type504 button[aria-pressed="true"]{background:#087f83!important;color:white!important;border-color:#087f83!important}
+html[data-mt-font] #mt-type504 button:focus-visible{outline:3px solid #b57510;outline-offset:2px}
+html[data-mt-font][data-mt-font-scope="viewer"] iframe{min-height:0}
+@media(max-width:600px){html[data-mt-font][data-mt-font-scope="static"] body :is(input,textarea,select){font-size:max(16px,var(--mt-control))!important}html[data-mt-font] #mt-type504{justify-content:center;padding:5px 8px}html[data-mt-font] #mt-type504 button{min-height:44px!important;padding-inline:9px!important}html[data-mt-font][data-mt-font-scope="static"] body :is(.formula,#question,.mt-equation-line){max-width:100%;overflow-x:auto}}
+}
+@media print{#mt-type504{display:none!important}}

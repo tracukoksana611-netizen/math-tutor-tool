@@ -1,0 +1,14 @@
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+process.chdir(path.join(__dirname,'..'));
+const {needsBundle}=require('../assets/performance-v536.js'); const base='https://example.test/math-tutor-tool/';
+for(const mode of ['','?mode=home','?mode=school','?mode=games','?mode=games&legacy=1','index.html?mode=school'])assert.equal(needsBundle(new URL(mode,base)),false,mode);
+for(const mode of ['?mode=nmt','algebra','geometry','topics/7','?mode=other'])assert.equal(needsBundle(new URL(mode,base)),true,mode);
+const handlers={},stored=new Map(),assets=new Map();let added=[],inflight=0,max=0,skip=0,failPath='';
+function key(r){return typeof r==='string'?new URL(r,base).href:r.url;}
+const cache={match:async r=>stored.get(key(r)),addAll:async rs=>{for(const r of rs){added.push(key(r));stored.set(key(r),true)}},add:async r=>{inflight++;max=Math.max(max,inflight);await new Promise(r=>setImmediate(r));inflight--;if(key(r)===failPath)throw Error('network');stored.set(key(r),true);}};
+const ctx={URL,Request,self:{location:{origin:'https://example.test'},addEventListener:(n,f)=>handlers[n]=f,skipWaiting:()=>skip++},caches:{open:async n=>n.includes('-assets-')?{match:async r=>assets.get(key(r))}:cache}};
+vm.createContext(ctx);vm.runInContext(fs.readFileSync('sw.js','utf8'),ctx);
+const all=vm.runInContext('STATIC_ASSETS',ctx),core=vm.runInContext('CORE_ASSETS',ctx);
+assert.equal(new Set(all).size,all.length);assert(core.every(x=>all.includes(x)));assert(!core.some(x=>x.endsWith('index-v325-layout.js')));for(const r of all){const p=r.replace('/math-tutor-tool/','')||'index.html';assert(fs.statSync(p).isFile(),p)}
+assert(!fs.readFileSync('index.html','utf8').includes('src="/math-tutor-tool/assets/index-v325-layout.js"'));
+(async()=>{let promise;handlers.install({waitUntil:p=>promise=p});await promise;assert.equal(added.length,core.length);assert.equal(skip,1);const events=[];failPath=key(all.find(x=>!core.includes(x)));handlers.message({data:{type:'DOWNLOAD_OFFLINE'},ports:[{postMessage:d=>events.push(d)}],waitUntil:p=>promise=p});const second=[];handlers.message({data:{type:'DOWNLOAD_OFFLINE'},ports:[{postMessage:d=>second.push(d)}]});assert.equal(second[0].type,'OFFLINE_BUSY');await promise;assert.equal(events.at(-1).type,'OFFLINE_DONE');assert.equal(events.at(-1).failed,1);assert.equal(events.at(-1).done,all.length);assert(max<=6);assert(!stored.has(failPath));failPath='';handlers.message({data:{type:'DOWNLOAD_OFFLINE'},ports:[{postMessage:d=>events.push(d)}],waitUntil:p=>promise=p});await promise;assert.equal(events.at(-1).failed,0);assert.equal(stored.size,all.length);console.log(`11 route cases; core ${core.length}/${all.length} files; optional download, concurrent limit ${max}, failure + retry + duplicate request PASS`);})().catch(e=>{console.error(e);process.exitCode=1});
