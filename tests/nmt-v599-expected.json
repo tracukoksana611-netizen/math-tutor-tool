@@ -1,0 +1,997 @@
+{
+  "4": [
+    {
+      "type": "multipleChoice",
+      "id": 1,
+      "answer": "В",
+      "choice": "$110°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 2,
+      "answer": "Б",
+      "choice": "$121°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 3,
+      "answer": "Б",
+      "choice": "$35°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 4,
+      "answer": "Б",
+      "choice": "$45°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 5,
+      "answer": "В",
+      "choice": "$60°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 6,
+      "answer": "Б",
+      "choice": "$117°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 7,
+      "answer": "Г",
+      "choice": "$120°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 8,
+      "answer": "В",
+      "choice": "$57°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 9,
+      "answer": "Г",
+      "choice": "$70°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 10,
+      "answer": "Г",
+      "choice": "$84°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 11,
+      "answer": "Б",
+      "choice": "$180°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 12,
+      "answer": "В",
+      "choice": "$40°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 13,
+      "answer": "Г",
+      "choice": "$70°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 14,
+      "answer": "В",
+      "choice": "$35°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 15,
+      "answer": "Б",
+      "choice": "$80°$"
+    },
+    {
+      "type": "matching",
+      "id": 16,
+      "answers": {
+        "1": "Г",
+        "2": "А",
+        "3": "В"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 17,
+      "answers": {
+        "1": "А",
+        "2": "Д",
+        "3": "В"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 18,
+      "answers": {
+        "1": "В",
+        "2": "А",
+        "3": "Г"
+      }
+    }
+  ],
+  "32": [
+    {
+      "type": "multipleChoice",
+      "id": 1,
+      "answer": "Г",
+      "choice": "$32$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 2,
+      "answer": "Г",
+      "choice": "$4$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 3,
+      "answer": "Г",
+      "choice": "$42°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 4,
+      "answer": "Г",
+      "choice": "$125°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 5,
+      "answer": "Г",
+      "choice": "лише I та II"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 6,
+      "answer": "В",
+      "choice": "$8$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 7,
+      "answer": "А",
+      "choice": "$\\sqrt{3}$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 8,
+      "answer": "В",
+      "choice": "$70°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 9,
+      "answer": "Б",
+      "choice": "$40°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 10,
+      "answer": "Д",
+      "choice": "$28$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 101,
+      "answer": "Б",
+      "choice": "$12\\pi$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 102,
+      "answer": "Б",
+      "choice": "$16\\pi$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 103,
+      "answer": "В",
+      "choice": "$60°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 104,
+      "answer": "В",
+      "choice": "$90°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 105,
+      "answer": "Г",
+      "choice": "$8$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 106,
+      "answer": "А",
+      "choice": "Рівні між собою"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 107,
+      "answer": "Б",
+      "choice": "$\\dfrac{a\\sqrt{3}}{6}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 108,
+      "answer": "В",
+      "choice": "$80°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 109,
+      "answer": "Б",
+      "choice": "$10\\pi$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 110,
+      "answer": "Б",
+      "choice": "$9\\pi$ см²"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 111,
+      "answer": "Б",
+      "choice": "половині центрального"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 112,
+      "answer": "Б",
+      "choice": "діаметром"
+    },
+    {
+      "type": "matching",
+      "id": 113,
+      "answers": {
+        "1": "В",
+        "2": "А",
+        "3": "Б",
+        "4": "Г"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 11,
+      "answers": {
+        "1": "Б",
+        "2": "Д",
+        "3": "А"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 12,
+      "answers": {
+        "1": "В",
+        "2": "А",
+        "3": "Б"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 13,
+      "answers": {
+        "1": "Б",
+        "2": "В",
+        "3": "Г"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 14,
+      "answers": {
+        "1": "Б",
+        "2": "В",
+        "3": "А",
+        "4": "Г"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 15,
+      "answers": {
+        "1": "А",
+        "2": "Б",
+        "3": "В",
+        "4": "Г"
+      }
+    }
+  ],
+  "33": [
+    {
+      "type": "multipleChoice",
+      "id": 1,
+      "answer": "В",
+      "choice": "$12$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 2,
+      "answer": "Б",
+      "choice": "$3$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 3,
+      "answer": "Г",
+      "choice": "$12$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 4,
+      "answer": "А",
+      "choice": "$16$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 5,
+      "answer": "В",
+      "choice": "$3{,}5$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 6,
+      "answer": "Г",
+      "choice": "$15$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 7,
+      "answer": "Б",
+      "choice": "$10{,}5$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 8,
+      "answer": "Б",
+      "choice": "$73°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 9,
+      "answer": "В",
+      "choice": "9 см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 10,
+      "answer": "Б",
+      "choice": "22,5 см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 21,
+      "answer": "В",
+      "choice": "$25:1$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 22,
+      "answer": "Б",
+      "choice": "$8$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 23,
+      "answer": "В",
+      "choice": "$72$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 24,
+      "answer": "В",
+      "choice": "$48$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 25,
+      "answer": "В",
+      "choice": "$\\dfrac{3}{2}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 26,
+      "answer": "В",
+      "choice": "Два кути одного трикутника відповідно дорівнюють двом кутам другого"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 27,
+      "answer": "Г",
+      "choice": "$\\dfrac{3}{5}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 28,
+      "answer": "Б",
+      "choice": "$\\dfrac{1}{3}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 29,
+      "answer": "В",
+      "choice": "$9:1$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 30,
+      "answer": "Б",
+      "choice": "пропорційні відрізки"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 31,
+      "answer": "Б",
+      "choice": "$k$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 32,
+      "answer": "Б",
+      "choice": "пропорційному сусіднім сторонам"
+    },
+    {
+      "type": "matching",
+      "id": 11,
+      "answers": {
+        "1": "Г",
+        "2": "Б",
+        "3": "Д"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 12,
+      "answers": {
+        "1": "Б",
+        "2": "А",
+        "3": "Д"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 13,
+      "answers": {
+        "1": "Б",
+        "2": "А",
+        "3": "В"
+      }
+    }
+  ],
+  "34": [
+    {
+      "type": "multipleChoice",
+      "id": 201,
+      "answer": "Б",
+      "choice": "$48°$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 202,
+      "answer": "Б",
+      "choice": "$6$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 203,
+      "answer": "А",
+      "choice": "$5\\sqrt{5}$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 204,
+      "answer": "Г",
+      "choice": "$5$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 205,
+      "answer": "А",
+      "choice": "$1$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 206,
+      "answer": "В",
+      "choice": "$9$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 207,
+      "answer": "В",
+      "choice": "$9$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 208,
+      "answer": "Д",
+      "choice": "$\\cos\\alpha=\\dfrac{b}{c}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 209,
+      "answer": "Г",
+      "choice": "$41$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 210,
+      "answer": "Б",
+      "choice": "$4$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 211,
+      "answer": "В",
+      "choice": "$15$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 212,
+      "answer": "В",
+      "choice": "$5\\sqrt{3}$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 213,
+      "answer": "Г",
+      "choice": "$5$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 214,
+      "answer": "Д",
+      "choice": "$12$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 215,
+      "answer": "Б",
+      "choice": "$24$ м"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 216,
+      "answer": "Г",
+      "choice": "$[5{,}5; 6)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 217,
+      "answer": "Г",
+      "choice": "$(12{,}5; 14{,}5]$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 218,
+      "answer": "Г",
+      "choice": "$3{,}2$ м"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 6,
+      "answer": "Б",
+      "choice": "$13$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 7,
+      "answer": "Б",
+      "choice": "$15$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 8,
+      "answer": "Б",
+      "choice": "$5\\sqrt{2}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 9,
+      "answer": "Б",
+      "choice": "$8$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 10,
+      "answer": "Б",
+      "choice": "$14$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 11,
+      "answer": "В",
+      "choice": "$4\\sqrt{3}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 12,
+      "answer": "Б",
+      "choice": "$24$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 13,
+      "answer": "Б",
+      "choice": "$9$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 109,
+      "answer": "А",
+      "choice": "$5$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 110,
+      "answer": "Б",
+      "choice": "$\\dfrac{1}{2}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 111,
+      "answer": "В",
+      "choice": "$12$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 112,
+      "answer": "В",
+      "choice": "$\\dfrac{1}{2}$"
+    },
+    {
+      "type": "matching",
+      "id": 14,
+      "answers": {
+        "1": "Г",
+        "2": "Б",
+        "3": "В"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 15,
+      "answers": {
+        "1": "Г",
+        "2": "Б",
+        "3": "А",
+        "4": "В"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 16,
+      "answers": {
+        "1": "А",
+        "2": "В",
+        "3": "Г"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 17,
+      "answers": {
+        "1": "Б",
+        "2": "Г",
+        "3": "А"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 18,
+      "answers": {
+        "1": "В",
+        "2": "Б",
+        "3": "А",
+        "4": "Г"
+      }
+    }
+  ],
+  "35": [
+    {
+      "type": "multipleChoice",
+      "id": 1,
+      "answer": "Д",
+      "choice": "70°"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 2,
+      "answer": "Б",
+      "choice": "8 см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 3,
+      "answer": "Б",
+      "choice": "9 см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 4,
+      "answer": "Б",
+      "choice": "70°"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 5,
+      "answer": "Г",
+      "choice": "38°"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 6,
+      "answer": "Б",
+      "choice": "40 см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 7,
+      "answer": "Б",
+      "choice": "106°"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 8,
+      "answer": "А",
+      "choice": "$48\\sqrt{3}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 9,
+      "answer": "Д",
+      "choice": "34°"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 10,
+      "answer": "В",
+      "choice": "48 см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 11,
+      "answer": "А",
+      "choice": "50°"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 12,
+      "answer": "В",
+      "choice": "14 см"
+    },
+    {
+      "type": "matching",
+      "id": 13,
+      "answers": {
+        "1": "Г",
+        "2": "В",
+        "3": "А"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 14,
+      "answers": {
+        "1": "Б",
+        "2": "В",
+        "3": "Д"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 15,
+      "answers": {
+        "1": "Г",
+        "2": "В",
+        "3": "Б"
+      }
+    }
+  ],
+  "36": [
+    {
+      "type": "multipleChoice",
+      "id": 1,
+      "answer": "Б",
+      "choice": "7 см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 2,
+      "answer": "А",
+      "choice": "2 см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 3,
+      "answer": "В",
+      "choice": "$4\\sqrt{3}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 4,
+      "answer": "Г",
+      "choice": "0,24"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 5,
+      "answer": "Г",
+      "choice": "120°"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 6,
+      "answer": "А",
+      "choice": "$\\sqrt{28}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 7,
+      "answer": "Г",
+      "choice": "60 см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 8,
+      "answer": "Д",
+      "choice": "$BC = \\dfrac{2\\sin 50°}{\\sin 70°}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 9,
+      "answer": "В",
+      "choice": "$\\sqrt{53}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 10,
+      "answer": "Б",
+      "choice": "$2\\sqrt{7}$ см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 21,
+      "answer": "А",
+      "choice": "теорему Піфагора"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 22,
+      "answer": "А",
+      "choice": "$\\sqrt{39}$"
+    },
+    {
+      "type": "matching",
+      "id": 11,
+      "answers": {
+        "1": "А",
+        "2": "В",
+        "3": "Д",
+        "4": "Г"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 12,
+      "answers": {
+        "1": "А",
+        "2": "В",
+        "3": "Г"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 13,
+      "answers": {
+        "1": "Г",
+        "2": "А",
+        "3": "Д"
+      }
+    }
+  ],
+  "37": [
+    {
+      "type": "multipleChoice",
+      "id": 1,
+      "answer": "Г",
+      "choice": "7,5 см²"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 2,
+      "answer": "Б",
+      "choice": "27 см²"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 3,
+      "answer": "Б",
+      "choice": "$14\\sqrt{3}$ см²"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 4,
+      "answer": "А",
+      "choice": "$0{,}75\\sqrt{15}$ см²"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 5,
+      "answer": "В",
+      "choice": "60°"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 6,
+      "answer": "В",
+      "choice": "84 см²"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 7,
+      "answer": "Д",
+      "choice": "12 см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 8,
+      "answer": "В",
+      "choice": "24 см²"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 9,
+      "answer": "В",
+      "choice": "8 см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 10,
+      "answer": "Г",
+      "choice": "$18\\tfrac{1}{8}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 11,
+      "answer": "В",
+      "choice": "4 см"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 12,
+      "answer": "Д",
+      "choice": "150°"
+    },
+    {
+      "type": "matching",
+      "id": 13,
+      "answers": {
+        "1": "Б",
+        "2": "Д",
+        "3": "Г"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 14,
+      "answers": {
+        "1": "А",
+        "2": "Г",
+        "3": "Б"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1100 @@
+[
+  {
+    "lang": "ua",
+    "grade": "5",
+    "topic": "ua-curriculum",
+    "unit": "remainder",
+    "title": "Ділення з остачею",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/remainder.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "5",
+    "topic": "ua-curriculum",
+    "unit": "powers",
+    "title": "Квадрат і куб натурального числа",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/powers.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "5",
+    "topic": "ua-curriculum",
+    "unit": "bars",
+    "title": "Стовпчасті діаграми",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/bars.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "6",
+    "topic": "ua-curriculum",
+    "unit": "circle",
+    "title": "Довжина кола і площа круга",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/circle.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "6",
+    "topic": "ua-curriculum",
+    "unit": "pie",
+    "title": "Кругові діаграми",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/pie.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "6",
+    "topic": "ua-curriculum",
+    "unit": "expressions",
+    "title": "Подібні доданки і рівняння",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/expressions.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "7",
+    "topic": "ua-curriculum",
+    "unit": "factor",
+    "title": "Розкладання многочленів на множники",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/factor.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "8",
+    "topic": "ua-curriculum",
+    "unit": "scientific",
+    "title": "Стандартний вигляд числа",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/scientific.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "8",
+    "topic": "ua-curriculum",
+    "unit": "inverse",
+    "title": "Обернена пропорційність y = k/x",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/inverse.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "9",
+    "topic": "ua-curriculum",
+    "unit": "reflection",
+    "title": "Осьова і центральна симетрія",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/reflection.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "9",
+    "topic": "ua-curriculum",
+    "unit": "motion",
+    "title": "Паралельне перенесення і поворот",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/translation.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "9",
+    "topic": "ua-curriculum",
+    "unit": "homothety",
+    "title": "Гомотетія і подібність фігур",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/homothety.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "topic": "trigfunctions10",
+    "unit": "0",
+    "title": "Градуси та радіани",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/radians.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "topic": "trigfunctions10",
+    "unit": "1",
+    "title": "Значення та тотожності",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/trigidentity.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "topic": "trigfunctions10",
+    "unit": "2",
+    "title": "Графіки та періодичність",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/triggraph.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "topic": "trigeq10",
+    "unit": "0",
+    "title": "Найпростіші тригонометричні рівняння",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/trigeq.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "topic": "trigeq10",
+    "unit": "1",
+    "title": "Рівняння із заміною змінної",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/trigsub.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "topic": "ua-curriculum",
+    "unit": "optimization",
+    "title": "Найбільше й найменше значення. Оптимізація",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/optimize.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "11",
+    "topic": "ua-curriculum",
+    "unit": "counting",
+    "title": "Перестановки, розміщення, комбінації",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/counting.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "11",
+    "topic": "ua-curriculum",
+    "unit": "statistics",
+    "title": "Вибірка, частоти та розмах",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/statistics.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "5",
+    "topic": "pl-curriculum",
+    "unit": "roman",
+    "title": "Liczby rzymskie",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/roman.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "5",
+    "topic": "pl-curriculum",
+    "unit": "units",
+    "title": "Jednostki długości, masy i pola",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/measure.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "5",
+    "topic": "pl-curriculum",
+    "unit": "integers",
+    "title": "Liczby całkowite na termometrze",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/thermometer.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "6",
+    "topic": "pl-curriculum",
+    "unit": "speed",
+    "title": "Prędkość, droga, czas",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/speed.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "6",
+    "topic": "pl-curriculum",
+    "unit": "time",
+    "title": "Zegar i kalendarz",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/clock.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "6",
+    "topic": "pl-curriculum",
+    "unit": "volume",
+    "title": "Jednostki objętości i pojemności",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/volume.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "6",
+    "topic": "pl-curriculum",
+    "unit": "charts",
+    "title": "Odczytywanie tabel i wykresów",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/bars.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "6",
+    "topic": "pl-curriculum",
+    "unit": "scale",
+    "title": "Skala na planach i mapach",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/scale.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "8",
+    "topic": "pl-curriculum",
+    "unit": "circle",
+    "title": "Koło i okrąg",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/circle.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "8",
+    "topic": "pl-curriculum",
+    "unit": "symmetry",
+    "title": "Symetrie i symetralna odcinka",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/reflection.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "8",
+    "topic": "pl-curriculum",
+    "unit": "tangent",
+    "title": "Styczna i położenie okręgów (uzupełnienie)",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/tangent.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L1",
+    "topic": "plnumbers1",
+    "unit": "0",
+    "title": "Zbiory liczb i działania na zbiorach",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/sets.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L1",
+    "topic": "plalgebra1",
+    "unit": "0",
+    "title": "Przedziały liczbowe i nierówności",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/interval.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L1",
+    "topic": "plalgebra1",
+    "unit": "1",
+    "title": "Wartość bezwzględna – PP",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/absolute.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L1",
+    "topic": "plalgebra1",
+    "unit": "2",
+    "title": "Wzory skróconego mnożenia",
+    "old": "visual-v546/cone.svg",
+    "new": "visual-v572/identities.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L1",
+    "topic": "plfunctions1",
+    "unit": "0",
+    "title": "Funkcja, dziedzina i miejsca zerowe",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/linear.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L1",
+    "topic": "plfunctions1",
+    "unit": "1",
+    "title": "Funkcja liniowa",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/linear.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L1",
+    "topic": "plfunctions1",
+    "unit": "2",
+    "title": "Układy równań liniowych",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/systems.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L2",
+    "topic": "plpoly2",
+    "unit": "0",
+    "title": "Wielomiany i rozkład na czynniki",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/factor.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L2",
+    "topic": "plpoly2",
+    "unit": "1",
+    "title": "Wyrażenia i równania wymierne",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/rational.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L2",
+    "topic": "pl-curriculum",
+    "unit": "sinecosine",
+    "title": "Twierdzenia sinusów i cosinusów – praktyka",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/sinecosine.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L3",
+    "topic": "planalytic3",
+    "unit": "0",
+    "title": "Odległość, środek i równanie prostej",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/analytic.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L3",
+    "topic": "planalytic3",
+    "unit": "1",
+    "title": "Równanie okręgu",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/eqcircle.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L3",
+    "topic": "planalytic3",
+    "unit": "2",
+    "title": "Symetrie względem osi i początku układu",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/coordsym.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L3",
+    "topic": "plseq3",
+    "unit": "0",
+    "title": "Wzór ogólny i rekurencja",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/sequence.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L3",
+    "topic": "plseq3",
+    "unit": "1",
+    "title": "Ciąg arytmetyczny",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/sequence.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L3",
+    "topic": "plseq3",
+    "unit": "2",
+    "title": "Suma ciągu arytmetycznego",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/seqsum.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L3",
+    "topic": "pllimits3",
+    "unit": "0",
+    "title": "Granice ciągów – PR",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/limit.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T1",
+    "topic": "technumbers1",
+    "unit": "0",
+    "title": "Zbiory liczb i działania na zbiorach",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/sets.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T1",
+    "topic": "techalgebra1",
+    "unit": "0",
+    "title": "Przedziały liczbowe i nierówności",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/interval.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T1",
+    "topic": "techalgebra1",
+    "unit": "1",
+    "title": "Wartość bezwzględna – PP",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/absolute.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T1",
+    "topic": "techalgebra1",
+    "unit": "2",
+    "title": "Wzory skróconego mnożenia",
+    "old": "visual-v546/cone.svg",
+    "new": "visual-v572/identities.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T1",
+    "topic": "techfunctions1",
+    "unit": "0",
+    "title": "Funkcja, dziedzina i miejsca zerowe",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/linear.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T1",
+    "topic": "techfunctions1",
+    "unit": "1",
+    "title": "Funkcja liniowa",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/linear.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T1",
+    "topic": "techfunctions1",
+    "unit": "2",
+    "title": "Układy równań liniowych",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/systems.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T1",
+    "topic": "techpractice1",
+    "unit": "0",
+    "title": "Skala, jednostki i rysunek techniczny",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/scale.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T2",
+    "topic": "techpoly2",
+    "unit": "0",
+    "title": "Wielomiany i rozkład na czynniki",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/factor.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T2",
+    "topic": "techpoly2",
+    "unit": "1",
+    "title": "Wyrażenia i równania wymierne",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/rational.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T2",
+    "topic": "techpractice2",
+    "unit": "1",
+    "title": "Pitagoras w pomiarach i nachylenie",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/slope.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T2",
+    "topic": "pl-curriculum",
+    "unit": "sinecosine",
+    "title": "Twierdzenia sinusów i cosinusów – praktyka",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/sinecosine.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T3",
+    "topic": "techanalytic3",
+    "unit": "0",
+    "title": "Odległość, środek i równanie prostej",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/analytic.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T3",
+    "topic": "techanalytic3",
+    "unit": "1",
+    "title": "Równanie okręgu",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/eqcircle.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T3",
+    "topic": "techanalytic3",
+    "unit": "2",
+    "title": "Symetrie względem osi i początku układu",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/coordsym.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T3",
+    "topic": "techseq3",
+    "unit": "0",
+    "title": "Wzór ogólny i rekurencja",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/sequence.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T3",
+    "topic": "techseq3",
+    "unit": "1",
+    "title": "Ciąg arytmetyczny",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/sequence.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T3",
+    "topic": "techseq3",
+    "unit": "2",
+    "title": "Suma ciągu arytmetycznego",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/seqsum.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T3",
+    "topic": "techlimits3",
+    "unit": "0",
+    "title": "Granice ciągów – PR",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/limit.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T3",
+    "topic": "techpractice3",
+    "unit": "0",
+    "title": "Zużycie energii i funkcja liniowa",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/energy.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T4",
+    "topic": "techpractice4",
+    "unit": "0",
+    "title": "Pojemność zbiorników i jednostki objętości",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/volume.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "topic": "techpractice5",
+    "unit": "0",
+    "title": "Powtórka PP: algebra i funkcje",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/expressions.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "topic": "techreviewalgebra",
+    "unit": "2",
+    "title": "Przedziały liczbowe i nierówności",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/interval.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "topic": "techreviewalgebra",
+    "unit": "3",
+    "title": "Wyrażenia i równania wymierne",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/rational.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "topic": "techreviewfunctions",
+    "unit": "0",
+    "title": "Funkcja liniowa",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/linear.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "topic": "techreviewfunctions",
+    "unit": "1",
+    "title": "Równania, nierówności i optymalizacja",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/optimize.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "topic": "techreviewfunctions",
+    "unit": "3",
+    "title": "Ciąg arytmetyczny",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/sequence.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "topic": "techreviewdata",
+    "unit": "1",
+    "title": "Reguła mnożenia i dodawania",
+    "old": "portal-v328-school.webp",
+    "new": "visual-v572/tree.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "5",
+    "topic": "ua-curriculum",
+    "unit": "mean",
+    "title": "Середнє арифметичне",
+    "old": "visual-v546/median.svg",
+    "new": "visual-v572/mean.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "7",
+    "topic": "ua-curriculum",
+    "unit": "tangent",
+    "title": "Коло і дотична",
+    "old": "visual-v546/tangent.svg",
+    "new": "visual-v572/tangent.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "7",
+    "topic": "ua-curriculum",
+    "unit": "construction",
+    "title": "Геометричні побудови та серединний перпендикуляр",
+    "old": "visual-v546/sphere.svg",
+    "new": "visual-v572/construction.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "7",
+    "topic": "ua-curriculum",
+    "unit": "centers",
+    "title": "Вписане й описане кола трикутника",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/centers.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "8",
+    "topic": "ua-curriculum",
+    "unit": "integerpower",
+    "title": "Степінь із цілим показником",
+    "old": "visual-v546/exp.svg",
+    "new": "lesson-art/card-power10-1.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "8",
+    "topic": "ua-curriculum",
+    "unit": "midline",
+    "title": "Середня лінія трикутника",
+    "old": "visual-v546/median.svg",
+    "new": "visual-v572/midline.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "8",
+    "topic": "ua-curriculum",
+    "unit": "inscribed",
+    "title": "Центральні та вписані кути",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/inscribed.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "8",
+    "topic": "ua-curriculum",
+    "unit": "cyclic",
+    "title": "Вписані та описані чотирикутники",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/cyclicquad.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "8",
+    "topic": "ua-curriculum",
+    "unit": "metric",
+    "title": "Метричні співвідношення у прямокутному трикутнику",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/metric.svg"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "topic": "ua-curriculum",
+    "unit": "monotonic",
+    "title": "Дослідження функції за похідною",
+    "old": "visual-v546/tangent.svg",
+    "new": "visual-v572/optimize.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "5",
+    "topic": "pl-curriculum",
+    "unit": "triangles",
+    "title": "Trójkąty i ich kąty",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/triangleangles.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "5",
+    "topic": "pl-curriculum",
+    "unit": "mean",
+    "title": "Średnia arytmetyczna",
+    "old": "visual-v546/median.svg",
+    "new": "visual-v572/mean.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "7",
+    "topic": "pl-curriculum",
+    "unit": "roots",
+    "title": "Pierwiastki kwadratowe i sześcienne",
+    "old": "visual-v546/parabola.svg",
+    "new": "visual-v572/roots.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "7",
+    "topic": "pl-curriculum",
+    "unit": "scientific",
+    "title": "Notacja wykładnicza",
+    "old": "visual-v546/exp.svg",
+    "new": "visual-v572/scientific.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L1",
+    "topic": "plnumbers1",
+    "unit": "2",
+    "title": "Logarytmy – definicja i prawa",
+    "old": "visual-v546/exp.svg",
+    "new": "visual-v572/logrule.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L2",
+    "topic": "plgeo2",
+    "unit": "0",
+    "title": "Trygonometria w trójkącie prostokątnym",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/slope.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L2",
+    "topic": "plgeo2",
+    "unit": "1",
+    "title": "Okrąg, koło i kąty wpisane",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/inscribed.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L2",
+    "topic": "plgeo2",
+    "unit": "2",
+    "title": "Geometria analityczna – punkty i proste",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/analytic.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L3",
+    "topic": "plexp3",
+    "unit": "1",
+    "title": "Funkcja logarytmiczna i przesunięcia",
+    "old": "visual-v546/exp.svg",
+    "new": "visual-v572/loggraph.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L3",
+    "topic": "plseq3",
+    "unit": "3",
+    "title": "Ciąg geometryczny i jego suma",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/geoseq.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L3",
+    "topic": "pllimits3",
+    "unit": "1",
+    "title": "Szereg geometryczny – PR",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/geoseq.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L3",
+    "topic": "plcalc3",
+    "unit": "1",
+    "title": "Monotoniczność i optymalizacja – PR",
+    "old": "visual-v546/tangent.svg",
+    "new": "visual-v572/optimize.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L4",
+    "topic": "plcount4",
+    "unit": "0",
+    "title": "Reguła mnożenia i dodawania",
+    "old": "visual-v546/dice.svg",
+    "new": "visual-v572/tree.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L4",
+    "topic": "plcount4",
+    "unit": "1",
+    "title": "Zliczanie liczb i przypadki",
+    "old": "visual-v546/dice.svg",
+    "new": "visual-v572/counting.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L4",
+    "topic": "plsolid4",
+    "unit": "2",
+    "title": "Kąty w bryłach i podobieństwo",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v568/lineplane.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L4",
+    "topic": "plprobpr4",
+    "unit": "0",
+    "title": "Permutacje, wariacje i kombinacje – PR",
+    "old": "visual-v546/dice.svg",
+    "new": "visual-v572/counting.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "L4",
+    "topic": "plprobpr4",
+    "unit": "1",
+    "title": "Prawdopodobieństwo warunkowe i Bayes – PR",
+    "old": "visual-v546/dice.svg",
+    "new": "visual-v562/totalprob.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T1",
+    "topic": "technumbers1",
+    "unit": "2",
+    "title": "Logarytmy – definicja i prawa",
+    "old": "visual-v546/exp.svg",
+    "new": "visual-v572/logrule.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T2",
+    "topic": "techgeo2",
+    "unit": "0",
+    "title": "Trygonometria w trójkącie prostokątnym",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/slope.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T2",
+    "topic": "techgeo2",
+    "unit": "1",
+    "title": "Okrąg, koło i kąty wpisane",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/inscribed.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T2",
+    "topic": "techgeo2",
+    "unit": "2",
+    "title": "Geometria analityczna – punkty i proste",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/analytic.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T3",
+    "topic": "techexp3",
+    "unit": "1",
+    "title": "Funkcja logarytmiczna i przesunięcia",
+    "old": "visual-v546/exp.svg",
+    "new": "visual-v572/loggraph.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T3",
+    "topic": "techseq3",
+    "unit": "3",
+    "title": "Ciąg geometryczny i jego suma",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/geoseq.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T3",
+    "topic": "techlimits3",
+    "unit": "1",
+    "title": "Szereg geometryczny – PR",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/geoseq.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T3",
+    "topic": "techcalc3",
+    "unit": "1",
+    "title": "Monotoniczność i optymalizacja – PR",
+    "old": "visual-v546/tangent.svg",
+    "new": "visual-v572/optimize.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T4",
+    "topic": "techcount4",
+    "unit": "0",
+    "title": "Reguła mnożenia i dodawania",
+    "old": "visual-v546/dice.svg",
+    "new": "visual-v572/tree.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T4",
+    "topic": "techcount4",
+    "unit": "1",
+    "title": "Zliczanie liczb i przypadki",
+    "old": "visual-v546/dice.svg",
+    "new": "visual-v572/counting.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T4",
+    "topic": "techsolid4",
+    "unit": "2",
+    "title": "Kąty w bryłach i podobieństwo",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v568/lineplane.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T4",
+    "topic": "techprobpr4",
+    "unit": "0",
+    "title": "Permutacje, wariacje i kombinacje – PR",
+    "old": "visual-v546/dice.svg",
+    "new": "visual-v572/counting.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T4",
+    "topic": "techprobpr4",
+    "unit": "1",
+    "title": "Prawdopodobieństwo warunkowe i Bayes – PR",
+    "old": "visual-v546/dice.svg",
+    "new": "visual-v562/totalprob.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "topic": "techpractice5",
+    "unit": "2",
+    "title": "Powtórka PR: pochodna i optymalizacja",
+    "old": "visual-v546/tangent.svg",
+    "new": "visual-v572/optimize.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "topic": "techreviewalgebra",
+    "unit": "1",
+    "title": "Logarytmy – definicja i prawa",
+    "old": "visual-v546/exp.svg",
+    "new": "visual-v572/logrule.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "topic": "techreviewfunctions",
+    "unit": "4",
+    "title": "Ciąg geometryczny i jego suma",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/geoseq.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "topic": "techreviewgeometry",
+    "unit": "0",
+    "title": "Trygonometria w trójkącie prostokątnym",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/slope.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "topic": "techreviewgeometry",
+    "unit": "1",
+    "title": "Równanie okręgu",
+    "old": "visual-v546/area.svg",
+    "new": "visual-v572/eqcircle.svg"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "topic": "techreviewdata",
+    "unit": "3",
+    "title": "Prawdopodobieństwo warunkowe i Bayes – PR",
+    "old": "visual-v546/dice.svg",
+    "new": "visual-v562/totalprob.svg"
+  }
+]

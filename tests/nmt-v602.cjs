@@ -1,0 +1,7 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');process.chdir(path.resolve(__dirname,'..'));
+const s=fs.readFileSync('assets/index-v325-layout.js','utf8');const a=s.indexOf('P=String.raw;function We'),b=s.indexOf('function Xrt(t){return Se.find');assert(a>=0&&b>a);const data=JSON.parse(JSON.stringify(vm.runInNewContext('const '+s.slice(a,b)+';Se',{console})));const expected=JSON.parse(fs.readFileSync('tests/nmt-v602-expected.json','utf8'));let mc=0,m=0,rows=0;
+for(const [id,checks] of Object.entries(expected)){const t=data.find(t=>t.id===Number(id)&&t.subject==='algebra');assert(t);assert.equal(checks.length,t.tests.multipleChoice.length+t.tests.matching.length);for(const q of checks){const x=t.tests[q.type].find(x=>x.id===q.id);assert(x);if(q.type==='multipleChoice'){assert.equal(x.answer,q.answer);assert.equal(x.choices.find(c=>c.letter===q.answer).text,q.choice);mc++;}else{assert.deepEqual(x.answers,q.answers);rows+=Object.keys(q.answers).length;m++;}if(x.image){const img=x.image.replace(/^\/math-tutor-tool\//,'');assert(fs.existsSync(img),img)}}}
+assert.deepEqual([mc,m,rows],[139,33,119]);
+const t=data.find(t=>t.id===6&&t.subject==='algebra');assert.equal(t.tests.multipleChoice.find(q=>q.id===26).choices.find(c=>c.letter==='Д').text,'$2a+5$');
+assert(t.tests.multipleChoice.find(q=>q.id===16).question.includes('x\\ne0'));
+console.log(`${mc} MC + ${m} matching (${rows} rows), 258 audited reference answers PASS`);

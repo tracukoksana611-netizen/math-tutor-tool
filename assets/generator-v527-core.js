@@ -105,13 +105,13 @@ tier('derivative10:0 plcalc3:0 techpractice5:2',({n,k,t})=>{const a=n(2,8),b=n(1
 tier('fractions6:2',({n,k,t})=>{let a=n(2,16),b=n(2,18),c=n(2,10),xs=k===1?[a,a*c]:k===2?[a*c,b*c]:k===3?[a,b,c]:[a*c,b*c,c+1],v=xs.reduce((x,y)=>x*y/gcd(x,y),1);return out(t(`Знайди найменший спільний знаменник дробів ${xs.map(x=>'1/'+x).join('; ')}.`,`Oblicz najmniejszy wspólny mianownik ułamków ${xs.map(x=>'1/'+x).join('; ')}.`),v,`${t('НСК','NWW')}(${xs.join('; ')})=${v}`,`ilcm(${xs.join(',')})`)});
 tier('proportions:1 techpractice1:0',({n,k,t})=>{let a=n(2,20),b=n(2,20)*10,c=n(2,12),v,q,ex,check;if(k===1){v=a*b;q=t(`На плані ${a} см, масштаб 1:${b}. Знайди відстань у см.`,`Na planie ${a} cm, skala 1:${b}. Oblicz odległość w cm.`);ex=`${a}·${b}=${v}`;check=`${a}*${b}`}else if(k===2){v=a;q=t(`Відстань ${a*b} см, масштаб 1:${b}. Знайди довжину на плані у см.`,`Odległość ${a*b} cm, skala 1:${b}. Oblicz długość na planie w cm.`);ex=`${a*b}:${b}=${a}`;check=`${a*b}/${b}`}else if(k===3){v=frac(a*b,100);q=t(`На плані ${a} см, масштаб 1:${b}. Знайди відстань у метрах.`,`Na planie ${a} cm, skala 1:${b}. Oblicz odległość w metrach.`);ex=`${a}·${b}/100=${v}`;check=`${a}*${b}/100`}else{v=b;q=t(`На плані ${a+c} см, на місцевості ${(a+c)*b} см. Знайди знаменник масштабу 1:n.`,`Na planie ${a+c} cm, w terenie ${(a+c)*b} cm. Oblicz mianownik skali 1:n.`);ex=`${(a+c)*b}:(${a}+${c})=${v}`;check=`${(a+c)*b}/(${a}+${c})`}return out(q,v,ex,check)});
 tier('coordinates:3',({n,k,t})=>{let a=n(1,20),b=n(1,20);let q,v,ex,check;if(k===1){q=t(`Точка A(${a};${b}) відбита відносно Oy. Знайди x образу.`,`Punkt A(${a};${b}) odbito względem Oy. Podaj x obrazu.`);v=-a;ex=`(${a};${b})→(${-a};${b})`;check=`-${a}`}else if(k===2){q=t(`Точка A(${-a};${b}) відбита відносно Ox. Знайди y образу.`,`Punkt A(${-a};${b}) odbito względem Ox. Podaj y obrazu.`);v=-b;ex=`(${-a};${b})→(${-a};${-b})`;check=`-${b}`}else if(k===3){q=t(`Точка A(${a};${-b}) симетрична відносно початку координат. Знайди суму координат образу.`,`Odbij A(${a};${-b}) względem początku układu. Podaj sumę współrzędnych obrazu.`);v=b-a;ex=`(${-a};${b}); ${b}−${a}=${v}`;check=`${b}-${a}`}else{q=t(`Точка A(${a};${b}) відбита спочатку відносно Ox, потім відносно Oy. Знайди суму координат образу.`,`Odbij A(${a};${b}) najpierw względem Ox, potem Oy. Podaj sumę współrzędnych obrazu.`);v=-a-b;ex=`(${a};${-b})→(${-a};${-b}); ${v}`;check=`-${a}-${b}`}return out(q,v,ex,check)});
-tier('geometry7:6',({n,k,t})=>{let a=n(10,45),b=n(10,40),q,v,ex,check;if(k===1){q=t(`Бісектриса ділить кут ${2*a}°. Знайди одну частину.`,`Dwusieczna dzieli kąt ${2*a}°. Oblicz jedną część.`);v=a;ex=`${2*a}:2=${v}`;check=`${2*a}/2`}else if(k===2){q=t(`Кут між бісектрисою і стороною ${a}°. Знайди весь кут.`,`Kąt między dwusieczną a ramieniem wynosi ${a}°. Oblicz cały kąt.`);v=2*a;ex=`2·${a}=${v}`;check=`2*${a}`}else if(k===3){q=t(`Кути трикутника A=${a}°, B=${b}°. Знайди половину кута C.`,`Kąty trójkąta A=${a}°, B=${b}°. Oblicz połowę kąta C.`);v=frac(180-a-b,2);ex=`(180−${a}−${b})/2=${v}`;check=`(180-${a}-${b})/2`}else{q=t(`Кут A трикутника ${a}°. Знайди тупий кут між внутрішніми бісектрисами кутів B і C при їх перетині.`,`Kąt A trójkąta ma ${a}°. Oblicz kąt rozwarty BIC, gdzie I jest środkiem okręgu wpisanego.`);v=frac(180+a,2);ex=`180−(180−${a})/2=${v}`;check=`90+${a}/2`}return out(q,v,ex,check)});
+tier('geometry7:6',({n,k,t})=>{let a=n(1,89),b=n(10,40),q,v,ex,check;if(k===1){q=t(`Бісектриса ділить кут ${2*a}°. Знайди одну частину.`,`Dwusieczna dzieli kąt ${2*a}°. Oblicz jedną część.`);v=a;ex=`${2*a}:2=${v}`;check=`${2*a}/2`}else if(k===2){q=t(`Кут між бісектрисою і стороною ${a}°. Знайди весь кут.`,`Kąt między dwusieczną a ramieniem wynosi ${a}°. Oblicz cały kąt.`);v=2*a;ex=`2·${a}=${v}`;check=`2*${a}`}else if(k===3){q=t(`Кути трикутника A=${a}°, B=${b}°. Знайди половину кута C.`,`Kąty trójkąta A=${a}°, B=${b}°. Oblicz połowę kąta C.`);v=frac(180-a-b,2);ex=`(180−${a}−${b})/2=${v}`;check=`(180-${a}-${b})/2`}else{q=t(`Кут A трикутника ${a}°. Знайди тупий кут між внутрішніми бісектрисами кутів B і C при їх перетині.`,`Kąt A trójkąta ma ${a}°. Oblicz kąt rozwarty BIC, gdzie I jest środkiem okręgu wpisanego.`);v=frac(180+a,2);ex=`180−(180−${a})/2=${v}`;check=`90+${a}/2`}return out(q,v,ex,check)});
 tier('quadrilaterals8:0',({n,k,t})=>{let a=n(65,85),b=n(70,85),c=n(75,95),v=360-a-b-c,q,ex,check;if(k===1){q=t(`Три кути чотирикутника: ${a}°, ${b}°, ${c}°. Знайди четвертий.`,`Trzy kąty czworokąta: ${a}°, ${b}°, ${c}°. Oblicz czwarty.`);ex=`360−${a}−${b}−${c}=${v}`;check=`360-${a}-${b}-${c}`}else if(k===2){q=t(`Два кути чотирикутника по ${a}°, третій ${b}°. Знайди четвертий.`,`Dwa kąty czworokąta po ${a}°, trzeci ${b}°. Oblicz czwarty.`);v=360-2*a-b;ex=`360−2·${a}−${b}=${v}`;check=`360-2*${a}-${b}`}else if(k===3){q=t(`Кути чотирикутника: x°, x°, ${a}°, ${b}°. Знайди x.`,`Kąty czworokąta: x°, x°, ${a}°, ${b}°. Oblicz x.`);v=frac(360-a-b,2);ex=`(360−${a}−${b})/2=${v}`;check=`(360-${a}-${b})/2`}else{q=t(`Кути чотирикутника: x°, (x+${a-50})°, ${b}°, ${c}°. Знайди x.`,`Kąty czworokąta: x°, (x+${a-50})°, ${b}°, ${c}°. Oblicz x.`);v=frac(360-(a-50)-b-c,2);ex=`(360−${a-50}−${b}−${c})/2=${v}`;check=`(360-${a-50}-${b}-${c})/2`}return out(q,v,ex,check)});
 tier('similarity8:5',({n,k,t})=>{let a=n(2,9),b=n(2,20),c=n(2,9),v,q,ex,check;if(k===1){q=t(`Площа меншого трикутника ${b}, коефіцієнт подібності більшого до меншого ${a}. Знайди більшу площу.`,`Pole mniejszego trójkąta ${b}, skala podobieństwa większego do mniejszego ${a}. Oblicz większe pole.`);v=b*a*a;ex=`${b}·${a}²=${v}`;check=`${b}*${a}**2`}else if(k===2){q=t(`Площі подібних трикутників ${b} і ${b*a*a}. Знайди коефіцієнт подібності більшого до меншого.`,`Pola podobnych trójkątów ${b} i ${b*a*a}. Oblicz skalę większego do mniejszego.`);v=a;ex=`√(${b*a*a}/${b})=${v}`;check=`sqrt(${b*a*a}/${b})`}else if(k===3){q=t(`Відповідні сторони подібних трикутників ${c} і ${a*c}. Площа більшого ${b*a*a}. Знайди меншу площу.`,`Odpowiednie boki podobnych trójkątów ${c} i ${a*c}. Pole większego ${b*a*a}. Oblicz mniejsze pole.`);v=b;ex=`${b*a*a}/(${a*c}/${c})²=${v}`;check=`${b*a*a}/(${a*c}/${c})**2`}else{q=t(`Сума площ подібних трикутників ${b*(1+a*a)}. Коефіцієнт подібності більшого до меншого ${a}. Знайди меншу площу.`,`Suma pól podobnych trójkątów ${b*(1+a*a)}. Skala większego do mniejszego ${a}. Oblicz mniejsze pole.`);v=b;ex=`${b*(1+a*a)}/(1+${a}²)=${v}`;check=`${b*(1+a*a)}/(1+${a}**2)`}return out(q,v,ex,check)});
 tier('arithmeticprogression9:1',({n,k,t})=>{let a=n(1,30),d=n(1,12),j=n(4,12);let f=k===1?1:k===2?2:k===3?3:2,g=k===1?2:k===2?5:k===3?j:j+4;let A=a+(f-1)*d,B=a+(g-1)*d;if(k===4){let S=3*a+3*d,R=3*a+12*d;return out(t(`Сума перших трьох членів арифметичної прогресії ${S}, сума наступних трьох ${R}. Знайди різницю.`,`Suma trzech pierwszych wyrazów ciągu arytmetycznego to ${S}, suma trzech kolejnych to ${R}. Oblicz różnicę.`),d,`(${R}−${S})/9=${d}`,`(${R}-${S})/9`)}return out(t(`В арифметичній прогресії a(${f})=${A}, a(${g})=${B}. Знайди різницю.`,`W ciągu arytmetycznym a(${f})=${A}, a(${g})=${B}. Oblicz różnicę.`),d,`(${B}−${A})/(${g}−${f})=${d}`,`(${B}-${A})/(${g}-${f})`)});
 tier('geometricprogression9:3',({n,k,t})=>{let a=n(2,15),q=n(2,4),j=n(3,6),N=k===1?3:k===2?j+1:k===3?j+2:j+3;let v=a*(q**N-1)/(q-1);let txt=k===1||k===2?t(`b₁=${a}, q=${q}. Знайди суму перших ${N} членів.`,`a₁=${a}, q=${q}. Oblicz sumę pierwszych ${N} wyrazów.`):k===3?t(`b₂=${a*q}, q=${q}. Знайди суму перших ${N} членів.`,`a₂=${a*q}, q=${q}. Oblicz sumę pierwszych ${N} wyrazów.`):t(`b₁=${a}, b₂=${a*q}. Знайди суму перших ${N} членів.`,`a₁=${a}, a₂=${a*q}. Oblicz sumę pierwszych ${N} wyrazów.`);return out(txt,v,k===1?`${a}+${a*q}+${a*q*q}=${v}`:`b₁=${a}; q=${q}; S=${a}·(${q}^${N}−1)/(${q}−1)=${v}`,`sum(${a}*${q}**i for i in range(${N}))`)});
 tier('geometricprogression9:4 pllimits3:1 techlimits3:1',({n,k,t})=>{let a=n(2,15),d=n(2,8),q=1/d,v=frac(a*d,d-1),txt,ex,check;if(k===1){txt=t(`b₁=${a}, q=1/${d}. Знайди суму нескінченної прогресії.`,`a₁=${a}, q=1/${d}. Oblicz sumę szeregu geometrycznego.`);ex=`${a}/(1−1/${d})=${v}`;check=`${a}/(1-1/${d})`}else if(k===2){txt=t(`b₂=${a}/${d}, q=1/${d}. Знайди суму нескінченної прогресії.`,`a₂=${a}/${d}, q=1/${d}. Oblicz sumę szeregu geometrycznego.`);ex=`b₁=${a}; S=${a}/(1−1/${d})=${v}`;check=`(${a}/${d})/(1/${d})/(1-1/${d})`}else if(k===3){txt=t(`Сума нескінченної прогресії ${v}, q=1/${d}. Знайди перший член.`,`Suma szeregu geometrycznego ${v}, q=1/${d}. Oblicz pierwszy wyraz.`);ex=`b₁=(${v})·(1−1/${d})=${a}`;check=`(${v})*(1-1/${d})`;v=a}else{txt=t(`b₁=${a}, b₂=−${a}/${d}. Знайди суму нескінченної прогресії.`,`a₁=${a}, a₂=−${a}/${d}. Oblicz sumę szeregu geometrycznego.`);v=frac(a*d,d+1);ex=`q=−1/${d}; S=${a}/(1+1/${d})=${v}`;check=`${a}/(1+1/${d})`}return out(txt,v,ex,check)});
-tier('probability11:0 statistics9:1',({n,k,t})=>{let a=n(4,12),b=n(2,5),v,q,ex,check;if(k===1){v=a*b;q=t(`${a} сорочок і ${b} пар штанів. Скільки комплектів з однієї сорочки й одних штанів?`,`${a} koszul i ${b} par spodni. Ile zestawów z jednej koszuli i jednej pary spodni?`);ex=`${a}·${b}=${v}`;check=`${a}*${b}`}else if(k===2){v=a*(a-1);q=t(`З ${a} учнів обирають капітана та заступника. Скільки способів?`,`Z ${a} uczniów wybieramy kapitana i zastępcę. Ile sposobów?`);ex=`${a}·${a-1}=${v}`;check=`${a}*(${a}-1)`}else if(k===3){v=a*(a-1)/2;q=t(`З ${a} учнів обирають двох представників без розподілу ролей. Скільки способів?`,`Z ${a} uczniów wybieramy dwóch przedstawicieli bez rozróżnienia ról. Ile sposobów?`);ex=`${a}·${a-1}/2=${v}`;check=`binomial(${a},2)`}else{v=a*(a-1)*(a-2)/6;q=t(`Скількома способами обрати команду з трьох осіб із ${a} учнів?`,`Na ile sposobów można wybrać trzyosobowy zespół z ${a} uczniów?`);ex=`${a}·${a-1}·${a-2}/6=${v}`;check=`binomial(${a},3)`}return out(q,v,ex,check)});
+tier('probability11:0 statistics9:1',({n,k,t})=>{let a=n(4,k===1?20:95),b=n(2,9),v,q,ex,check;if(k===1){v=a*b;q=t(`${a} сорочок і ${b} пар штанів. Скільки комплектів з однієї сорочки й одних штанів?`,`${a} koszul i ${b} par spodni. Ile zestawów z jednej koszuli i jednej pary spodni?`);ex=`${a}·${b}=${v}`;check=`${a}*${b}`}else if(k===2){v=a*(a-1);q=t(`З ${a} учнів обирають капітана та заступника. Скільки способів?`,`Z ${a} uczniów wybieramy kapitana i zastępcę. Ile sposobów?`);ex=`${a}·${a-1}=${v}`;check=`${a}*(${a}-1)`}else if(k===3){v=a*(a-1)/2;q=t(`З ${a} учнів обирають двох представників без розподілу ролей. Скільки способів?`,`Z ${a} uczniów wybieramy dwóch przedstawicieli bez rozróżnienia ról. Ile sposobów?`);ex=`${a}·${a-1}/2=${v}`;check=`binomial(${a},2)`}else{v=a*(a-1)*(a-2)/6;q=t(`Скількома способами обрати команду з трьох осіб із ${a} учнів?`,`Na ile sposobów można wybrać trzyosobowy zespół z ${a} uczniów?`);ex=`${a}·${a-1}·${a-2}/6=${v}`;check=`binomial(${a},3)`}return out(q,v,ex,check)});
 
 // V530: new exact numeric tasks; all are bound to their actual unit IDs.
 add('fractions:2',({n,k,t})=>{let d=n(3,10+4*k),a=n(1,d-2),b=n(a+1,d-1);return out(t(`Який із дробів ${a}/${d} і ${b}/${d} більший? Запиши більший дріб.`,`Który ułamek jest większy: ${a}/${d} czy ${b}/${d}? Wpisz większy.`),frac(b,d),t(`Знаменники однакові, ${b}>${a}.`,`Mianowniki są równe, ${b}>${a}.`),`${b}/${d}`)});
@@ -210,11 +210,2321 @@ tier('pl-curriculum:speed',({n,k,t})=>{let v=n(10,80),h=n(2,12),d=v*h;if(k===1)r
 tier('pl-curriculum:scale',({n,k,t})=>{let a=n(2,15),b=n(2,40)*100;if(k===1)return out(`Na planie w skali 1:${b} odcinek ma ${a} cm. Oblicz rzeczywistą długość w metrach.`,a*b/100,`${a}·${b}:100=${a*b/100}`,`${a}*${b}/100`);if(k===2)return out(`Rzeczywista odległość to ${a*b/100} m. Ile cm ma odcinek na planie w skali 1:${b}?`,a,`${a*b/100}·100:${b}=${a}`,`${a*b/100}*100/${b}`);if(k===3)return out(`Na planie ${a} cm odpowiada ${a*b/100} m. Podaj mianownik skali 1:n.`,b,`${a*b/100}·100:${a}=${b}`,`${a*b/100}*100/${a}`);let c=n(2,15),z=b/100;return out(`Prostokąt na planie w skali 1:${b} ma boki ${a} cm i ${c} cm. Oblicz rzeczywiste pole w m².`,a*c*z*z,`(${a}·${z})·(${c}·${z})=${a*c*z*z}`,`${a}*${c}*(${b}/100)**2`)});
 tier('ua-curriculum:counting',({n,k,t})=>{let a=n(4,12),b=n(2,10);if(k===1)return out(`Є ${a} видів футболок і ${b} видів штанів. Скільки комплектів можна скласти?`,a*b,`${a}·${b}=${a*b}`,`${a}*${b}`);if(k===2)return out(`З ${a} учнів обирають двох представників. Порядок неважливий. Скільки варіантів?`,a*(a-1)/2,`${a}·${a-1}:2=${a*(a-1)/2}`,`binomial(${a},2)`);if(k===3)return out(`З ${a} учнів обирають голову і заступника. Одна людина не може займати обидві посади. Скільки варіантів?`,a*(a-1),`${a}·${a-1}=${a*(a-1)}`,`${a}*(${a}-1)`);let v=a*(a-1)*(a-2)/6;return out(`З ${a} учнів обирають команду з трьох осіб. Порядок неважливий. Скільки команд можна утворити?`,v,`${a}·${a-1}·${a-2}:6=${v}`,`binomial(${a},3)`)});
 
+// V578 — distinct reasoning at A/B/C/D; numeric answer contract retained.
+const F578=(a,b)=>String.raw`\frac{${a}}{${b}}`;
+const M578=s=>tx558(s);
+function explain578(q,a,s,check){return out(q,a,s,check)}
+tier('fractions:5 fractions6:3',({n,k,t})=>{
+ let b=n(5,20),a=n(1,b-2),c=n(1,b-a-1),d=n(2,12),e=n(1,d-1),v,ex,check,q;
+ if(k===1){v=frac(a+c,b);q=t('Обчисли ','Oblicz ')+M578(`${F578(a,b)}+${F578(c,b)}`)+'.';ex=t('Знаменники однакові: додаємо чисельники. ','Mianowniki są równe: dodaj liczniki. ')+M578(`${F578(a+c,b)}=${fr558(v)}`);check=`(${a}+${c})/${b}`;}
+ else if(k===2){d=b+n(1,8);e=n(1,d-1);v=frac(a*d+e*b,b*d);q=t('Зведи до спільного знаменника й обчисли ','Sprowadź do wspólnego mianownika i oblicz ')+M578(`${F578(a,b)}+${F578(e,d)}`)+'.';ex=t('Спільний знаменник: ','Wspólny mianownik: ')+M578(`${b*d}`)+ ' '+M578(`${F578(a*d,b*d)}+${F578(e*b,b*d)}=${fr558(v)}`);check=`${a}/${b}+${e}/${d}`;}
+ else if(k===3){let h=n(1,12),N=b*d*h; a=n(1,Math.floor(b/2));e=n(1,Math.floor(d/2));v=N-a*d*h-e*b*h;q=t(`У баку ${N} л води. Спочатку використали `,`W zbiorniku było ${N} l wody. Najpierw zużyto `)+M578(F578(a,b))+t(' початкової кількості, а потім ще ',' początkowej ilości, a potem jeszcze ')+M578(F578(e,d))+t(' початкової кількості. Скільки літрів залишилося?',' początkowej ilości. Ile litrów zostało?');ex=t('Обчисли обидві частини від початкової кількості та відніми їх. ','Oblicz obie części początkowej ilości i odejmij je. ')+M578(`${N}-${a*d*h}-${e*b*h}=${v}`);check=`${N}*(1-${a}/${b}-${e}/${d})`;}
+ else{d=b+n(1,9);e=n(1,d-1);v=frac(a*d+e*b,b*d);q=t('Учень додав чисельники й знаменники: ','Uczeń dodał liczniki i mianowniki: ')+M578(`${F578(a,b)}+${F578(e,d)}\\overset{?}{=}${F578(a+e,b+d)}`)+t('. Запиши правильну суму.','. Podaj poprawną sumę.');ex=t('Знаменники не додають! Зведи до спільного знаменника. ','Nie dodajemy mianowników! Sprowadź do wspólnego mianownika. ')+M578(`${F578(a*d+e*b,b*d)}=${fr558(v)}`);check=`${a}/${b}+${e}/${d}`;}
+ return explain578(q,v,ex,check);
+});
+tier('fractions6:4',({n,k,t})=>{let b=n(3,18),d=n(3,19),a=n(1,b-1),c=n(1,d-1),h=n(2,20),v,q,ex,check;
+ if(k===1){v=frac(a*c,b*d);q=t('Перемнож дроби ','Pomnóż ułamki ')+M578(`${F578(a,b)}\\cdot${F578(c,d)}`)+'.';ex=M578(`${F578(a*c,b*d)}=${fr558(v)}`);check=`${a}/${b}*${c}/${d}`;}
+ else if(k===2){v=frac((h*b+a)*c,b*d);q=t('Перетвори мішане число та обчисли ','Zamień liczbę mieszaną i oblicz ')+M578(`${h}${F578(a,b)}\\cdot${F578(c,d)}`)+'.';ex=M578(`${F578(h*b+a,b)}\\cdot${F578(c,d)}=${fr558(v)}`);check=`(${h}+${a}/${b})*${c}/${d}`;}
+ else if(k===3){let N=b*d*h;v=a*c*h;q=t(`У бібліотеці ${N} книжок. `,`W bibliotece jest ${N} książek. `)+M578(F578(a,b))+t(' усіх книжок — підручники, а ',' wszystkich książek to podręczniki, a ')+M578(F578(c,d))+t(' підручників — з математики. Скільки математичних підручників?',' podręczników to książki do matematyki. Ile jest podręczników do matematyki?');ex=M578(`${N}\\cdot${F578(a,b)}\\cdot${F578(c,d)}=${v}`);check=`${N}*${a}/${b}*${c}/${d}`;}
+ else{v=frac(a*c,b*d);q=t('Учень залишив перший знаменник: ','Uczeń pozostawił pierwszy mianownik: ')+M578(`${F578(a,b)}\\cdot${F578(c,d)}\\overset{?}{=}${F578(a*c,b)}`)+t('. Виправ результат.','. Popraw wynik.');ex=t('При множенні дробів перемножуємо і чисельники, і знаменники. ','Mnożymy liczniki oraz mianowniki. ')+M578(`${F578(a*c,b*d)}=${fr558(v)}`);check=`${a}/${b}*${c}/${d}`;}
+ return out(q,v,ex,check);});
+tier('fractions6:5',({n,k,t})=>{let b=n(3,19),d=n(3,18),a=n(1,b-1),c=n(1,d-1),h=n(2,25),v,q,ex,check;
+ if(k===1){v=frac(a*d,b*c);q=t('Поділи дроби ','Podziel ułamki ')+M578(`${F578(a,b)}:${F578(c,d)}`)+'.';ex=M578(`${F578(a,b)}\\cdot${F578(d,c)}=${fr558(v)}`);check=`(${a}/${b})/(${c}/${d})`;}
+ else if(k===2){v=frac((h*b+a)*d,b*c);q=t('Перетвори мішане число й поділи ','Zamień liczbę mieszaną i podziel ')+M578(`${h}${F578(a,b)}:${F578(c,d)}`)+'.';ex=M578(`${F578(h*b+a,b)}\\cdot${F578(d,c)}=${fr558(v)}`);check=`(${h}+${a}/${b})/(${c}/${d})`;}
+ else if(k===3){let N=c*h;v=d*h;q=t(`Є ${N} л соку. У кожну пляшку наливають `,`Jest ${N} l soku. Do każdej butelki wlewa się `)+M578(F578(c,d))+t(' л. Скільки повних пляшок отримають, якщо розлити весь сік?',' l. Ile pełnych butelek otrzymamy, rozlewając cały sok?');ex=M578(`${N}:${F578(c,d)}=${N}\\cdot${F578(d,c)}=${v}`);check=`${N}/(${c}/${d})`;}
+ else{v=frac(a*d,b*c);q=t('Учень помножив дроби замість ділення: ','Uczeń pomnożył ułamki zamiast dzielić: ')+M578(`${F578(a,b)}:${F578(c,d)}\\overset{?}{=}${F578(a*c,b*d)}`)+t('. Обчисли правильну частку.','. Oblicz poprawny iloraz.');ex=t('Перевертаємо лише дільник. ','Odwracamy tylko dzielnik. ')+M578(`${F578(a,b)}\\cdot${F578(d,c)}=${fr558(v)}`);check=`(${a}/${b})/(${c}/${d})`;}
+ return out(q,v,ex,check);});
+tier('proportions:7',({n,k,t})=>{let N=n(3,75)*100,p=n(1,9)*5,r=n(1,9)*5,v,q,ex,check;
+ if(k===1){v=N*(100-p)/100;q=t(`Товар коштував ${N} грн. Його ціну знизили на ${p}%. Яка нова ціна в гривнях?`,`Towar kosztował ${N} zł. Cenę obniżono o ${p}%. Jaka jest nowa cena w zł?`);ex=M578(`${N}\\cdot${F578(100-p,100)}=${v}`);check=`${N}*(100-${p})/100`;}
+ else if(k===2){v=N;q=t(`Після підвищення на ${p}% товар коштує ${N*(100+p)/100} грн. Знайди початкову ціну.`,`Po podwyżce o ${p}% towar kosztuje ${N*(100+p)/100} zł. Oblicz cenę początkową.`);ex=M578(`${N*(100+p)/100}:${F578(100+p,100)}=${N}`);check=`${N*(100+p)/100}*100/(100+${p})`;}
+ else if(k===3){v=frac(N*(100-p)*(100+r),10000);q=t(`Ціна ${N} грн. Спочатку знижка ${p}%, потім підвищення нової ціни на ${r}%. Знайди кінцеву ціну в гривнях.`,`Cena wynosi ${N} zł. Najpierw obniżka o ${p}%, potem podwyżka nowej ceny o ${r}%. Oblicz końcową cenę w zł.`);ex=M578(`${N}\\cdot${F578(100-p,100)}\\cdot${F578(100+r,100)}=${fr558(v)}`);check=`${N}*(100-${p})*(100+${r})/10000`;}
+ else{v=frac(N*p*p,10000);q=t(`Учень каже, що після зниження ціни ${N} грн на ${p}% і підвищення нової ціни на ${p}% ціна повернеться до початкової. На скільки гривень кінцева ціна насправді менша за початкову?`,`Uczeń twierdzi, że po obniżce ceny ${N} zł o ${p}% i podwyżce nowej ceny o ${p}% cena wróci do początkowej. O ile złotych cena końcowa jest naprawdę niższa od początkowej?`);ex=t('Другий відсоток обчислюємо від зміненої ціни. ','Drugi procent liczymy od zmienionej ceny. ')+M578(`${N}-${N}\\cdot${F578(100-p,100)}\\cdot${F578(100+p,100)}=${fr558(v)}`);check=`${N}-${N}*(100-${p})*(100+${p})/10000`;}
+ return out(q,v,ex,check);});
+tier('equations7:1',({n,k,t})=>{let a=n(2,12),b=n(1,18),x=n(2,35),c=n(2,12),d=n(1,15),q,ex,check;
+ if(k===1){let R=a*(x+b);q=`${a}(x+${b})=${R}`;ex=M578(`x+${b}=${R}:${a};\\quad x=${x}`);check=`${R}/${a}-${b}`;}
+ else if(k===2){let R=a*(x-b)+c;q=`${a}(x−${b})+${c}=${R}`;ex=M578(`x-${b}=(${R}-${c}):${a};\\quad x=${x}`);check=`(${R}-${c})/${a}+${b}`;}
+ else if(k===3){let R=a*(c*x+b)-d;q=`${a}(${c}x+${b})−${d}=${R}`;ex=M578(`${c}x+${b}=(${R}+${d}):${a};\\quad x=${x}`);check=`((${R}+${d})/${a}-${b})/${c}`;}
+ else{let R=a*(x+b);q=t('Учень розкрив дужки як ', 'Uczeń rozwinął nawias jako ')+M578(`${a}x+${b}`)+t(' і отримав хибний корінь. Розв’яжи правильно рівняння ',' i otrzymał błędny pierwiastek. Rozwiąż poprawnie równanie ')+M578(`${a}(x+${b})=${R}`)+'.';ex=t('Множник перед дужками множить обидва доданки. ','Mnożnik przed nawiasem mnoży oba składniki. ')+M578(`${a}x+${a*b}=${R};\\quad x=${x}`);check=`(${R}-${a*b})/${a}`;}
+ return out(q,x,ex,check);});
+tier('geometry7:2',({n,k,t})=>{let a=n(20,65),b=n(25,75),v,q,ex,check;
+ if(k===1){v=180-a-b;q=t(`Два кути трикутника дорівнюють ${a}° і ${b}°. Знайди третій кут у градусах.`,`Dwa kąty trójkąta mają ${a}° i ${b}°. Oblicz trzeci kąt w stopniach.`);ex=`180−${a}−${b}=${v}`;check=`180-${a}-${b}`;}
+ else if(k===2){let d=n(1,60);v=(180-d)/2;q=t(`Кут при вершині рівнобедреного трикутника дорівнює ${d}°. Знайди кут при основі в градусах.`,`Kąt przy wierzchołku trójkąta równoramiennego ma ${d}°. Oblicz kąt przy podstawie w stopniach.`);ex=M578(`${F578(180-d,2)}=${v}`);check=`(180-${d})/2`;}
+ else if(k===3){let d=n(1,9),e=d+n(1,9),f=e+n(1,9);v=frac(180*f,d+e+f);q=t(`Кути трикутника відносяться як ${d}:${e}:${f}. Знайди найбільший кут у градусах (точне значення).`,`Kąty trójkąta są w stosunku ${d}:${e}:${f}. Oblicz największy kąt w stopniach (dokładnie).`);ex=M578(`${F578(180,d+e+f)}\\cdot${f}=${fr558(v)}`);check=`180*${f}/(${d}+${e}+${f})`;}
+ else{let e=n(1,120);v=frac(180-e,3);q=t(`У трикутнику другий кут удвічі більший за перший, а третій дорівнює ${e}°. Учень поділив 180° на 3. Знайди правильне значення першого кута в градусах.`,`W trójkącie drugi kąt jest dwa razy większy od pierwszego, a trzeci ma ${e}°. Uczeń podzielił 180° przez 3. Oblicz poprawną miarę pierwszego kąta w stopniach.`);ex=M578(`x+2x+${e}=180;\\quad x=${fr558(v)}`);check=`(180-${e})/3`;}
+ return out(q,v,ex,check);});
+
+const authored578=new Set(['fractions:5','fractions6:3','fractions6:4','fractions6:5','proportions:7','equations7:1','geometry7:2']);
+function hint578(key,k,t){if(key==='proportions:7')return t('Визнач, від якої ціни обчислюється кожен відсоток.','Ustal, od której ceny liczysz każdy procent.');if(key==='equations7:1')return t('Розкрий дужки або поділи обидві частини на множник; зберігай рівність.','Usuń nawias lub podziel obie strony przez czynnik; zachowaj równość.');if(key==='geometry7:2')return t('Сума трьох внутрішніх кутів дорівнює 180°.','Suma trzech kątów wewnętrznych wynosi 180°.');if(key==='fractions6:4')return t('Перетвори мішане число, якщо воно є; перемнож дроби.','Zamień liczbę mieszaną, jeśli występuje; pomnóż ułamki.');if(key==='fractions6:5')return t('Ділення заміни множенням на обернений дріб.','Zamień dzielenie na mnożenie przez odwrotność dzielnika.');return t('Зведи дроби до спільного знаменника. У текстовій задачі врахуй, від якої величини взято кожний дріб.','Sprowadź ułamki do wspólnego mianownika. W zadaniu tekstowym ustal, jakiej wielkości dotyczą oba ułamki.');}
+const prior553=new Set(Object.keys(T));
+// V553: topic-specific numeric tasks with worked solutions, UA/PL.
+add('divisibility:2',({n,k,t})=>{let primes=[2,3,5,7,11,13,17,19,23,29,31,37,41,43,47],p=primes[n(0,Math.min(primes.length-1,4+2*k))],m=n(2,7+k),a=p*m;return out(t(`Знайди найменший простий дільник складеного числа ${a}.`,`Podaj najmniejszy dzielnik pierwszy liczby złożonej ${a}.`),primes.find(x=>a%x===0),t(`Перевіряємо прості числа по черзі. Перший дільник: ${primes.find(x=>a%x===0)}.`,`Sprawdzamy kolejne liczby pierwsze. Pierwszy dzielnik: ${primes.find(x=>a%x===0)}.`),String(primes.find(x=>a%x===0)))});
+add('divisibility:3',({n,k,t})=>{let p=n(1,2+k),q=n(1,2+k),r=n(0,k),a=2**p*3**q*5**r;return out(t(`Розклади ${a} на прості множники. Скільки разів у розкладі зустрічається множник 2?`,`Rozłóż ${a} na czynniki pierwsze. Ile razy występuje czynnik 2?`),p,`${a}=2^${p}·3^${q}·5^${r}`,`${p}`)});
+add('geometry7:3',({n,k,t})=>{let a=n(2,8*k),b=n(2,8*k),c=n(Math.abs(a-b)+1,a+b-1);return out(t(`Трикутники ABC і DEF рівні за трьома сторонами, A відповідає D, B — E. AB=${a} см, BC=${b} см, AC=${c} см. Знайди периметр DEF.`,`Trójkąty ABC i DEF są przystające (bbb), A odpowiada D, B odpowiada E. AB=${a} cm, BC=${b} cm, AC=${c} cm. Oblicz obwód DEF.`),a+b+c,`DE=${a}, EF=${b}, DF=${c}; P=${a}+${b}+${c}=${a+b+c}`,`${a}+${b}+${c}`)});
+add('rational8:1',({n,k,t})=>{let a=n(2,7*k),b=n(1,8*k),x=n(1,9*k);return out(t(`Обчисли значення дробу (${a}x²+${a*b}x)/(${a}x) при x=${x}, попередньо скоротивши його (x≠0).`,`Oblicz wartość ułamka (${a}x²+${a*b}x)/(${a}x) dla x=${x}, upraszczając go wcześniej (x≠0).`),x+b,`${a}x(x+${b})/(${a}x)=x+${b}; ${x}+${b}=${x+b}`,`(${a}*${x}**2+${a*b}*${x})/(${a}*${x})`)});
+add('rational8:2',({n,k,t})=>{let a=n(1,8*k),b=n(a+1,a+8*k),v=n(1,8*k);return out(t(`Зведи дроби ${v}/(x+${a}) та 1/(x+${b}) до спільного знаменника (x+${a})(x+${b}). Чому дорівнює чисельник першого дробу при x=1?`,`Sprowadź ${v}/(x+${a}) i 1/(x+${b}) do wspólnego mianownika (x+${a})(x+${b}). Oblicz pierwszy licznik dla x=1.`),v*(1+b),`${v}(x+${b}); ${v}·(1+${b})=${v*(1+b)}`,`${v}*(1+${b})`)});
+add('rational8:3',({n,k,t})=>{let a=n(1,8*k),b=n(1,8*k),x=n(2,9*k),c=n(1,8*k);return out(t(`Додай ${a}/(x+${c}) та ${b}/(x+${c}). Знайди значення суми при x=${x}.`,`Dodaj ${a}/(x+${c}) i ${b}/(x+${c}). Oblicz sumę dla x=${x}.`),frac(a+b,x+c),`(${a}+${b})/(x+${c}); (${a}+${b})/(${x}+${c})=${frac(a+b,x+c)}`,`${a}/(${x}+${c})+${b}/(${x}+${c})`)});
+add('rational8:4',({n,k,t})=>{let a=n(1,8*k),b=n(2,8*k),x=n(1,9*k);return out(t(`Спрости (${a}x/${b})·(${b}/x²), x≠0. Обчисли значення при x=${x}.`,`Uprość (${a}x/${b})·(${b}/x²), x≠0. Oblicz dla x=${x}.`),frac(a,x),`${a}/x; ${a}/${x}=${frac(a,x)}`,`(${a}*${x}/${b})*(${b}/${x}**2)`)});
+add('rational8:5',({n,k,t})=>{let a=n(1,8*k),b=n(1,8*k),c=n(2,10*k);return out(t(`Розв’яжи рівняння ${a*c}/(x+${b})=${a}.`,`Rozwiąż równanie ${a*c}/(x+${b})=${a}.`),c-b,`x≠−${b}; x+${b}=${a*c}:${a}=${c}; x=${c-b}`,`${a*c}/${a}-${b}`)});
+add('roots8:1',({n,k,t})=>{let a=n(2,6*k),b=n(1,8*k),c=n(2,8*k);return out(t(`Скільки з чисел √${a*a}, √${a*a+1}, ${b}/${c}, π є ірраціональними?`,`Ile spośród liczb √${a*a}, √${a*a+1}, ${b}/${c}, π jest niewymiernych?`),2,t(`√${a*a}=${a} і ${b}/${c} раціональні; √${a*a+1} та π — ірраціональні.`,`√${a*a}=${a} i ${b}/${c} są wymierne; √${a*a+1} oraz π są niewymierne.`),'2')});
+add('roots8:5',({n,k,t})=>{let b=[2,3,5,6,7,10,11,13][n(0,7)],a=n(1,8*k);return out(t(`Звільни від ірраціональності знаменник дробу ${a}/√${b}. Подай чисельник у вигляді m√${b}, а знаменник у вигляді ${b} (не скорочуючи). Знайди m.`,`Usuń niewymierność z mianownika ${a}/√${b}. Zapisz licznik jako m√${b}, mianownik jako ${b} (bez skracania). Podaj m.`),a,`${a}/√${b}=${a}√${b}/${b}`,`${a}`)});
+add('quadratic8:5',({n,k,t})=>{let a=n(2,8*k),d=n(1,7*k);return out(t(`Довжина прямокутника на ${d} см більша за ширину, площа ${a*(a+d)} см². Знайди ширину.`,`Długość prostokąta jest o ${d} cm większa od szerokości, pole wynosi ${a*(a+d)} cm². Oblicz szerokość.`),a,`x(x+${d})=${a*(a+d)}; (x−${a})(x+${a+d})=0; x=${a}>0`,`(sqrt(${d}**2+4*${a*(a+d)})-${d})/2`)});
+add('vieta8:1 vieta8:3',({n,k,t,key})=>{let a=n(1,8*k),b=n(a+1,a+8*k);return out(key==='vieta8:1'?t(`За оберненою теоремою Вієта склади зведене квадратне рівняння з коренями ${a} і ${b}. Знайди вільний член.`,`Ułóż równanie kwadratowe moniczne o pierwiastkach ${a} i ${b}. Podaj wyraz wolny.`):t(`Розклади x²−${a+b}x+${a*b} на лінійні множники. Знайди більший корінь.`,`Rozłóż x²−${a+b}x+${a*b} na czynniki liniowe. Podaj większy pierwiastek.`),key==='vieta8:1'?a*b:b,`(x−${a})(x−${b})=x²−${a+b}x+${a*b}`,key==='vieta8:1'?`${a}*${b}`:`(${a+b}+sqrt(${a+b}**2-4*${a*b}))/2`)});
+add('vieta8:4',({n,k,t})=>{let a=n(1,8*k),b=n(1,8*k);return out(t(`Один корінь x²−${a+b}x+p=0 дорівнює ${a}. Знайди p.`,`Jeden pierwiastek x²−${a+b}x+p=0 wynosi ${a}. Oblicz p.`),a*b,`x₂=${a+b}−${a}=${b}; p=${a}·${b}=${a*b}`,`${a}*(${a+b}-${a})`)});
+add('quadrilaterals8:7',({n,k,t})=>{let a=n(1,9*k),b=n(1,9*k);return out(t(`Діагоналі паралелограма ABCD перетинаються в O. AO=${a} см, BO=${b} см. Знайди суму довжин діагоналей.`,`Przekątne równoległoboku ABCD przecinają się w O. AO=${a} cm, BO=${b} cm. Oblicz sumę długości przekątnych.`),2*(a+b),`AC=2·${a}; BD=2·${b}; AC+BD=${2*(a+b)}`,`2*(${a}+${b})`)});
+add('similarity8:0 similarity8:1 similarity8:2 similarity8:3 similarity8:6',({n,k,t,key})=>{let a=n(2,7*k),b=n(2,7*k),m=n(2,5+k),v=m*b;let u,p;if(key.endsWith(':1')){u=`У трикутниках ABC і DEF кути A і D рівні 40°, B і E — 60°. AB=${a}, DE=${m*a}, BC=${b}. Знайди EF.`;p=`W trójkątach ABC i DEF kąty A i D mają 40°, B i E — 60°. AB=${a}, DE=${m*a}, BC=${b}. Oblicz EF.`}else if(key.endsWith(':2')){u=`AB=${a}, AC=${b}, DE=${m*a}, DF=${m*b}, ∠A=∠D=60°. Якщо BC=c, знайди EF при c=${Math.abs(a-b)+1} за умови подібності.`;p=`W trójkątach ABC i DEF: AB=${a}, AC=${b}, DE=${m*a}, DF=${m*b}, ∠A=∠D=60°. Podaj skalę podobieństwa DEF względem ABC.`;return out(t(`У трикутниках ABC і DEF: AB=${a}, AC=${b}, DE=${m*a}, DF=${m*b}, ∠A=∠D=60°. Знайди коефіцієнт подібності DEF до ABC.`,p),m,`DE/AB=DF/AC=${m}`,`${m*a}/${a}`)}else if(key.endsWith(':3')){u=`Сторони ABC дорівнюють ${3*a}, ${4*a}, ${5*a}; сторони DEF — ${3*a*m}, ${4*a*m}, ${5*a*m}. Знайди коефіцієнт подібності DEF до ABC.`;p=`Boki ABC: ${3*a}, ${4*a}, ${5*a}; boki DEF: ${3*a*m}, ${4*a*m}, ${5*a*m}. Podaj skalę DEF względem ABC.`;return out(t(u,p),m,`${3*a*m}/${3*a}=${4*a*m}/${4*a}=${5*a*m}/${5*a}=${m}`,`${3*a*m}/${3*a}`)}else if(key.endsWith(':6')){u=`Три паралельні прямі перетинають першу січну в A, B, C, а другу — у D, E, F (A і D, B і E, C і F лежать на відповідних паралельних прямих). AB=${a}, DE=${m*a}, BC=${b}. Знайди EF.`;p=`Trzy proste równoległe przecinają pierwszą sieczną w A, B, C, a drugą w D, E, F (A i D, B i E, C i F leżą na odpowiednich prostych równoległych). AB=${a}, DE=${m*a}, BC=${b}. Oblicz EF.`}else{u=`У подібних трикутниках відповідні сторони ${a} і ${m*a}. Інша сторона меншого трикутника ${b}. Знайди відповідну сторону більшого.`;p=`W trójkątach podobnych odpowiednie boki mają ${a} i ${m*a}. Inny bok mniejszego ma ${b}. Oblicz odpowiedni bok większego.`}return out(t(u,p),v,`${m*a}/${a}=${m}; ${b}·${m}=${v}`,`${m*a}/${a}*${b}`)});
+add('pythagoras8:3',({n,k,t})=>{let a=n(1,10*k),b=n(0,1),c=5*a+b;return out(t(`Чи є трикутник зі сторонами ${3*a}, ${4*a}, ${c} прямокутним? Введи 1, якщо так, 0 — якщо ні.`,`Czy trójkąt o bokach ${3*a}, ${4*a}, ${c} jest prostokątny? Wpisz 1 dla tak, 0 dla nie.`),1-b,`${3*a}²+${4*a}²=${25*a*a}; ${c}²=${c*c}; ${t('відповідь','odpowiedź')} ${1-b}`,`${1-b}`)});
+add('trig8:3',({n,k,t})=>{let a=n(1,15*k)*2;return out(t(`У прямокутному трикутнику гіпотенуза ${a} см, один кут 30°. Знайди катет навпроти 30°.`,`W trójkącie prostokątnym przeciwprostokątna ma ${a} cm, kąt 30°. Oblicz przyprostokątną naprzeciw 30°.`),a/2,`${a}·sin30°=${a}·1/2=${a/2}`,`${a}/2`)});
+add('trig8:4',({n,k,t})=>{let a=n(2,8*k),b=n(1,a-1);return out(t(`sin α=${b}/${a}. Обчисли cos² α за основною тригонометричною тотожністю.`,`sin α=${b}/${a}. Oblicz cos² α z jedynki trygonometrycznej.`),frac(a*a-b*b,a*a),`cos² α=1−(${b}/${a})²=${frac(a*a-b*b,a*a)}`,`1-(${b}/${a})**2`)});
+add('trig8:5 trig8:6',({n,k,t,key})=>{let a=n(1,10*k)*2;return out(key.endsWith(':5')?t(`Гіпотенуза прямокутного трикутника ${a} см, гострий кут 60°. Знайди прилеглий катет.`,`Przeciwprostokątna ma ${a} cm, kąt ostry 60°. Oblicz przyprostokątną przyległą.`):t(`Драбина завдовжки ${a} м утворює з горизонтальною землею кут 30°. На яку висоту піднімається її верхній кінець?`,`Drabina długości ${a} m tworzy z poziomym podłożem kąt 30°. Na jakiej wysokości jest jej górny koniec?`),a/2,`${a}·${key.endsWith(':5')?'cos60°':'sin30°'}=${a}·1/2=${a/2}`,`${a}/2`)});
+add('areas8:5 areas8:6',({n,k,t,key})=>{let a=n(3,8*k),b=n(3,8*k),c=n(1,a-1),d=n(1,b-1),v=a*b-c*d;return out(key.endsWith(':5')?t(`З прямокутника ${a}×${b} см вирізали кутовий прямокутник ${c}×${d} см. Знайди площу решти фігури в см².`,`Z prostokąta ${a}×${b} cm wycięto narożny prostokąt ${c}×${d} cm. Oblicz pozostałe pole w cm².`):t(`Ділянка має розміри ${a}×${b} м. Будинок займає прямокутник ${c}×${d} м. Скільки м² залишилося вільними?`,`Działka ma wymiary ${a}×${b} m. Dom zajmuje prostokąt ${c}×${d} m. Ile m² pozostało wolnych?`),v,`${a}·${b}−${c}·${d}=${v}`,`${a}*${b}-${c}*${d}`)});
+add('inequalities9:0',({n,k,t})=>{let a=n(-8*k,8*k),b=a+n(1,8*k);return out(t(`Дано ${a}<${b}. Знайди, на скільки права частина більша за ліву.`,`Dane ${a}<${b}. O ile prawa strona jest większa od lewej?`),b-a,`${b}−(${a})=${b-a}`,`${b}-(${a})`)});
+add('inequalities9:4 linearineq9:4 plalgebra1:0 techreviewalgebra:2',({n,k,t,key})=>{let a=n(-10*k,10*k),b=a+n(2,15*k);return out(key==='linearineq9:4'?t(`Розв’яжи подвійну нерівність ${2*a}<2x≤${2*b}. Скільки цілих розв’язків?`,`Rozwiąż ${2*a}<2x≤${2*b}. Ile jest rozwiązań całkowitych?`):t(`Скільки цілих чисел належать проміжку (${a}; ${b}]?`,`Ile liczb całkowitych należy do przedziału (${a}; ${b}]?`),b-a,`${a}<x≤${b}; ${b}−(${a})=${b-a}`,`${b}-(${a})`)});
+add('linearineq9:3 linearineq9:5',({n,k,t,key})=>{let a=n(-9*k,9*k),b=a+n(1,8*k),c=b+n(1,8*k),d=c+n(1,8*k),u=key.endsWith(':5');return out(u?t(`Скільки цілих чисел у об’єднанні [${a}; ${c}] ∪ [${b}; ${d}]?`,`Ile liczb całkowitych należy do sumy [${a}; ${c}] ∪ [${b}; ${d}]?`):t(`Розв’яжи систему x≥${b}, x≤${c}. Скільки цілих розв’язків?`,`Rozwiąż układ x≥${b}, x≤${c}. Ile jest rozwiązań całkowitych?`),u?d-a+1:c-b+1,`[${u?a:b}; ${u?d:c}]; ${u?d:c}−(${u?a:b})+1=${u?d-a+1:c-b+1}`,`${u?d:c}-(${u?a:b})+1`)});
+add('quadraticineq9:3',({n,k,t})=>{let a=n(1,8*k),b=n(1,8*k);return out(t(`Для нерівності (x−${a})²+${b}<0 знайди кількість дійсних розв’язків.`,`Podaj liczbę rozwiązań rzeczywistych nierówności (x−${a})²+${b}<0.`),0,t(`Квадрат невід’ємний, ${b}>0. Ліва частина завжди додатна.`,`Kwadrat jest nieujemny, ${b}>0. Lewa strona jest zawsze dodatnia.`),'0')});
+add('quadraticineq9:5',({n,k,t})=>{let a=n(-5*k,5*k),b=a+n(2,12*k);return out(t(`Скільки цілих x задовольняють (x−(${a}))(x−(${b}))≤0?`,`Ile liczb całkowitych x spełnia (x−(${a}))(x−(${b}))≤0?`),b-a+1,`x∈[${a}; ${b}]; ${b}−(${a})+1=${b-a+1}`,`${b}-(${a})+1`)});
+add('systems9:0 systems9:1',({n,k,t,key})=>{let a=n(1,8*k),b=n(1,8*k),m=n(2,6*k),c=b-m*a;return out(key.endsWith(':0')?t(`Точка (${a}; y) належить графіку y=${m}x+(${c}). Знайди y.`,`Punkt (${a}; y) należy do wykresu y=${m}x+(${c}). Oblicz y.`):t(`Прямі y=${m}x+(${c}) та y=${b} перетинаються. Знайди абсцису точки перетину.`,`Proste y=${m}x+(${c}) i y=${b} przecinają się. Oblicz odciętą punktu przecięcia.`),key.endsWith(':0')?b:a,key.endsWith(':0')?`y=${m}·${a}+(${c})=${b}`:`${m}x=${b}−(${c}); x=${a}`,key.endsWith(':0')?`${m}*${a}+(${c})`:`(${b}-(${c}))/${m}`)});
+add('systems9:4 coordinates9:2 planalytic3:1 techreviewgeometry:1',({n,k,t})=>{let a=n(-8*k,8*k),b=n(-8*k,8*k),r=n(2,9*k);return out(t(`Знайди радіус кола (x−(${a}))²+(y−(${b}))²=${r*r}.`,`Oblicz promień okręgu (x−(${a}))²+(y−(${b}))²=${r*r}.`),r,`R=√${r*r}=${r}`,`sqrt(${r*r})`)});
+add('systems9:5',({n,k,t})=>{let a=n(1,8*k),b=n(1,8*k),c=a*a+b;return out(t(`Розв’яжи систему y=x²+${b}, y=${c}, x>0. Знайди x.`,`Rozwiąż układ y=x²+${b}, y=${c}, x>0. Podaj x.`),a,`x²=${c}−${b}=${a*a}; x=${a}`,`sqrt(${c}-${b})`)});
+add('arithmeticprogression9:5',({n,k,t})=>{let a=n(5,15*k),d=n(1,8*k),m=n(3,10*k);return out(t(`У першому ряду зали ${a} місць. У кожному наступному на ${d} місць більше. Скільки місць у ${m} рядах разом?`,`W pierwszym rzędzie sali jest ${a} miejsc, w każdym kolejnym o ${d} więcej. Ile miejsc jest w ${m} rzędach?`),m*(2*a+(m-1)*d)/2,`S=${m}·(2·${a}+(${m}−1)·${d})/2=${m*(2*a+(m-1)*d)/2}`,`${m}*(2*${a}+(${m}-1)*${d})/2`)});
+add('geometricprogression9:5 plexp3:2 techpractice3:1',({n,k,t})=>{let a=n(2,12*k)*1000,p=n(1,5)*2,m=n(2,4),v=frac(a*(100+p)**m,100**m);return out(t(`Вклад ${a} грн зростає на ${p}% щороку за складними відсотками. Знайди суму через ${m} роки, без округлення.`,`Kapitał ${a} zł rośnie o ${p}% rocznie (procent składany). Oblicz kwotę po ${m} latach, bez zaokrąglania.`),v,`${a}·(1+${p}/100)^${m}=${v}`,`${a}*(1+${p}/100)**${m}`)});
+add('coordinates9:3 coordinates9:4 coordinates9:5',({n,k,t,key})=>{let a=n(1,8*k),b=n(-8*k,8*k),x=n(1,8*k),y=a*x+b;if(key.endsWith(':3'))return out(t(`Пряма проходить через (0; ${b}) і (${x}; ${y}). Знайди кутовий коефіцієнт.`,`Prosta przechodzi przez (0; ${b}) i (${x}; ${y}). Oblicz współczynnik kierunkowy.`),a,`(${y}−(${b}))/${x}=${a}`,`(${y}-(${b}))/${x}`);if(key.endsWith(':4'))return out(t(`Точка (${x}; y) лежить на прямій y=${a}x+(${b}). Знайди y.`,`Punkt (${x}; y) leży na prostej y=${a}x+(${b}). Oblicz y.`),y,`${a}·${x}+(${b})=${y}`,`${a}*${x}+(${b})`);return out(t(`Знайди абсцису середини відрізка AB, якщо A=(${a}; ${b}), B=(${x}; ${y}).`,`Oblicz odciętą środka AB, gdy A=(${a}; ${b}), B=(${x}; ${y}).`),frac(a+x,2),`(${a}+${x})/2=${frac(a+x,2)}`,`(${a}+${x})/2`)});
+add('statistics9:5',({n,k,t})=>{let a=n(1,6*k),b=n(1,6*k),c=n(1,6*k);return out(t(`Оцінку 8 отримали ${a} учнів, 9 — ${b}, 10 — ${c}. Знайди відносну частоту оцінки 9 (звичайним дробом).`,`Ocenę 3 otrzymało ${a} uczniów, 4 — ${b}, 5 — ${c}. Podaj częstość względną oceny 4 (ułamek).`),frac(b,a+b+c),`${b}/(${a}+${b}+${c})=${frac(b,a+b+c)}`,`${b}/(${a}+${b}+${c})`)});
+
+add('triangles9:1',({n,k,t})=>{let a=n(2,12*k);return out(t(`У трикутнику ABC кут A=30°, B=90°, сторона a=${a} см. Знайди сторону b за теоремою синусів.`,`W trójkącie ABC A=30°, B=90°, a=${a} cm. Oblicz bok b z twierdzenia sinusów.`),2*a,`b=${a}·sin90°/sin30°=${2*a}`,`${a}/(1/2)`)});
+add('triangles9:2',({n,k,t})=>{let a=n(2,10*k)*2,b=n(2,10*k)*2;return out(t(`Дві сторони трикутника ${a} і ${b} см, кут між ними 30°. Знайди площу в см².`,`Boki trójkąta mają ${a} i ${b} cm, kąt między nimi 30°. Oblicz pole w cm².`),a*b/4,`S=1/2·${a}·${b}·sin30°=${a*b/4}`,`${a}*${b}/4`)});
+add('triangles9:3',({n,k,t})=>{let a=n(1,10*k),b=3*a,c=4*a,d=5*a,s=6*a;return out(t(`Знайди за формулою Герона площу трикутника зі сторонами ${b}, ${c}, ${d} см.`,`Oblicz ze wzoru Herona pole trójkąta o bokach ${b}, ${c}, ${d} cm.`),6*a*a,`p=(${b}+${c}+${d})/2=${s}; S=√(${s}·${s-b}·${s-c}·${s-d})=${6*a*a}`,`sqrt(${s}*${s-b}*${s-c}*${s-d})`)});
+add('triangles9:4',({n,k,t})=>{let a=n(1,10*k),b=n(2,8*k);return out(t(`У трикутнику ABC сторони AB=${a} см, AC=${b} см, кут A=90°. Знайди квадрат довжини BC.`,`W trójkącie ABC AB=${a} cm, AC=${b} cm, kąt A=90°. Podaj kwadrat długości BC.`),a*a+b*b,`BC²=${a}²+${b}²−2·${a}·${b}·cos90°=${a*a+b*b}`,`${a}**2+${b}**2`)});
+add('triangles9:5',({n,k,t})=>{let a=n(2,10*k)*2,b=n(2,10*k)*2;return out(t(`Від двох доріг, що утворюють кут 30°, відклали від спільної точки відстані ${a} і ${b} м. Знайди площу трикутної ділянки між трьома точками.`,`Od wspólnego punktu dwóch dróg tworzących kąt 30° odmierzono ${a} i ${b} m. Oblicz pole wyznaczonego trójkąta.`),a*b/4,`S=1/2·${a}·${b}·sin30°=${a*b/4}`,`${a}*${b}/4`)});
+add('polygons9:0 polygons9:1',({n,k,t,key})=>{let a=n(3,10+5*k),b=n(2,10*k);return key.endsWith(':0')?out(t(`Правильний ${a}-кутник має сторону ${b} см. Знайди периметр.`,`Wielokąt foremny o ${a} bokach ma bok ${b} cm. Oblicz obwód.`),a*b,`P=${a}·${b}=${a*b}`,`${a}*${b}`):out(t(`Знайди величину центрального кута правильного ${a}-кутника в градусах.`,`Oblicz miarę kąta środkowego wielokąta foremnego o ${a} bokach w stopniach.`),frac(360,a),`360°/${a}=${frac(360,a)}°`,`360/${a}`)});
+add('polygons9:2',({n,k,t})=>{let a=n(1,15*k)*2;return out(t(`У квадрат зі стороною ${a} см вписано коло. Знайди його радіус.`,`W kwadrat o boku ${a} cm wpisano okrąg. Oblicz jego promień.`),a/2,`r=${a}/2=${a/2}`,`${a}/2`)});
+add('polygons9:3',({n,k,t})=>{let a=n(1,15*k);return out(t(`Знайди площу правильного чотирикутника зі стороною ${a} см.`,`Oblicz pole czworokąta foremnego o boku ${a} cm.`),a*a,`S=${a}²=${a*a}`,`${a}**2`)});
+add('polygons9:5',({n,k,t})=>{let a=n(2,12*k),b=n(1,11)*30,v=frac(a*a*b,360);return out(t(`Радіус круга ${a} см, центральний кут сектора ${b}°. Знайди коефіцієнт при π у площі сектора.`,`Promień koła ${a} cm, kąt środkowy wycinka ${b}°. Podaj współczynnik przy π w polu wycinka.`),v,`S=π·${a}²·${b}/360=${v}π`,`${a}**2*${b}/360`)});
+
+// V554: remaining senior routes. Numeric answers, exact rational keys.
+const fact554=n=>{let v=1;for(let i=2;i<=n;i++)v*=i;return v};
+const comb554=(n,r)=>fact554(n)/(fact554(r)*fact554(n-r));
+add('functions10:3',({n,k})=>{let a=n(1,8*k),b=n(1,8*k),c=n(1,8*k),j=n(0,2),f=j===0?`${a}x² + ${b}`:j===1?`${a}x³ − ${b}x`:`${a}x² + ${b}x + ${c}`;return out(`Досліди парність функції f(x) = ${f}, x∈ℝ. Введи 1 для парної, −1 для непарної, 0 для ні парної, ні непарної.`,[1,-1,0][j],j===0?'f(−x)=f(x) для всіх x∈ℝ.':j===1?'f(−x)=−f(x) для всіх x∈ℝ.':'Ненульові доданки парного і непарного степенів: жодна з двох тотожностей не виконується для всіх x.',String([1,-1,0][j]))});
+add('rationalpower10:2',({n,k})=>{let a=n(2,5*k),p=n(1,8*k),q=n(1,8*k),r=n(1,p+q);return out(`Подай (${a}^(${p}/2) · ${a}^(${q}/2)) / ${a}^(${r}/2) у вигляді ${a}^m. Знайди m.`,frac(p+q-r,2),`m=${p}/2+${q}/2−${r}/2=${frac(p+q-r,2)}.`, `(${p}+${q}-${r})/2`)});
+add('rationalpower10:3',({n,k})=>{let a=n(2,8*k),b=n(2,8*k);return out(`Спрости вираз (x^(3/2) − ${b}x^(1/2))/x^(1/2), x>0. Обчисли при x=${a}.`,a-b,`Виносимо x^(1/2): результат x−${b}. При x=${a}: ${a-b}.`,`${a}-${b}`)});
+add('trigcircle10:0',({n,k})=>{let m=n(1,8*k),a=n(1,23)*15,s=n(0,1)?1:-1,ang=s*(360*m+a);return out(`Кут ${ang}° заданий на одиничному колі. Знайди кут β у градусах, 0≤β<360, що має ту саму кінцеву сторону.`,((ang%360)+360)%360,`Додаємо або віднімаємо повні оберти 360°. β=${((ang%360)+360)%360}°.`,`(${ang})%360`)});
+add('stereometry10:0',({n,k})=>{let j=n(0,1),a=n(3,8*k+3);return out(j?`У прямої призми в основі ${a}-кутник. Скільки ребер має призма?`:`У піраміди в основі ${a}-кутник. Скільки граней має піраміда?`,j?3*a:a+1,j?`Дві основи по ${a} ребер і ${a} бічних: 3·${a}=${3*a}.`:`${a} бічних трикутників та одна основа: ${a}+1=${a+1}.`,j?`3*${a}`:`${a}+1`)});
+add('trigfunctions10:1',({n,k})=>{let a=n(1,9*k),b=n(a+1,a+9*k),s=n(0,1),v=frac(b*b-a*a,b*b);return out(`Відомо, що ${s?'sin':'cos'} α=${a}/${b}. Обчисли ${s?'cos':'sin'}² α.`,v,`sin² α + cos² α=1; 1−(${a}/${b})²=${v}.`,`1-(${a}/${b})**2`)});
+add('trigfunctions10:2',({n,k})=>{let a=n(1,12*k),b=n(0,10*k),j=n(0,2),f=['sin','cos','tg'][j],p=j===2?1:2;return out(`Знайди найменший додатний період функції y=${f}(${a}x+${b}). Запиши коефіцієнт при π у періоді.`,frac(p,a),`T=${p===1?'π':'2π'}/${a}; коефіцієнт ${frac(p,a)}.`,`${p}/${a}`)});
+add('trigeq10:0',({n,k})=>{let a=n(1,12*k),j=n(0,2),f=['sin','cos','tg'][j],r=j===2?0:n(0,1),v=j===2?0:r===1?1:0,c=j===2||r===0?2*a:a;return out(`Скільки коренів має рівняння ${f}(${a}x)=${v} на проміжку [0; 2π)?`,c,`Аргумент пробігає [0; ${2*a}π). ${j===2?'Тангенс дорівнює нулю один раз за π.':r===0?'Два нулі на кожний період 2π.':'Одне досягнення 1 на кожний період 2π.'} Кількість: ${c}.`,`${j===2||r===0?2:1}*${a}`)});
+add('trigeq10:1',({n,k})=>{let a=n(1,10*k),p=n(2,10*k),q=n(2,10*k),j=n(0,1),f=j?'cos':'sin';return out(`Скільки коренів має рівняння ${p}${f}²(${a}x) − ${p*q}${f}(${a}x)=0 на [0; 2π)?`,2*a,`Заміна t=${f}(${a}x). ${p}t(t−${q})=0, t=0 або t=${q}. Друге неможливе, бо |t|≤1. Перше має ${2*a} коренів.`,`2*${a}`)});
+add('linesplanes10:0',({n,k})=>{let a=n(1,10*k),b=n(1,10*k),c=n(1,10*k),j=n(0,1);return out(j?`Прямокутний паралелепіпед зі сторонами ${a}, ${b}, ${c}. Скільки його ребер лежать у площині нижньої грані?`:`У прямої ${a+3}-кутної призми скільки ребер не мають спільних точок з площиною нижньої основи?`,j?4:a+3,j?'Нижня грань — прямокутник, у її площині лежать 4 ребра.':`Лише ${a+3} ребер верхньої основи: бічні перетинають нижню площину.`,j?'4':`${a}+3`)});
+add('linesplanes10:1',({n,k})=>{let a=n(3,10*k+3),b=n(2,8*k);return out(`У прямій призмі з ${a}-кутною основою і висотою ${b} см скільки ребер строго паралельні площині нижньої основи (не лежать у ній)?`,a,`Верхня основа лежить у паралельній площині, тому всі її ${a} ребер строго паралельні нижній площині.`,`${a}`)});
+add('perpendicular10:0',({n,k})=>{let a=n(1,12*k);return out(`Із точки A до площини проведено перпендикуляр AH і похилу AB. AB=${5*a} см, HB=${3*a} см. Знайди AH.`,4*a,`AH⊥HB, тому AH²=AB²−HB²=${16*a*a}; AH=${4*a} см.`,`sqrt(${5*a}**2-${3*a}**2)`)});
+add('spaceangles10:0',({n,k})=>{let a=n(1,12*k),j=n(0,1);return out(`Похила AB має довжину ${5*a} см, її проєкція на площину — ${j?4*a:3*a} см. Знайди косинус кута між похилою та площиною.`,j?'4/5':'3/5',`cos α=довжина проєкції/довжина похилої=${j?4*a:3*a}/${5*a}=${j?'4/5':'3/5'}.`,`${j?4*a:3*a}/${5*a}`)});
+add('spaceangles10:1',({n,k})=>{let a=n(1,12*k),j=n(0,1);return out(`У лінійному куті двогранного кута точка A лежить на одному промені, O — на ребрі, B — основа перпендикуляра з A на інший промінь. AO=${5*a} см, OB=${j?4*a:3*a} см. Знайди косинус двогранного кута.`,j?'4/5':'3/5',`Лінійний кут ∠AOB. cos ∠AOB=OB/AO=${j?4*a:3*a}/${5*a}.`,`${j?4*a:3*a}/${5*a}`)});
+add('prisms11:0',({n,k})=>{let a=n(3,10*k+3),j=n(0,1);return out(j?`Знайди кількість вершин ${a}-кутної призми.`:`Знайди кількість ребер ${a}-кутної піраміди.`,2*a,j?`Дві основи по ${a} вершин: 2·${a}=${2*a}.`:`${a} ребер основи та ${a} бічних: 2·${a}=${2*a}.`,`2*${a}`)});
+add('plnumbers1:0',({n,k})=>{let a=n(-8*k,8*k),b=a+n(1,8*k),c=b+n(1,8*k),d=c+n(1,8*k),j=n(0,1),v=j?d-a+1:c-b+1;return out(`Zbiory A=[${a}; ${c}]∩ℤ i B=[${b}; ${d}]∩ℤ. Ile elementów ma ${j?'A∪B':'A∩B'}?`,v,`${j?'Suma':'Część wspólna'} to liczby całkowite od ${j?a:b} do ${j?d:c} włącznie; ${v}.`,`${j?d:c}-(${j?a:b})+1`)});
+add('plquadratic2:1 techpractice2:0',({n,k,key})=>{let a=n(2,15*k),b=n(1,10*k),j=key==='techpractice2:0'?0:n(0,1);return j?out(`Rozwiąż nierówność (x−${a})(x−${a+b})≤0. Ile rozwiązań całkowitych ma ta nierówność?`,b+1,`x∈[${a}; ${a+b}], stąd ${b+1} liczb całkowitych.`,`${b}+1`):out(`Z ${4*a} m ogrodzenia utworzono prostokąt. Ile m² wynosi jego największe możliwe pole?`,a*a,`P(x)=x(${2*a}−x)=−(x−${a})²+${a*a}. Maksimum dla x=${a}.`,`${a}**2`)});
+add('plpoly2:0',({n,k})=>{let a=n(1,8*k),b=n(a+1,a+8*k),c=n(1,5*k);return out(`Rozłóż na czynniki wielomian ${c}x³ − ${c*(a+b)}x² + ${c*a*b}x. Podaj największe miejsce zerowe.`,b,`${c}x(x−${a})(x−${b}); miejsca zerowe 0, ${a}, ${b}.`,`(${a+b}+sqrt(${a+b}**2-4*${a*b}))/2`)});
+add('plpoly2:1 techreviewalgebra:3',({n,k})=>{let a=n(1,8*k),b=n(1,8*k),c=n(1,10*k);return out(`Rozwiąż równanie ${a*c}/(x+${b})=${a}.`,c-b,`Dziedzina x≠−${b}; x+${b}=${c}; x=${c-b}.`,`${a*c}/${a}-${b}`)});
+add('plgeo2:1',({n,k})=>{let a=n(5,85),b=n(1,5*k);return out(`W okręgu o promieniu ${b} cm kąt środkowy oparty na łuku AB ma ${2*a}°. Oblicz miarę kąta wpisanego opartego na tym samym łuku.`,a,`Kąt wpisany jest połową kąta środkowego: ${2*a}°/2=${a}°.`,`${2*a}/2`)});
+add('planalytic3:2',({n,k})=>{let a=n(-10*k,10*k),b=n(-10*k,10*k),j=n(0,2),x=j===0?a:-a,y=j===1?b:-b;return out(`Punkt P=(${a}; ${b}) odbito względem ${['osi OX','osi OY','początku układu'][j]}. Podaj sumę współrzędnych obrazu.`,x+y,`P'=(${x}; ${y}); ${x}+(${y})=${x+y}.`,`${x}+(${y})`)});
+add('plseq3:0',({n,k})=>{let a=n(1,10*k),d=n(1,8*k),m=n(3,12+k),j=n(0,1);return out(j?`Ciąg określono rekurencyjnie: a₁=${a}, aₙ₊₁=aₙ+${d}. Oblicz a_${m}.`:`Ciąg ma wzór aₙ=${a}n+${d}. Oblicz a_${m}.`,j?a+(m-1)*d:a*m+d,j?`a_${m}=${a}+(${m}−1)·${d}=${a+(m-1)*d}.`:`a_${m}=${a}·${m}+${d}=${a*m+d}.`,j?`${a}+(${m}-1)*${d}`:`${a}*${m}+${d}`)});
+add('pllimits3:0 techlimits3:0',({n,k})=>{let a=n(1,8*k),b=n(1,8*k),c=n(1,8*k),d=n(1,8*k),p=n(1,k+1);return out(`Oblicz granicę ciągu aₙ=(${a}n^${p}+${b})/(${c}n^${p}+${d}) dla n→∞.`,frac(a,c),`Dzielimy licznik i mianownik przez n^${p}; składniki ${b}/n^${p} i ${d}/n^${p} dążą do 0. Granica ${a}/${c}.`,`${a}/${c}`)});
+add('plcalc3:1',({n,k})=>{let a=n(1,10*k),b=n(1,7*k),c=n(1,10*k),j=n(0,1);return out(j?`Dla funkcji f(x)=${b}x²−${2*a*b}x+${c} podaj argument, w którym f ma minimum globalne.`:`Dla funkcji f(x)=−${b}x²+${2*a*b}x+${c} podaj argument, w którym f ma maksimum globalne.`,a,`f'(x)=${j?2*b:-2*b}(x−${a}); pochodna zmienia znak z ${j?'ujemnego na dodatni':'dodatniego na ujemny'} przy x=${a}.`,`${2*a*b}/${2*b}`)});
+add('plcount4:0 techcount4:0 techreviewdata:1',({n,k})=>{let a=n(2,9*k),b=n(2,9*k),c=n(2,9*k),d=n(2,9*k),j=n(0,1);return out(j?`Do miasta można dojechać jednym z ${a} autobusów lub jednym z ${b} pociągów. Dalej na miejsce jednym z ${c} tramwajów. Ile jest możliwości podróży?`:`Wybieramy jeden z ${a} modeli koszul, jeden z ${b} kolorów i jeden z ${c} rozmiarów; dodatkowo dostępnych jest ${d} gotowych zestawów innych niż te kombinacje. Ile możliwości?`,j?(a+b)*c:a*b*c+d,j?`(${a}+${b})·${c}=${(a+b)*c}.`:`${a}·${b}·${c}+${d}=${a*b*c+d}.`,j?`(${a}+${b})*${c}`:`${a}*${b}*${c}+${d}`)});
+add('plcount4:1 techcount4:1',({n,k})=>{let a=n(2,9),b=n(2,Math.min(5,k+2)),j=n(0,1);return out(`Ile jest ${b}-cyfrowych liczb utworzonych z cyfr od 1 do ${a}, jeśli ${j&&a>=b?'cyfry nie mogą się powtarzać':'cyfry mogą się powtarzać'}?`,j&&a>=b?fact554(a)/fact554(a-b):a**b,j&&a>=b?`Na kolejnych pozycjach ${a}, ${a-1}, … możliwości; ${a}!/(${a-b})!=${fact554(a)/fact554(a-b)}.`:`Na każdej pozycji ${a} możliwości; ${a}^${b}=${a**b}.`,j&&a>=b?`factorial(${a})/factorial(${a-b})`:`${a}**${b}`)});
+add('plprob4:1',({n,k})=>{let a=n(1,10*k),b=n(1,10*k),c=n(1,10*k),d=n(1,10*k),s=a+b+c+d,j=n(0,1);return out(j?`P(A)=${a+b}/${s}, P(B)=${b+c}/${s}, P(A∩B)=${b}/${s}. Oblicz P(A∪B).`:`P(A)=${a}/${s}. Oblicz prawdopodobieństwo zdarzenia przeciwnego.`,j?frac(a+b+c,s):frac(s-a,s),j?`P(A∪B)=P(A)+P(B)−P(A∩B)=${frac(a+b+c,s)}.`:`P(Aᶜ)=1−${a}/${s}=${frac(s-a,s)}.`,j?`(${a+b}+${b+c}-${b})/${s}`:`1-${a}/${s}`)});
+add('plsolid4:2',({n,k})=>{let a=n(1,8*k),b=n(2,5+k),j=n(0,1);return out(j?`Dwie bryły podobne mają skalę długości ${b}. Objętość mniejszej wynosi ${a} cm³. Oblicz objętość większej.`:`W prostopadłościanie przekątna bryły ma ${5*a} cm, jej rzut na podstawę ${4*a} cm. Oblicz cosinus kąta między przekątną a podstawą.`,j?a*b**3:'4/5',j?`V=${a}·${b}³=${a*b**3}.`:`cos α=${4*a}/${5*a}=4/5.`,j?`${a}*${b}**3`:`${4*a}/${5*a}`)});
+add('plrotate4:1 techrotate4:1',({n,k})=>{let a=n(1,8*k),j=n(0,1);return out(j?`Kula ma promień ${5*a} cm. Płaszczyzna przekroju jest oddalona od środka o ${3*a} cm. Oblicz promień przekroju.`:`Kula ma promień ${a} cm. Podaj współczynnik przy π w jej polu powierzchni.`,j?4*a:4*a*a,j?`r²=(${5*a})²−(${3*a})²; r=${4*a}.`:`S=4π·${a}²=${4*a*a}π.`,j?`sqrt(${5*a}**2-${3*a}**2)`:`4*${a}**2`)});
+add('plprobpr4:0 techprobpr4:0',({n,k})=>{let a=n(4,Math.min(12,6+k*2)),b=n(2,a-1),j=n(0,2),v=j===0?fact554(a):j===1?fact554(a)/fact554(a-b):comb554(a,b);return out(j===0?`Na ile sposobów można ustawić w kolejce ${a} różnych osób?`:j===1?`Ile uporządkowanych wyborów ${b} różnych osób spośród ${a} można utworzyć?`:`Ile ${b}-osobowych nieuporządkowanych grup można wybrać spośród ${a} osób?`,v,j===0?`${a}!=${v}.`:j===1?`V=${a}!/(${a-b})!=${v}.`:`C=${a}!/(${b}!·${a-b}!)=${v}.`,j===0?`factorial(${a})`:j===1?`factorial(${a})/factorial(${a-b})`:`binomial(${a},${b})`)});
+add('plprobpr4:1 techprobpr4:1 techreviewdata:3',({n,k})=>{let a=n(1,10*k),b=n(1,10*k),c=n(1,10*k),d=n(1,10*k),j=n(0,1);return out(j?`W hali A powstało ${a+b} części, w tym ${a} wadliwych; w hali B ${c+d}, w tym ${c} wadliwych. Losujemy jedną część ze wszystkich. Wiadomo, że jest wadliwa. Oblicz prawdopodobieństwo, że pochodzi z A.`:`Wśród ${a+b+c+d} osób jest ${a+b} kobiet, z których ${a} zna język hiszpański. Wylosowano kobietę. Oblicz prawdopodobieństwo, że zna hiszpański.`,j?frac(a,a+c):frac(a,a+b),j?`Zdarzenie warunkujące obejmuje ${a+c} wadliwych części. P(A|W)=${a}/${a+c}=${frac(a,a+c)}.`:`P(H|K)=${a}/${a+b}=${frac(a,a+b)}.`,j?`${a}/(${a}+${c})`:`${a}/(${a}+${b})`)});
+add('plprobpr4:2 techprobpr4:2',({n,k})=>{let a=n(3,Math.min(9,4+k)),b=n(0,a),d=n(2,6+k),c=n(1,d-1),num=comb554(a,b)*c**b*(d-c)**(a-b),den=d**a;return out(`W ${a} niezależnych próbach prawdopodobieństwo sukcesu wynosi ${c}/${d}. Oblicz prawdopodobieństwo, że liczba sukcesów wyniesie dokładnie ${b}.`,frac(num,den),`P(X=${b})=C(${a},${b})·(${c}/${d})^${b}·(${d-c}/${d})^${a-b}=${frac(num,den)}.`,`binomial(${a},${b})*(${c}/${d})**${b}*(${d-c}/${d})**${a-b}`)});
+add('techpractice1:1',({n,k})=>{let a=n(2,12*k)*20,b=n(1,10)*5,c=n(2,8*k);return out(`Kupiono ${c} jednakowych narzędzi po ${a} zł. Na całe zamówienie udzielono rabatu ${b}%. Ile zł wynosi koszt?`,a*c*(100-b)/100,`${a}·${c}·${100-b}/100=${a*c*(100-b)/100}.`,`${a}*${c}*(100-${b})/100`)});
+add('techpractice4:1',({n,k})=>{let a=n(1,10*k),b=n(1,10*k),c=n(1,10*k),d=n(1,10*k);return out(`W partii A jest ${a} wadliwych i ${b} dobrych elementów, w partii B ${c} wadliwych i ${d} dobrych. Z połączonych partii losujemy jeden element. Oblicz prawdopodobieństwo wylosowania dobrego elementu.`,frac(b+d,a+b+c+d),`P=${b+d}/${a+b+c+d}=${frac(b+d,a+b+c+d)}.`,`(${b}+${d})/(${a}+${b}+${c}+${d})`)});
+add('techpractice5:0',({n,k})=>{let a=n(1,10*k),b=n(1,8*k),c=n(1,10*k),j=n(0,1);return out(j?`Rozwiąż równanie ${a}x−${b}=${a*c-b}.`:`Oblicz f(${c}), gdy f(x)=${a}x²−${b}x.`,j?c:a*c*c-b*c,j?`${a}x=${a*c}; x=${c}.`:`f(${c})=${a}·${c}²−${b}·${c}=${a*c*c-b*c}.`,j?`(${a*c-b}+${b})/${a}`:`${a}*${c}**2-${b}*${c}`)});
+add('techpractice5:1',({n,k})=>{let a=n(1,10*k),b=n(1,10*k),c=n(1,10*k),j=n(0,1);return out(j?`Oblicz średnią arytmetyczną danych ${a}, ${b}, ${c}.`:`Oblicz pole trójkąta o podstawie ${a} cm i wysokości ${b} cm.`,j?frac(a+b+c,3):frac(a*b,2),j?`(${a}+${b}+${c})/3=${frac(a+b+c,3)}.`:`P=${a}·${b}/2=${frac(a*b,2)}.`,j?`(${a}+${b}+${c})/3`:`${a}*${b}/2`)});
+add('techreviewalgebra:0',({n,k})=>{let a=n(1,9),b=n(1,4+k),j=n(0,1);return out(j?`Zapisz ${a*10**b} w notacji wykładniczej ${a}·10^m. Podaj m.`:`Oblicz √(${a*a}·10^${2*b}).`,j?b:a*10**b,j?`${a*10**b}=${a}·10^${b}.`:`√${a*a}·10^${b}=${a*10**b}.`,j?`${b}`:`sqrt(${a*a}*10**${2*b})`)});
+add('techreviewgeometry:2',({n,k})=>{let a=n(1,12*k),j=n(0,1);return out(j?`Prostopadłościan ma krawędzie ${2*a}, ${3*a}, ${6*a} cm. Oblicz długość przekątnej bryły.`:`Graniastosłup prosty ma pole podstawy ${a*a} cm² i wysokość ${a+1} cm. Oblicz objętość.`,j?7*a:a*a*(a+1),j?`d²=(${2*a})²+(${3*a})²+(${6*a})²=${49*a*a}; d=${7*a}.`:`V=${a*a}·${a+1}=${a*a*(a+1)}.`,j?`sqrt(${2*a}**2+${3*a}**2+${6*a}**2)`:`${a*a}*${a+1}`)});
+
+// V556 — ten new Ukrainian curriculum lessons, graded methods and exact numeric keys.
+add('ua5-formulas:0',({n,k})=>{let a=n(2,20*k),b=n(2,10*k),c=n(2,12*k);if(k===1)return out(`Знайди значення виразу ${a}x+${c}, якщо x=${b}.`,a*b+c,`${a}·${b}+${c}=${a*b+c}.`,`${a}*${b}+${c}`);if(k===2)return out(`Купили ${b} зошитів по ${a} грн і ручку за ${c} грн. Скільки гривень заплатили?`,a*b+c,`${b}·${a}+${c}=${a*b+c}.`,`${a}*${b}+${c}`);if(k===3)return out(`Знайди периметр прямокутника зі сторонами ${a} см і ${b} см.`,2*(a+b),`P=2(${a}+${b})=${2*(a+b)}.`,`2*(${a}+${b})`);return out(`Периметр прямокутника ${2*(a+b)} см, довжина ${a} см. Знайди ширину.`,b,`b=${2*(a+b)}:2−${a}=${b}.`,`${2*(a+b)}/2-${a}`)});
+add('ua5-ray:0',({n,k})=>{let a=n(0,20*k),d=n(2,12*k),m=n(4,12+k),j=n(1,m-1),b=a+d*m;if(k<=2)return out(`Між підписами ${a} і ${b} на шкалі ${m} рівних проміжків. Знайди ціну однієї поділки.`,d,`(${b}−${a}):${m}=${d}.`,`(${b}-${a})/${m}`);if(k===3)return out(`На шкалі від ${a} до ${b} є ${m} рівних проміжків. Яке число на ${j}-й поділці після ${a}?`,a+d*j,`(${b}−${a}):${m}=${d}; ${a}+${j}·${d}=${a+d*j}.`,`${a}+(${b}-${a})/${m}*${j}`);return out(`На шкалі ціна поділки ${d}. Скільки рівних проміжків між ${a} і ${b}?`,m,`(${b}−${a}):${d}=${m}.`,`(${b}-${a})/${d}`)});
+add('ua6-periodic:0',({n,k})=>{let a=n(1,8),b=n(10,98),c=n(0,9),whole=n(1,12*k);if(k===1){let w=n(0,20);return out(`Запиши ${w},(${a}) звичайним дробом.`,frac(9*w+a,9),`Дробова частина x=0,(${a}); 10x−x=${a}; число дорівнює ${w}+${a}/9=${frac(9*w+a,9)}.`,`${w}+${a}/9`);}if(k===2)return out(`Запиши 0,(${b}) звичайним дробом.`,frac(b,99),`100x−x=${b}; x=${frac(b,99)}.`,`${b}/99`);if(k===3)return out(`Запиши ${whole},(${b}) звичайним або мішаним дробом.`,frac(99*whole+b,99),`${whole}+${b}/99=${frac(99*whole+b,99)}.`,`${whole}+${b}/99`);return out(`Запиши 0,${c}(${b}) звичайним дробом.`,frac(99*c+b,990),`1000x−10x=${100*c+b}−${c}=${99*c+b}; x=${frac(99*c+b,990)}.`,`(${100*c+b}-${c})/990`)});
+add('ua6-ratio:0',({n,k})=>{let a=n(1,4*k+2),b=n(1,6*k+3),d=n(2,15*k),s=(a+b)*d;if(k===1)return out(`Поділи ${s} у відношенні ${a}:${b}. Вкажи першу частину.`,a*d,`${a}+${b}=${a+b}; ${s}:${a+b}·${a}=${a*d}.`,`${s}/(${a}+${b})*${a}`);if(k===2)return out(`Поділи ${s} у відношенні ${a}:${b}. Вкажи другу частину.`,b*d,`${s}:${a+b}·${b}=${b*d}.`,`${s}/(${a}+${b})*${b}`);if(k===3)return out(`Дві величини відносяться як ${a}:${b}. Перша дорівнює ${a*d}. Знайди другу.`,b*d,`${a*d}:${a}·${b}=${b*d}.`,`${a*d}/${a}*${b}`);let c=n(1,8);return out(`Поділи ${d*(a+b+c)} на три частини у відношенні ${a}:${b}:${c}. Вкажи третю частину.`,c*d,`${d*(a+b+c)}:(${a}+${b}+${c})·${c}=${c*d}.`,`${d*(a+b+c)}/(${a}+${b}+${c})*${c}`)});
+add('ua7-exterior:0',({n,k})=>{let a=n(15,65),b=n(15,90),e=a+b;if(k===1)return out(`Внутрішній кут трикутника при вершині C дорівнює ${180-e}°. Знайди зовнішній кут при C у градусах.`,e,`180°−${180-e}°=${e}°.`,`180-${180-e}`);if(k===2)return out(`Кути A і B трикутника дорівнюють ${a}° і ${b}°. Знайди зовнішній кут при C.`,e,`${a}°+${b}°=${e}°.`,`${a}+${b}`);if(k===3)return out(`Зовнішній кут при C дорівнює ${e}°, кут A — ${a}°. Знайди кут B.`,b,`${e}°−${a}°=${b}°.`,`${e}-${a}`);let p=n(2,5),x=n(8,Math.floor(160/(p+1)));return out(`Два внутрішні кути, не суміжні із зовнішнім кутом ${x*(p+1)}°, відносяться як 1:${p}. Знайди менший кут.`,x,`${x*(p+1)}:(${p}+1)=${x}°.`,`${x*(p+1)}/(${p}+1)`)});
+add('ua8-squaregraph:0',({n,k})=>{let a=n(1,40+8*k),b=n(1,8*k);if(k===1)return out(`Для функції y=x² знайди y при x=−${a}.`,a*a,`y=(−${a})²=${a*a}.`,`${a}**2`);if(k===2)return out(`Точка (x;${a*a}) лежить на графіку y=x². Знайди її додатну абсцису.`,a,`x²=${a*a}; x=${a} (додатний).`,`sqrt(${a*a})`);if(k===3)return out(`На скільки відрізняються значення функції y=x² при x=${a+b} та x=${a}?`,(a+b)**2-a*a,`(${a+b})²−${a}²=${(a+b)**2-a*a}.`,`(${a}+${b})**2-${a}**2`);return out(`Знайди найбільше значення функції y=x² на відрізку [−${a};${b}].`,Math.max(a,b)**2,`Порівнюємо квадрати кінців: ${a*a} і ${b*b}. Найбільше ${Math.max(a,b)**2}.`,`Max(${a}**2,${b}**2)`)});
+add('ua8-rootgraph:0',({n,k})=>{let a=n(1,40+8*k),b=n(1,6*k);if(k===1)return out(`Для функції y=√x знайди y при x=${a*a}.`,a,`√${a*a}=${a}.`,`sqrt(${a*a})`);if(k===2)return out(`Точка (x;${a}) належить графіку y=√x. Знайди x.`,a*a,`x=${a}²=${a*a}.`,`${a}**2`);if(k===3)return out(`На скільки значення функції y=√x при x=${(a+b)**2} більше за значення при x=${a*a}?`,b,`√${(a+b)**2}−√${a*a}=${a+b}−${a}=${b}.`,`sqrt(${(a+b)**2})-sqrt(${a*a})`);return out(`Знайди найбільше значення функції y=√x на відрізку [${a*a};${(a+b)**2}].`,a+b,`Функція зростає, максимум у правому кінці: √${(a+b)**2}=${a+b}.`,`sqrt(${(a+b)**2})`)});
+add('ua9-ineqproduct:0',({n,k})=>{let a=n(1,12*k),b=a+n(1,8*k),c=n(1,12*k),d=c+n(1,8*k);if(k===1)return out(`Почленно помнож ${a}<${b} і ${c}<${d}. Вкажи ліву частину результату.`,a*c,`${a}·${c}=${a*c}; ${a*c}<${b*d}.`,`${a}*${c}`);if(k===2)return out(`Почленно помнож ${a}<${b} і ${c}<${d}. Вкажи праву частину результату.`,b*d,`${b}·${d}=${b*d}; ${a*c}<${b*d}.`,`${b}*${d}`);if(k===3)return out(`Відомо ${a}<x<${b} і ${c}<y<${d}. Знайди верхню межу для xy, отриману почленним множенням.`,b*d,`${a*c}<xy<${b*d}, бо всі межі додатні.`,`${b}*${d}`);let e=n(2,8),f=e+n(1,6);return out(`Відомо ${a}<x<${b}, ${c}<y<${d}, ${e}<z<${f}. Знайди нижню межу для xyz, отриману почленним множенням.`,a*c*e,`${a}·${c}·${e}=${a*c*e}<xyz.`,`${a}*${c}*${e}`)});
+add('ua9-sets:0',({n,k})=>{let a=n(2,12*k),b=n(2,10*k),c=n(1,8*k),d=n(1,6*k);if(k===1)return out(`Множини A і B мають ${a+c} і ${b+c} елементів, з них ${c} спільних. Скільки елементів в об'єднанні?`,a+b+c,`${a+c}+${b+c}−${c}=${a+b+c}.`,`${a+c}+${b+c}-${c}`);if(k===2)return out(`Множини A і B мають ${a+c} і ${b+c} елементів, а об'єднання — ${a+b+c}. Знайди кількість спільних елементів.`,c,`${a+c}+${b+c}−${a+b+c}=${c}.`,`${a+c}+${b+c}-${a+b+c}`);if(k===3)return out(`У групі ${a+b+c+d} учнів; ${a+c} вивчають німецьку, ${b+c} — французьку, ${c} — обидві. Скільки не вивчають жодну?`,d,`${a+b+c+d}−(${a+c}+${b+c}−${c})=${d}.`,`${a+b+c+d}-(${a+c}+${b+c}-${c})`);return out(`У множинах A і B відповідно ${a+c} і ${b+c} елементів, ${c} спільних. Скільки елементів належать рівно одній з них?`,a+b,`${a+c}+${b+c}−2·${c}=${a+b}.`,`${a+c}+${b+c}-2*${c}`)});
+add('ua9-sequences:0',({n,k})=>{let a=n(1,9*k),b=n(1,7*k),j=n(2,9);if(k===1)return out(`Послідовність задана формулою aₙ=${a}n+${b}. Знайди член із номером ${j}.`,a*j+b,`${a}·${j}+${b}=${a*j+b}.`,`${a}*${j}+${b}`);if(k===2)return out(`a₁=${a}, aₙ₊₁=aₙ+${b}. Знайди член із номером ${j}.`,a+(j-1)*b,`${a}+(${j}−1)·${b}=${a+(j-1)*b}.`,`${a}+(${j}-1)*${b}`);if(k===3)return out(`a₁=${a}, aₙ₊₁=2aₙ+${b}. Знайди третій член.`,4*a+3*b,`a₂=${2*a+b}; a₃=2·${2*a+b}+${b}=${4*a+3*b}.`,`2*(2*${a}+${b})+${b}`);return out(`aₙ=${a}n²+${b}. Знайди різницю a₍ₙ₊₁₎−aₙ при n=${j}.`,a*(2*j+1),`${a}·(${j+1}²−${j}²)=${a*(2*j+1)}.`,`${a}*((${j}+1)**2-${j}**2)`)});
+for(const key of Object.keys(T).filter(k=>/^ua[5-9]-/.test(k)))graded.add(key);
+
+// V557 — curriculum supplements, each template is route-specific.
+tier('ua5-triangletypes:0',({n,k})=>{let a=n(4,k===2?96:30*k),b=n(2,2*a-1),c=n(Math.abs(a-b)+1,a+b-1);if(k===1)return out(`Сторони трикутника ${a}, ${b} і ${c} см. Знайди периметр.`,a+b+c,`${a}+${b}+${c}=${a+b+c} см.`,`${a}+${b}+${c}`);if(k===2)return out(`Сторона рівностороннього трикутника ${a} см. Знайди периметр.`,3*a,`3·${a}=${3*a} см.`,`3*${a}`);if(k===3)return out(`Бічна сторона рівнобедреного трикутника ${a} см, основа ${b} см. Знайди периметр.`,2*a+b,`2·${a}+${b}=${2*a+b} см.`,`2*${a}+${b}`);return out(`Периметр рівнобедреного трикутника ${2*a+b} см, основа ${b} см. Знайди бічну сторону.`,a,`(${2*a+b}−${b}):2=${a} см.`,`(${2*a+b}-${b})/2`)});
+tier('ua5-anglebisector:0',({n,k})=>{let a=n(k<=2?1:12,k<=2?89:85),b=n(1,Math.max(1,a-1)),v=2*a;if(k===1)return out(`Бісектриса ділить кут ${v}°. Знайди величину однієї частини.`,a,`${v}:2=${a}°.`,`${v}/2`);if(k===2)return out(`Одна з половин кута, утворених бісектрисою, дорівнює ${a}°. Знайди весь кут.`,v,`2·${a}=${v}°.`,`2*${a}`);if(k===3)return out(`Промінь ділить кут ${v}° на частини ${b}° та невідомий кут. Знайди невідомий кут.`,v-b,`${v}−${b}=${v-b}°.`,`${v}-${b}`);return out(`Кут ${v}° поділено бісектрисою, а одну половину ще на два кути. Один з них ${b}°. Знайди другий.`,a-b,`${v}:2−${b}=${a-b}°.`,`${v}/2-${b}`)});
+tier('ua6-volume:0',({n,k})=>{let a=n(2,40+12*k),b=n(2,14*k),c=n(2,10*k);if(k===1)return out(`Куб має ребро ${a} см. Знайди об’єм у см³.`,a**3,`${a}³=${a**3} см³.`,`${a}**3`);if(k===2)return out(`Коробка має розміри ${a}, ${b}, ${c} см. Знайди об’єм у см³.`,a*b*c,`${a}·${b}·${c}=${a*b*c}.`,`${a}*${b}*${c}`);if(k===3)return out(`Об’єм паралелепіпеда ${a*b*c} см³, довжина ${a} см, ширина ${b} см. Знайди висоту в см.`,c,`${a*b*c}:(${a}·${b})=${c}.`,`${a*b*c}/(${a}*${b})`);return out(`Акваріум має довжину ${a} дм, ширину ${b} дм та висоту ${c} см. Знайди місткість у літрах.`,frac(a*b*c,10),`${c} см = ${frac(c,10)} дм; V=${a}·${b}·${frac(c,10)}=${frac(a*b*c,10)} л.`,`${a}*${b}*${c}/10`)});
+tier('ua7-righttriangle:0',({n,k})=>{let a=n(2,50*k),b=n(5,85);if(k===1)return out(`Гіпотенуза ${2*a} см. Знайди катет навпроти кута 30° у см.`,a,`${2*a}:2=${a}.`,`${2*a}/2`);if(k===2)return out(`Катет навпроти 30° дорівнює ${a} см. Знайди гіпотенузу.`,2*a,`2·${a}=${2*a}.`,`2*${a}`);if(k===3)return out(`Один гострий кут прямокутного трикутника дорівнює ${b}°. Знайди другий.`,90-b,`90−${b}=${90-b}°.`,`90-${b}`);return out(`Гіпотенуза дорівнює ${2*a} см, гострий кут 30°. На скільки сантиметрів гіпотенуза довша за протилежний цьому куту катет?`,a,`${2*a}−${2*a}:2=${a}.`,`${2*a}-${2*a}/2`)});
+tier('ua11-antirules:0',({n,k})=>{let a=n(2,10*k),b=n(1,8*k),x=n(1,6),m=n(2,5);if(k===1)return out(`F — первісна f(x)=${a}, F(0)=0. Обчисли F(${x}).`,a*x,`F(x)=${a}x; F(${x})=${a*x}.`,`${a}*${x}`);if(k===2)return out(`F — первісна f(x)=${2*a}x, F(0)=0. Обчисли F(${x}).`,a*x*x,`F(x)=${a}x²; F(${x})=${a*x*x}.`,`${a}*${x}**2`);if(k===3)return out(`F — первісна f(x)=${3*a}x²+${b}, F(0)=0. Обчисли F(${x}).`,a*x**3+b*x,`F(x)=${a}x³+${b}x; F(${x})=${a*x**3+b*x}.`,`${a}*${x}**3+${b}*${x}`);return out(`F — первісна f(x)=${m*a}x^${m-1}+${b}, F(1)=0. Обчисли F(${x+1}).`,a*((x+1)**m-1)+b*x,`F(x)=${a}x^${m}+${b}x−${a+b}; F(${x+1})=${a*((x+1)**m-1)+b*x}.`,`${a}*((${x+1})**${m}-1)+${b}*${x}`)});
+tier('pl5-rounding:0 pl6-rounding:0',({n,k})=>{let den=10**k,raw=n(101,5000*k),q=Math.floor((raw+5)/10),num=String(raw/(den*10)).replace('.',','),v=q/den;return out(`Zaokrąglij ${num} do ${['','części dziesiątych','części setnych','części tysięcznych','czterech miejsc po przecinku'][k]}.`,v,`Pierwsza odrzucana cyfra: ${raw%10}. Wynik: ${String(v).replace('.',',')}.`,`((${raw}+5)//10)/${den}`)});
+tier('pll3-vectors:0 plt3-vectors:0',({n,k})=>{let a=n(1,15*k),b=n(1,12*k),c=n(1,8*k),d=n(1,8*k);if(k===1)return out(`A=(${a};${b}), B=(${a+c};${b+d}). Oblicz pierwszą współrzędną wektora AB.`,c,`${a+c}−${a}=${c}.`,`${a+c}-${a}`);if(k===2)return out(`u=(${a};${b}), v=(${c};${d}). Oblicz drugą współrzędną u+v.`,b+d,`${b}+${d}=${b+d}.`,`${b}+${d}`);if(k===3)return out(`Wektor v=(${3*a};${4*a}). Oblicz jego długość.`,5*a,`√(${3*a}²+${4*a}²)=${5*a}.`,`sqrt(${3*a}**2+${4*a}**2)`);return out(`u=(${a};${b}), v=(${c};${d}). Oblicz pierwszą współrzędną wektora 2u−3v.`,2*a-3*c,`2·${a}−3·${c}=${2*a-3*c}.`,`2*${a}-3*${c}`)});
+
+function tx558(s){return '\\('+s+'\\)';}
+function fr558(s){const a=String(s).split('/');return a.length===2?'\\frac{'+a[0]+'}{'+a[1]+'}':a[0];}
+// V558 — six curriculum routes, four reasoning tiers per route.
+tier('ua6-sector:0',({n,k})=>{let r=n(2,35),a=30*n(1,11);if(k===1)return out(`Радіус круга ${r} см, центральний кут сектора ${a}°. Знайди коефіцієнт при π у площі сектора (у см²).`,frac(a*r*r,360),`${tx558(`\\frac{S}{\\pi}=\\frac{${a}\\cdot${r}^2}{360}=${fr558(frac(a*r*r,360))}`)}.`,`${a}*${r}**2/360`);if(k===2)return out(`Радіус кола ${r} см, центральний кут ${a}°. Знайди коефіцієнт при π у довжині дуги (у см).`,frac(a*r,180),`${tx558(`\\frac{l}{\\pi}=\\frac{${a}\\cdot2\\cdot${r}}{360}=${fr558(frac(a*r,180))}`)}.`,`${a}*${r}/180`);if(k===3)return out(`Площа круга ${tx558(`${r*r}\\pi`)} см², площа сектора ${tx558(`${fr558(frac(a*r*r,360))}\\pi`)} см². Знайди центральний кут у градусах.`,a,`${tx558(`\\alpha=360^\\circ\\cdot\\frac{${fr558(frac(a*r*r,360))}}{${r*r}}=${a}^\\circ`)}.`,`360*(${frac(a*r*r,360)})/${r*r}`);return out(`Довжина дуги сектора ${tx558(`${fr558(frac(a*r,180))}\\pi`)} см, центральний кут ${a}°. Знайди радіус у см.`,r,`${tx558(`r=\\frac{180\\cdot${fr558(frac(a*r,180))}}{${a}}=${r}`)}.`,`180*(${frac(a*r,180)})/${a}`)});
+tier('ua6-lines:0',({n,k})=>{let a=n(1,45),b=a+n(2,50),c=n(1,40),d=n(2,35);if(k===1)return out(`Дві горизонтальні паралельні прямі проходять через точки з ординатами ${a} і ${b}. Знайди відстань між прямими.`,b-a,`${b}−${a}=${b-a}.`,`${b}-${a}`);if(k===2)return out(`Вертикальні прямі проходять через точки з абсцисами ${-a} та ${b}. Знайди довжину спільного перпендикуляра між ними.`,a+b,`${b}−(${-a})=${a+b}.`,`${b}+${a}`);if(k===3)return out(`Прямі a і b перпендикулярні. Промінь усередині прямого кута між ними утворює з однією стороною кут ${c}°. Знайди кут з другою стороною.`,90-c,`90−${c}=${90-c}°.`,`90-${c}`);return out(`Три паралельні прямі розташовані послідовно. Відстані між сусідніми прямими ${c} см і ${d} см. Знайди відстань між крайніми прямими у см.`,c+d,`${c}+${d}=${c+d}.`,`${c}+${d}`)});
+tier('ua10-continuity:0',({n,k})=>{let a=n(1,22),b=n(2,15),c=n(1,25),d=n(1,14),v=b*a+c;if(k===1)return out(`${tx558(`f(x)=${b}x+${c}`)}. Знайди границю f(x) при ${tx558(`x\\to ${a}`)}.`,v,`Многочлен неперервний: f(${a})=${b}·${a}+${c}=${v}.`,`${b}*${a}+${c}`);if(k===2)return out(`${tx558(`f(x)=${b}x+${c}`)} при ${tx558(`x\\ne ${a}`)}, ${tx558(`f(${a})=m`)}. Знайди m, щоб функція була неперервною в точці ${a}.`,v,`Границя дорівнює ${b}·${a}+${c}=${v}, отже m=${v}.`,`${b}*${a}+${c}`);if(k===3)return out(`${tx558(`f(x)=${b}x+${c}`)} при ${tx558(`x<${a}`)}; ${tx558(`f(x)=x+m`)} при ${tx558(`x\\ge ${a}`)}. Знайди m, за якого функція неперервна.`,v-a,`${b}·${a}+${c}=${a}+m; m=${v-a}.`,`${b}*${a}+${c}-${a}`);return out(`${tx558(`f(x)=\\frac{x^2-${a*a}}{x-${a}}`)} при ${tx558(`x\\ne ${a}`)}; ${tx558(`f(${a})=m`)}. Знайди m для неперервності.`,2*a,`При x≠${a} скорочуємо дріб до x+${a}. Границя: ${a}+${a}=${2*a}.`,`2*${a}`)});
+tier('ua10-stereoaxioms:0',({n,k})=>{let a=n(4,96),b=n(4,96);if(k===1)return out(`У просторі дано ${a} різних точок, жодні три не колінеарні. Скільки різних прямих визначають пари цих точок?`,a*(a-1)/2,`Кожна пара визначає пряму: ${a}·${a-1}/2=${a*(a-1)/2}.`,`${a}*${a-1}/2`);if(k===2)return out(`Дано ${a} точок у просторі, жодні три не колінеарні та жодні чотири не компланарні. Скільки різних площин визначають трійки цих точок?`,a*(a-1)*(a-2)/6,`Кожна трійка визначає свою площину: ${a}·${a-1}·${a-2}/6=${a*(a-1)*(a-2)/6}.`,`${a}*${a-1}*${a-2}/6`);if(k===3)return out(`Дано пряму l і ${b} точок поза нею. Жодні дві з цих точок не лежать в одній площині разом із l. Скільки площин визначають l та кожна з точок?`,b,`Через пряму і кожну точку поза нею проходить єдина площина. За умовою всі ${b} площин різні.`,`${b}`);return out(`Дано точку A та ще ${a} точок. Жодні три з усіх точок не колінеарні, жодні чотири не компланарні. Скільки різних площин визначають трійки, що містять A?`,a*(a-1)/2,`Обираємо дві інші точки: ${a}·${a-1}/2=${a*(a-1)/2}.`,`${a}*${a-1}/2`)});
+tier('pll2-vieteparam:0 plt2-vieteparam:0',({n,k})=>{let a=n(2,26),b=n(1,25),s=a+b,p=a*b;if(k===1)return out(`Równanie ${tx558(`x^2-${s}x+m=0`)} ma pierwiastek ${a}. Wyznacz m.`,p,`Po podstawieniu: m=${s}·${a}−${a}²=${p}.`,`${s}*${a}-${a}**2`);if(k===2)return out(`Równanie ${tx558(`x^2-mx+${p}=0`)} ma pierwiastki ${a} i ${b}. Wyznacz m.`,s,`Ze wzoru Viète’a m=${a}+${b}=${s}.`,`${a}+${b}`);if(k===3)return out(`Dla jakiej wartości m równanie ${tx558(`x^2-${2*a}x+m=0`)} ma dokładnie jeden pierwiastek rzeczywisty?`,a*a,`Δ=${2*a}²−4m=0, stąd m=${a*a}.`,`${2*a}**2/4`);return out(`Ile całkowitych wartości m spełnia warunek, by równanie ${tx558(`x^2-${2*a}x+m=0`)} miało dwa różne dodatnie pierwiastki?`,a*a-1,`Δ>0 daje m<${a*a}; suma pierwiastków ${2*a}>0, iloczyn m>0. Liczby całkowite: od 1 do ${a*a-1}, czyli ${a*a-1}.`,`${a}**2-1`)});
+
+// V559: seven curriculum routes, four distinct task families each.
+tier('ua11-realpower:0',({n,k})=>{let a=n(2,30),b=n(2,25),c=n(2,10);if(k===1)return out(`Обчисли ${tx558(`${a*a}^{\\frac12}`)}.`,a,tx558(`\\sqrt{${a*a}}=${a}`),`sqrt(${a*a})`);if(k===2)return out(`Знайди x, якщо ${tx558(`${a}^{x}\\cdot${a}^{${b}}=${a}^{${b+c}}`)}.`,c,tx558(`x+${b}=${b+c}\\implies x=${c}`),`${b+c}-${b}`);if(k===3)return out(`Обчисли ${tx558(`${a*a}^{\\frac32}`)}.`,a**3,tx558(`(\\sqrt{${a*a}})^3=${a**3}`),`${a}**3`);return out(`Знайди найменше ціле число m, для якого ${tx558(`${c}^{\\sqrt{${b*b+1}}}<${c}^{m}`)}.`,b+1,tx558(`${b}<\\sqrt{${b*b+1}}<${b+1}\\implies m=${b+1}`),`${b}+1`)});
+tier('ua11-integralprops:0',({n,k})=>{let a=n(1,18),b=n(2,20),c=n(1,12),d=n(2,16);if(k===1)return out(`Обчисли ${tx558(`\\int_0^{${b}} ${a}\\,dx`)}.`,a*b,tx558(`${a}\\cdot${b}=${a*b}`),`${a}*${b}`);if(k===2)return out(`Обчисли ${tx558(`\\int_${b}^0 2x\\,dx`)}.`,-b*b,tx558(`[x^2]_{${b}}^0=-${b*b}`),`-${b}**2`);if(k===3)return out(`Відомо: ${tx558(`\\int_0^1 f(x)dx=${a},\\quad\\int_1^2 f(x)dx=${b}`)}. Знайди ${tx558('\\int_0^2 f(x)dx')}.`,a+b,tx558(`${a}+${b}=${a+b}`),`${a}+${b}`);return out(`Знайди площу між ${tx558(`y=x-${c}`)}, віссю x та прямими ${tx558(`x=0,\\ x=${c+d}`)}.`,frac(c*c+d*d,2),tx558(`S=\\frac{${c}^2+${d}^2}{2}=${fr558(frac(c*c+d*d,2))}`),`(${c}**2+${d}**2)/2`)});
+tier('ua11-regularpoly:0',({n,k})=>{let a=n(2,30),b=n(2,25),c=n(2,20);if(k===1)return out(`Куб має ребро ${a} см. Знайди площу його повної поверхні (см²).`,6*a*a,tx558(`S=6\\cdot${a}^2=${6*a*a}`),`6*${a}**2`);if(k===2)return out(`Прямокутний паралелепіпед має ребра ${a}, ${b} і ${c} см. Знайди об’єм (см³).`,a*b*c,tx558(`V=${a}\\cdot${b}\\cdot${c}=${a*b*c}`),`${a}*${b}*${c}`);if(k===3)return out(`Прямокутний паралелепіпед має ребра ${a}, ${b} і ${c} см. Знайди площу повної поверхні (см²).`,2*(a*b+b*c+a*c),tx558(`S=2(${a}\\cdot${b}+${b}\\cdot${c}+${a}\\cdot${c})=${2*(a*b+b*c+a*c)}`),`2*(${a}*${b}+${b}*${c}+${a}*${c})`);const [f,p,name]=[[4,3,'тетраедр'],[6,4,'куб'],[8,3,'октаедр'],[12,5,'додекаедр'],[20,3,'ікосаедр']][n(0,4)],m=n(2,30),e=f*p/2,v=2+e-f;return out(`Кожна з ${m} однакових моделей (${name}) має ${f} граней, кожна з яких є ${p}-кутником. Скільки всього вершин у цих окремих моделях?`,m*v,tx558(`E=\\frac{${f}\\cdot${p}}2=${e},\\quad V=2+${e}-${f}=${v},\\quad ${m}\\cdot${v}=${m*v}`),`${m}*(2+${f}*${p}/2-${f})`)});
+tier('pll2-horner:0 plt2-horner:0',({n,k})=>{let a=n(2,20),b=n(2,15),c=n(1,15);if(k===1)return out(`Oblicz resztę z dzielenia ${tx558(`W(x)=x^2+${b}x+${c}`)} przez ${tx558(`x-${a}`)}.`,a*a+b*a+c,tx558(`W(${a})=${a}^2+${b}\\cdot${a}+${c}=${a*a+b*a+c}`),`${a}**2+${b}*${a}+${c}`);if(k===2)return out(`Podziel ${tx558(`x^2+${b}x+${c}`)} przez ${tx558(`x-${a}`)}. Podaj wyraz wolny ilorazu.`,a+b,tx558(`Q(x)=x+${a+b}`),`${a}+${b}`);if(k===3)return out(`Wielomian ${tx558(`x^3+${b}x^2+${c}x+m`)} jest podzielny przez ${tx558(`x-${a}`)}. Wyznacz m.`,-(a**3)-b*a*a-c*a,tx558(`m=-(${a}^3+${b}\\cdot${a}^2+${c}\\cdot${a})`),`-(${a}**3+${b}*${a}**2+${c}*${a})`);return out(`Wielomian ${tx558(`(x-${a})(x+${b})(x-${a+c})`)} ma trzy pierwiastki całkowite. Podaj ich sumę.`,2*a-b+c,tx558(`${a}-${b}+${a+c}=${2*a-b+c}`),`${a}-${b}+${a+c}`)});
+tier('pll2-polyineq:0 plt2-polyineq:0',({n,k})=>{let a=n(2,24),b=a+n(2,22),c=n(1,20);if(k===1)return out(`Podaj największe rzeczywiste rozwiązanie równania ${tx558(`x^4-${a*a+b*b}x^2+${a*a*b*b}=0`)}.`,b,tx558(`(x^2-${a*a})(x^2-${b*b})=0\\implies x_{\\max}=${b}`),`${b}`);if(k===2)return out(`Ile liczb całkowitych spełnia nierówność ${tx558(`(x-${a})(x-${b})<0`)}?`,b-a-1,tx558(`${a}<x<${b}\\implies ${b}-${a}-1=${b-a-1}`),`${b}-${a}-1`);if(k===3)return out(`Podaj sumę wszystkich dodatnich rozwiązań równania ${tx558(`x^4-${a*a+b*b}x^2+${a*a*b*b}=0`)}.`,a+b,tx558(`x^2\\in\\{${a*a},${b*b}\\}\\implies ${a}+${b}=${a+b}`),`${a}+${b}`);return out(`Ile liczb całkowitych spełnia nierówność ${tx558(`(x^2-${a*a})(x^2-${b*b})\\le0`)}?`,2*(b-a+1),tx558(`${a}\\le |x|\\le${b}\\implies 2(${b}-${a}+1)=${2*(b-a+1)}`),`2*(${b}-${a}+1)`)});
+
+
+// V560: PR trigonometry, distinct task families and strict grade routes.
+tier('pll2-radians:0 pll3-radians:0 plt2-radians:0 plt3-radians:0',({n,k})=>{let a=n(1,96),b=n(2,96),c=n(2,96);if(k===1){const v=frac(a*180,12);return out(`Zamień ${tx558(`\\frac{${a}\\pi}{12}`)} radianów na stopnie. Wpisz liczbę stopni.`,v,tx558(`\\frac{${a}\\pi}{12}\\cdot\\frac{180^\\circ}{\\pi}=${v}^\\circ`),`${a}*180/12`)}if(k===2){let d=5*a;return out(`Zapisz ${d}° w postaci ${tx558('q\\pi')} radianów. Podaj współczynnik q jako ułamek.`,frac(d,180),tx558(`q=\\frac{${d}}{180}=${fr558(frac(d,180))}`),`${d}/180`)}if(k===3){return out(`Okres podstawowy funkcji ${tx558(`f(x)=\\tan(${b}x)`)} to ${tx558('q\\pi')}. Podaj q.`,frac(1,b),tx558(`T=\\frac{\\pi}{${b}}\\implies q=\\frac1{${b}}`),`1/${b}`)}return out(`Funkcja ${tx558('f(x)=\\cos(bx)')}, b>0, ma okres podstawowy ${tx558(`\\frac{2\\pi}{${c}}`)}. Wyznacz b.`,c,tx558(`\\frac{2\\pi}{b}=\\frac{2\\pi}{${c}}\\implies b=${c}`),`${c}`)});
+tier('pll2-trigreduce:0 pll3-trigreduce:0 plt2-trigreduce:0 plt3-trigreduce:0',({n,k})=>{let u=n(2,14),v=n(1,u-1),h=u*u+v*v,s=2*u*v,c=u*u-v*v;let a=n(2,11),b=n(1,a-1),H=a*a+b*b,S=2*a*b,C=a*a-b*b;if(k===1){let neg=n(0,1),val=frac(neg?-c:s,h);return out(`Kąt α jest ostry, ${tx558(neg?`\\cos\\alpha=\\frac{${c}}{${h}}`:`\\sin\\alpha=\\frac{${s}}{${h}}`)}. Oblicz ${tx558(neg?'\\cos(\\pi+\\alpha)':'\\sin(\\pi-\\alpha)')}.`,val,tx558((neg?'\\cos(\\pi+\\alpha)=-\\cos\\alpha=':'\\sin(\\pi-\\alpha)=\\sin\\alpha=')+fr558(val)),`${neg?-c:s}/${h}`)}if(k===2){let diff=n(0,1),val=frac(s*C+(diff?-1:1)*c*S,h*H);return out(`Kąty α i β są ostre. ${tx558(`\\sin\\alpha=\\frac{${s}}{${h}},\\quad\\cos\\alpha=\\frac{${c}}{${h}},\\quad\\sin\\beta=\\frac{${S}}{${H}},\\quad\\cos\\beta=\\frac{${C}}{${H}}`)}. Oblicz ${tx558(`\\sin(\\alpha${diff?'-':'+'}\\beta)`)}.`,val,tx558(`\\sin\\alpha\\cos\\beta${diff?'-':'+'}\\cos\\alpha\\sin\\beta=${fr558(val)}`),`(${s}*${C}${diff?'-':'+'}${c}*${S})/(${h}*${H})`)}if(k===3){let val=frac(h*h-2*s*s,h*h);return out(`Dla kąta ostrego α wiadomo, że ${tx558(`\\sin\\alpha=\\frac{${s}}{${h}}`)}. Oblicz ${tx558('\\cos 2\\alpha')}.`,val,tx558(`1-2\\left(\\frac{${s}}{${h}}\\right)^2=${fr558(val)}`),`1-2*(${s}/${h})**2`)}let t=n(2,40),val=frac(2*t,1+t*t);return out(`Wiadomo, że ${tx558(`\\tan\\alpha=${t}`)}. Oblicz ${tx558('\\sin 2\\alpha')}.`,val,tx558(`\\frac{2\\tan\\alpha}{1+\\tan^2\\alpha}=\\frac{${2*t}}{${1+t*t}}=${fr558(val)}`),`2*${t}/(1+${t}**2)`)});
+tier('pll2-trigeqpr:0 pll3-trigeqpr:0 plt2-trigeqpr:0 plt3-trigeqpr:0',({n,k})=>{let m=n(1,40),b=n(2,15),sgn=n(0,1)?1:-1;if(k===1)return out(`Ile rozwiązań ma równanie ${tx558('\\sin x=0')} na przedziale ${tx558(`[0,${m}\\pi]`)}?`,m+1,tx558(`x=j\\pi,\\quad j=0,1,\\ldots,${m}\\implies ${m}+1=${m+1}`),`${m}+1`);if(k===2)return out(`Ile rozwiązań ma równanie ${tx558(`\\cos(${b}x)=0`)} na przedziale ${tx558(`[0,${2*m}\\pi)`)}?`,2*m*b,tx558(`x=\\frac{\\pi/2+j\\pi}{${b}},\\quad j=0,\\ldots,${2*m*b-1}`),`2*${m}*${b}`);if(k===3)return out(`Ile rozwiązań ma równanie ${tx558(`\\sin x=${sgn<0?'-':''}\\frac12`)} na przedziale ${tx558(`[0,${2*m}\\pi)`)}?`,2*m,`W każdym pełnym okresie 2π są dokładnie dwa rozwiązania. Jest ${m} okresów, więc ${2*m} rozwiązań.`,`2*${m}`);return out(`Ile rozwiązań ma równanie ${tx558(`\\tan(${b}x)=${sgn}`)} na przedziale ${tx558(`[0,${m}\\pi)`)}?`,m*b,`Tangens ma okres π. Argument ${b}x przebiega ${m*b} pełnych okresów; w każdym jest dokładnie jedno rozwiązanie.`,`${m}*${b}`)});
+tier('pll3-trigparam:0 plt3-trigparam:0',({n,k})=>{let a=n(2,40),b=n(-15,20),s=b<0?`${b}`:`+${b}`;if(k===1)return out(`Dla jakiego m liczba ${tx558('x=\\frac\\pi6')} jest rozwiązaniem równania ${tx558(`${a}\\sin x=m`)}?`,frac(a,2),tx558(`m=${a}\\cdot\\frac12=${fr558(frac(a,2))}`),`${a}/2`);if(k===2)return out(`Jaka jest największa wartość m, dla której równanie ${tx558(`${a}\\cos x${s}=m`)} ma rozwiązanie rzeczywiste?`,a+b,tx558(`m_{\\max}=${a}+(${b})=${a+b}`),`${a}+(${b})`);let strict=k===4,val=2*a+(strict?-1:1);return out(`Dla ilu całkowitych m równanie ${tx558(`${a}\\sin x${s}=m`)} ${strict?'ma dokładnie dwa rozwiązania w przedziale '+tx558('[0,2\\pi)'):'ma co najmniej jedno rozwiązanie rzeczywiste'}?`,val,tx558(`${b-a}${strict?'<':'\\le'}m${strict?'<':'\\le'}${b+a}\\implies ${val}`),`2*${a}${strict?'-':'+'}1`)});
+
+// V561: analytic geometry PR. Numeric answers, exact rational arithmetic.
+const coord561=(x,y)=>`(${x},${y})`, sq561=(x,a)=>a===0?`${x}^2`:`(${x}${a>0?'-':'+'}${Math.abs(a)})^2`, circle561=(a,b,r)=>`${sq561('x',a)}+${sq561('y',b)}=${r*r}`;
+tier('pll3-linecircle:0 plt3-linecircle:0',({n,k})=>{let a=n(2,35),b=n(2,35),t=n(1,20),r=5*t;if(k===1){let y=b+3*t,x=a+4*t;return out(`Okrąg ${tx558(circle561(a,b,r))} przecina prostą ${tx558('y='+y)}. Podaj większą współrzędną x punktu wspólnego.`,x,tx558(`(x-${a})^2=${r*r}-${(3*t)**2}=${(4*t)**2}\\implies x=${a}\\pm${4*t}`),`${a}+${4*t}`)}if(k===2){let x=a+4*t,y=b-3*t;return out(`Okrąg ${tx558(circle561(a,b,r))} przecina prostą ${tx558('x='+x)}. Podaj mniejszą współrzędną y punktu wspólnego.`,y,tx558(`(y-${b})^2=${r*r}-${(4*t)**2}=${(3*t)**2}\\implies y=${b}\\pm${3*t}`),`${b}-${3*t}`)}if(k===3){let x=a+3*t;return out(`Okrąg ${tx558(circle561(a,b,r))} przecina prostą ${tx558(`4(x-${a})-3(y-${b})=0`)}. Podaj większą współrzędną x punktu wspólnego.`,x,tx558(`(x-${a})^2+\\frac{16}{9}(x-${a})^2=${r*r}\\implies x=${a}\\pm${3*t}`),`${a}+${3*t}`)}let x=a,y=b+r;return out(`Prosta ${tx558('y='+y)} jest styczna do okręgu ${tx558(circle561(a,b,r))}. Oblicz sumę współrzędnych punktu styczności.`,x+y,tx558(`P=${coord561(x,y)}\\implies x+y=${x+y}`),`${x}+${y}`)});
+tier('pll3-twocircles:0 plt3-twocircles:0',({n,k})=>{let t=n(1,25),a=n(1,20),b=n(1,20),r=5*t,d=6*t;if(k===1){let s=n(2,45),w=n(2,45);return out(`Okręgi o środkach ${tx558(coord561(a,b))} i ${tx558(coord561(a+s,b))}, o promieniach ${s} i ${w}, mają środki na jednej poziomej prostej. Oblicz odległość środków.`,s,tx558(`d=|${a+s}-${a}|=${s}`),`${s}`)}if(k===2){let x=a+3*t;return out(`Okręgi ${tx558(circle561(a,b,r))} i ${tx558(circle561(a+d,b,r))} przecinają się w dwóch punktach. Podaj ich wspólną współrzędną x.`,x,tx558(`x=\\frac{${a}+${a+d}}2=${x}`),`${a}+${3*t}`)}if(k===3){let y=b+4*t;return out(`Okręgi ${tx558(circle561(a,b,r))} i ${tx558(circle561(a+d,b,r))} przecinają się. Podaj większą współrzędną y punktu wspólnego.`,y,tx558(`x=${a+3*t},\\quad (y-${b})^2=${r*r}-${(3*t)**2}\\implies y=${y}\\text{ lub }${b-4*t}`),`${b}+${4*t}`)}let R=n(3,30),s=R+1,h=n(2,R),v=frac(s*s-R*R+h*h,2*h);return out(`Okręgi ${tx558(circle561(0,0,s))} i ${tx558(circle561(h,0,R))} przecinają się. Podaj wspólną współrzędną x ich punktów wspólnych.`,v,tx558(`2\\cdot${h}x=${s*s}-${R*R}+${h*h}\\implies x=${fr558(v)}`),`(${s}**2-${R}**2+${h}**2)/(2*${h})`)});
+tier('pll3-tangent:0 plt3-tangent:0',({n,k})=>{let a=n(1,25),b=n(1,25),t=n(1,15),u=n(2,20),v=n(1,u-1),dx=u*u-v*v,dy=2*u*v,r=u*u+v*v,x=a+dx,y=b+dy;if(k===1){let val=frac(-dx,dy);return out(`Punkt ${tx558('P='+coord561(x,y))} leży na okręgu ${tx558(circle561(a,b,r))}. Podaj współczynnik kierunkowy stycznej w P.`,val,tx558(`m=-\\frac{${dx}}{${dy}}=${fr558(val)}`),`-${dx}/${dy}`)}if(k===2){let val=frac(dx*x+dy*y,dy);return out(`Punkt ${tx558('P='+coord561(x,y))} leży na okręgu ${tx558(circle561(a,b,r))}. Styczna ma równanie y=mx+c. Oblicz c.`,val,tx558(`${dx}(x-${x})+${dy}(y-${y})=0\\implies c=${fr558(val)}`),`(${dx}*${x}+${dy}*${y})/${dy}`)}if(k===3){let m=n(2,30),val=frac(m*b+a,m);return out(`Prosta prostopadła do ${tx558(`y=${m}x+${t}`)} przechodzi przez punkt ${tx558(coord561(a,b))}. Podaj jej wyraz wolny.`,val,tx558(`y=-\\frac1{${m}}x+c\\implies c=${b}+\\frac{${a}}{${m}}=${fr558(val)}`),`${b}+${a}/${m}`)}let r2=n(2,40),c=3*a+4*b+5*r2;return out(`Prosta ${tx558(`3x+4y=${c}`)} jest styczna do okręgu o środku ${tx558(coord561(a,b))}. Oblicz promień.`,r2,tx558(`r=\\frac{|3\\cdot${a}+4\\cdot${b}-${c}|}{5}=${r2}`),`abs(3*${a}+4*${b}-${c})/5`)});
+tier('pll3-geoparam:0 plt3-geoparam:0',({n,k})=>{let a=n(1,25),b=n(1,40),r=n(2,40);if(k===1)return out(`Prosta ${tx558('y=m')} jest styczna do okręgu ${tx558(circle561(a,b,r))}. Podaj większą wartość m.`,b+r,tx558(`|m-${b}|=${r}\\implies m_{max}=${b+r}`),`${b}+${r}`);if(k===2)return out(`Dla ilu całkowitych m prosta ${tx558('y=m')} przecina okrąg ${tx558(circle561(a,b,r))} w dwóch punktach?`,2*r-1,tx558(`${b-r}<m<${b+r}\\implies ${2*r-1}`),`2*${r}-1`);if(k===3){let R=n(2,35),s=n(2,35),val=2*Math.min(R,s)-1;return out(`Okręgi o promieniach ${R} i ${s} mają środki (0,0) i (m,0). Dla ilu dodatnich całkowitych m przecinają się w dwóch punktach?`,val,tx558(`${Math.abs(R-s)}<m<${R+s}\\implies ${val}`),`${R}+${s}-abs(${R}-${s})-1`)}let val=2*(3*a+4*b);return out(`Prosta ${tx558('3x+4y=m')} jest styczna do okręgu ${tx558(circle561(a,b,r))}. Oblicz sumę dwóch możliwych wartości m.`,val,tx558(`|3\\cdot${a}+4\\cdot${b}-m|=5\\cdot${r}\\implies m_1+m_2=${val}`),`2*(3*${a}+4*${b})`)});
+
+// V562: combinatorics and total probability PR, exact arithmetic.
+function choose562(n,k){if(k<0||k>n)return 0;k=Math.min(k,n-k);let r=1;for(let i=1;i<=k;i++)r=Math.round(r*(n-i+1)/i);return r}
+const C562=(n,k)=>`\\binom{${n}}{${k}}`, P562=(n,k)=>`${n}^{${k}}`;
+tier('pll2-pascal:0 plt2-pascal:0',({n,k})=>{let a=n(8,38),b=n(2,Math.min(7,a-2));if(k===1){let v=choose562(a,b);return out(`Oblicz symbol Newtona ${tx558(C562(a,b))}.`,v,tx558(`${C562(a,b)}=\\frac{${a}!}{${b}!(${a}-${b})!}=${v}`),`${v}`)}if(k===2){let v=choose562(a+1,b);return out(`Korzystając z reguły Pascala, oblicz ${tx558(C562(a,b-1)+'+'+C562(a,b))}.`,v,tx558(`${C562(a,b-1)}+${C562(a,b)}=${C562(a+1,b)}=${v}`),`${choose562(a,b-1)}+${choose562(a,b)}`)}if(k===3){let v=2**a-2;return out(`Oblicz sumę wszystkich wewnętrznych elementów wiersza n=${a} trójkąta Pascala (bez dwóch jedynek na brzegach).`,v,tx558(`2^{${a}}-2=${v}`),`2**${a}-2`)}let v=choose562(a,b);return out(`Z ${a} osób wybieramy ${b}-osobowy zespół. Ile zespołów można utworzyć, jeśli kolejność osób nie ma znaczenia?`,v,tx558(`${C562(a,b)}=${v}`),`${v}`)});
+tier('pll4-binomial:0 plt4-binomial:0',({n,k})=>{let a=n(4,10),b=n(1,a-1),c=n(2,5);if(k===1){let v=choose562(a,b);return out(`Podaj współczynnik przy ${tx558(`x^{${b}}`)} w rozwinięciu ${tx558(`(1+x)^{${a}}`)}.`,v,tx558(`${C562(a,b)}=${v}`),`${v}`)}if(k===2){let v=choose562(a,b)*c**b;return out(`Podaj współczynnik przy ${tx558(`x^{${a-b}}`)} w rozwinięciu ${tx558(`(x+${c})^{${a}}`)}.`,v,tx558(`${C562(a,b)}\\cdot${c}^{${b}}=${v}`),`${choose562(a,b)}*${c}**${b}`)}if(k===3){let v=choose562(a,b)*(-c)**b;return out(`Podaj współczynnik przy ${tx558(`x^{${a-b}}`)} w rozwinięciu ${tx558(`(x-${c})^{${a}}`)}.`,v,tx558(`${C562(a,b)}\\cdot(-${c})^{${b}}=${v}`),`${choose562(a,b)}*(-${c})**${b}`)}let v=choose562(a,b)*c**(a-b)*2**b;return out(`Podaj współczynnik przy ${tx558(`x^{${a-b}}`)} w rozwinięciu ${tx558(`(${c}x+2)^{${a}}`)}.`,v,tx558(`${C562(a,b)}\\cdot${c}^{${a-b}}\\cdot2^{${b}}=${v}`),`${choose562(a,b)}*${c}**${a-b}*2**${b}`)});
+tier('pll4-combipr:0 plt4-combipr:0',({n,k})=>{let a=n(5,14),b=n(2,5);if(k===1){let v=a**b-(a-1)**b;return out(`Kod składa się z ${b} znaków wybieranych spośród ${a} różnych znaków, w tym litery A. Znaki mogą się powtarzać. Ile kodów zawiera co najmniej jedną literę A?`,v,tx558(`${a}^{${b}}-(${a}-1)^{${b}}=${v}`),`${a}**${b}-(${a}-1)**${b}`)}if(k===2){let v=choose562(a-2,b-2);return out(`Z ${a} osób wybieramy ${b}-osobowy zespół, w którym muszą być dwie konkretne osoby. Ile zespołów można utworzyć?`,v,tx558(`${C562(a-2,b-2)}=${v}`),`${v}`)}if(k===3){let v=choose562(a,b)-choose562(a-2,b-2);return out(`Z ${a} osób wybieramy ${b}-osobowy zespół. Dwie konkretne osoby nie mogą znaleźć się w nim jednocześnie. Ile zespołów jest możliwych?`,v,tx558(`${C562(a,b)}-${C562(a-2,b-2)}=${v}`),`${choose562(a,b)}-${choose562(a-2,b-2)}`)}let v=1;for(let i=0;i<b-1;i++)v*=a-1-i;v*=b;return out(`Tworzymy ${b}-znakowy kod bez powtórzeń z ${a} różnych znaków, w tym litery A. Ile kodów zawiera literę A?`,v,tx558(`${b}\\cdot\\frac{${a-1}!}{${a-b}!}=${v}`),`${v}`)});
+tier('pll4-totalprob:0 plt4-totalprob:0',({n,k})=>{let a=n(1,9),b=n(1,9),c=n(1,9);if(k===1){let m=n(12,40),s=n(3,m-1),h=n(1,s);let v=frac(h,s);return out(`Wśród ${m} uczniów ${s} uczy się języka hiszpańskiego, a ${h} z nich uczy się także francuskiego. Oblicz prawdopodobieństwo nauki francuskiego pod warunkiem, że wylosowany uczeń uczy się hiszpańskiego.`,v,tx558(`P(F\\mid H)=\\frac{${h}}{${s}}=${fr558(v)}`),`${h}/${s}`)}if(k===2){let v=frac(a*b,100);return out(`Maszyna I wytwarza ${a*10}% produkcji, a ${b*10}% jej wyrobów jest wadliwych. Oblicz prawdopodobieństwo, że losowy wyrób pochodzi z maszyny I i jest wadliwy. Podaj ułamek.`,v,tx558(`\\frac{${a}}{10}\\cdot\\frac{${b}}{10}=${fr558(v)}`),`${a}*${b}/100`)}if(k===3){let v=frac(a*b+(10-a)*c,100);return out(`Maszyna I wytwarza ${a*10}% produkcji, maszyna II pozostałą część. Wadliwe jest ${b*10}% wyrobów maszyny I oraz ${c*10}% wyrobów maszyny II. Oblicz prawdopodobieństwo wady losowego wyrobu. Podaj ułamek.`,v,tx558(`\\frac{${a}}{10}\\cdot\\frac{${b}}{10}+\\frac{${10-a}}{10}\\cdot\\frac{${c}}{10}=${fr558(v)}`),`(${a}*${b}+${10-a}*${c})/100`)}let v=frac(a*b,a*b+(10-a)*c);return out(`Maszyna I wytwarza ${a*10}% produkcji, maszyna II pozostałą część. Wadliwe jest ${b*10}% wyrobów maszyny I oraz ${c*10}% wyrobów maszyny II. Wiadomo, że losowy wyrób jest wadliwy. Oblicz prawdopodobieństwo, że pochodzi z maszyny I. Podaj ułamek.`,v,tx558(`P(I\\mid W)=\\frac{${a*b}}{${a*b}+${(10-a)*c}}=${fr558(v)}`),`${a*b}/(${a*b}+${(10-a)*c})`)});
+
+// V563: limits, intermediate value property and derivatives, all PR.
+const x563=(s)=>tx558(s), df563=(s)=>x563(`f(x)=${s}`), dpoint563=(p)=>x563(`f^{\\prime}(${p})`);
+tier('pll3-onesided:0 plt3-onesided:0',({n,k})=>{let a=n(2,12),b=n(2,15),c=n(2,13),d=n(2,11),p=n(1,40);if(k===1){let v=a*p+b;return out(`Dla x<${p} funkcja ma wzór ${df563(`${a}x+${b}`)}, a dla x≥${p} wzór ${df563(`${c}x-${d}`)}. Oblicz ${x563(`\\lim_{x\\to${p}^-}f(x)`)}.`,v,x563(`${a}\\cdot${p}+${b}=${v}`),`${a}*${p}+${b}`)}if(k===2){let v=2*p;return out(`Oblicz ${x563(`\\lim_{x\\to${p}^+}\\frac{x^2-${p*p}}{x-${p}}`)}.`,v,x563(`\\frac{(x-${p})(x+${p})}{x-${p}}=x+${p}\\to${v}`),`2*${p}`)}if(k===3){let v=frac(a,c);return out(`Oblicz ${x563(`\\lim_{x\\to+\\infty}\\frac{${a}x^2+${b}x+${p}}{${c}x^2+${d}}`)}.`,v,`Podziel licznik i mianownik przez ${x563('x^2')}. ${x563(`\\frac{${a}}{${c}}=${fr558(v)}`)}.`,`${a}/${c}`)}let v=frac(a,2*p);return out(`Oblicz ${x563(`\\lim_{x\\to0}\\frac{\\sqrt{${p*p}+${a}x}-${p}}{x}`)}.`,v,`Pomnóż przez wyrażenie sprzężone. ${x563(`\\frac{${a}}{\\sqrt{${p*p}+${a}x}+${p}}\\to${fr558(v)}`)}.`,`${a}/(2*${p})`)});
+tier('pll3-darboux:0 plt3-darboux:0',({n,k})=>{let a=n(1,15),b=n(2,22),p=n(1,12),c=n(2,9);if(k===1){let v=a+b-1;return out(`Funkcja f jest ciągła na [0; 1], a f(0)=-${a}, f(1)=${b}. Ile różnych liczb całkowitych leżących ściśle między tymi wartościami funkcja na pewno przyjmuje?`,v,`Liczby od −${a-1} do ${b-1}: ${x563(`${a}+${b}-1=${v}`)}.`,`${a}+${b}-1`)}if(k===2){let v=b+1;return out(`Funkcja f jest ciągła na [0; 1], a f(0)=${a}, f(1)=${a+b}. Ile różnych liczb całkowitych od f(0) do f(1) włącznie funkcja na pewno przyjmuje?`,v,x563(`${a+b}-${a}+1=${v}`),`${a+b}-${a}+1`)}if(k===3){let v=p*c-1;return out(`Funkcja ${df563(`${c}x+${a}`)} jest ciągła na [0; ${p}]. Ile różnych liczb całkowitych leży ściśle między jej wartościami na końcach przedziału?`,v,`Wartości końcowe: ${a} i ${p*c+a}. ${x563(`${p*c+a}-${a}-1=${v}`)}.`,`${p}*${c}-1`)}let len=n(5,15),vals=Array.from({length:len},()=>n(1,12)*(n(0,1)?1:-1)),v=vals.slice(1).filter((w,i)=>w*vals[i]<0).length;return out(`Funkcja jest ciągła na [0; ${len-1}]. Jej wartości w kolejnych punktach całkowitych to: ${vals.join('; ')}. Ile co najmniej różnych miejsc zerowych gwarantują zmiany znaku między kolejnymi punktami?`,v,`Każda zmiana znaku między sąsiednimi wartościami gwarantuje zero w osobnym otwartym przedziale. Liczba zmian: ${v}.`,`${v}`)});
+tier('pll3-derivprod:0 plt3-derivprod:0',({n,k})=>{let a=n(2,12),b=n(1,15),c=n(2,10),d=n(1,11),p=n(1,7),u,up,v,vp,us,vs;if(k===1){us=`${a}x+${b}`;vs=`${c}x+${d}`;u=a*p+b;up=a;v=c*p+d;vp=c}else if(k===2){us=`${a}x^2+${b}`;vs=`${c}x+${d}`;u=a*p*p+b;up=2*a*p;v=c*p+d;vp=c}else if(k===3){us=`${a}x^2+${b}`;vs=`${c}x^2+${d}`;u=a*p*p+b;up=2*a*p;v=c*p*p+d;vp=2*c*p}else{us=`${a}x^3-${b}`;vs=`${c}x^2+${d}`;u=a*p**3-b;up=3*a*p*p;v=c*p*p+d;vp=2*c*p}let ans=up*v+u*vp;return out(`Dla ${df563(`(${us})(${vs})`)} oblicz ${dpoint563(p)}.`,ans,`Zastosuj wzór na pochodną iloczynu. ${x563(`${up}\\cdot${v}+(${u})\\cdot${vp}=${ans}`)}.`,`${up}*${v}+(${u})*${vp}`)});
+tier('pll3-derivquot:0 plt3-derivquot:0',({n,k})=>{let a=n(2,12),b=n(1,15),c=n(2,10),d=n(1,11),p=n(1,7),u,up,v,vp,us,vs;if(k===1){us=`${a}x+${b}`;vs=`${c}x+${d}`;u=a*p+b;up=a;v=c*p+d;vp=c}else if(k===2){us=`${a}x^2+${b}`;vs=`${c}x+${d}`;u=a*p*p+b;up=2*a*p;v=c*p+d;vp=c}else if(k===3){us=`${a}x^2+${b}`;vs=`${c}x^2+${d}`;u=a*p*p+b;up=2*a*p;v=c*p*p+d;vp=2*c*p}else{us=`${a}x^3-${b}`;vs=`${c}x^2+${d}`;u=a*p**3-b;up=3*a*p*p;v=c*p*p+d;vp=2*c*p}let ans=frac(up*v-u*vp,v*v);return out(`Dla ${df563(`\\frac{${us}}{${vs}}`)} oblicz ${dpoint563(p)}. Podaj dokładny wynik.`,ans,`Mianownik w punkcie jest różny od zera. ${x563(`\\frac{${up}\\cdot${v}-(${u})\\cdot${vp}}{${v}^2}=${fr558(ans)}`)}.`,`(${up}*${v}-(${u})*${vp})/(${v}**2)`)});
+tier('pll3-derivchain:0 plt3-derivchain:0',({n,k})=>{let a=n(2,10),b=n(1,12),p=n(1,6),m=n(2,5);if(k===1){let h=a*p+b,v=m*h**(m-1)*a;return out(`Dla ${df563(`(${a}x+${b})^{${m}}`)} oblicz ${dpoint563(p)}.`,v,x563(`${m}\\cdot${h}^{${m-1}}\\cdot${a}=${v}`),`${m}*${h}**${m-1}*${a}`)}if(k===2){let h=a*p*p+b,v=m*h**(m-1)*2*a*p;return out(`Dla ${df563(`(${a}x^2+${b})^{${m}}`)} oblicz ${dpoint563(p)}.`,v,x563(`${m}\\cdot${h}^{${m-1}}\\cdot${2*a*p}=${v}`),`${m}*${h}**${m-1}*${2*a*p}`)}if(k===3){let q=n(3,18),h=q*q,v=frac(a,2*q);return out(`Dla ${df563(`\\sqrt{${a}(x-${p})+${h}}`)} oblicz ${dpoint563(p)}.`,v,x563(`\\frac{${a}}{2\\sqrt{${h}}}=${fr558(v)}`),`${a}/(2*${q})`)}let h=a*p+b,v=frac(-m*a,h**(m+1));return out(`Dla ${df563(`\\frac{1}{(${a}x+${b})^{${m}}}`)} oblicz ${dpoint563(p)}.`,v,x563(`-${m}\\cdot${a}\\cdot${h}^{-${m+1}}=${fr558(v)}`),`-${m}*${a}/${h}**${m+1}`)});
+
+// V564: PP/PR separation, inverse proportionality, piecewise and nonlinear functions.
+const x564=s=>tx558(s);
+// Existing PP route: calculations only. The PR route below contains equations and inequalities.
+tier('plalgebra1:1',({n,k})=>{let a=n(2,40),b=n(2,30),c=n(1,20);if(k===1)return out(`Oblicz ${x564(`|-${a}|`)}.`,a,`Odległość od zera to ${a}.`,`${a}`);if(k===2)return out(`Oblicz ${x564(`|${a}-${a+b}|+|-${c}|`)}.`,b+c,x564(`${b}+${c}=${b+c}`),`${b}+${c}`);if(k===3)return out(`Oblicz ${x564(`|-${a}|-|${b}|+|-${c}|`)}.`,a-b+c,x564(`${a}-${b}+${c}=${a-b+c}`),`${a}-${b}+${c}`);return out(`Oblicz ${x564(`\\left||-${a}|-|${b}|\\right|+${c}`)}.`,Math.abs(a-b)+c,x564(`|${a}-${b}|+${c}=${Math.abs(a-b)+c}`),`abs(${a}-${b})+${c}`)});
+tier('pll1-abspr:0 plt1-abspr:0',({n,k})=>{let a=n(2,25),r=n(2,20),c=n(2,8);if(k===1){let v=a+r;return out(`Podaj większe rozwiązanie równania ${x564(`|x-${a}|=${r}`)}.`,v,x564(`x=${a}-${r}\\ \\lor\\ x=${a}+${r}`),`${a}+${r}`)}if(k===2){let v=2*r-1;return out(`Ile liczb całkowitych spełnia ${x564(`|x-${a}|<${r}`)}?`,v,`Przedział otwarty ${x564(`(${a-r};${a+r})`)}. ${x564(`2\\cdot${r}-1=${v}`)}.`,`2*${r}-1`)}if(k===3){let v=2*r+1;return out(`Ile liczb całkowitych spełnia ${x564(`|${c}x-${c*a}|\\leq${c*r}`)}?`,v,`Podziel przez ${c}: ${x564(`|x-${a}|\\leq${r}`)}. Końce włączone: ${v}.`,`2*${r}+1`)}let b=a+n(2,24);return out(`Ile liczb całkowitych spełnia ${x564(`|x-${a}|+|x-${b}|=${b-a}`)}?`,b-a+1,`Suma odległości jest minimalna na ${x564(`[${a};${b}]`)}. Liczba całkowitych: ${b-a+1}.`,`${b}-${a}+1`)});
+tier('pll1-inverse:0 plt1-inverse:0',({n,k})=>{let a=n(2,20),b=n(2,20),c=n(2,12),p=n(2,9);if(k===1)return out(`Wielkości x i y są odwrotnie proporcjonalne. Dla x=${a} mamy y=${b}. Oblicz stałą proporcjonalności.`,a*b,x564(`${a}\\cdot${b}=${a*b}`),`${a}*${b}`);if(k===2){let v=frac(a*b,c);return out(`Dla ${x564(`y=\\frac{${a*b}}{x}`)} oblicz y przy x=${c}. Podaj dokładny wynik.`,v,x564(`y=\\frac{${a*b}}{${c}}=${fr558(v)}`),`${a*b}/${c}`)}if(k===3){let v=frac(a*b,c);return out(`${a} jednakowo wydajnych pracowników wykonuje pracę w ${b} godzin. Ile godzin potrzebuje ${c} takich pracowników?`,v,x564(`t=\\frac{${a}\\cdot${b}}{${c}}=${fr558(v)}`),`${a}*${b}/${c}`)}let v=frac(-a*b,c*p);return out(`Dla ${x564(`f(x)=\\frac{-${a*b}}{x}`)} oblicz ${x564(`\\frac{f(${c})}{${p}}`)}. Podaj dokładny wynik.`,v,x564(`\\frac{-${a*b}}{${c}\\cdot${p}}=${fr558(v)}`),`-${a*b}/(${c}*${p})`)});
+tier('pll1-piecewise:0 plt1-piecewise:0',({n,k})=>{let a=n(2,12),b=n(1,20),c=n(2,10),p=n(1,12),h=n(1,12),s=p-h,t=p+h;let F=x564(`f(x)=\\begin{cases}${a}x+${b}&x<${p}\\\\x^2+${c}&x\\geq${p}\\end{cases}`);if(k===1){let v=a*s+b;return out(`Dana jest funkcja ${F}. Oblicz f(${s}).`,v,x564(`${s}<${p},\\quad ${a}\\cdot(${s})+${b}=${v}`),`${a}*(${s})+${b}`)}if(k===2){let v=p*p+c;return out(`Dana jest funkcja ${F}. Oblicz f(${p}).`,v,x564(`${p}^2+${c}=${v}`),`${p}**2+${c}`)}if(k===3){let v=a*s+b+t*t+c;return out(`Dana jest funkcja ${F}. Oblicz ${x564(`f(${s})+f(${t})`)}.`,v,x564(`${a}\\cdot(${s})+${b}+${t}^2+${c}=${v}`),`${a}*(${s})+${b}+${t}**2+${c}`)}let v=t*t+c-a*s-b;return out(`Dana jest funkcja ${F}. Oblicz ${x564(`f(${t})-f(${s})`)}.`,v,x564(`${t}^2+${c}-(${a}\\cdot(${s})+${b})=${v}`),`${t}**2+${c}-(${a}*(${s})+${b})`)});
+tier('pll2-rationalineq:0 plt2-rationalineq:0',({n,k})=>{let a=n(2,20),h=n(2,20),b=a+h,c=n(1,12),d=n(2,15);if(k===1){let p=n(1,12),A=p+a,B=p+b,v=frac(c*B+d*A,A*B);return out(`Oblicz wartość wyrażenia ${x564(`\\frac{${c}}{x+${a}}+\\frac{${d}}{x+${b}}`)} dla x=${p}. Podaj dokładny wynik.`,v,x564(`\\frac{${c}}{${A}}+\\frac{${d}}{${B}}=${fr558(v)}`),`(${c}*${B}+${d}*${A})/(${A}*${B})`)}if(k===2){let v=h-1;return out(`Ile liczb całkowitych spełnia ${x564(`\\frac{x-${a}}{x-${b}}<0`)}?`,v,`Znaki przeciwne na ${x564(`(${a};${b})`)}. Liczba: ${v}.`,`${b}-${a}-1`)}if(k===3){let v=h;return out(`Ile liczb całkowitych spełnia ${x564(`\\frac{x-${a}}{x-${b}}\\leq0`)}?`,v,`Zbiór ${x564(`[${a};${b})`)}. Nie włączamy mianownika zero.`,`${b}-${a}`)}let lo=a-c,hi=b+d,v=c+d+1;return out(`Ile liczb całkowitych z ${x564(`[${lo};${hi}]`)} spełnia ${x564(`\\frac{x-${a}}{x-${b}}\\geq0`)}?`,v,`Zbiór rozwiązań ${x564(`(-\\infty;${a}]\\cup(${b};\\infty)`)}. Liczby z podanego zakresu: ${c+1}+${d}=${v}.`,`${c}+1+${d}`)});
+tier('pll2-nonlinear:0 plt2-nonlinear:0',({n,k})=>{let a=n(2,20),b=n(1,18),s=a-b,p=a*b,lin=`${s}x+${p}`.replace('+-','-'),F=x564(`\\begin{cases}y=x^2\\\\y=${lin}\\end{cases}`);if(k===1)return out(`Dany układ ${F}. Podaj większą współrzędną x rozwiązania.`,a,x564(`(x-${a})(x+${b})=0\\Rightarrow x=${a}\\ \\lor\\ x=-${b}`),`${a}`);if(k===2)return out(`Dany układ ${F}. Podaj współrzędną y rozwiązania z ujemną współrzędną x.`,b*b,x564(`x=-${b}\\Rightarrow y=${b}^2=${b*b}`),`${b}**2`);if(k===3){let v=a*a+b*b;return out(`Dany układ ${F}. Oblicz sumę współrzędnych y obu rozwiązań.`,v,x564(`x=${a}\\ \\lor\\ x=-${b};\\quad ${a}^2+${b}^2=${v}`),`${a}**2+${b}**2`)}let u=n(2,20),v=u+a,sum=u+v,prod=u*v;return out(`Dany układ ${x564(`\\begin{cases}x+y=${sum}\\\\xy=${prod}\\end{cases}`)}. Oblicz ${x564('x^2+y^2')}.`,u*u+v*v,x564(`${sum}^2-2\\cdot${prod}=${u*u+v*v}`),`${sum}**2-2*${prod}`)});
+
+// V565: separate powers, root estimation, exponential and logarithmic equations/inequalities.
+const x565=s=>tx558(s);
+tier('pl7-powers:0 pl8-powers:0',({n,k})=>{let a=n(2,9),b=n(2,24),c=n(2,16),d=n(1,Math.min(b-1,c-1));if(k===1)return out(`Podaj wykładnik potęgi o podstawie ${a}: ${x565(`${a}^{${b}}\\cdot ${a}^{${c}}`)}.`,b+c,x565(`${b}+${c}=${b+c}`),`${b}+${c}`);if(k===2)return out(`Podaj wykładnik potęgi o podstawie ${a}: ${x565(`${a}^{${b+c}}:${a}^{${c}}`)}.`,b,x565(`${b+c}-${c}=${b}`),`${b+c}-${c}`);if(k===3)return out(`Podaj wykładnik potęgi o podstawie ${a}: ${x565(`(${a}^{${b}})^{${c}}`)}.`,b*c,x565(`${b}\\cdot${c}=${b*c}`),`${b}*${c}`);return out(`Podaj wykładnik potęgi o podstawie ${a}: ${x565(`(${a}^{${b}})^{${c}}:${a}^{${d}}`)}.`,b*c-d,x565(`${b}\\cdot${c}-${d}=${b*c-d}`),`${b}*${c}-${d}`)});
+tier('pl7-rootestimate:0 pl8-rootestimate:0',({n,k})=>{let a=n(2,32),b=n(1,2*a),v=a*a+b,c=n(1,3*a*a+3*a),w=a**3+c;if(k===1)return out(`Podaj największą liczbę całkowitą nie większą niż ${x565(`\\sqrt{${v}}`)}.`,a,x565(`${a*a}<${v}<${(a+1)**2}\\Rightarrow ${a}<\\sqrt{${v}}<${a+1}`),`floor(sqrt(${v}))`);if(k===2)return out(`Podaj najmniejszą liczbę całkowitą większą niż ${x565(`\\sqrt{${v}}`)}.`,a+1,x565(`${a}<\\sqrt{${v}}<${a+1}`),`floor(sqrt(${v}))+1`);if(k===3)return out(`Podaj największą liczbę całkowitą nie większą niż ${x565(`\\sqrt[3]{${w}}`)}.`,a,x565(`${a**3}<${w}<${(a+1)**3}`),`floor(real_root(${w},3))`);return out(`Ile liczb całkowitych dodatnich jest mniejszych od ${x565(`\\sqrt{${v}}+${a}`)}?`,2*a,x565(`${2*a}<\\sqrt{${v}}+${a}<${2*a+1}`),`floor(sqrt(${v})+${a})`)});
+tier('pll3-expreq:0 plt3-expreq:0',({n,k})=>{let a=n(2,5),b=n(2,15),c=n(1,8),p=n(1,6),q=n(p+1,8);if(k===1)return out(`Rozwiąż równanie ${x565(`${a}^{x+${c}}=${a}^{${b+c}}`)}. Podaj x.`,b,x565(`x+${c}=${b+c}\\Rightarrow x=${b}`),`${b+c}-${c}`);if(k===2)return out(`Ile liczb całkowitych x z przedziału ${x565(`[0;${b+2}]`)} spełnia ${x565(`(\\frac1{${a}})^x>(\\frac1{${a}})^{${b}}`)}?`,b,`Podstawa mniejsza od 1, więc ${x565(`x<${b}`)}. Liczby 0 do ${b-1}.`,`${b}`);if(k===3){let A=a**p,B=a**q;return out(`Podaj większe rozwiązanie równania ${x565(`${a}^{2x}-${A+B}\\cdot${a}^x+${A*B}=0`)}.`,q,x565(`t=${a}^x>0;\\quad(t-${A})(t-${B})=0;\\quad x=${p}\\lor x=${q}`),`${q}`)}return out(`Ile liczb całkowitych x spełnia ${x565(`${a}^{2x}-${a**p+a**q}\\cdot${a}^x+${a**(p+q)}\\leq0`)}?`,q-p+1,x565(`(${a}^x-${a**p})(${a}^x-${a**q})\\leq0\\Rightarrow ${p}\\leq x\\leq${q}`),`${q}-${p}+1`)});
+tier('pll3-logeq:0 plt3-logeq:0',({n,k})=>{let a=n(2,5),b=n(1,6),c=n(1,20),p=n(2,9);if(k===1)return out(`Rozwiąż równanie ${x565(`\\log_{${a}}(x+${c})=${b}`)}. Podaj x.`,a**b-c,x565(`x+${c}=${a}^{${b}}\\Rightarrow x=${a**b-c}`),`${a}**${b}-${c}`);if(k===2)return out(`Rozwiąż równanie ${x565(`\\log_{${a}}(x-${c})+\\log_{${a}}(${a})=${b+1}`)}. Podaj x.`,a**b+c,x565(`x>${c};\\quad\\log_{${a}}(x-${c})=${b}\\Rightarrow x=${a**b+c}`),`${a}**${b}+${c}`);if(k===3)return out(`Rozwiąż równanie ${x565(`\\log_{${a}}(x-${c})=\\log_{${a}}(${p})`)}. Podaj x.`,p+c,x565(`x-${c}=${p}\\Rightarrow x=${p+c}`),`${p}+${c}`);let m=n(1,3),j=n(m+1,5),U=a**m,V=a**j,D=V-U;return out(`Rozwiąż równanie ${x565(`\\log_{${a}}(x-${c})+\\log_{${a}}(x-${c}+${D})=${m+j}`)}. Podaj x.`,U+c,`Dziedzina: ${x565(`x>${c}`)}. Podstaw ${x565(`t=x-${c}>0`)}. ${x565(`t(t+${D})=${U*V}\\Rightarrow(t-${U})(t+${V})=0`)}. Odrzuć ${x565(`t=-${V}`)}; ${x565(`x=${U+c}`)}.`,`${a}**${m}+${c}`)});
+tier('pll3-logineq:0 plt3-logineq:0',({n,k})=>{let a=n(2,4),b=n(1,4),c=n(1,25),A=a**b;if(k===1)return out(`Ile liczb całkowitych x spełnia ${x565(`\\log_{${a}}(x-${c})<${b}`)}?`,A-1,x565(`${c}<x<${c+A}`),`${A}-1`);if(k===2)return out(`Ile liczb całkowitych x spełnia ${x565(`\\log_{${a}}(x-${c})\\leq${b}`)}?`,A,x565(`${c}<x\\leq${c+A}`),`${A}`);if(k===3)return out(`Ile liczb całkowitych x spełnia ${x565(`\\log_{1/${a}}(x-${c})\\geq-${b}`)}?`,A,x565(`${c}<x\\leq${c+A}`),`${A}`);let p=n(1,10);return out(`Ile liczb całkowitych x z ${x565(`[${c+1};${c+A+p}]`)} spełnia ${x565(`\\log_{1/${a}}(x-${c})<-${b}`)}?`,p,x565(`x>${c+A}\\Rightarrow ${c+A+1}\\leq x\\leq${c+A+p}`),`${p}`)});
+
+// V566: function composition, graph transforms, monotonicity and optimization.
+const x566=s=>tx558(s);
+tier('pll3-composition:0 plt3-composition:0',({n,k})=>{let a=n(2,12),b=n(1,20),c=n(1,12),t=n(1,12);if(k===1)return out(`Dane ${x566(`f(x)= ${a}x+${b},\\quad g(x)=x+${c}`)}. Oblicz ${x566(`(f\\circ g)(${t})`)}.`,a*(t+c)+b,x566(`f(${t+c})=${a}\\cdot${t+c}+${b}`),`${a}*(${t}+${c})+${b}`);if(k===2)return out(`Dane ${x566(`f(x)=x^2+${b},\\quad g(x)=x+${c}`)}. Oblicz ${x566(`(g\\circ f)(${t})`)}.`,t*t+b+c,x566(`g(${t*t+b})=${t*t+b}+${c}`),`${t}**2+${b}+${c}`);if(k===3)return out(`Dane ${x566(`f(x)=x^2,\\quad g(x)=${a}x+${b}`)}. Oblicz ${x566(`(f\\circ g)(${t})`)}.`,(a*t+b)**2,x566(`f(${a*t+b})=(${a*t+b})^2`),`(${a}*${t}+${b})**2`);return out(`Dane ${x566(`f(x)=${a}x+${b},\\quad g(x)=x^2+${c}`)}. Oblicz ${x566(`(f\\circ g)(${t})-(g\\circ f)(${t})`)}.`,a*(t*t+c)+b-(a*t+b)**2-c,x566(`${a}(${t}^2+${c})+${b}-(${a}\\cdot${t}+${b})^2-${c}`),`${a}*(${t}**2+${c})+${b}-(${a}*${t}+${b})**2-${c}`)});
+tier('pll3-absgraph:0 plt3-absgraph:0',({n,k})=>{let a=n(2,24),b=n(1,18),t=n(1,20);if(k===1)return out(`Oblicz wartość ${x566(`|x^2-${a*a}|`)} dla ${x566(`x=${t}`)}.`,Math.abs(t*t-a*a),x566(`|${t}^2-${a*a}|=${Math.abs(t*t-a*a)}`),`Abs(${t}**2-${a*a})`);if(k===2)return out(`Podaj dodatnie miejsce zerowe funkcji ${x566(`y=|x^2-${a*a}|`)}.`,a,x566(`x^2=${a*a}\\Rightarrow x=${a}\\lor x=-${a}`),`${a}`);if(k===3)return out(`Oblicz ${x566(`f(|x|)`)} dla ${x566(`f(x)=${a}x-${b},\\quad x=-${t}`)}.`,a*t-b,x566(`f(${t})=${a}\\cdot${t}-${b}`),`${a}*${t}-${b}`);return out(`Ile liczb całkowitych x spełnia ${x566(`|x-${a}|<${b}`)}?`,2*b-1,x566(`${a-b}<x<${a+b}`),`2*${b}-1`)});
+tier('pll3-transform:0 plt3-transform:0',({n,k})=>{let a=n(2,24),b=n(1,20),t=n(1,12);if(k===1)return out(`Podaj współrzędną x wierzchołka paraboli ${x566(`y=(x-${a})^2+${b}`)}.`,a,x566(`W=(${a};${b})`),`${a}`);if(k===2)return out(`Podaj najmniejszą wartość funkcji ${x566(`y=(x+${a})^2-${b}`)}.`, -b,x566(`W=(-${a};-${b})`),`-${b}`);if(k===3)return out(`Dane ${x566(`f(x)=x^2+${b}`)}. Oblicz ${x566(`g(${t})`)} dla ${x566(`g(x)=-f(x-${a})`)}.`, -((t-a)**2+b),x566(`-(${t}-${a})^2-${b}`),`-(${t}-${a})**2-${b}`);return out(`Dane ${x566(`f(x)=${a}x+${b}`)}. Podaj wartość ${x566(`g(${t})`)} dla ${x566(`g(x)=f(-x)+${b}`)}.`, -a*t+2*b,x566(`${a}\\cdot(-${t})+${b}+${b}`),`-${a}*${t}+2*${b}`)});
+tier('pll3-monotonic:0 plt3-monotonic:0',({n,k})=>{let a=n(1,16),b=n(1,20),t=n(1,12);if(k===1)return out(`Dla jakiego x pochodna funkcji ${x566(`f(x)=x^2-${2*a}x+${b}`)} jest równa zero?`,a,x566(`2x-${2*a}=0`),`${2*a}/2`);if(k===2)return out(`Oblicz pochodną funkcji ${x566(`f(x)=${a}x^2+${b}x`)} w punkcie ${x566(`x=${t}`)}.`,2*a*t+b,x566(`f'(x)=${2*a}x+${b};\\quad f'(${t})=${2*a*t+b}`),`2*${a}*${t}+${b}`);if(k===3)return out(`Ile liczb całkowitych x z ${x566(`[0;${a+b}]`)} spełnia warunek ${x566(`f'(x)>0`)} dla ${x566(`f(x)=x^2-${2*a}x`)}?`,b,x566(`2x-${2*a}>0\\Rightarrow x>${a}`),`${a+b}-${a}`);return out(`Podaj większe zero pochodnej funkcji ${x566(`f(x)=x^3-${3*(2*a+b)}x^2+${12*a*(a+b)}x`)}.`,2*(a+b),x566(`f'(x)=3(x-${2*a})(x-${2*(a+b)})`),`2*(${a}+${b})`)});
+tier('pll3-optimization:0 plt3-optimization:0',({n,k})=>{let a=n(2,30),b=n(2,15),t=n(1,20);if(k===1)return out(`Prostokąt ma obwód ${4*a} cm. Podaj największe możliwe pole w cm².`,a*a,x566(`P(x)=x(${2*a}-x);\\quad P_{max}=${a}^2`),`${a}**2`);if(k===2)return out(`Podaj największą wartość funkcji ${x566(`f(x)=-x^2+${2*a}x+${b}`)}.`,a*a+b,x566(`f(x)=-(x-${a})^2+${a*a+b}`),`${a}**2+${b}`);if(k===3)return out(`Podaj najmniejszą wartość funkcji ${x566(`f(x)=${b}(x-${a})^2+${t}`)}.`,t,x566(`x=${a}\\Rightarrow f(x)=${t}`),`${t}`);return out(`Podaj największą wartość funkcji ${x566(`f(x)=-x^2+${2*a}x+${b}`)} na przedziale ${x566(`[0;${a-1}]`)}.`,a*a+b-1,x566(`f'(x)=${2*a}-2x>0;\\quad f(${a-1})=${a*a+b-1}`),`${a}**2+${b}-1`)});
+
+// V567: plane geometry, proportionality, triangle centers, polygons, arcs and quadrilaterals.
+const x567=s=>tx558(s);
+tier('pll2-thales:0 plt2-thales:0',({n,k})=>{let a=n(2,15),b=n(2,10),m=n(2,8),p=n(2,8);const pre=`W trójkącie ABC punkty D i E leżą wewnątrz AB i AC, ${x567('DE\\parallel BC')}. `;if(k===1)return out(pre+`AD=${a}, AB=${a*m}, AC=${b*m}. Oblicz AE.`,b,x567(`AE=\\frac{${a}}{${a*m}}\\cdot${b*m}`),`${a}*${b*m}/${a*m}`);if(k===2)return out(pre+`AD=${a}, DB=${a*m}, AE=${b}. Oblicz EC.`,b*m,x567(`EC=\\frac{${a*m}}{${a}}\\cdot${b}`),`${a*m}*${b}/${a}`);if(k===3)return out(pre+`AD=${a}, AB=${a*m}, DE=${b}. Oblicz BC.`,b*m,x567(`BC=${b}\\cdot\\frac{${a*m}}{${a}}`),`${b}*${a*m}/${a}`);return out(pre+`AD=${a}, DB=${a*p}, AC=${b*(p+1)}. Oblicz EC.`,b*p,x567(`EC=${b*(p+1)}\\cdot\\frac{${a*p}}{${a*(p+1)}}`),`${b*(p+1)}*${a*p}/${a*(p+1)}`)});
+tier('pll2-centers:0 plt2-centers:0',({n,k})=>{let a=n(2,40),b=n(2,20);if(k===1)return out(`Środkowa AM trójkąta ma długość ${3*a} cm. Oblicz AG w cm, gdzie G jest środkiem ciężkości.`,2*a,x567(`AG=\\frac23\\cdot${3*a}`),`2*${3*a}/3`);if(k===2)return out(`G jest środkiem ciężkości, M środkiem BC. GM=${a} cm. Oblicz AM w cm.`,3*a,x567(`AM=3GM=3\\cdot${a}`),`3*${a}`);if(k===3)return out(`O jest środkiem okręgu opisanego na trójkącie ABC, OA=${a} cm. Oblicz obwód tego okręgu podzielony przez ${x567('\\pi')}.`,2*a,x567(`OB=OA=${a};\\quad 2\\pi r/\\pi=${2*a}`),`2*${a}`);return out(`I jest środkiem okręgu wpisanego w trójkąt, jego odległość od boku AB wynosi ${a} cm. Obwód trójkąta to ${2*(6*a+b+2)} cm. Oblicz pole w cm².`,a*(6*a+b+2),x567(`P=rs=${a}\\cdot${6*a+b+2}`),`${a}*${6*a+b+2}`)});
+tier('pll2-regular:0 plt2-regular:0',({n,k})=>{let a=n(3,40),b=n(2,20),c=[3,4,5,6,8,9,10,12,15,18,20,24,30,36,40,45,60,72,90,120][n(0,19)];if(k===1)return out(`Oblicz sumę kątów wewnętrznych wypukłego ${a}-kąta w stopniach.`,(a-2)*180,x567(`(${a}-2)\\cdot180`),`(${a}-2)*180`);if(k===2)return out(`Oblicz kąt wewnętrzny foremnego ${c}-kąta w stopniach.`,180-360/c,x567(`180-\\frac{360}{${c}}`),`180-360/${c}`);if(k===3)return out(`Ile przekątnych ma wypukły ${a}-kąt?`,a*(a-3)/2,x567(`\\frac{${a}(${a}-3)}2`),`${a}*(${a}-3)/2`);return out(`Kąt zewnętrzny wielokąta foremnego wynosi ${360/c}°. Bok ma ${b} cm. Oblicz obwód w cm.`,c*b,x567(`n=\\frac{360}{${360/c}}=${c};\\quad L=${c}\\cdot${b}`),`360/${360/c}*${b}`)});
+tier('pll2-arcs:0 plt2-arcs:0',({n,k})=>{let r=n(2,30),a=n(1,11)*30,t=n(2,20);const pre=`Koło ma promień ${r} cm, kąt środkowy wycinka to ${a}°. `;if(k===1)return out(pre+`Podaj współczynnik przy ${x567('\\pi')} w długości łuku.`,frac(a*r,180),x567(`l=\\frac{${a}}{360}\\cdot2\\pi\\cdot${r}`),`${a}*${r}/180`);if(k===2)return out(pre+`Podaj współczynnik przy ${x567('\\pi')} w polu wycinka.`,frac(a*r*r,360),x567(`P=\\frac{${a}}{360}\\pi\\cdot${r}^2`),`${a}*${r}**2/360`);if(k===3)return out(`Promień koła wynosi ${6*t} cm, długość łuku to ${x567(`${2*t}\\pi`)} cm. Oblicz kąt środkowy w stopniach, a następnie oblicz pole wycinka podzielone przez ${x567('\\pi')}. Podaj tylko pole podzielone przez pi.`,6*t*t,x567(`\\alpha=60^\\circ;\\quad P=\\frac16\\pi(${6*t})^2`),`(${6*t})**2/6`);return out(`Promień koła wynosi ${r} cm, wycinek ma pole ${x567(`\\frac{${a*r*r}}{360}\\pi`)} cm². Oblicz kąt środkowy w stopniach.`,a,x567(`\\alpha=\\frac{${a*r*r}}{360}\\cdot\\frac{360}{${r}^2}`),`${a*r*r}/${r}**2`)});
+tier('pll2-cyclicquad:0 plt2-cyclicquad:0',({n,k})=>{let a=n(40,140),b=n(3,22),c=n(3,22),u=n(2,25);if(k===1)return out(`Kąt A czworokąta wpisanego w okrąg wynosi ${a}°. Oblicz przeciwległy kąt C w stopniach.`,180-a,x567(`C=180^\\circ-${a}^\\circ`),`180-${a}`);if(k===2)return out(`Czworokąt opisany na okręgu ma kolejne boki ${b+u}, ${b}, ${c}, d. Oblicz d.`,c+u,x567(`d=${b+u}+${c}-${b}`),`${b+u}+${c}-${b}`);if(k===3)return out(`Czworokąt wpisany w okrąg: kąt A jest ${u} razy większy od kąta C. Oblicz miarę kąta C w stopniach.`,frac(180,u+1),x567(`(${u}+1)C=180^\\circ`),`180/(${u}+1)`);let r=n(2,12),s=n(4,15)*r;return out(`Czworokąt opisany na okręgu ma promień okręgu wpisanego ${r} cm i obwód ${2*s} cm. Oblicz pole w cm².`,r*s,x567(`P=rs=${r}\\cdot\\frac{${2*s}}2`),`${r}*${2*s}/2`)});
+tier('pll2-thalesconverse:0 plt2-thalesconverse:0',({n,k})=>{let a=n(2,15),b=n(2,12),m=n(2,10),p=n(2,10);const pre='W trójkącie ABC punkty D i E leżą wewnątrz AB i AC. ';if(k===1)return out(pre+`AD=${a}, AB=${a*m}, AC=${b*m}. Jakie AE zapewni równoległość DE i BC?`,b,x567(`AE=\\frac{${a}}{${a*m}}\\cdot${b*m}`),`${a}*${b*m}/${a*m}`);if(k===2)return out(pre+`AD=${a}, DB=${a*p}, AE=${b}. Jakie EC zapewni równoległość DE i BC?`,b*p,x567(`EC=\\frac{${a*p}}{${a}}\\cdot${b}`),`${a*p}*${b}/${a}`);if(k===3)return out(pre+`AD=${a}, AB=${a*m}, AE=${b}. Jakie AC zapewni równoległość DE i BC?`,b*m,x567(`AC=\\frac{${a*m}}{${a}}\\cdot${b}`),`${a*m}*${b}/${a}`);return out(pre+`DB=${a*p}, AB=${a*(p+1)}, AC=${b*(p+1)}. Jakie AE zapewni równoległość DE i BC?`,b,x567(`AD=${a*(p+1)}-${a*p};\\quad AE=\\frac{${a}}{${a*(p+1)}}\\cdot${b*(p+1)}`),`(${a*(p+1)}-${a*p})*${b*(p+1)}/${a*(p+1)}`)});
+
+// V568: stereometry, exact lengths and ratios.
+const x568=s=>tx558(s);
+const triple568=n=>{let m=n(2,12),j=n(1,m-1),t=n(1,12);return [(m*m-j*j)*t,2*m*j*t,(m*m+j*j)*t]};
+tier('pll4-lineplane:0 plt4-lineplane:0',({n,k})=>{let [h,r,l]=triple568(n);if(k===1)return out(`Odcinek AP ma długość ${l}, a jego rzut AH ma długość ${r}. Oblicz wysokość PH.`,h,x568(String.raw`PH=\sqrt{${l}^2-${r}^2}`),`sqrt(${l}**2-${r}**2)`);if(k===2)return out(`Odcinek AP ma długość ${l}, a wysokość PH wynosi ${h}. Oblicz sinus kąta nachylenia AP do płaszczyzny.`,frac(h,l),x568(String.raw`\sin\alpha=\frac{${h}}{${l}}`),`${h}/${l}`);if(k===3)return out(`Wysokość PH=${h}, rzut AH=${r}. Oblicz tangens kąta PAH.`,frac(h,r),x568(String.raw`\tan\alpha=\frac{${h}}{${r}}`),`${h}/${r}`);let u=n(2,50);return out(`Odcinek ma długość ${2*u} i tworzy z płaszczyzną kąt 30°. Oblicz odległość jego górnego końca od płaszczyzny, jeśli dolny koniec leży w tej płaszczyźnie.`,u,x568(String.raw`h=${2*u}\sin30^\circ=${u}`),`${2*u}/2`)});
+tier('pll4-dihedral:0 plt4-dihedral:0',({n,k})=>{let [h,r,l]=triple568(n);const pre=`Ostrosłup prawidłowy czworokątny ma bok podstawy ${2*r} i wysokość ${h}. `;if(k===1)return out(pre+`Oblicz wysokość ściany bocznej.`,l,x568(String.raw`l=\sqrt{${h}^2+${r}^2}`),`sqrt(${h}**2+${r}**2)`);if(k===2)return out(pre+`Oblicz tangens kąta ściany bocznej z podstawą.`,frac(h,r),x568(String.raw`\tan\alpha=\frac{${h}}{${r}}`),`${h}/${r}`);if(k===3)return out(pre+`Oblicz sinus kąta ściany bocznej z podstawą.`,frac(h,l),x568(String.raw`\sin\alpha=\frac{${h}}{\sqrt{${h}^2+${r}^2}}`),`${h}/sqrt(${h}**2+${r}**2)`);return out(`Ostrosłup prawidłowy czworokątny ma wysokość ściany bocznej ${l} oraz bok podstawy ${2*r}. Oblicz wysokość ostrosłupa.`,h,x568(String.raw`h=\sqrt{${l}^2-${r}^2}`),`sqrt(${l}**2-${r}**2)`)});
+tier('pll4-sections:0 plt4-sections:0',({n,k})=>{let [a,b,d]=triple568(n),h=n(2,25),u=n(2,25),v=n(2,8);if(k===1)return out(`Prostopadłościan ma podstawę ${a} × ${b} i wysokość ${h}. Oblicz pole pionowego przekroju przez przekątną podstawy.`,d*h,x568(String.raw`P=${h}\sqrt{${a}^2+${b}^2}`),`${h}*sqrt(${a}**2+${b}**2)`);if(k===2)return out(`Sześcian ma krawędź ${u}. Podaj współczynnik przy ${x568(String.raw`\sqrt2`)} w polu pionowego przekroju przez przekątną podstawy.`,u*u,x568(String.raw`P=${u}^2\sqrt2`),`${u}**2`);if(k===3)return out(`Ostrosłup ma pole podstawy ${u*v*v} i wysokość ${v*h}. Przekrój równoległy do podstawy leży ${h} od wierzchołka. Oblicz pole przekroju.`,u,x568(String.raw`P=${u*v*v}\left(\frac{${h}}{${v*h}}\right)^2`),`${u*v*v}*(${h}/${v*h})**2`);return out(`Ostrosłup ma objętość ${u*v**3}. Płaszczyzna równoległa do podstawy przecina wysokość w odległości ${h} od wierzchołka. Wysokość całej bryły to ${v*h}. Oblicz objętość mniejszego ostrosłupa przy wierzchołku.`,u,x568(String.raw`V_2=${u*v**3}\left(\frac{${h}}{${v*h}}\right)^3`),`${u*v**3}*(${h}/${v*h})**3`)});
+tier('pll4-cones:0 plt4-cones:0',({n,k})=>{let [r,h,l]=triple568(n),t=n(2,30),v=n(2,8),u=n(1,v-1);const pre=`Stożek ma promień ${r} i wysokość ${h}. `;if(k===1)return out(pre+`Oblicz tworzącą.`,l,x568(String.raw`l=\sqrt{${r}^2+${h}^2}`),`sqrt(${r}**2+${h}**2)`);if(k===2)return out(pre+`Oblicz pole przekroju osiowego.`,r*h,x568(String.raw`P=${r}\cdot${h}`),`${r}*${h}`);if(k===3)return out(pre+`Podaj współczynnik przy ${x568(String.raw`\pi`)} w objętości stożka.`,frac(r*r*h,3),x568(String.raw`V=\frac13\pi\cdot${r}^2\cdot${h}`),`${r}**2*${h}/3`);return out(`Stożek ma promień podstawy ${v*t} oraz wysokość ${v*h}. Przekrój równoległy do podstawy znajduje się ${u*h} od wierzchołka. Oblicz promień przekroju.`,u*t,x568(String.raw`r_d=${v*t}\cdot\frac{${u*h}}{${v*h}}`),`${v*t}*${u*h}/${v*h}`)});
+tier('pll4-spheres:0 plt4-spheres:0',({n,k})=>{let [d,r,R]=triple568(n);if(k===1)return out(`Kula ma promień ${R}, a płaszczyzna przekroju leży ${d} od środka. Oblicz promień przekroju.`,r,x568(String.raw`r=\sqrt{${R}^2-${d}^2}`),`sqrt(${R}**2-${d}**2)`);if(k===2)return out(`Kula ma promień ${R}, a płaszczyzna przekroju leży ${d} od środka. Podaj współczynnik przy ${x568(String.raw`\pi`)} w polu przekroju.`,r*r,x568(String.raw`P=\pi(${R}^2-${d}^2)`),`${R}**2-${d}**2`);if(k===3)return out(`Kula ma promień ${R}. Podaj współczynnik przy ${x568(String.raw`\pi`)} w jej objętości.`,frac(4*R**3,3),x568(String.raw`V=\frac43\pi\cdot${R}^3`),`4*${R}**3/3`);return out(`Kula ma promień ${R}, a koło przekroju promień ${r}. Oblicz odległość płaszczyzny przekroju od środka.`,d,x568(String.raw`d=\sqrt{${R}^2-${r}^2}`),`sqrt(${R}**2-${r}**2)`)});
+tier('pll4-perpendiculars:0 plt4-perpendiculars:0',({n,k})=>{let [h,r,l]=triple568(n),t=n(2,25);if(k===1)return out(`Punkt P jest ${h} nad płaszczyzną, a jego rzut H leży ${r} od prostej m w tej płaszczyźnie. Oblicz odległość P od m.`,l,x568(String.raw`PA=\sqrt{${h}^2+${r}^2}`),`sqrt(${h}**2+${r}**2)`);if(k===2)return out(`Odległość P od prostej m w płaszczyźnie wynosi ${l}, a od płaszczyzny ${h}. Oblicz odległość rzutu H od m.`,r,x568(String.raw`HA=\sqrt{${l}^2-${h}^2}`),`sqrt(${l}**2-${h}**2)`);if(k===3)return out(`Odległość P od prostej m w płaszczyźnie wynosi ${l}, a odległość rzutu H od m to ${r}. Oblicz odległość P od płaszczyzny.`,h,x568(String.raw`PH=\sqrt{${l}^2-${r}^2}`),`sqrt(${l}**2-${r}**2)`);return out(`Punkt P jest ${h} nad płaszczyzną, a jego rzut H leży ${r} od prostej m. Punkt A to rzut H na m, B leży na m i AB=${t}. Oblicz kwadrat długości PB.`,l*l+t*t,x568(String.raw`PB^2=PH^2+HA^2+AB^2=${h}^2+${r}^2+${t}^2`),`${h}**2+${r}**2+${t}**2`)});
+
+// V569: primary-school practical arithmetic and geometric reasoning.
+const x569=s=>tx558(s);
+tier('pl5-angles:0',({n,k})=>{let a=n(12,85),b=n(5,70),c=n(10,80);if(k===1)return out(`Kąt prosty podzielono na dwa kąty. Jeden ma ${a}°. Oblicz miarę drugiego w stopniach.`,90-a,x569(String.raw`90^\circ-${a}^\circ=${90-a}^\circ`),`90-${a}`);if(k===2)return out(`Jeden z kątów przyległych ma ${a}°. Oblicz miarę drugiego w stopniach.`,180-a,x569(String.raw`180^\circ-${a}^\circ=${180-a}^\circ`),`180-${a}`);if(k===3)return out(`Trzy kąty wokół punktu mają miary ${a}°, ${b}° i x. Oblicz x w stopniach.`,360-a-b,x569(String.raw`x=360^\circ-${a}^\circ-${b}^\circ`),`360-${a}-${b}`);return out(`Dwusieczna kąta o mierze ${2*c}° dzieli go na dwa równe kąty. Podaj miarę jednego w stopniach.`,c,x569(String.raw`\frac{${2*c}^\circ}{2}=${c}^\circ`),`${2*c}/2`)});
+tier('pl5-quadrilaterals:0',({n,k})=>{let a=n(3,60),b=n(3,50),c=n(35,110);if(k===1)return out(`Romb ma bok ${a} cm. Oblicz obwód w cm.`,4*a,x569(String.raw`P=4\cdot${a}`),`4*${a}`);if(k===2)return out(`Prostokąt ma obwód ${2*(a+b)} cm i jeden bok ${a} cm. Oblicz drugi bok w cm.`,b,x569(String.raw`b=\frac{${2*(a+b)}}2-${a}`),`${2*(a+b)}/2-${a}`);if(k===3)return out(`Jeden kąt równoległoboku ma ${c}°. Oblicz miarę kąta sąsiedniego w stopniach.`,180-c,x569(String.raw`180^\circ-${c}^\circ`),`180-${c}`);let u=n(61,110),v=n(61,110),w=n(61,110);return out(`Trzy kąty wypukłego czworokąta mają miary ${u}°, ${v}° i ${w}°. Oblicz miarę czwartego w stopniach.`,360-u-v-w,x569(String.raw`360^\circ-${u}^\circ-${v}^\circ-${w}^\circ`),`360-${u}-${v}-${w}`)});
+tier('pl6-constructions:0',({n,k})=>{let a=n(4,70),b=n(10,85),t=n(3,50);if(k===1)return out(`Odcinek AB ma ${2*a} cm. Symetralna przecina go w M. Oblicz AM w cm.`,a,x569(String.raw`AM=\frac{${2*a}}2`),`${2*a}/2`);if(k===2)return out(`Punkt P leży na symetralnej AB. Odległość PA wynosi ${a} cm. Oblicz PB w cm.`,a,x569(String.raw`PB=PA=${a}`),`${a}`);if(k===3)return out(`Dwusieczna kąta dzieli go na części o mierze ${b}°. Oblicz miarę całego kąta w stopniach.`,2*b,x569(String.raw`\alpha=2\cdot${b}^\circ`),`2*${b}`);return out(`Punkt M jest środkiem odcinka AB i AM=${t} cm. Podaj najmniejszą całkowitą długość promienia w cm, większą od połowy AB, aby łuki z A i B miały dwa punkty wspólne.`,t+1,x569(String.raw`r>${t},\quad r_{\min}=${t+1}`),`${t}+1`)});
+tier('pl5-measure:0',({n,k})=>{let a=n(2,50),b=n(1,99);if(k===1)return out(`Zamień ${a} m ${b} cm na centymetry.`,100*a+b,x569(String.raw`${a}\cdot100+${b}`),`${a}*100+${b}`);if(k===2)return out(`Zamień ${a} kg ${b} dag na gramy.`,1000*a+10*b,x569(String.raw`${a}\cdot1000+${b}\cdot10`),`${a}*1000+${b}*10`);if(k===3)return out(`Zamień ${a} m² na centymetry kwadratowe.`,10000*a,x569(String.raw`${a}\cdot100^2`),`${a}*10000`);let c=n(1,9);return out(`Do naczynia wlano ${c} l i ${b*10} ml wody. Ile mililitrów jest w naczyniu?`,1000*c+b*10,x569(String.raw`${c}\cdot1000+${b*10}`),`${c}*1000+${b*10}`)});
+tier('pl5-calendar:0',({n,k})=>{let a=n(1,20),b=n(1,59);if(k===1)return out(`Ile minut to ${a} h ${b} min?`,60*a+b,x569(String.raw`${a}\cdot60+${b}`),`${a}*60+${b}`);if(k===2)return out(`Ile sekund to ${a} min ${b} s?`,60*a+b,x569(String.raw`${a}\cdot60+${b}`),`${a}*60+${b}`);if(k===3){let d=n(1,6);return out(`Wycieczka trwa ${a} tygodni i ${d} dni. Ile dni trwa?`,7*a+d,x569(String.raw`${a}\cdot7+${d}`),`${a}*7+${d}`)};let h=n(1,5),m=n(1,59);return out(`Podróż zaczyna się o 23:${String(b).padStart(2,'0')} i kończy następnego dnia o 0${h}:${String(m).padStart(2,'0')}. Ile minut trwa podróż?`,60-b+60*h+m,x569(String.raw`(60-${b})+${h}\cdot60+${m}`),`60-${b}+60*${h}+${m}`)});
+tier('pl6-motion:0',({n,k})=>{let v=6*n(2,20),m=10*n(1,11),h=n(2,20),u=n(3,12);if(k===1)return out(`Samochód jedzie ze stałą prędkością ${v} km/h przez ${h} h. Ile kilometrów przejedzie?`,v*h,x569(String.raw`s=${v}\cdot${h}`),`${v}*${h}`);if(k===2)return out(`Rowerzysta pokonał ${v*h} km w ${h} h. Oblicz średnią prędkość w km/h.`,v,x569(String.raw`v=\frac{${v*h}}{${h}}`),`${v*h}/${h}`);if(k===3)return out(`Pojazd jedzie ${v} km/h przez ${m} min. Ile kilometrów przejedzie?`,v*m/60,x569(String.raw`s=${v}\cdot\frac{${m}}{60}`),`${v}*${m}/60`);return out(`Pojazd przejechał ${v*u} km w ${u-1} h jazdy i miał postój 1 h. Oblicz średnią prędkość całej podróży w km/h.`,v,x569(String.raw`v_{\rm śr}=\frac{${v*u}}{${u-1}+1}`),`${v*u}/(${u-1}+1)`)});
+tier('pl7-arithproof:0',({n,k})=>{let a=n(2,80),b=n(2,75),m=n(3,12);if(k===1)return out(`Liczba parzysta ma postać 2k. Dla k=${a} oblicz tę liczbę.`,2*a,x569(String.raw`2\cdot${a}`),`2*${a}`);if(k===2)return out(`Suma liczb nieparzystych ${2*a+1} i ${2*b+1} ma postać 2k. Oblicz k.`,a+b+1,x569(String.raw`k=\frac{${2*a+1}+${2*b+1}}2`),`(${2*a+1}+${2*b+1})/2`);if(k===3)return out(`Trzy kolejne liczby całkowite zaczynają się od ${a}. Ich suma to 3k. Oblicz k.`,a+1,x569(String.raw`k=\frac{${a}+${a+1}+${a+2}}3`),`(${a}+${a+1}+${a+2})/3`);return out(`Liczby ${m*a} i ${m*b} są podzielne przez ${m}. Ich suma ma postać ${m}k. Oblicz k.`,a+b,x569(String.raw`k=\frac{${m*a}+${m*b}}{${m}}`),`(${m*a}+${m*b})/${m}`)});
+tier('pl8-geoproof:0',({n,k})=>{let a=n(12,78),b=n(20,80),c=n(5,85);if(k===1)return out(`Trójkąt równoramienny ma kąty przy podstawie po ${a}°. Oblicz kąt przy wierzchołku w stopniach.`,180-2*a,x569(String.raw`180^\circ-2\cdot${a}^\circ`),`180-2*${a}`);if(k===2)return out(`Kąt zewnętrzny trójkąta ma miarę ${a+b}°. Jeden z dwóch niesąsiednich kątów wewnętrznych ma ${a}°. Oblicz drugi w stopniach.`,b,x569(String.raw`${a+b}^\circ-${a}^\circ`),`${a+b}-${a}`);if(k===3)return out(`Dwie proste równoległe przecięto sieczną. Jeden z kątów naprzemianległych ma ${a}°. Oblicz miarę kąta przyległego do drugiego kąta naprzemianległego w stopniach.`,180-a,x569(String.raw`180^\circ-${a}^\circ`),`180-${a}`);return out(`Trójkąt równoramienny ma kąt przy wierzchołku ${2*c}°. Oblicz miarę kąta przy podstawie w stopniach.`,90-c,x569(String.raw`\frac{180^\circ-${2*c}^\circ}{2}`),`(180-${2*c})/2`)});
+
+// V570: last five content gaps from V555. Cross-edition navigation handled separately.
+const x570=s=>tx558(s);
+tier('ua9-systemmodel:0',({n,k})=>{let a=n(2,35),b=a+n(1,35),s=a+b,p=a*b;if(k===1)return out(`Периметр прямокутника ${2*s} м, площа ${p} м². Знайди коротшу сторону в метрах.`,a,x570(String.raw`x+y=${s},\ xy=${p};\ x^2-${s}x+${p}=0;\ x_1=${a},\ x_2=${b}`),`(${s}-sqrt(${s}**2-4*${p}))/2`);if(k===2)return out(`Добуток двох натуральних чисел ${p}, сума ${s}. Знайди більше число.`,b,x570(String.raw`x^2-${s}x+${p}=0;\ x_1=${a},\ x_2=${b}`),`(${s}+sqrt(${s}**2-4*${p}))/2`);if(k===3)return out(`Різниця двох додатних чисел ${b-a}, добуток ${p}. Знайди менше число.`,a,x570(String.raw`x(x+${b-a})=${p};\ x=${a}>0`),`(-${b-a}+sqrt(${b-a}**2+4*${p}))/2`);return out(`Дві додатні величини мають суму ${s}, сума їх квадратів ${a*a+b*b}. Знайди їхній добуток.`,p,x570(String.raw`2xy=(x+y)^2-(x^2+y^2)=${s}^2-${a*a+b*b};\ xy=${p}`),`(${s}**2-${a*a+b*b})/2`)});
+tier('ua11-setops:0',({n,k})=>{let a=n(3,60),b=n(3,60),c=n(1,25);if(k===1)return out(`Множина A містить ${a+c} елементів, множина B містить ${b+c}, перетин містить ${c}. Скільки елементів в об'єднанні?`,a+b+c,x570(String.raw`|A\cup B|=${a+c}+${b+c}-${c}`),`${a+c}+${b+c}-${c}`);if(k===2)return out(`Множина A містить ${a+c} елементів, її перетин із B містить ${c}. Скільки елементів належить A, але не B?`,a,x570(String.raw`|A\setminus B|=${a+c}-${c}`),`${a+c}-${c}`);if(k===3)return out(`У множинах A і B відповідно ${a+c} і ${b+c} елементів, а в об'єднанні ${a+b+c}. Скільки елементів у перетині?`,c,x570(String.raw`|A\cap B|=${a+c}+${b+c}-${a+b+c}`),`${a+c}+${b+c}-${a+b+c}`);return out(`У групі ${a+b+c+n(1,20)} учнів. ${a+c} обрали алгебру, ${b+c} — геометрію, ${c} — обидва гуртки. Скільки обрали рівно один гурток?`,a+b,x570(String.raw`${a+c}+${b+c}-2\cdot${c}`),`${a+c}+${b+c}-2*${c}`)});
+tier('pll2-trigobtuse:0 plt2-trigobtuse:0',({n,k})=>{let a=2*n(2,55),b=2*n(2,55);if(k===1)return out(`Oblicz ${a} · cos 120°.`,-a/2,x570(String.raw`${a}\cdot(-\frac12)=-${a/2}`),`-${a}/2`);if(k===2)return out(`Oblicz ${a} · sin 150° + ${b} · cos 120°.`,(a-b)/2,x570(String.raw`${a}\cdot\frac12-${b}\cdot\frac12`),`(${a}-${b})/2`);if(k===3)return out(`Oblicz ${a} · tg 135° + ${b} · sin 90°.`,b-a,x570(String.raw`-${a}+${b}`),`${b}-${a}`);return out(`Oblicz ${a} · sin² 150° + ${b} · cos² 150°.`,frac(a+3*b,4),x570(String.raw`${a}\cdot\frac14+${b}\cdot\frac34`),`(${a}+3*${b})/4`)});
+tier('pll3-seqmono:0 plt3-seqmono:0',({n,k})=>{let a=n(1,40),r=n(1,25),q=n(2,20),t=n(3,25);if(k===1)return out(`Ciąg arytmetyczny ma dwa kolejne wyrazy ${a+r} i ${a}. Oblicz różnicę.`,-r,x570(String.raw`r=${a}-${a+r}=-${r}`),`${a}-${a+r}`);if(k===2)return out(`Ciąg geometryczny ma dwa kolejne wyrazy ${a} i ${a*q}. Oblicz iloraz.`,q,x570(String.raw`q=\frac{${a*q}}{${a}}=${q}`),`${a*q}/${a}`);if(k===3)return out(`Ciąg arytmetyczny ma pierwszy wyraz ${a} i różnicę ${r}. Który wyraz ma wartość ${a+(t-1)*r}? Podaj numer wyrazu.`,t,x570(String.raw`${a}+(n-1)${r}=${a+(t-1)*r};\ n=${t}`),`(${a+(t-1)*r}-${a})/${r}+1`);return out(`Dany jest ciąg aₙ = n² − ${2*t}n dla n = 1, 2, 3, … . Ile pierwszych przejść od aₙ do aₙ₊₁ jest malejących?`,t-1,x570(String.raw`a_{n+1}-a_n=2n+1-${2*t}<0\ \Longleftrightarrow\ n\le${t-1}`),`${t}-1`)});
+tier('pll3-weightedmean:0 plt3-weightedmean:0',({n,k})=>{let a=n(1,15),b=a+n(1,20),w=n(1,9),v=n(1,9);if(k===1)return out(`Wartość ${a} ma wagę ${w}, wartość ${b} ma taką samą wagę. Oblicz średnią ważoną.`,(a+b)/2,x570(String.raw`\frac{${a}+${b}}2`),`(${a}+${b})/2`);if(k===2)return out(`Wartość ${a} ma wagę ${w}, wartość ${b} ma wagę ${v}. Oblicz średnią ważoną (dokładnie).`,frac(a*w+b*v,w+v),x570(String.raw`\frac{${a}\cdot${w}+${b}\cdot${v}}{${w}+${v}}`),`(${a}*${w}+${b}*${v})/(${w}+${v})`);if(k===3){let c=b+n(1,10),u=n(1,9);return out(`Wartości ${a}, ${b}, ${c} mają odpowiednio wagi ${w}, ${v}, ${u}. Oblicz średnią ważoną (dokładnie).`,frac(a*w+b*v+c*u,w+v+u),x570(String.raw`\frac{${a}\cdot${w}+${b}\cdot${v}+${c}\cdot${u}}{${w}+${v}+${u}}`),`(${a}*${w}+${b}*${v}+${c}*${u})/(${w}+${v}+${u})`)};let m=frac(a*w+b*v,w+v);return out(`Średnia ważona dwóch wartości wynosi ${x570(String.raw`\frac{${a*w+b*v}}{${w+v}}`)}. Pierwsza wartość to ${a} z wagą ${w}, druga ma wagę ${v}. Oblicz drugą wartość.`,b,x570(String.raw`x=\frac{${a*w+b*v}-${a}\cdot${w}}{${v}}=${b}`),`(${a*w+b*v}-${a}*${w})/${v}`)});
+
+// V579: level-specific secondary-school algebra. All answers retain numeric contract.
+const x579=s=>tx558(s), f579=(a,b)=>String.raw`\frac{${a}}{${b}}`, S579=(v)=>v<0?`-${-v}`:`+${v}`, par579=v=>v<0?`(${v})`:`${v}`;
+const authored579=new Set('linearineq9:0 linearineq9:1 linearineq9:2 rational8:0 rational8:1 rational8:5 quadratic8:1 quadratic8:2 quadratic8:5 vieta8:0 vieta8:4 quadraticineq9:0 quadraticineq9:4'.split(' '));
+function hint579(key){if(key.startsWith('linearineq'))return 'Зведи доданки з x в одну частину. При діленні на від’ємне число зміни знак нерівності.';if(key.startsWith('rational'))return 'Спочатку виключи нулі знаменника; після перетворень перевір ОДЗ.';if(key.startsWith('vieta'))return 'Застосуй суму та добуток коренів, враховуючи старший коефіцієнт.';if(key.startsWith('quadraticineq'))return 'Знайди нулі, визнач знаки на проміжках і перевір, чи належать кінці розв’язку.';return 'Запиши рівняння у стандартній формі. Перевір отримані корені та зміст задачі.';}
+tier('linearineq9:0 linearineq9:1 linearineq9:2',({n,k,key})=>{
+ let a=n(2,17),b=n(2,19),c=n(1,13),z=n(-24,24),rhs,left,eq,sol;
+ const ask=' Введи скінченну межу проміжку розв’язків.';
+ if(key.endsWith(':0')){
+  if(k===1){left=`${a}x${S579(b)}`;rhs=a*z+b;eq=`${left}<${rhs}`;sol=`x<${z}`;}
+  else if(k===2){left=`${a+c}x-${b}`;rhs=`${c}x${S579(a*z-b)}`;eq=`${left}\\le ${rhs}`;sol=`x\\le ${z}`;}
+  else if(k===3){left=`-${a}x+${b}`;rhs=`${c}x${S579(b-(a+c)*z)}`;eq=`${left}>${rhs}`;sol=`x<${z}`;}
+  else{eq=`-${a}x+${b}<${b-a*z}`;sol=`x>${z}`;}
+ }else if(key.endsWith(':1')){
+  if(k===1){eq=`${a}(x+${b})<${a*(z+b)}`;sol=`x<${z}`;}
+  else if(k===2){eq=`${a}(x-${b})+${c}\\le ${a*(z-b)+c}`;sol=`x\\le ${z}`;}
+  else if(k===3){eq=`${a+c}(x+${b})>${c}(x-${b})${S579(a*z+(a+2*c)*b)}`;sol=`x>${z}`;}
+  else{eq=`-${a}(x-${b})<${-a*(z-b)}`;sol=`x>${z}`;}
+ }else{
+  if(k===1){eq=`${f579('x+'+b,a)}<${f579(z+b,a)}`;sol=`x<${z}`;}
+  else if(k===2){eq=`${f579('x-'+b,a)}+${c}\\le ${f579(z-b+a*c,a)}`;sol=`x\\le ${z}`;}
+  else if(k===3){eq=`${f579('x+'+b,a)}-${f579('x-'+c,a+1)}>${f579(z+(a+1)*b+a*c,a*(a+1))}`;sol=`x>${z}`;}
+  else{eq=`${f579('-x+'+b,a)}<${f579(b-z,a)}`;sol=`x>${z}`;}
+ }
+ if(k===4){const lo=z-n(2,12),hi=z+n(13,25),v=hi-z;return out('Учень не змінив напрям нерівності після ділення на від’ємний коефіцієнт. Скільки цілих x на відрізку '+x579(`[${lo};${hi}]`)+' задовольняють '+x579(eq)+'?',v,'Після ділення на від’ємний коефіцієнт змінюємо знак: '+x579(sol)+'. На заданому відрізку: '+x579(`${hi}-(${z})=${v}`)+'.',`${hi}-(${z})`);}
+ const q='Розв’яжи нерівність '+x579(eq)+'.'+ask;
+ return out(q,z,'Зведи подібні доданки, помнож на додатний спільний знаменник (якщо є). '+(k===4||k===3&&key.endsWith(':0')?'Під час ділення на від’ємний коефіцієнт знак змінюється. ':'')+x579(sol)+'. Межа: '+x579(`${z}`)+'.',`${z}`);
+});
+tier('rational8:0',({n,k})=>{let a=n(1,32),b=a+n(1,21),c=n(1,14),expr,q,v,s;
+ if(k===1){expr=f579(c,`x-${a}`);q='Яке значення x виключено з ОДЗ виразу ';v=a;s=`x-${a}=0\\Rightarrow x=${a}`;}
+ else if(k===2){expr=f579(c,`(x-${a})(x-${b})`);q='Знайди більше з двох значень, виключених з ОДЗ виразу ';v=b;s=`x\\ne ${a},\\quad x\\ne ${b}`;}
+ else if(k===3){expr=f579(c,`(x-${a})(x+${b})`);q='Скільки цілих x належать ОДЗ виразу '+x579(expr)+` на відрізку `+x579(`[${-b-c};${a+c}]`)+`?`;v=a+b+2*c-1;s=`${a+b+2*c+1}-2=${v}`;return out(q,v,'Вилучаємо два нулі знаменника: '+x579(`-${b},${a}`)+'. '+x579(s),`${a+b+2*c+1}-2`);}
+ else{expr=f579(`(x-${a})(x+${c})`,`(x-${a})(x-${b})`);q='Учень скоротив спільний множник і забув про одне обмеження. Яке додаткове значення x, крім '+x579(`${b}`)+', треба виключити з ОДЗ початкового виразу ';v=a;s=`x\\ne ${a},\\quad x\\ne ${b}`;}
+ return out(q+x579(expr)+'?',v,'Знаменник не дорівнює нулю. '+x579(s),`${v}`);
+});
+tier('rational8:1',({n,k})=>{let a=n(2,17),b=n(1,19),c=n(1,16),p=n(2,23),expr,v,sol;
+ if(k===1){expr=f579(`${a}x^2+${a*b}x`,`${a}x`);v=p+b;sol=`x+${b}`;}
+ else if(k===2){expr=f579(`x^2-${b*b}`,`x+${b}`);v=p-b;sol=`x-${b}`;}
+ else if(k===3){expr=f579(`(x-${b})(x+${c})^2`,`(x-${b})(x+${c})`);p=b+p;v=p+c;sol=`x+${c}`;}
+ else{expr=f579(`${a}x+${a*b}`,`${a}`);v=p+b;sol=`x+${b}`;}
+ let q=(k===4?'Учень помилково скоротив множник лише в першому доданку чисельника. Спрости правильно ':'Спрости дріб ')+x579(expr)+'. Обчисли його значення при '+x579(`x=${p}`)+'.';
+ return out(q,v,'Розклади чисельник на множники, скороти спільні ненульові множники. Отримуємо '+x579(sol)+'. Підставляємо '+x579(`x=${p}`)+': '+x579(`${sol}=${v}`.replace('x',String(p)))+'.',`${v}`);
+});
+tier('rational8:5',({n,k})=>{let a=n(2,17),b=n(1,18),c=n(2,21),p=n(1,20),eq,v,s;
+ if(k===1){eq=`${f579(a*c,`x+${b}`)}=${a}`;v=c-b;s=`x+${b}=${c}\\Rightarrow x=${v}`;}
+ else if(k===2){eq=`${f579(a,`x-${b}`)}=${f579(a,c)}`;v=b+c;s=`x-${b}=${c}\\Rightarrow x=${v}`;}
+ else if(k===3){eq=`${f579(`x+${p}`,`x-${b}`)}=${f579(b+c+p,c)}`;v=b+c;s=`${c}(x+${p})=${b+c+p}(x-${b})\\Rightarrow x=${v}`;}
+ else{eq=`${f579(`(x-${b})(x-${b+c})`,`x-${b}`)}=0`;v=b+c;s=`x\\ne ${b};\\quad x-${b+c}=0\\Rightarrow x=${v}`;}
+ return out((k===4?'Учень прирівняв чисельник до нуля й записав обидва корені, не перевіривши ОДЗ. Знайди єдиний допустимий корінь рівняння ':'Розв’яжи рівняння ')+x579(eq)+'.',v,'Виключи нулі знаменника. '+x579(s)+'. Підстановка підтверджує, що знаменник ненульовий.',`${v}`);
+});
+tier('quadratic8:1',({n,k})=>{let a=n(2,16),b=n(2,25),eq,v,s;
+ if(k===1){eq=`${a}x^2=${a*b*b}`;v=b;s=`x^2=${b*b}\\Rightarrow x=\\pm ${b}`;}
+ else if(k===2){eq=`${a}x^2-${a*b}x=0`;v=b;s=`${a}x(x-${b})=0\\Rightarrow x=0\\lor x=${b}`;}
+ else if(k===3){let c=n(1,12);eq=`${a+c}x^2+${a*b}x=${c}x^2`;v=-b;s=`${a}x^2+${a*b}x=0\\Rightarrow ${a}x(x+${b})=0\\Rightarrow x=0\\lor x=-${b}`;}
+ else{eq=`${a}x^2-${a*b}x=0`;v=0;s=`${a}x(x-${b})=0\\Rightarrow x=0\\lor x=${b}`;}
+ return out((k===4?'Учень поділив обидві частини на x і втратив один корінь. Вкажи втрачений корінь рівняння ':'Знайди '+(k===1?'додатний':'ненульовий')+' корінь рівняння ')+x579(eq)+'.',v,x579(s)+'. '+(k===4?'Ділення на x виключає можливість x=0.':''),`${v}`);
+});
+tier('quadratic8:2',({n,k})=>{let a=n(2,12),b=n(1,24),c=n(1,25),eq,v,s;
+ if(k===1){eq=`${a}x^2+${b}x+${c}=0`;v=b*b-4*a*c;s=`D=${b}^2-4\\cdot${a}\\cdot${c}=${v}`;}
+ else if(k===2){eq=`${a}x^2-${b}x-${c}=0`;v=b*b+4*a*c;s=`D=(-${b})^2-4\\cdot${a}\\cdot(-${c})=${v}`;}
+ else if(k===3){eq=`${a}x^2+${b}x+m=0`;b=2*a*b;eq=`${a}x^2+${b}x+m=0`;v=b*b/(4*a);s=`D=${b}^2-4\\cdot${a}m=0\\Rightarrow m=${v}`;return out('За якого m рівняння '+x579(eq)+' має рівно один дійсний корінь?',v,x579(s),`${b}**2/(4*${a})`);}
+ else{eq=`${a}x^2-${b}x+${c}=0`;v=b*b-4*a*c;s=`D=(-${b})^2-4\\cdot${a}\\cdot${c}=${v}`;}
+ return out((k===4?'Учень записав D=b²+4ac. Обчисли правильний дискримінант рівняння ':'Обчисли дискримінант рівняння ')+x579(eq)+'.',v,x579(s),`${v}`);
+});
+tier('quadratic8:5',({n,k})=>{let a=n(2,75),b=n(1,17),s=a+b,q,v,ex;
+ if(k===1){q=`Довжина прямокутника на ${b} см більша за ширину, площа ${a*s} см². Знайди ширину в сантиметрах.`;v=a;ex=`x(x+${b})=${a*s}\\Rightarrow x=${a}\\lor x=-${s}`;}
+ else if(k===2){q=`Добуток двох послідовних натуральних чисел дорівнює ${a*(a+1)}. Знайди більше число.`;v=a+1;ex=`x(x+1)=${a*(a+1)}\\Rightarrow x=${a}\\lor x=-${a+1}`;}
+ else if(k===3){q=`Прямокутна ділянка має периметр ${2*(a+s)} м і площу ${a*s} м². Знайди довшу сторону в метрах.`;v=s;ex=`x(${a+s}-x)=${a*s}\\Rightarrow x=${a}\\lor x=${s}`;}
+ else{q=`Ширина прямокутника x см, довжина на ${b} см більша, площа ${a*s} см². Учень вибрав від’ємний корінь. Знайди допустиму ширину в сантиметрах.`;v=a;ex=`x(x+${b})=${a*s}\\Rightarrow x=${a}\\lor x=-${s}`;}
+ return out(q,v,x579(ex)+'. Врахуй, що довжина та натуральне число додатні; обери потрібне значення.',`${v}`);
+});
+tier('vieta8:0 vieta8:4',({n,k,key})=>{let a=n(1,24),b=a+n(1,19),m=n(2,9),sum=a+b,prod=a*b,eq,v,s;
+ if(key.endsWith(':0')){
+  if(k===1){eq=`x^2-${sum}x+${prod}=0`;v=sum;s=`x_1+x_2=${sum}`;}
+  else if(k===2){eq=`${m}x^2-${m*sum}x+${m*prod}=0`;v=prod;s=`x_1x_2=\\frac{${m*prod}}{${m}}=${prod}`;}
+  else if(k===3){eq=`${m}x^2-${m*sum}x+${m*prod}=0`;v=sum*sum-2*prod;s=`x_1^2+x_2^2=(x_1+x_2)^2-2x_1x_2=${sum}^2-2\\cdot${prod}=${v}`;}
+  else{eq=`${m}x^2-${m*sum}x+${m*prod}=0`;v=sum;s=`x_1+x_2=-\\frac{-${m*sum}}{${m}}=${sum}`;}
+  return out((k===4?'Учень узяв суму коренів як -b, забувши поділити на a. Знайди правильну суму коренів рівняння ':k===3?'Не розв’язуючи рівняння, знайди суму квадратів його коренів ':k===2?'Знайди добуток коренів рівняння ':'Знайди суму коренів рівняння ')+x579(eq)+'.',v,x579(s),`${v}`);
+ }
+ if(k===1){eq=`x^2-${sum}x+p=0`;v=prod;s=`x_2=${sum}-${a}=${b};\\quad p=${a}\\cdot${b}=${v}`;}
+ else if(k===2){eq=`${m}x^2+px+${m*prod}=0`;v=-m*sum;s=`x_2=\\frac{${prod}}{${a}}=${b};\\quad p=-${m}(${a}+${b})=${v}`;}
+ else if(k===3){eq=`${m}x^2+px+${m*prod}=0`;v=m*sum;s=`x_2=-${b};\\quad p=-${m}(-${a}-${b})=${v}`;}
+ else{eq=`${m}x^2-${m*sum}x+p=0`;v=m*prod;s=`x_2=${sum}-${a}=${b};\\quad p=${m}\\cdot${a}\\cdot${b}=${v}`;}
+ return out((k===4?'Учень забув старший коефіцієнт у формулі Вієта. ':'')+'Один корінь рівняння '+x579(eq)+' дорівнює '+x579(`${k===3?-a:a}`)+'. Знайди p.',v,x579(s),`${v}`);
+});
+tier('quadraticineq9:0 quadraticineq9:4',({n,k,key})=>{let a=n(-22,22),b=a+n(2,23),m=n(2,8),strict=key.endsWith(':0'),L=`(x${S579(-a)})(x${S579(-b)})`,q,v,s;
+ if(k===1){q=`${L}${strict?'<':'\\le'}0`;v=b-a+(strict?-1:1);s=`x\\in ${strict?'(':'['}${a};${b}${strict?')':']'}`;}
+ else if(k===2){q=`-${m}${L}${strict?'>':'\\ge'}0`;v=b-a+(strict?-1:1);s=`x\\in ${strict?'(':'['}${a};${b}${strict?')':']'}`;}
+ else if(k===3){q=`${m}x^2${S579(-m*(a+b))}x${S579(m*a*b)}${strict?'<':'\\le'}0`;v=b-a+(strict?-1:1);s=`x\\in ${strict?'(':'['}${a};${b}${strict?')':']'}`;}
+ else{q=`${L}${strict?'>':'\\ge'}0`;v=2*n(1,12);let t=v/2;const lo=a-t,hi=b+t;v=2*t+(strict?0:2);return out('Учень вибрав внутрішній проміжок між коренями. Скільки цілих x на відрізку '+x579(`[${lo};${hi}]`)+' задовольняють нерівність '+x579(q)+'?',v,'Гілки параболи спрямовані вгору. Беремо зовнішні проміжки '+x579(strict?`x<${a}\\lor x>${b}`:`x\\le ${a}\\lor x\\ge ${b}`)+'. Після обмеження відрізком отримуємо '+v+' цілих чисел.',`${v}`);}
+ return out('Скільки цілих x задовольняють нерівність '+x579(q)+'?',v,'Нулі: '+x579(`x_1=${a},\\quad x_2=${b}`)+'. За знаками на проміжках '+x579(s)+'. Кількість цілих чисел: '+v+'.',`${v}`);
+});
+
+// V580: Ukrainian grade 9, distinct methods rather than magnitude-only levels.
+const x580=tx558, f580=f579, s580=S579;
+const authored580=new Set('arithmeticprogression9:0 arithmeticprogression9:3 arithmeticprogression9:4 arithmeticprogression9:5 geometricprogression9:0 geometricprogression9:1 geometricprogression9:2 geometricprogression9:5 systems9:0 systems9:1 systems9:2 systems9:3 systems9:4 systems9:5 quadraticfn9:0 quadraticfn9:1 quadraticfn9:2 quadraticfn9:3 quadraticfn9:4 quadraticfn9:5'.split(' '));
+function hint580(key){return key.startsWith('arithmetic')?'Використай aₙ=a₁+(n−1)d; для суми додай перший та останній члени.':key.startsWith('geometric')?'Використай bₙ=b₁qⁿ⁻¹; перевір знак знаменника і кількість множень.':key.startsWith('systems')?'Зверни увагу, яку саме координату, корінь або параметр треба знайти. Перевір підстановкою.':'Знайди вершину, нулі або потрібне значення функції. Врахуй знак старшого коефіцієнта.';}
+const res580=(q,a,sol)=>out(q,a,sol,String(a));
+const eq580=(a,b,c)=>`${a}x${s580(b)}y=${c}`;
+const sys580=(a,b)=>x580(String.raw`\begin{cases}${a},\\${b}.\end{cases}`);
+const pair580=(name,i,j)=>`${name}_{${i}}=${j}`;
+const data580=(...s)=>s.map(x580).join(', ');
+tier('arithmeticprogression9:0 arithmeticprogression9:3 arithmeticprogression9:4 arithmeticprogression9:5',({n,k,key})=>{
+ let a=n(2,35),d=n(2,19),j=n(3,18),l=n(2,8),m=j+l,at=i=>a+(i-1)*d,S=i=>i*(2*a+(i-1)*d)/2,q,v,sol;
+ const start=data580(`a_1=${a}`,`d=${d}`), two=data580(pair580('a',j,at(j)),pair580('a',m,at(m)));
+ switch(key.split(':')[1]){
+ case '0':
+ if(k===1){q=`Арифметична прогресія: ${start}. Знайди ${x580(`a_{${j}}`)}.`;v=at(j);sol=`a_{${j}}=${a}+(${j}-1)\\cdot${d}=${v}`;}
+ else if(k===2){q=`Три послідовні члени арифметичної прогресії: ${data580(`${a}`, 'x', `${a+2*d}`)}. Знайди x.`;v=a+d;sol=`x=${f580(a+'+'+(a+2*d),2)}=${v}`;}
+ else if(k===3){q=`В арифметичній прогресії ${two}. Знайди ${x580('a_1')}.`;v=a;sol=`d=${f580(at(m)+'-'+at(j),m+'-'+j)}=${d};\\quad a_1=${at(j)}-(${j}-1)\\cdot${d}=${a}`;}
+ else{q=`Учень вважає, що різниця арифметичної прогресії дорівнює сумі двох сусідніх членів. Дано ${data580(`a_1=${a}`,`a_2=${a+d}`)}. Знайди правильну різницю.`;v=d;sol=`d=a_2-a_1=${a+d}-${a}=${d}`;}
+ break;
+ case '3':
+ if(k===1){q=`В арифметичній прогресії ${data580(pair580('a',j,at(j)),`d=${d}`)}. Знайди перший член.`;v=a;sol=`a_1=${at(j)}-(${j}-1)\\cdot${d}=${a}`;}
+ else if(k===2){q=`В арифметичній прогресії ${two}. Знайди перший член.`;v=a;sol=`d=${f580(at(m)+'-'+at(j),m+'-'+j)}=${d};\\quad a_1=${at(j)}-(${j}-1)\\cdot${d}=${a}`;}
+ else if(k===3){q=`В арифметичній прогресії ${data580(pair580('S',j,S(j)),`d=${d}`)}. Знайди перший член.`;v=a;sol=`a_1=${f580('2\\cdot'+S(j),j+'') }-(${j}-1)\\cdot${d}\\quad\\text{усе поділити на 2};\\quad a_1=${a}`;sol=`2a_1=${f580('2\\cdot'+S(j),j)}-(${j}-1)\\cdot${d}=${2*a};\\quad a_1=${a}`;}
+ else{q=`Учень відняв nd замість (n−1)d. Дано ${data580(pair580('a',j,at(j)),`d=${d}`)}. Знайди правильний перший член.`;v=a;sol=`a_1=${at(j)}-(${j}-1)\\cdot${d}=${a}`;}
+ break;
+ case '4':
+ if(k===1){q=`Арифметична прогресія: ${start}. Знайди ${x580(`S_{${j}}`)}.`;v=S(j);sol=`S_{${j}}=${f580(j+'(2\\cdot'+a+'+('+j+'-1)\\cdot'+d+')',2)}=${v}`;}
+ else if(k===2){q=`Арифметична прогресія: ${data580(`a_1=${a}`,pair580('a',j,at(j)))}. Знайди ${x580(`S_{${j}}`)}.`;v=S(j);sol=`S_{${j}}=${f580(j+'('+a+'+'+at(j)+')',2)}=${v}`;}
+ else if(k===3){q=`Арифметична прогресія: ${start}. Знайди суму членів від ${j}-го до ${m}-го включно.`;v=S(m)-S(j-1);sol=`S_{${m}}-S_{${j-1}}=${S(m)}-${S(j-1)}=${v}`;}
+ else{q=`Учень забув поділити на 2, обчислюючи суму. Дано ${data580(`a_1=${a}`,pair580('a',j,at(j)))}. Знайди правильну суму перших ${j} членів.`;v=S(j);sol=`S_{${j}}=${f580(j+'('+a+'+'+at(j)+')',2)}=${v}`;}
+ break;
+ default:
+ if(k===1){q=`У першому ряду зали ${a} місць. У кожному наступному на ${d} більше. Скільки місць у ${j}-му ряду?`;v=at(j);sol=`a_{${j}}=${a}+(${j}-1)\\cdot${d}=${v}`;}
+ else if(k===2){q=`У першому ряду зали ${a} місць. У кожному наступному на ${d} більше. Скільки місць у перших ${j} рядах разом?`;v=S(j);sol=`S_{${j}}=${f580(j+'('+a+'+'+at(j)+')',2)}=${v}`;}
+ else if(k===3){q=`У першому ряду зали ${a} місць, а в кожному наступному на ${d} більше. У якому ряду ${at(j)} місць?`;v=j;sol=`n=1+${f580(at(j)+'-'+a,d)}=${j}`;}
+ else{q=`Учень помножив кількість місць останнього ряду на кількість рядів. У першому ряду ${a} місць, у кожному наступному на ${d} більше. Скільки місць насправді в перших ${j} рядах?`;v=S(j);sol=`S_{${j}}=${f580(j+'('+a+'+'+at(j)+')',2)}=${v}`;}
+ }
+ return res580(q,v,x580(sol));
+});
+tier('geometricprogression9:0 geometricprogression9:1 geometricprogression9:2 geometricprogression9:5',({n,k,key})=>{
+ let a=n(2,29),r=n(2,6),j=n(3,8),m=j+2,at=i=>a*r**(i-1),q,v,sol, start=data580(`b_1=${a}`,`q=${r}`);
+ switch(key.split(':')[1]){
+ case '0':
+ if(k===1){q=`Геометрична прогресія: ${start}. Знайди ${x580('b_2')}.`;v=at(2);sol=`b_2=${a}\\cdot${r}=${v}`;}
+ else if(k===2){q=`Три послідовні додатні члени геометричної прогресії: ${data580(`${a}`,'x',`${at(3)}`)}. Знайди x.`;v=at(2);sol=`x=\\sqrt{${a}\\cdot${at(3)}}=${v}`;}
+ else if(k===3){q=`Геометрична прогресія: ${data580(pair580('b',j,at(j)),`q=${r}`)}. Знайди перший член.`;v=a;sol=`b_1=${f580(at(j),r+'^{'+(j-1)+'}')}=${a}`;}
+ else{q=`Учень додає знаменник замість множення. Дано ${start}. Знайди правильне значення ${x580('b_3')}.`;v=at(3);sol=`b_3=${a}\\cdot${r}^2=${v}`;}
+ break;
+ case '1':
+ if(k===1){q=`Дано ${data580(`b_1=${a}`,`b_2=${at(2)}`)}. Знайди знаменник геометричної прогресії.`;v=r;sol=`q=${f580(at(2),a)}=${r}`;}
+ else if(k===2){q=`Дано ${data580(`b_1=${a}`,`b_2=${-at(2)}`)}. Знайди знаменник геометричної прогресії.`;v=-r;sol=`q=${f580(-at(2),a)}=${v}`;}
+ else if(k===3){q=`Дано ${data580(pair580('b',j,at(j)),pair580('b',m,at(m)))}. Знайди додатний знаменник геометричної прогресії.`;v=r;sol=`q=\\sqrt{${f580(at(m),at(j))}}=${r}`;}
+ else{q=`Учень знайшов різницю сусідніх членів замість їх частки. Дано ${data580(pair580('b',j,at(j)),pair580('b',j+1,at(j+1)))}. Знайди правильний знаменник.`;v=r;sol=`q=${f580(at(j+1),at(j))}=${r}`;}
+ break;
+ case '2':
+ if(k===1){q=`Геометрична прогресія: ${start}. Знайди ${x580(`b_{${j}}`)}.`;v=at(j);sol=`b_{${j}}=${a}\\cdot${r}^{${j-1}}=${v}`;}
+ else if(k===2){q=`Геометрична прогресія: ${data580(`b_1=${a}`,`q=${-r}`)}. Знайди ${x580(`b_{${j}}`)}.`;v=a*(-r)**(j-1);sol=`b_{${j}}=${a}\\cdot(-${r})^{${j-1}}=${v}`;}
+ else if(k===3){q=`Геометрична прогресія: ${data580(`b_2=${at(2)}`,`q=${r}`)}. Знайди ${x580(`b_{${j}}`)}.`;v=at(j);sol=`b_{${j}}=${at(2)}\\cdot${r}^{${j-2}}=${v}`;}
+ else{q=`Учень використав степінь n замість n−1. Дано ${start}. Знайди правильне значення ${x580(`b_{${j}}`)}.`;v=at(j);sol=`b_{${j}}=${a}\\cdot${r}^{${j-1}}=${v}`;}
+ break;
+ default:{let p=n(2,25),P=(n(2,50))*10000,years=n(2,3),up=100+p,down=100-p;
+ if(k===1){q=`Вклад ${P} грн збільшився на ${p}% за рік. Яка сума через рік?`;v=P*up/100;sol=`${P}\\cdot${f580(up,100)}=${v}`;}
+ else if(k===2){years=2;q=`Вклад ${P} грн щороку збільшується на ${p}% від поточної суми. Яка сума через 2 роки?`;v=P*up**2/10000;sol=`${P}\\cdot\\left(${f580(up,100)}\\right)^2=${v}`;}
+ else if(k===3){q=`Ціна ${P} грн зросла на ${p}%, а потім зменшилася на ${p}% від нової ціни. Яка кінцева ціна?`;v=P*up*down/10000;sol=`${P}\\cdot${f580(up,100)}\\cdot${f580(down,100)}=${v}`;}
+ else{q=`Учень вважає, що відсотки за два роки нараховуються лише на початковий вклад. Вклад ${P} грн, щорічний приріст ${p}% від поточної суми. Знайди правильну суму через два роки.`;v=P*up**2/10000;sol=`${P}\\cdot\\left(${f580(up,100)}\\right)^2=${v}`;}
+ }}
+ return res580(q,v,x580(sol));
+});
+tier('systems9:0 systems9:1 systems9:2 systems9:3 systems9:4 systems9:5',({n,k,key})=>{
+ let a=n(2,25),b=n(2,23),c=n(2,11),d=n(2,13),q,v,sol,F,G,ss;
+ switch(key.split(':')[1]){
+ case '0':
+ if(k===1){F=eq580(c,d,c*a+d*b);q=`Точка ${x580(`(${a};y)`)} задовольняє рівняння ${x580(F)}. Знайди y.`;v=b;sol=`${d}y=${c*a+d*b}-${c*a}=${d*b};\\quad y=${b}`;}
+ else if(k===2){F=eq580(-c,d,-c*a+d*b);q=`Точка ${x580(`(x;${b})`)} задовольняє рівняння ${x580(F)}. Знайди x.`;v=a;sol=`-${c}x=${-c*a+d*b}-${d*b}=${-c*a};\\quad x=${a}`;}
+ else if(k===3){F=`${c}x+my=${c*a+d*b}`;q=`За якого m точка ${x580(`(${a};${b})`)} задовольняє рівняння ${x580(F)}?`;v=d;sol=`${b}m=${c*a+d*b}-${c*a}=${b*d};\\quad m=${d}`;}
+ else{F=eq580(c,-d,c*a-d*b);q=`Учень підставив абсцису замість ординати. Знайди y точки ${x580(`(${a};y)`)} за рівнянням ${x580(F)}.`;v=b;sol=`-${d}y=${c*a-d*b}-${c*a}=${-d*b};\\quad y=${b}`;}
+ break;
+ case '1':
+ F=`y=${c}x${s580(b-c*a)}`;G=k===1?`y=${b}`:k===2?`y=-${d}x+${b+d*a}`:`y=${c+1}x${s580(b-(c+1)*a)}`;ss=sys580(F,G);
+ q=(k===4?'Учень переплутав координати точки перетину. Знайди ординату точки перетину графіків системи ':k===3?'Знайди суму координат точки перетину графіків системи ':'Знайди абсцису точки перетину графіків системи ')+ss;v=k===4?b:k===3?a+b:a;sol=`x=${a};\\quad y=${b}`;break;
+ case '2':
+ F=`y=${c}x${s580(b-c*a)}`;G=eq580(d,k===2?-2:1,d*a+(k===2?-2:1)*b);ss=sys580(F,G);if(k===2&&d===2*c){G=eq580(d+1,-2,(d+1)*a-2*b);ss=sys580(F,G);}
+ if(k===3){G=`${d}x+y=${d*a+b}`;ss=sys580(F,G);q=`Розв’яжи систему методом підстановки ${ss} Знайди добуток xy.`;v=a*b;}
+ else if(k===4){q=`Учень підставив вираз для y у перше рівняння і отримав тотожність. Підстав у друге. Знайди y системи ${ss}`;v=b;}
+ else{q=`Розв’яжи систему методом підстановки ${ss} Знайди x.`;v=a;}
+ {const co=k===2?(d===2*c?d+1:d):d,coef=k===2?-2:1,R=co*a+coef*b;sol=`${co}x+(${coef})(${c}x${s580(b-c*a)})=${R};\\quad x=${a};\\quad y=${b}`;if(k===3)sol+=` ;\\quad xy=${v}`;}
+ break;
+ case '3':
+ F=eq580(c,d,c*a+d*b);G=k===1?eq580(-c,d,-c*a+d*b):k===2?eq580(c,-2*d,c*a-2*d*b):eq580(2*c,-d,2*c*a-d*b);ss=sys580(F,G);
+ q=(k===4?'Учень додав рівняння, але не врахував коефіцієнти. Знайди x методом додавання ':k===3?'Розв’яжи систему методом додавання і знайди суму x+y. ':k===2?'Розв’яжи систему методом додавання і знайди x. ':'Розв’яжи систему методом додавання і знайди y. ')+ss;
+ v=k===1?b:k===3?a+b:a;sol=k===1?`${2*d}y=${2*d*b};\\quad y=${b};\\quad x=${a}`:k===2?`${3*c}x=${3*c*a};\\quad x=${a};\\quad y=${b}`:`${3*c}x=${3*c*a};\\quad x=${a};\\quad y=${b}`;if(k===3)sol+=`;\\quad x+y=${v}`;break;
+ case '4':{let r=n(2,22);F=`(x-${a})^2+(y+${b})^2=${r*r}`;
+ if(k===1){q=`Знайди радіус кола ${x580(F)}.`;v=r;sol=`R=\\sqrt{${r*r}}=${r}`;}
+ else if(k===2){q=`Знайди ординату центра кола ${x580(F)}.`;v=-b;sol=`O=(${a};-${b})` ;}
+ else if(k===3){q=`Знайди найбільшу абсцису точки кола ${x580(F)}.`;v=a+r;sol=`x_{\\max}=${a}+${r}=${v}`;}
+ else{q=`Учень прочитав знак координати центра без зміни знака. Знайди правильну абсцису центра кола ${x580(F)}.`;v=a;sol=`O=(${a};-${b})`;}
+ break;}
+ default:
+ if(k===1){F=`y=x^2+${b}`;G=`y=${a*a+b}`;q=`Розв’яжи систему ${sys580(F,G)} Знайди додатний x.`;v=a;sol=`x^2=${a*a};\\quad x=\\pm ${a};\\quad x=${a}`;}
+ else if(k===2){F=`x+y=${a+b}`;G=`xy=${a*b}`;q=`Розв’яжи систему ${sys580(F,G)} Знайди найбільше можливе значення x.`;v=Math.max(a,b);sol=`x^2-${a+b}x+${a*b}=0;\\quad x=${a}\\lor x=${b};\\quad x_{\\max}=${v}`;}
+ else if(k===3){F=`y=x^2+${b}`;G=`y=${2*a}x+m`;q=`За якого m система ${sys580(F,G)} має рівно один дійсний розв’язок?`;v=b-a*a;sol=`x^2-${2*a}x+${b}-m=0;\\quad D=0\\Rightarrow m=${v}`;}
+ else{F=`y=x^2+${b}`;G=`y=${a*a+b}`;q=`Учень врахував лише додатну абсцису. Знайди від’ємний x системи ${sys580(F,G)}`;v=-a;sol=`x^2=${a*a};\\quad x=\\pm ${a};\\quad x=-${a}`;}
+ }
+ return res580(q,v,(key.endsWith(':3')?'Додай рівняння після потрібного множення. ':key.endsWith(':1')?'Прирівняй праві частини рівнянь графіків. ':'')+x580(sol));
+});
+tier('quadraticfn9:0 quadraticfn9:1 quadraticfn9:2 quadraticfn9:3 quadraticfn9:4 quadraticfn9:5',({n,k,key})=>{
+ let a=n(2,12),h=n(2,23),b=n(2,25),p=n(1,11),r=n(1,15),F=`f(x)=${a}(x-${h})^2+${b}`,q,v,sol;
+ switch(key.split(':')[1]){
+ case '0':
+ if(k===1){F=`f(x)=${a}x^2+${b}`;q=`Для функції ${x580(F)} обчисли ${x580(`f(${p})`)}.`;v=a*p*p+b;sol=`${a}\\cdot${p}^2+${b}=${v}`;}
+ else if(k===2){q=`Для функції ${x580(F)} обчисли ${x580(`f(${-p})`)}.`;v=a*(-p-h)**2+b;sol=`${a}(-${p}-${h})^2+${b}=${v}`;}
+ else if(k===3){F=`f(x)=mx^2+${b}`;q=`За якого m для функції ${x580(F)} виконується ${x580(`f(${p})=${a*p*p+b}`)}?`;v=a;sol=`m\\cdot${p*p}+${b}=${a*p*p+b};\\quad m=${a}`;}
+ else{q=`Учень забув піднести всю дужку до квадрата. Для функції ${x580(F)} обчисли правильно ${x580(`f(${h+p})`)}.`;v=a*p*p+b;sol=`${a}(${h+p}-${h})^2+${b}=${v}`;}
+ break;
+ case '1':
+ if(k===1){q=`Знайди абсцису вершини параболи ${x580(F)}.`;v=h;sol=`x_0=${h}`;}
+ else if(k===2){F=`f(x)=${a}x^2-${2*a*h}x+${a*h*h+b}`;q=`Знайди абсцису вершини параболи ${x580(F)}.`;v=h;sol=`x_0=${f580(2*a*h,2*a)}=${h}`;}
+ else if(k===3){F=`f(x)=${a}x^2+mx+${b}`;q=`За якого m вісь симетрії параболи ${x580(F)} є прямою ${x580(`x=${h}`)}?`;v=-2*a*h;sol=`-\\frac{m}{${2*a}}=${h}\\Rightarrow m=${v}`;}
+ else{q=`Учень помилково взяв протилежний знак абсциси вершини. Знайди правильну абсцису вершини параболи ${x580(F)}.`;v=h;sol=`x_0=${h};\\quad y_0=${b}`;}
+ break;
+ case '2':
+ if(k===1){q=`Знайди нижню межу області значень функції ${x580(F)}.`;v=b;sol=`f(x)\\ge ${b};\\quad f(${h})=${b}`;}
+ else if(k===2){F=`f(x)=-${a}(x-${h})^2+${b}`;q=`Знайди верхню межу області значень функції ${x580(F)}.`;v=b;sol=`f(x)\\le ${b};\\quad f(${h})=${b}`;}
+ else if(k===3){F=`f(x)=${a}x^2-${2*a*h}x+${a*h*h+b}`;q=`Знайди нижню межу області значень функції ${x580(F)}.`;v=b;sol=`f(x)=${a}(x-${h})^2+${b}\\ge ${b}`;}
+ else{F=`f(x)=-${a}(x-${h})^2+${b}`;q=`Учень стверджує, що область значень необмежена зверху. Знайди найбільше значення функції ${x580(F)}.`;v=b;sol=`-${a}(x-${h})^2\\le0;\\quad f(x)\\le ${b}`;}
+ break;
+ case '3':
+ if(k===1){q=`Знайди ліву межу максимального проміжку зростання функції ${x580(F)}.`;v=h;sol=`x_0=${h};\\quad [${h};+\\infty)`;}
+ else if(k===2){F=`f(x)=-${a}(x-${h})^2+${b}`;q=`Знайди ліву межу максимального проміжку спадання функції ${x580(F)}.`;v=h;sol=`x_0=${h};\\quad [${h};+\\infty)`;}
+ else if(k===3){F=`f(x)=${a}x^2-${2*a*h}x+${a*h*h+b}`;q=`Знайди праву межу максимального проміжку спадання функції ${x580(F)}.`;v=h;sol=`x_0=${f580(2*a*h,2*a)}=${h};\\quad (-\\infty;${h}]`;}
+ else{F=`f(x)=-${a}(x-${h})^2+${b}`;q=`Учень переплутав зростання і спадання для гілок, спрямованих униз. Знайди праву межу максимального проміжку зростання функції ${x580(F)}.`;v=h;sol=`(-\\infty;${h}]`;}
+ break;
+ case '4':
+ if(k===1){q=`Графік ${x580(`y=${a}x^2`)} перенесли на ${h} одиниць праворуч і ${b} вгору. Знайди абсцису нової вершини.`;v=h;sol=`y=${a}(x-${h})^2+${b};\\quad W=(${h};${b})`;}
+ else if(k===2){q=`Графік ${x580(`y=${a}x^2`)} перенесли на ${h} одиниць ліворуч і ${b} вниз. Знайди ординату нової вершини.`;v=-b;sol=`y=${a}(x+${h})^2-${b};\\quad W=(-${h};-${b})`;}
+ else if(k===3){q=`Графік ${x580(`y=${a}x^2+${b}`)} відобразили відносно осі Ox, потім перенесли на ${h} одиниць вгору. Знайди ординату нової вершини.`;v=h-b;sol=`y=-${a}x^2-${b}+${h};\\quad y_0=${v}`;}
+ else{q=`Учень при перенесенні графіка ${x580(`y=${a}x^2`)} на ${h} одиниць праворуч додав число до аргументу. Знайди правильну абсцису нової вершини.`;v=h;sol=`y=${a}(x-${h})^2;\\quad x_0=${h}`;}
+ break;
+ default:
+ if(k===1){F=`f(x)=${a}(x-${h})(x+${r})`;q=`Знайди додатний нуль функції ${x580(F)}.`;v=h;sol=`x=${h}\\lor x=-${r}`;}
+ else if(k===2){F=`f(x)=${a}x^2-${2*a*h}x+${a*h*h+b}`;q=`Скільки дійсних нулів має функція ${x580(F)}?`;v=0;sol=`D=-${4*a*b}<0` ;}
+ else if(k===3){F=`f(x)=${a}x^2-${2*a*h}x+m`;q=`За якого m функція ${x580(F)} має рівно один нуль?`;v=a*h*h;sol=`D=${4*a*a*h*h}-${4*a}m=0;\\quad m=${v}`;}
+ else{F=`f(x)=${a}(x-${h})^2`;q=`Учень вважає, що квадратний тричлен завжди має два різні нулі. Скільки різних дійсних нулів має функція ${x580(F)}?`;v=1;sol=`(x-${h})^2=0\\Rightarrow x=${h}`;}
+ }
+ return res580(q,v,x580(sol));
+});
+
+// V581: geometry methods, integer or exact numeric keys, UA/PL where routes are shared.
+const authored581=new Set('geometry7:4 geometry7:5 geometry7:8 quadrilaterals8:1 quadrilaterals8:2 quadrilaterals8:3 quadrilaterals8:4 quadrilaterals8:5 quadrilaterals8:7 similarity8:0 similarity8:4 coordinates9:0 coordinates9:1 coordinates9:2 triangles9:3'.split(' '));
+const q581=tx558;
+function hint581(key,t){return t('Намалюй схему, познач дані. Застосуй властивість саме цієї фігури і перевір одиниці.','Narysuj szkic, oznacz dane. Użyj własności tej figury i sprawdź jednostki.');}
+function result581(q,a,sol){return out(q,a,q581(sol),String(a));}
+tier('geometry7:4 geometry7:5 geometry7:8',({n,k,t,key})=>{
+ let a=n(5,key.endsWith(':5')&&k!==3?100:45),b=n(2,Math.min(a-1,24)),c=n(1,Math.min(35,b+a-1)),q,v,s;
+ if(key.endsWith(':4')){
+  let ang=n(1,89);
+  if(k===1){q=t(`У рівнобедреному трикутнику бічна сторона ${a} см, основа ${b} см. Знайди периметр.`,`W trójkącie równoramiennym ramię ma ${a} cm, podstawa ${b} cm. Oblicz obwód.`);v=2*a+b;s=`P=2\\cdot${a}+${b}=${v}`;}
+  else if(k===2){q=t(`Периметр рівнобедреного трикутника ${2*a+b} см, основа ${b} см. Знайди бічну сторону.`,`Obwód trójkąta równoramiennego wynosi ${2*a+b} cm, podstawa ${b} cm. Oblicz ramię.`);v=a;s=`a=\\frac{${2*a+b}-${b}}{2}=${v}`;}
+  else if(k===3){q=t(`Кут при основі рівнобедреного трикутника ${ang}°. Знайди кут при вершині.`,`Kąt przy podstawie trójkąta równoramiennego ma ${ang}°. Oblicz kąt między ramionami.`);v=180-2*ang;s=`180^\\circ-2\\cdot${ang}^\\circ=${v}^\\circ`;}
+  else{q=t(`Учень вважає, що кут при вершині дорівнює куту при основі. Кут при вершині рівнобедреного трикутника ${2*ang}°. Знайди кут при основі.`,`Uczeń uważa, że kąt między ramionami jest równy kątowi przy podstawie. Kąt między ramionami ma ${2*ang}°. Oblicz kąt przy podstawie.`);v=90-ang;s=`\\frac{180^\\circ-${2*ang}^\\circ}{2}=${v}^\\circ`;}
+ }else if(key.endsWith(':5')){
+  if(k===1){q=t(`AM — медіана трикутника ABC, BC=${2*a} см. Знайди BM.`,`AM jest środkową trójkąta ABC, BC=${2*a} cm. Oblicz BM.`);v=a;s=`BM=\\frac{${2*a}}2=${v}`;}
+  else if(k===2){q=t(`AM — медіана трикутника ABC, MC=${a} см. Знайди BC.`,`AM jest środkową trójkąta ABC, MC=${a} cm. Oblicz BC.`);v=2*a;s=`BC=2\\cdot${a}=${v}`;}
+  else if(k===3){q=t(`AM — медіана трикутника ABC. AB=${a+b} см, AC=${a+c} см, BM=${a} см. Знайди периметр ABC.`,`AM jest środkową trójkąta ABC. AB=${a+b} cm, AC=${a+c} cm, BM=${a} cm. Oblicz obwód ABC.`);v=4*a+b+c;s=`BC=2\\cdot${a};\\quad P=${a+b}+${a+c}+${2*a}=${v}`;
+   // ensure triangle exists: AC-AB < 2a and sum > 2a
+   if(Math.abs(b-c)>=2*a){return T[key]({n,k,t,key});}}
+  else{q=t(`Учень вважає, що медіана AM ділить кут A навпіл. Насправді M — середина BC. Якщо BM=${a} см, знайди BC.`,`Uczeń uważa, że środkowa AM dzieli kąt A na pół. Punkt M jest środkiem BC. Jeżeli BM=${a} cm, oblicz BC.`);v=2*a;s=`BC=BM+MC=2\\cdot${a}=${v}`;}
+ }else{
+  if(k===1){q=t(`Дві сторони трикутника ${a} і ${b} см. Знайди найбільшу цілу довжину третьої сторони в сантиметрах.`,`Dwa boki trójkąta mają ${a} i ${b} cm. Podaj największą całkowitą długość trzeciego boku w cm.`);v=a+b-1;s=`x<${a}+${b};\\quad x_{\\max}=${v}`;}
+  else if(k===2){q=t(`Дві сторони трикутника ${a} і ${b} см. Знайди найменшу цілу довжину третьої сторони в сантиметрах.`,`Dwa boki trójkąta mają ${a} i ${b} cm. Podaj najmniejszą całkowitą długość trzeciego boku w cm.`);v=a-b+1;s=`x>${a}-${b};\\quad x_{\\min}=${v}`;}
+  else if(k===3){q=t(`Дві сторони трикутника ${a} і ${b} см. Скільки цілих значень довжини третьої сторони в сантиметрах можливі?`,`Dwa boki trójkąta mają ${a} i ${b} cm. Ile całkowitych długości trzeciego boku w cm jest możliwych?`);v=2*b-1;s=`${a-b}<x<${a+b};\\quad ${a+b-1}-${a-b+1}+1=${v}`;}
+  else{q=t(`Учень допускає рівність третьої сторони сумі двох інших. Дано сторони ${a} і ${b} см. Знайди найбільший можливий цілий периметр трикутника в сантиметрах.`,`Uczeń dopuszcza równość trzeciego boku z sumą dwóch pozostałych. Dane boki ${a} i ${b} cm. Oblicz największy możliwy całkowity obwód w cm.`);v=2*(a+b)-1;s=`P_{\\max}=${a}+${b}+${a+b-1}=${v}`;}
+ }
+ return result581(q,v,s);
+});
+tier('quadrilaterals8:1 quadrilaterals8:2 quadrilaterals8:3 quadrilaterals8:4 quadrilaterals8:5 quadrilaterals8:7',({n,k,key})=>{
+ let a=n(3,65),b=n(2,65),h=n(2,30),q,v,s;const z=key.split(':')[1];
+ if(z==='1'||z==='2'){
+ let name=z==='1'?'паралелограма':'прямокутника';
+ if(k===1){q=`Сусідні сторони ${name} ${a} і ${b} см. Знайди периметр.`;v=2*(a+b);s=`P=2(${a}+${b})=${v}`;}
+ else if(k===2){q=`Периметр ${name} ${2*(a+b)} см, одна сторона ${a} см. Знайди сусідню сторону.`;v=b;s=`b=\\frac{${2*(a+b)}}2-${a}=${v}`;}
+ else if(k===3){if(z==='1'){let angle=n(25,75);q=`Гострий кут паралелограма ${angle}°. Знайди тупий кут.`;v=180-angle;s=`180^\\circ-${angle}^\\circ=${v}^\\circ`;}else{q=`Прямокутник має периметр ${2*(a+b)} см і сторону ${a} см. Знайди площу.`;v=a*b;s=`b=\\frac{${2*(a+b)}}2-${a}=${b};\\quad S=${a}\\cdot${b}=${v}`;}}
+ else{q=`Учень додав лише сусідні сторони ${name}. Вони дорівнюють ${a} і ${b} см. Знайди правильний периметр.`;v=2*(a+b);s=`P=2(${a}+${b})=${v}`;}
+ }else if(z==='3'||z==='4'){
+ let name=z==='3'?'ромба':'квадрата';
+ if(k===1){q=`Сторона ${name} ${a} см. Знайди периметр.`;v=4*a;s=`P=4\\cdot${a}=${v}`;}
+ else if(k===2){q=`Периметр ${name} ${4*a} см. Знайди сторону.`;v=a;s=`a=\\frac{${4*a}}4=${v}`;}
+ else if(k===3){if(z==='3'){q=`Діагоналі ромба ${2*a} і ${2*b} см. Знайди площу.`;v=2*a*b;s=`S=\\frac{${2*a}\\cdot${2*b}}2=${v}`;}else{q=`Периметр квадрата ${4*a} см. Знайди площу.`;v=a*a;s=`S=\\left(\\frac{${4*a}}4\\right)^2=${v}`;}}
+ else{if(z==='3'){q=`Учень перемножив діагоналі ромба ${2*a} і ${2*b} см без ділення навпіл. Знайди правильну площу.`;v=2*a*b;s=`S=\\frac{${2*a}\\cdot${2*b}}2=${v}`;}else{q=`Учень обчислив периметр замість площі квадрата зі стороною ${a} см. Знайди правильну площу.`;v=a*a;s=`S=${a}^2=${v}`;}}
+ }else if(z==='5'){
+ let A=2*a,B=2*(a+b),m=(A+B)/2;
+ if(k===1){q=`Основи трапеції ${A} і ${B} см, висота ${h} см. Знайди площу.`;v=m*h;s=`S=\\frac{${A}+${B}}2\\cdot${h}=${v}`;}
+ else if(k===2){q=`Основи трапеції ${A} і ${B} см, площа ${m*h} см². Знайди висоту.`;v=h;s=`h=\\frac{2\\cdot${m*h}}{${A}+${B}}=${v}`;}
+ else if(k===3){q=`Менша основа трапеції ${A} см, висота ${h} см, площа ${m*h} см². Знайди більшу основу.`;v=B;s=`b=\\frac{2\\cdot${m*h}}{${h}}-${A}=${v}`;}
+ else{q=`Учень забув поділити суму основ навпіл. Основи трапеції ${A} і ${B} см, висота ${h} см. Знайди правильну площу.`;v=m*h;s=`S=\\frac{${A}+${B}}2\\cdot${h}=${v}`;}
+ }else{
+ if(k===1){q=`Діагоналі паралелограма ABCD перетинаються в O. AO=${a} см. Знайди AC.`;v=2*a;s=`AC=2\\cdot${a}=${v}`;}
+ else if(k===2){q=`Діагоналі паралелограма ABCD перетинаються в O. BD=${2*b} см. Знайди BO.`;v=b;s=`BO=\\frac{${2*b}}2=${v}`;}
+ else if(k===3){q=`Діагоналі паралелограма ABCD перетинаються в O. AO=${a} см, BO=${b} см. Знайди суму довжин діагоналей.`;v=2*(a+b);s=`AC+BD=2(${a}+${b})=${v}`;}
+ else{q=`Учень вважає, що діагоналі будь-якого паралелограма рівні. Діагоналі ABCD перетинаються в O. AO=${a} см, BO=${a+b} см. На скільки BD довша за AC?`;v=2*b;s=`BD-AC=2\\cdot${a+b}-2\\cdot${a}=${v}`;}
+ }
+ return result581(q,v,s);
+});
+tier('similarity8:0 similarity8:4',({n,k,key})=>{
+ let a=n(4,42),r=n(2,8),b=n(2,28),q,v,s,per=key.endsWith(':4');let noun=per?'периметр':'довжина відповідної сторони';
+ if(k===1){q=`Два трикутники подібні, коефіцієнт подібності більшого до меншого ${r}. У меншого ${noun} ${a} см. Знайди цю величину у більшого.`;v=a*r;s=`${a}\\cdot${r}=${v}`;}
+ else if(k===2){q=`Два трикутники подібні, коефіцієнт подібності більшого до меншого ${r}. У більшого ${noun} ${a*r} см. Знайди цю величину у меншого.`;v=a;s=`\\frac{${a*r}}{${r}}=${v}`;}
+ else if(k===3){q=`Два подібні трикутники: ${noun} меншого ${a} см, більшого ${a*r} см. Знайди коефіцієнт подібності більшого до меншого.`;v=r;s=`k=\\frac{${a*r}}{${a}}=${v}`;}
+ else{q=`Учень додав коефіцієнт подібності замість множення. У меншого трикутника ${noun} ${a+b} см, коефіцієнт подібності більшого до меншого ${r}. Знайди правильну величину у більшого.`;v=(a+b)*r;s=`${a+b}\\cdot${r}=${v}`;}
+ return result581(q,v,s);
+});
+tier('coordinates9:0 coordinates9:1 coordinates9:2 triangles9:3',({n,k,key})=>{
+ let a=n(2,35),b=n(2,26),m=n(2,95),x=n(-20,20),y=n(-20,20),q,v,s;
+ if(key==='coordinates9:0'){
+ if(k===1){q=`Знайди відстань між точками A(${x};${y}) та B(${x+a};${y}).`;v=a;s=`AB=|${x+a}-(${x})|=${v}`;}
+ else if(k===2){q=`Знайди відстань між точками A(${x};${y}) та B(${x+3*m};${y+4*m}).`;v=5*m;s=`AB=\\sqrt{${3*m}^2+${4*m}^2}=${v}`;}
+ else if(k===3){q=`Знайди квадрат відстані між точками A(${x};${y}) та B(${x+a};${y-b}).`;v=a*a+b*b;s=`AB^2=${a}^2+${b}^2=${v}`;}
+ else{q=`Учень додав різниці координат замість застосування теореми Піфагора. Знайди відстань між A(${x};${y}) та B(${x+3*m};${y-4*m}).`;v=5*m;s=`AB=\\sqrt{${3*m}^2+(-${4*m})^2}=${v}`;}
+ }else if(key==='coordinates9:1'){
+ if(k===1){q=`Знайди абсцису середини відрізка AB, A(${x};${y}), B(${x+2*a};${y+b}).`;v=x+a;s=`x_M=\\frac{${x}+(${x+2*a})}{2}=${v}`;}
+ else if(k===2){q=`Знайди ординату середини відрізка AB, A(${x};${y}), B(${x+a};${y-2*b}).`;v=y-b;s=`y_M=\\frac{${y}+(${y-2*b})}{2}=${v}`;}
+ else if(k===3){q=`Точка M(${x};${y}) — середина AB, A(${x-a};${y-b}). Знайди абсцису B.`;v=x+a;s=`x_B=2\\cdot(${x})-(${x-a})=${v}`;}
+ else{q=`Учень знайшов суму ординат замість їх середнього. A(${x};${y}), B(${x+a};${y+2*b}). Знайди правильну ординату середини AB.`;v=y+b;s=`y_M=\\frac{${y}+(${y+2*b})}{2}=${v}`;}
+ }else if(key==='coordinates9:2'){
+ const E=q581(`(x-(${x}))^2+(y-(${y}))^2=${a*a}`);
+ if(k===1){q=`Знайди радіус кола ${E}.`;v=a;s=`R=\\sqrt{${a*a}}=${v}`;}
+ else if(k===2){q=`Знайди абсцису центра кола ${E}.`;v=x;s=`x_O=${v}`;}
+ else if(k===3){q=`Центр кола O(${x};${y}), точка A(${x+3*m};${y+4*m}) лежить на колі. Знайди радіус.`;v=5*m;s=`R=\\sqrt{${3*m}^2+${4*m}^2}=${v}`;}
+ else{q=`Учень вважає праву частину рівняння радіусом. Знайди правильний радіус кола ${E}.`;v=a;s=`R=\\sqrt{${a*a}}=${v}`;}
+ }else{
+ let A=3*m,B=4*m,C=5*m,P=A+B+C;
+ if(k===1){q=`Сторони трикутника ${A}, ${B}, ${C} см. Знайди півпериметр.`;v=P/2;s=`p=\\frac{${A}+${B}+${C}}2=${v}`;}
+ else if(k===2){q=`Сторони трикутника ${A}, ${B}, ${C} см. Знайди площу за формулою Герона.`;v=6*m*m;s=`p=${P/2};\\quad S=\\sqrt{${P/2}\\cdot${P/2-A}\\cdot${P/2-B}\\cdot${P/2-C}}=${v}`;}
+ else if(k===3){let u=n(2,28),v0=u+n(1,12);let leg=u*u+v0*v0,base=2*Math.abs(u*u-v0*v0),height=2*u*v0;q=`Рівнобедрений трикутник має бічні сторони по ${leg} см та основу ${base} см. Знайди площу за формулою Герона.`;v=base*height/2;s=`p=${leg+base/2};\\quad S=\\sqrt{${leg+base/2}\\cdot${base/2}^2\\cdot${leg-base/2}}=${v}`;}
+ else{q=`Учень у формулі Герона взяв повний периметр. Сторони трикутника ${A}, ${B}, ${C} см. Знайди правильну площу.`;v=6*m*m;s=`p=\\frac{${P}}2=${P/2};\\quad S=\\sqrt{${P/2}\\cdot${P/2-A}\\cdot${P/2-B}\\cdot${P/2-C}}=${v}`;}
+ }
+ return result581(q,v,s);
+});
+
+// V582: further geometry differentiation, bilingual where routes are shared.
+const authored582=new Set('pythagoras8:0 pythagoras8:1 pythagoras8:2 pythagoras8:3 pythagoras8:4 pythagoras8:5 areas8:5 areas8:6 geometry7:3 similarity8:1 similarity8:2 similarity8:3 polygons9:0 polygons9:1 polygons9:4 polygons9:5'.split(' '));
+const result582=(q,v,s)=>out(q,v,tx558(s),String(v));
+tier('pythagoras8:0 pythagoras8:1 pythagoras8:2 pythagoras8:3 pythagoras8:4 pythagoras8:5',({n,k,t,key})=>{
+ const m=n(2,35),j=n(1,m-1),a=m*m-j*j,b=2*m*j,c=m*m+j*j;let q,v,s;const z=key.split(':')[1];
+ if(z==='3'){
+  const h=c+n(0,1);const right=h===c;
+  if(k===1){q=t(`Сторони трикутника ${a}, ${b}, ${h} см. Чи прямокутний він? Введи 1 (так) або 0 (ні).`,`Boki trójkąta: ${a}, ${b}, ${h} cm. Czy jest prostokątny? Wpisz 1 (tak) lub 0 (nie).`);v=Number(right);s=`${a}^2+${b}^2=${c*c};\\quad ${h}^2=${h*h};\\quad ${v}`;}
+  else if(k===2){q=t(`Трикутник має сторони ${a}, ${b}, ${h} см. Обчисли квадрат найбільшої сторони мінус суму квадратів решти сторін.`,`Trójkąt ma boki ${a}, ${b}, ${h} cm. Oblicz kwadrat najdłuższego boku minus sumę kwadratów pozostałych.`);v=h*h-c*c;s=`${h}^2-${a}^2-${b}^2=${v}`;}
+  else if(k===3){q=t(`Сторони трикутника ${a}, ${b}, ${h} см. Введи 0 для прямокутного, 1 для тупокутного.`,`Boki trójkąta: ${a}, ${b}, ${h} cm. Wpisz 0 dla prostokątnego, 1 dla rozwartokątnego.`);v=Number(!right);s=`${h}^2-${a}^2-${b}^2=${h*h-c*c};\\quad ${v}`;}
+  else{q=t(`Учень вважає трикутник зі сторонами ${a}, ${b}, ${c} см тупокутним. Обчисли різницю між квадратом найбільшої сторони та сумою квадратів двох інших.`,`Uczeń uważa trójkąt o bokach ${a}, ${b}, ${c} cm za rozwartokątny. Oblicz różnicę kwadratu najdłuższego boku i sumy kwadratów pozostałych.`);v=0;s=`${c}^2-${a}^2-${b}^2=0`;}
+ }else if(z==='4'){
+  const h=n(2,120);
+  if(k===1){q=t(`У піфагоровій трійці два менші числа ${3*h} і ${4*h}. Знайди третє.`,`W trójce pitagorejskiej dwie mniejsze liczby to ${3*h} i ${4*h}. Oblicz trzecią.`);v=5*h;s=`\\sqrt{${3*h}^2+${4*h}^2}=${v}`;}
+  else if(k===2){q=t(`Трійку 3, 4, 5 помножили на однакове натуральне число. Найбільше отримане число ${5*h}. Знайди множник.`,`Trójkę 3, 4, 5 pomnożono przez tę samą liczbę naturalną. Największa otrzymana liczba to ${5*h}. Oblicz mnożnik.`);v=h;s=`\\frac{${5*h}}5=${v}`;}
+  else if(k===3){q=t(`Сторони прямокутного трикутника відносяться як 3:4:5, периметр ${12*h} см. Знайди гіпотенузу.`,`Boki trójkąta prostokątnego są w stosunku 3:4:5, obwód ${12*h} cm. Oblicz przeciwprostokątną.`);v=5*h;s=`k=\\frac{${12*h}}{3+4+5}=${h};\\quad c=5\\cdot${h}=${v}`;}
+  else{q=t(`Учень помножив 3 і 4 на ${h}, а 5 залишив незмінним. Знайди найбільше число правильно масштабованої піфагорової трійки.`,`Uczeń pomnożył 3 i 4 przez ${h}, ale pozostawił 5 bez zmian. Podaj największą liczbę poprawnie przeskalowanej trójki pitagorejskiej.`);v=5*h;s=`5\\cdot${h}=${v}`;}
+ }else if(z==='5'){
+  if(k===1){q=t(`Трос від вершини вертикальної щогли закріплений на землі на відстані ${a} м від основи щогли заввишки ${b} м. Знайди довжину троса (м).`,`Odciąg pionowego masztu jest zamocowany ${a} m od podstawy masztu o wysokości ${b} m. Oblicz długość odciągu (m).`);v=c;s=`\\sqrt{${a}^2+${b}^2}=${v}`;}
+  else if(k===2){q=t(`Трос довжиною ${c} м закріплено на вершині вертикальної щогли заввишки ${b} м. Знайди відстань його наземного кріплення від основи щогли (м).`,`Odciąg długości ${c} m jest zamocowany na szczycie pionowego masztu o wysokości ${b} m. Oblicz odległość punktu mocowania od podstawy masztu (m).`);v=a;s=`\\sqrt{${c}^2-${b}^2}=${v}`;}
+  else if(k===3){q=t(`Прямокутна ділянка зі сторонами ${a} і ${b} м. На скільки метрів шлях уздовж двох сторін довший за діагональ?`,`Prostokątna działka ma boki ${a} i ${b} m. O ile metrów droga wzdłuż dwóch boków jest dłuższa od przekątnej?`);v=a+b-c;s=`${a}+${b}-\\sqrt{${a}^2+${b}^2}=${v}`;}
+  else{q=t(`Учень додав довжини сторін прямокутної ділянки ${a} і ${b} м, щоб знайти діагональ. Обчисли правильну довжину діагоналі (м).`,`Uczeń dodał długości boków działki ${a} i ${b} m, aby obliczyć przekątną. Oblicz poprawną długość przekątnej (m).`);v=c;s=`\\sqrt{${a}^2+${b}^2}=${v}`;}
+ }else if(z==='2'){
+  if(k===1){q=t(`Гіпотенуза ${c} см, катет ${a} см. Знайди другий катет.`,`Przeciwprostokątna ${c} cm, przyprostokątna ${a} cm. Oblicz drugą przyprostokątną.`);v=b;s=`\\sqrt{${c}^2-${a}^2}=${v}`;}
+  else if(k===2){q=t(`Гіпотенуза ${c} см, катет ${b} см. Знайди квадрат другого катета.`,`Przeciwprostokątna ${c} cm, przyprostokątna ${b} cm. Oblicz kwadrat drugiej przyprostokątnej.`);v=a*a;s=`${c}^2-${b}^2=${v}`;}
+  else if(k===3){q=t(`Гіпотенуза ${c} см, катет ${a} см. Знайди площу трикутника.`,`Przeciwprostokątna ${c} cm, przyprostokątna ${a} cm. Oblicz pole trójkąta.`);v=a*b/2;s=`b=\\sqrt{${c}^2-${a}^2}=${b};\\quad S=\\frac{${a}\\cdot${b}}2=${v}`;}
+  else{q=t(`Учень додав квадрати. Гіпотенуза ${c} см, катет ${b} см. Знайди правильний другий катет.`,`Uczeń dodał kwadraty. Przeciwprostokątna ${c} cm, przyprostokątna ${b} cm. Oblicz poprawną długość drugiej przyprostokątnej.`);v=a;s=`\\sqrt{${c}^2-${b}^2}=${v}`;}
+ }else{
+  if(k===1){q=t(`Катети прямокутного трикутника ${a} і ${b} см. Знайди гіпотенузу.`,`Przyprostokątne trójkąta prostokątnego ${a} i ${b} cm. Oblicz przeciwprostokątną.`);v=c;s=`\\sqrt{${a}^2+${b}^2}=${v}`;}
+  else if(k===2){q=t(`Катети ${a} і ${b} см. Обчисли квадрат гіпотенузи.`,`Przyprostokątne ${a} i ${b} cm. Oblicz kwadrat przeciwprostokątnej.`);v=c*c;s=`${a}^2+${b}^2=${v}`;}
+  else if(k===3){q=t(`Катети ${a} і ${b} см. Знайди периметр прямокутного трикутника.`,`Przyprostokątne ${a} i ${b} cm. Oblicz obwód trójkąta prostokątnego.`);v=a+b+c;s=`c=\\sqrt{${a}^2+${b}^2}=${c};\\quad P=${a}+${b}+${c}=${v}`;}
+  else{q=t(`Учень додав катети ${a} і ${b} см замість застосування теореми Піфагора. На скільки його результат більший за гіпотенузу?`,`Uczeń dodał przyprostokątne ${a} i ${b} cm zamiast użyć twierdzenia Pitagorasa. O ile jego wynik jest większy od przeciwprostokątnej?`);v=a+b-c;s=`${a}+${b}-\\sqrt{${a}^2+${b}^2}=${v}`;}
+ }
+ return result582(q,v,s);
+});
+tier('areas8:5 areas8:6',({n,k,t,key})=>{let a=n(8,50),b=n(8,50),c=n(2,a-2),d=n(2,b-2),S=a*b-c*d,q,v,s;
+ if(k===1){q=t(`З прямокутника ${a} × ${b} м вирізали прямокутник ${c} × ${d} м. Знайди площу залишку.`,`Z prostokąta ${a} × ${b} m wycięto prostokąt ${c} × ${d} m. Oblicz pozostałe pole.`);v=S;s=`${a}\\cdot${b}-${c}\\cdot${d}=${v}`;}
+ else if(k===2){q=t(`Ділянка ${a} × ${b} м, вільна площа ${S} м². Будинок має ширину ${c} м. Знайди його довжину.`,`Działka ${a} × ${b} m, wolne pole ${S} m². Dom ma szerokość ${c} m. Oblicz jego długość.`);v=d;s=`\\frac{${a}\\cdot${b}-${S}}{${c}}=${v}`;}
+ else if(k===3){let p=n(2,40);q=t(`Підлога ${a} × ${b} м, під шафою ${c} × ${d} м покриття не потрібне. Ціна за квадратний метр ${p} грн. Знайди вартість покриття.`,`Podłoga ${a} × ${b} m, pod szafą ${c} × ${d} m nie układamy wykładziny. Cena za metr kwadratowy ${p} zł. Oblicz koszt.`);v=S*p;s=`(${a}\\cdot${b}-${c}\\cdot${d})\\cdot${p}=${v}`;}
+ else{q=t(`Учень додав площу вирізу ${c} × ${d} м до площі прямокутника ${a} × ${b} м. На скільки квадратних метрів його результат завеликий?`,`Uczeń dodał pole wycięcia ${c} × ${d} m do pola prostokąta ${a} × ${b} m. O ile metrów kwadratowych jego wynik jest za duży?`);v=2*c*d;s=`2\\cdot${c}\\cdot${d}=${v}`;}
+ return result582(q,v,s);
+});
+tier('geometry7:3',({n,k,t})=>{let a=n(3,60),b=n(3,60),c=n(Math.abs(a-b)+1,a+b-1),q,v,s;if(k===1){q=t(`Трикутники ABC і DEF рівні, відповідність вершин A–D, B–E, C–F. AB=${a} см, AC=${b} см. Знайди DE.`,`Trójkąty ABC i DEF są przystające, odpowiadają sobie A–D, B–E, C–F. AB=${a} cm, AC=${b} cm. Oblicz DE.`);v=a;s=`DE=AB=${v}`;}else if(k===2){q=t(`Трикутники ABC і DEF рівні за трьома сторонами, AB=${a}, BC=${b}, AC=${c} см. Знайди периметр DEF.`,`Trójkąty ABC i DEF są przystające na mocy cechy bok-bok-bok, AB=${a}, BC=${b}, AC=${c} cm. Oblicz obwód DEF.`);v=a+b+c;s=`P=${a}+${b}+${c}=${v}`;}else if(k===3){let u=n(20,70),w=n(20,70);q=t(`AB=DE=${a} см, кути A=D=${u}°, B=E=${w}°. За ознакою кут–сторона–кут трикутники ABC і DEF рівні. Знайди кут F.`,`AB=DE=${a} cm, kąty A=D=${u}°, B=E=${w}°. Z cechy kąt-bok-kąt trójkąty ABC i DEF są przystające. Oblicz kąt F.`);v=180-u-w;s=`180^\\circ-${u}^\\circ-${w}^\\circ=${v}^\\circ`;}else{q=t(`Учень вважає, що у рівних трикутниках відповідні сторони можуть відрізнятися. ABC і DEF рівні, вершини A–D, B–E, C–F. AB=${a}, BC=${b}, AC=${c} см. Знайди суму DE+EF.`,`Uczeń uważa, że odpowiadające boki trójkątów przystających mogą być różne. ABC i DEF są przystające, A–D, B–E, C–F. AB=${a}, BC=${b}, AC=${c} cm. Oblicz DE+EF.`);v=a+b;s=`DE+EF=${a}+${b}=${v}`;}return result582(q,v,s);});
+tier('similarity8:1 similarity8:2 similarity8:3',({n,k,key})=>{let a=n(3,50),b=n(3,50),m=n(2,12),q,v,s,z=key.split(':')[1];if(z==='1'){b=5*a;a=3*a;}if(z==='2'){b=4*a;a=3*a;}let pre=z==='1'?`У трикутниках ABC і DEF кути A і D прямі, кути B і E рівні. `:z==='2'?`У трикутниках ABC і DEF кути A і D прямі, AB=${a}, DE=${m*a}, AC=${b}, DF=${m*b}. `:`Сторони ABC: ${3*a}, ${4*a}, ${5*a} см; сторони DEF: ${3*a*m}, ${4*a*m}, ${5*a*m} см. `;
+ if(z==='1'){
+  if(k===1){q=`${pre}AB=${a}, DE=${m*a}, BC=${b} см. Знайди EF.`;v=m*b;s=`EF=\\frac{${m*a}}{${a}}\\cdot${b}=${v}`;}
+  else if(k===2){q=`${pre}AB=${a}, DE=${m*a}, EF=${m*b} см. Знайди BC.`;v=b;s=`BC=\\frac{${m*b}\\cdot${a}}{${m*a}}=${v}`;}
+  else if(k===3){q=`${pre}AB=${a}, DE=${m*a} см, периметр ABC дорівнює ${4*a} см. Знайди периметр DEF.`;v=4*a*m;s=`P_{DEF}=\\frac{${m*a}}{${a}}\\cdot${4*a}=${v}`;}
+  else{q=`Учень використав обернений коефіцієнт. ${pre}AB=${a}, DE=${m*a}, BC=${b} см. Знайди EF.`;v=m*b;s=`EF=\\frac{${m*a}}{${a}}\\cdot${b}=${v}`;}
+ }else if(z==='2'){
+  if(k===1){q=`${pre}Знайди коефіцієнт подібності DEF до ABC.`;v=m;s=`k=\\frac{${m*a}}{${a}}=${v}`;}
+  else if(k===2){q=`${pre}BC=${5*a/3} см. Знайди EF.`;v=m*(5*a/3);s=`EF=${m}\\cdot${5*a/3}=${v}`;}
+  else if(k===3){q=`${pre}Площа ABC дорівнює ${a*b} см². Знайди площу DEF.`; /* ensure feasible area: max ab/2 */ q=q.replace(` ${a*b} см²`,` ${a*b/2} см²`).replace('Кути A і D рівні','Кути A і D прямі');v=a*b*m*m/2;s=`S_{DEF}=\\frac{${a}\\cdot${b}}2\\cdot${m}^2=${v}`;}
+  else{q=`Учень додає коефіцієнт замість множення. ${pre}BC=${5*a/3} см. Знайди EF.`;v=m*(5*a/3);s=`EF=${m}\\cdot${5*a/3}=${v}`;}
+ }else{if(k===1){q=`${pre}Знайди коефіцієнт подібності DEF до ABC.`;v=m;s=`k=\\frac{${3*a*m}}{${3*a}}=${v}`;}else if(k===2){q=`${pre}Знайди периметр DEF.`;v=12*a*m;s=`P=${3*a*m}+${4*a*m}+${5*a*m}=${v}`;}else if(k===3){q=`${pre}Знайди площу DEF.`;v=6*a*a*m*m;s=`S=\\frac{${3*a*m}\\cdot${4*a*m}}2=${v}`;}else{q=`Учень стверджує, що площі відносяться як відповідні сторони. ${pre}Знайди відношення площ DEF до ABC.`;v=m*m;s=`\\frac{S_{DEF}}{S_{ABC}}=${m}^2=${v}`;}}
+ return result582(q,v,s);
+});
+tier('polygons9:0 polygons9:1 polygons9:4 polygons9:5',({n,k,key})=>{let N=n(3,80),a=n(2,50),r=n(2,50),q,v,s,z=key.split(':')[1];
+ if(z==='0'){
+ if(k===1){q=`Правильний многокутник має ${N} сторін по ${a} см. Знайди периметр.`;v=N*a;s=`P=${N}\\cdot${a}=${v}`;}
+ else if(k===2){q=`Периметр правильного ${N}-кутника дорівнює ${N*a} см. Знайди сторону.`;v=a;s=`a=\\frac{${N*a}}{${N}}=${v}`;}
+ else if(k===3){q=`Правильний многокутник має периметр ${N*a} см, сторона ${a} см. Знайди кількість діагоналей.`;v=N*(N-3)/2;s=`n=\\frac{${N*a}}{${a}}=${N};\\quad d=\\frac{${N}(${N}-3)}{2}=${v}`;}
+ else{q=`Учень порахував кожну діагональ двічі. Скільки діагоналей має правильний ${N}-кутник?`;v=N*(N-3)/2;s=`d=\\frac{${N}(${N}-3)}2=${v}`;}
+ }else if(z==='1'){
+ if(k===1){q=`Знайди суму внутрішніх кутів ${N}-кутника (у градусах).`;v=180*(N-2);s=`(${N}-2)\\cdot180^\\circ=${v}^\\circ`;}
+ else if(k===2){q=`Сума внутрішніх кутів опуклого многокутника ${180*(N-2)}°. Знайди кількість сторін.`;v=N;s=`n=\\frac{${180*(N-2)}}{180}+2=${v}`;}
+ else if(k===3){q=`У правильному ${N}-кутнику знайди внутрішній кут у градусах. Введи точний дріб або ціле число.`;v=frac(180*(N-2),N);s=`\\frac{(${N}-2)\\cdot180}{${N}}`;}
+ else{q=`Учень поділив 180° на ${N}, щоб знайти центральний кут правильного многокутника. Знайди правильний центральний кут у градусах (точний дріб або ціле число).`;v=frac(360,N);s=`\\frac{360}{${N}}`;}
+ }else if(z==='4'){
+ if(k===1){q=`Радіус кола ${r} см. Знайди коефіцієнт при π у довжині кола.`;v=2*r;s=`C=2\\pi\\cdot${r}=${v}\\pi`;}
+ else if(k===2){q=`Діаметр круга ${2*r} см. Знайди коефіцієнт при π у площі круга.`;v=r*r;s=`S=\\pi\\left(\\frac{${2*r}}2\\right)^2=${v}\\pi`;}
+ else if(k===3){q=`Кільце обмежене концентричними колами радіусів ${r+a} і ${r} см. Знайди коефіцієнт при π у площі кільця.`;v=(r+a)**2-r*r;s=`S=\\pi(${r+a}^2-${r}^2)=${v}\\pi`;}
+ else{q=`Учень використав діаметр ${2*r} см замість радіуса у формулі площі круга. Знайди правильний коефіцієнт при π.`;v=r*r;s=`S=\\pi\\left(\\frac{${2*r}}2\\right)^2=${v}\\pi`;}
+ }else{let ang=n(1,23)*15;
+ if(k===1){q=`Радіус ${r} см, центральний кут ${ang}°. Знайди коефіцієнт при π у довжині відповідної дуги.`;v=frac(ang*r,180);s=`l=\\frac{${ang}}{360}\\cdot2\\pi\\cdot${r}`;}
+ else if(k===2){q=`Радіус ${r} см, центральний кут ${ang}°. Знайди коефіцієнт при π у площі сектора.`;v=frac(ang*r*r,360);s=`S=\\frac{${ang}}{360}\\cdot\\pi\\cdot${r}^2`;}
+ else if(k===3){q=`Радіус ${r} см, центральний кут сектора ${ang}°. Знайди коефіцієнт при π у площі решти круга.`;v=frac((360-ang)*r*r,360);s=`S=\\frac{360-${ang}}{360}\\cdot\\pi\\cdot${r}^2`;}
+ else{q=`Учень використав 180° замість 360° у формулі площі сектора. Радіус ${r} см, кут ${ang}°. Знайди правильний коефіцієнт при π.`;v=frac(ang*r*r,360);s=`S=\\frac{${ang}}{360}\\cdot\\pi\\cdot${r}^2`;}
+ }return result582(q,v,s);
+});
+
+// V583: trigonometry and vector tasks, exact rational answers.
+const authored583=new Set('trig8:0 trig8:1 trig8:2 trig8:3 trig8:4 trig8:5 trig8:6 plgeo2:0 vectors9:0 vectors9:1 vectors9:2 vectors9:3 vectors9:4 vectors9:5 vectors9:6 triangles9:0 triangles9:1 triangles9:2 triangles9:4 triangles9:5'.split(' '));
+const result583=(q,v,s,check)=>out(q,v,tx558(s),check??String(v));
+const hint583=(key,t)=>key.startsWith('vectors')?t('Запиши координати векторів і виконай дії над відповідними координатами. Для довжини та скалярного добутку використай окремі формули.','Zapisz współrzędne wektorów i wykonaj działania na odpowiednich współrzędnych.'):t('Познач відомі сторони й кути на схемі. Вибери потрібне відношення або теорему; не округлюй проміжні результати.','Oznacz znane boki i kąty na rysunku. Wybierz właściwy stosunek lub twierdzenie; nie zaokrąglaj wyników pośrednich.');
+tier('trig8:0 trig8:1 trig8:2 plgeo2:0',({n,k,t,key})=>{let m=n(2,30),j=n(1,m-1),a=m*m-j*j,b=2*m*j,c=m*m+j*j,f=key.endsWith(':1')?'cos':key.endsWith(':2')?(k===2||k===4?'ctg':'tg'):'sin',num=f==='cos'||f==='ctg'?b:a,den=f==='tg'?b:f==='ctg'?a:c,texf=({sin:'\\sin',cos:'\\cos',tg:'\\tan',ctg:'\\cot'})[f],v,s,q;const tri=t(`У прямокутному трикутнику катет навпроти α дорівнює ${a} см, прилеглий катет ${b} см, гіпотенуза ${c} см.`,`W trójkącie prostokątnym przyprostokątna naprzeciw α ma ${a} cm, przyległa ${b} cm, przeciwprostokątna ${c} cm.`);
+ if(k===1){q=tri+t(` Знайди ${f} α.`,` Oblicz ${f} α.`);v=frac(num,den);s=`${texf}\\alpha=\\frac{${num}}{${den}}`;}
+ else if(k===2){q=t(`У прямокутному трикутнику ${f} α = ${num}/${den}. ${f==='cos'||f==='ctg'?'Прилеглий катет':f==='tg'?'Протилежний катет':'Протилежний катет'} дорівнює ${num} см. Знайди ${f==='tg'?'прилеглий катет':f==='ctg'?'протилежний катет':'гіпотенузу'}.`,`W trójkącie prostokątnym ${f} α = ${num}/${den}. ${f==='cos'||f==='ctg'?'Przyprostokątna przyległa':'Przyprostokątna naprzeciw'} ma ${num} cm. Oblicz ${f==='tg'?'przyprostokątną przyległą':f==='ctg'?'przyprostokątną naprzeciw':'przeciwprostokątną'}.`);v=den;s=`\\frac{${num}}{x}=\\frac{${num}}{${den}};\\quad x=${v}`;}
+ else if(k===3&&f==='tg'){q=`Гіпотенуза прямокутного трикутника ${c} см, прилеглий до α катет ${b} см. Знайди tg α.`;v=frac(a,b);s=`\\tan\\alpha=\\frac{\\sqrt{${c}^2-${b}^2}}{${b}}=\\frac{${a}}{${b}}`;}
+ else if(k===3){q=t(`Катети прямокутного трикутника: протилежний до α ${a} см, прилеглий ${b} см. Знайди ${f} α, попередньо обчисливши гіпотенузу.`,`Przyprostokątne: naprzeciw α ${a} cm, przyległa ${b} cm. Oblicz ${f} α, wyznaczając najpierw przeciwprostokątną.`);v=frac(num,den);s=`c=\\sqrt{${a}^2+${b}^2}=${c};\\quad ${texf}\\alpha=\\frac{${num}}{${den}}`;}
+ else{q=t(`Учень переплутав чисельник і знаменник. ${tri} Знайди правильне значення ${f} α.`,`Uczeń zamienił licznik z mianownikiem. ${tri} Oblicz poprawną wartość ${f} α.`);v=frac(num,den);s=`${texf}\\alpha=\\frac{${num}}{${den}}`;}
+ return result583(q,v,s);});
+tier('trig8:3',({n,k})=>{let a=n(2,90)*2,q,v,s;if(k===1){q=`Гіпотенуза прямокутного трикутника ${a} см. Знайди катет навпроти кута 30°.`;v=a/2;s=`${a}\\sin30^\\circ=\\frac{${a}}2=${v}`;}else if(k===2){q=`Катет навпроти кута 30° дорівнює ${a} см. Знайди гіпотенузу прямокутного трикутника.`;v=2*a;s=`\\frac{${a}}{\\sin30^\\circ}=2\\cdot${a}=${v}`;}else if(k===3){q=`Катет прямокутного трикутника з гострим кутом 45° дорівнює ${a} см. Знайди квадрат гіпотенузи (у см²).`;v=2*a*a;s=`c^2=${a}^2+${a}^2=${v}`;}else{q=`Учень вважає, що cos 60° = 1. Гіпотенуза ${a} см. Знайди правильну довжину прилеглого до кута 60° катета.`;v=a/2;s=`${a}\\cos60^\\circ=\\frac{${a}}2=${v}`;}return result583(q,v,s);});
+tier('trig8:4',({n,k})=>{let m=n(2,40),j=n(1,m-1),a=m*m-j*j,b=2*m*j,c=m*m+j*j,q,v,s;if(k===1){q=`Відомо, що sin α = ${a}/${c}. Обчисли cos² α.`;v=frac(b*b,c*c);s=`1-\\left(\\frac{${a}}{${c}}\\right)^2=\\frac{${b*b}}{${c*c}}`;}else if(k===2){q=`Кут α гострий, cos α = ${b}/${c}. Знайди sin α.`;v=frac(a,c);s=`\\sqrt{1-\\left(\\frac{${b}}{${c}}\\right)^2}=\\frac{${a}}{${c}}`;}else if(k===3){q=`Кут α гострий, sin α = ${a}/${c}. Знайди tg α.`;v=frac(a,b);s=`\\cos\\alpha=\\frac{${b}}{${c}};\\quad \\tan\\alpha=\\frac{${a}}{${b}}`;}else{q=`Учень записав sin² α = 1 + cos² α. Відомо, що cos α = ${b}/${c}. Знайди правильне значення sin² α.`;v=frac(a*a,c*c);s=`1-\\left(\\frac{${b}}{${c}}\\right)^2=\\frac{${a*a}}{${c*c}}`;}return result583(q,v,s);});
+tier('trig8:5 trig8:6',({n,k,key})=>{let m=n(2,key.endsWith(':6')?12:35),j=n(1,m-1),a=m*m-j*j,b=2*m*j,c=m*m+j*j,q,v,s;if(key.endsWith(':5')){if(k===1){q=`У прямокутному трикутнику гіпотенуза ${c} см, sin α = ${a}/${c}. Знайди катет навпроти α.`;v=a;s=`${c}\\cdot\\frac{${a}}{${c}}=${v}`;}else if(k===2){q=`У прямокутному трикутнику катет навпроти α дорівнює ${a} см, tg α = ${a}/${b}. Знайди прилеглий катет.`;v=b;s=`${a}:\\frac{${a}}{${b}}=${v}`;}else if(k===3){q=`У прямокутному трикутнику гіпотенуза ${c} см, sin α = ${a}/${c}. Знайди периметр.`;v=a+b+c;s=`a=${a};\\quad b=\\sqrt{${c}^2-${a}^2}=${b};\\quad P=${a}+${b}+${c}=${v}`;}else{q=`Учень поміняв місцями катети. Гіпотенуза ${c} см, sin α = ${a}/${c}. Знайди прилеглий до α катет.`;v=b;s=`${c}\\sqrt{1-\\left(\\frac{${a}}{${c}}\\right)^2}=${v}`;}}else{let h=n(10,50)*2;if(k===1){q=`Драбина завдовжки ${h} дм нахилена до землі під кутом 30°. Знайди висоту її верхнього кінця в дм.`;v=h/2;s=`${h}\\sin30^\\circ=${v}`;}else if(k===2){q=`Похила балка утворює з горизонталлю кут 30°, її вертикальний підйом ${h} дм. Знайди довжину балки в дм.`;v=2*h;s=`${h}:\\sin30^\\circ=${v}`;}else if(k===3){q=`Від точки спостереження до підніжжя башти ${b} м по горизонталі. Тангенс кута підйому до вершини з рівня підніжжя дорівнює ${a}/${b}. Знайди висоту башти.`;v=a;s=`${b}\\cdot\\frac{${a}}{${b}}=${v}`;}else{q=`Учень використав sin 60° замість cos 60°. Драбина ${h} дм спирається на вертикальну стіну й утворює з горизонталлю кут 60°. Знайди горизонтальну відстань від стіни до нижнього кінця в дм.`;v=h/2;s=`${h}\\cos60^\\circ=${v}`;}}return result583(q,v,s);});
+tier('vectors9:0 vectors9:1 vectors9:2 vectors9:3 vectors9:4 vectors9:5 vectors9:6',({n,k,key})=>{let a=n(-35,35),b=n(-35,35),c=n(-35,35),d=n(-35,35),m=n(2,30),j=n(1,m-1),p=m*m-j*j,r=2*m*j,h=m*m+j*j,q,v,s,z=key.split(':')[1];let vec=`u=(${a};${b}), v=(${c};${d})`;
+ if(z==='0'){let x=a+c,y=b+d;if(k===1){q=`A(${a};${b}), B(${x};${y}). Знайди абсцису вектора AB.`;v=c;s=`${x}-(${a})=${v}`;}else if(k===2){q=`A(${a};${b}), B(${x};${y}). Знайди ординату вектора AB.`;v=d;s=`${y}-(${b})=${v}`;}else if(k===3){q=`A(${a};${b}), вектор AB=(${c};${d}). Знайди суму координат точки B.`;v=x+y;s=`B=(${a}+(${c});${b}+(${d}));\\quad ${x}+(${y})=${v}`;}else{q=`Учень відняв координати B від A. A(${a};${b}), B(${x};${y}). Знайди суму координат правильного вектора AB.`;v=c+d;s=`(${x}-(${a}))+(${y}-(${b}))=${v}`;}}
+ else if(z==='1'){if(k===1){q=`Знайди модуль вектора u=(${p};${r}).`;v=h;s=`\\sqrt{${p}^2+${r}^2}=${v}`;}else if(k===2){q=`Знайди квадрат модуля вектора u=(${a};${b}).`;v=a*a+b*b;s=`(${a})^2+(${b})^2=${v}`;}else if(k===3){q=`A(${a};${b}), B(${a+p};${b+r}). Знайди модуль вектора AB.`;v=h;s=`\\sqrt{${p}^2+${r}^2}=${v}`;}else{q=`Учень додав модулі координат вектора u=(${p};${r}). На скільки його результат більший за правильний модуль?`;v=p+r-h;s=`${p}+${r}-\\sqrt{${p}^2+${r}^2}=${v}`;}}
+ else if(z==='2'){if(k===1){q=`Вектор u=(${a};${b}). Знайди абсцису протилежного вектора.`;v=-a;s=`-(${a})=${v}`;}else if(k===2){q=`Вектори u=(${a};${b}) і v=(x;${b}) рівні. Знайди x.`;v=a;s=`x=${v}`;}else if(k===3){q=`A(${a};${b}), B(${a+c};${b+d}), C(${p};${r}). Вектори AB і CD рівні. Знайди суму координат D.`;v=p+r+c+d;s=`D=(${p}+(${c});${r}+(${d}));\\quad x_D+y_D=${v}`;}else{q=`Учень змінив знак лише однієї координати. Вектор u=(${a};${b}). Знайди суму координат протилежного вектора.`;v=-a-b;s=`-(${a})-(${b})=${v}`;}}
+ else if(z==='3'||z==='4'){let op=z==='3'?'+':'-',sgn=z==='3'?1:-1,x=a+sgn*c,y=b+sgn*d;if(k===1){q=`${vec}. Знайди абсцису вектора u${op}v.`;v=x;s=`${a}${op}(${c})=${v}`;}else if(k===2){q=`${vec}. Знайди ординату вектора u${op}v.`;v=y;s=`${b}${op}(${d})=${v}`;}else if(k===3){q=`${vec}. Знайди квадрат модуля вектора u${op}v.`;v=x*x+y*y;s=`u${op}v=(${x};${y});\\quad (${x})^2+(${y})^2=${v}`;}else{q=`Учень виконав ${z==='3'?'віднімання замість додавання':'додавання замість віднімання'}. ${vec}. Знайди суму координат правильного вектора u${op}v.`;v=x+y;s=`u${op}v=(${x};${y});\\quad ${x}+(${y})=${v}`;}}
+ else if(z==='5'){let l=n(-15,-2);if(k===1){q=`u=(${a};${b}). Знайди абсцису вектора ${m}u.`;v=m*a;s=`${m}\\cdot(${a})=${v}`;}else if(k===2){q=`u=(${a};${b}). Знайди ординату вектора (${l})u.`;v=l*b;s=`(${l})\\cdot(${b})=${v}`;}else if(k===3){q=`u=(${a};${b}). Знайди квадрат модуля вектора (${l})u.`;v=l*l*(a*a+b*b);s=`(${l})^2\\left((${a})^2+(${b})^2\\right)=${v}`;}else{q=`Учень помножив тільки першу координату. u=(${a};${b}). Знайди суму координат правильного вектора (${l})u.`;v=l*(a+b);s=`(${l})(${a}+(${b}))=${v}`;}}
+ else{if(k===1){q=`${vec}. Знайди скалярний добуток u·v.`;v=a*c+b*d;s=`(${a})\\cdot(${c})+(${b})\\cdot(${d})=${v}`;}else if(k===2){let i=n(1,40),j=n(1,40),l=n(1,30)*(n(0,1)?1:-1);q=`Перпендикулярні вектори u=(${i};${j}) і v=(x;${l*i}). Знайди x.`;v=-j*l;s=`${i}x+${j}\\cdot(${l*i})=0;\\quad x=${v}`;}else if(k===3){q=`${vec}. Знайди скалярний добуток (u+v)·u.`;v=(a+c)*a+(b+d)*b;s=`(${a+c})\\cdot(${a})+(${b+d})\\cdot(${b})=${v}`;}else{q=`Учень перемножив лише абсциси. ${vec}. Знайди правильний скалярний добуток u·v.`;v=a*c+b*d;s=`(${a})\\cdot(${c})+(${b})\\cdot(${d})=${v}`;}}return result583(q,v,s);});
+tier('triangles9:0 triangles9:1 triangles9:2 triangles9:4 triangles9:5',({n,k,key})=>{let a=n(2,60)*2,b=n(2,60)*2,z=key.split(':')[1],q,v,s;if(z==='0'){if(k===1||k===2){let ang=k===1?60:120;v=a*a+b*b+(k===1?-1:1)*a*b;q=`Дві сторони трикутника ${a} і ${b} см, кут між ними ${ang}°. Знайди квадрат третьої сторони.`;s=`c^2=${a}^2+${b}^2${k===1?'-':'+'}${a}\\cdot${b}=${v}`;}else if(k===3){let c0=n(-1,1),c2=a*a+b*b-a*b*c0;q=`Дві сторони трикутника ${a} і ${b} см, квадрат третьої сторони ${c2} см². Знайди косинус кута між першими двома сторонами.`;v=frac(c0,2);s=`\\frac{${a}^2+${b}^2-${c2}}{2\\cdot${a}\\cdot${b}}=${v}`;}else{q=`Учень не врахував знак cos 120°. Дві сторони ${a} і ${b} см, кут між ними 120°. Знайди правильний квадрат третьої сторони.`;v=a*a+b*b+a*b;s=`c^2=${a}^2+${b}^2+${a}\\cdot${b}=${v}`;}}
+ else if(z==='1'){if(k===1){q=`У трикутнику A=30°, B=90°, a=${a} см. Знайди сторону b.`;v=2*a;s=`b=${a}\\frac{\\sin90^\\circ}{\\sin30^\\circ}=${v}`;}else if(k===2){q=`У трикутнику A=30°, B=90°, b=${b} см. Знайди сторону a.`;v=b/2;s=`a=${b}\\frac{\\sin30^\\circ}{\\sin90^\\circ}=${v}`;}else if(k===3){q=`У трикутнику A=45°, B=90°, a=${a} см. Знайди квадрат сторони b.`;v=2*a*a;s=`b^2=\\frac{${a}^2}{(\\sin45^\\circ)^2}=${v}`;}else{q=`Учень використав обернене відношення синусів. У трикутнику A=30°, B=90°, a=${a} см. Знайди правильну сторону b.`;v=2*a;s=`b=${a}\\frac{\\sin90^\\circ}{\\sin30^\\circ}=${v}`;}}
+ else if(z==='2'){if(k===1){q=`Дві сторони ${a} і ${b} см, кут між ними 30°. Знайди площу трикутника.`;v=a*b/4;s=`S=\\frac{${a}\\cdot${b}}2\\sin30^\\circ=${v}`;}else if(k===2){q=`Площа трикутника ${a*b/4} см², одна сторона ${a} см, кут між нею та шуканою стороною 30°. Знайди другу сторону.`;v=b;s=`b=\\frac{2\\cdot${a*b/4}}{${a}\\sin30^\\circ}=${v}`;}else if(k===3){let f=n(1,2),area=a*b*f/4;q=`Площа трикутника ${area} см², дві його сторони ${a} і ${b} см. Знайди синус кута між ними.`;v=frac(f,2);s=`\\sin\\alpha=\\frac{2\\cdot${area}}{${a}\\cdot${b}}=${v}`;}else{q=`Учень забув множник 1/2. Дві сторони ${a} і ${b} см, кут між ними 150°. Знайди правильну площу трикутника.`;v=a*b/4;s=`S=\\frac{${a}\\cdot${b}}2\\sin150^\\circ=${v}`;}}
+ else if(z==='4'){let m=n(2,40),j=n(1,m-1),p=m*m-j*j,r=2*m*j,h=m*m+j*j;if(k===1){q=`У трикутнику AB=${p} см, AC=${r} см, A=90°. Знайди BC.`;v=h;s=`BC=\\sqrt{${p}^2+${r}^2}=${v}`;}else if(k===2){q=`У трикутнику AB=${p} см, BC=${h} см, A=90°. Знайди AC.`;v=r;s=`AC=\\sqrt{${h}^2-${p}^2}=${v}`;}else if(k===3){q=`У трикутнику AB=${p} см, AC=${r} см, A=90°. Знайди периметр.`;v=p+r+h;s=`BC=${h};\\quad P=${p}+${r}+${h}=${v}`;}else{q=`Учень додав катети замість обчислення гіпотенузи. У трикутнику AB=${p} см, AC=${r} см, A=90°. На скільки його результат більший за BC?`;v=p+r-h;s=`${p}+${r}-\\sqrt{${p}^2+${r}^2}=${v}`;}}
+ else{if(k===1){q=`Дві стежки виходять з однієї точки під кутом 60°. На них відкладено ${a} і ${b} м. Знайди квадрат відстані між кінцями відрізків.`;v=a*a+b*b-a*b;s=`d^2=${a}^2+${b}^2-${a}\\cdot${b}=${v}`;}else if(k===2){q=`Дві дороги утворюють кут 30°. Від їх перетину відкладено ${a} і ${b} м. Знайди площу утвореного трикутника.`;v=a*b/4;s=`S=\\frac{${a}\\cdot${b}}2\\sin30^\\circ=${v}`;}else if(k===3){let price=n(2,40);q=`Трикутна ділянка: дві сторони ${a} і ${b} м, кут між ними 30°. Ціна обробки ${price} грн за квадратний метр. Знайди вартість обробки всієї ділянки.`;v=a*b*price/4;s=`S=\\frac{${a}\\cdot${b}}4;\\quad ${a*b/4}\\cdot${price}=${v}`;}else{q=`Учень вважає, що кут 120° можна замінити кутом 60° у теоремі косинусів. Два маршрути довжиною ${a} і ${b} м виходять з однієї точки під кутом 120°. Знайди правильний квадрат відстані між кінцями.`;v=a*a+b*b+a*b;s=`d^2=${a}^2+${b}^2+${a}\\cdot${b}=${v}`;}}return result583(q,v,s);});
+
+// V584 — exact angular quantities, counting roots on half-open periods, 3D vectors.
+const authored584=new Set('trigcircle10:0 trigfunctions10:0 trigfunctions10:1 trigfunctions10:2 trigeq10:0 trigeq10:1 spacevectors10:0 spacevectors10:1 distances:0'.split(' '));
+const result584=(q,v,s)=>out(q,v,tx558(s),String(v));
+const hint584=key=>key.startsWith('trigeq')?'Зведи аргумент до одного періоду. Врахуй усі допустимі значення синуса або косинуса, а також включені й виключені кінці проміжку.':key.startsWith('trig')?'Використай одиничне коло, знаки функцій у чвертях та їхні періоди. Не округлюй точні дроби.':'Виконай дії над усіма трьома координатами; для відстані чи модуля піднеси різниці до квадрата.';
+const norm584=a=>((a%360)+360)%360;
+tier('trigcircle10:0',({n,k})=>{let a=n(-15000,15000),b=n(-15000,15000),v,q,s;
+if(k===1){q=`Кут ${a}° задано на одиничному колі. Знайди співнапрямлений кут у градусах з проміжку [0; 360).`;v=norm584(a);s=`${a}-360\\cdot(${Math.floor(a/360)})=${v}`;}
+else if(k===2){let N=n(1,150),r=n(1,359),z=360*N+r;q=`Промінь повернули на ${z}° проти годинникової стрілки. Скільки повних обертів він зробив?`;v=N;s=`${z}=360\\cdot${N}+${r}`;}
+else if(k===3){q=`Промінь одиничного кола послідовно повернули від додатної півосі Ox на ${a}° і ${b}°. Знайди підсумковий кут у градусах з проміжку [0; 360).`;v=norm584(a+b);s=`${a}+(${b})=${a+b};\\quad ${a+b}-360\\cdot(${Math.floor((a+b)/360)})=${v}`;}
+else{if(a%90===0)a++;let r=norm584(a);q=`Учень визначає чверть за знаком початкового кута. У якій чверті лежить кінцева сторона кута ${a}°? Введи номер чверті.`;v=Math.floor(r/90)+1;s=`${a}-360\\cdot(${Math.floor(a/360)})=${r}^\\circ;\\quad ${90*(v-1)}^\\circ<${r}^\\circ<${90*v}^\\circ`;}return result584(q,v,s);});
+tier('trigfunctions10:0',({n,k})=>{let a=n(-100,100)||1,b=n(2,35),d=n(-1080,1080),e=n(-1080,1080),v,q,s;
+if(k===1){q=`Переведи (${a}/${b})π радіан у градуси. Введи точний дріб або ціле число.`;v=frac(180*a,b);s=`\\frac{${a}}{${b}}\\cdot180=${v}`;}
+else if(k===2){q=`Переведи ${d}° у радіани. Введи коефіцієнт при π.`;v=frac(d,180);s=`${d}^\\circ=\\frac{${d}}{180}\\pi` ;}
+else if(k===3){q=`Поворот складається з двох послідовних поворотів на ${d}° та ${e}°. Знайди коефіцієнт при π у сумарному куті в радіанах (без зведення за модулем).`;v=frac(d+e,180);s=`\\frac{${d}+(${e})}{180}=${v}`;}
+else{q=`Учень вважає, що π радіан дорівнює 360°. Переведи (${a}/${b})π радіан у градуси правильно.`;v=frac(a*180,b);s=`\\pi\\,\\mathrm{rad}=180^\\circ;\\quad \\frac{${a}}{${b}}\\cdot180=${v}`;}return result584(q,v,s);});
+tier('trigfunctions10:1',({n,k})=>{let m=n(2,45),j=n(1,m-1),a=m*m-j*j,b=2*m*j,c=m*m+j*j,q,v,s;
+if(k===1){q=`Відомо, що sin α = ${a}/${c}. Знайди cos² α.`;v=frac(b*b,c*c);s=`1-\\left(\\frac{${a}}{${c}}\\right)^2=\\frac{${b*b}}{${c*c}}`;}
+else if(k===2){q=`Кут α належить II чверті, sin α = ${a}/${c}. Знайди cos α.`;v=frac(-b,c);s=`\\cos\\alpha=-\\sqrt{1-\\left(\\frac{${a}}{${c}}\\right)^2}=-\\frac{${b}}{${c}}`;}
+else if(k===3){q=`Кут α належить III чверті, cos α = -${b}/${c}. Знайди tg α.`;v=frac(a,b);s=`\\sin\\alpha=-\\frac{${a}}{${c}};\\quad \\tan\\alpha=\\frac{-${a}/${c}}{-${b}/${c}}=\\frac{${a}}{${b}}`;}
+else{q=`Учень записав додатний тангенс у IV чверті. Відомо, що cos α = ${b}/${c}, кут α належить IV чверті. Знайди tg α.`;v=frac(-a,b);s=`\\sin\\alpha=-\\frac{${a}}{${c}};\\quad \\tan\\alpha=-\\frac{${a}}{${b}}`;}return result584(q,v,s);});
+tier('trigfunctions10:2',({n,k})=>{let a=n(2,150),b=n(2,150),q,v,s;
+if(k===1){q=`Знайди коефіцієнт при π у найменшому додатному періоді y=sin(${a}x).`;v=frac(2,a);s=`T=\\frac{2\\pi}{${a}}`;}
+else if(k===2){q=`Знайди коефіцієнт при π у найменшому додатному періоді y=tg(-${a}x+${b}).`;v=frac(1,a);s=`T=\\frac{\\pi}{|-${a}|}`;}
+else if(k===3){q=`Знайди коефіцієнт при π у найменшому спільному додатному періоді функцій sin(${a}x) і cos(${b}x).`;v=frac(2,gcd(a,b));s=`g=\\operatorname{gcd}(${a},${b})=${gcd(a,b)};\\quad T=\\frac{2\\pi}{${gcd(a,b)}}`;}
+else{q=`Учень застосував період косинуса до функції y=cos²(${a}x). Знайди коефіцієнт при π у найменшому додатному періоді цієї функції.`;v=frac(1,a);s=`\\cos^2(${a}x)=\\frac{1+\\cos(${2*a}x)}2;\\quad T=\\frac{\\pi}{${a}}`;}return result584(q,v,s);});
+tier('trigeq10:0',({n,k})=>{let a=n(2,100),b=n(1,20),q,v,s;
+if(k===1){q=`Скільки коренів має рівняння sin(${a}x)=0 на проміжку [0; 2π)?`;v=2*a;s=`x=\\frac{\\pi j}{${a}},\\quad j=0,\\ldots,${v-1};\\quad N=${v}`;}
+else if(k===2){q=`Скільки коренів має рівняння cos(${a}x)=1/2 на проміжку [0; 2π)?`;v=2*a;s=`${a}x=2\\pi j\\pm\\frac{\\pi}{3};\\quad N=2\\cdot${a}=${v}`;}
+else if(k===3){q=`Скільки коренів має рівняння sin(${a}x)=1 на проміжку [0; ${2*b}π)?`;v=a*b;s=`${a}x=\\frac{\\pi}{2}+2\\pi j;\\quad N=${a}\\cdot${b}=${v}`;}
+else{q=`Учень включив правий кінець напіввідкритого проміжку. Скільки коренів має рівняння tg(${a}x)=0 на [0; ${2*b}π)?`;v=2*a*b;s=`x=\\frac{\\pi j}{${a}},\\quad j=0,\\ldots,${v-1};\\quad N=${v}`;}return result584(q,v,s);});
+tier('trigeq10:1',({n,k})=>{let a=n(2,100),b=n(2,30),q,v,s;
+if(k===1){q=`Скільки коренів має рівняння sin(${a}x)(sin(${a}x)-${b})=0 на [0; 2π)?`;v=2*a;s=`t=\\sin(${a}x);\\quad t=0\\;\\text{або}\\;t=${b}>1;\\quad N=2\\cdot${a}=${v}`;}
+else if(k===2){q=`Скільки коренів має рівняння cos²(${a}x)=1/4 на [0; 2π)?`;v=4*a;s=`\\cos(${a}x)=\\pm\\frac12;\\quad N=4\\cdot${a}=${v}`;}
+else if(k===3){q=`Скільки коренів має рівняння sin²(${a}x)-sin(${a}x)=0 на [0; 2π)?`;v=3*a;s=`t(t-1)=0;\\quad t=0\\;\\text{або}\\;t=1;\\quad N=2\\cdot${a}+${a}=${v}`;}
+else{q=`Учень після заміни змінної врахував лише додатне значення. Скільки коренів має рівняння cos²(${a}x)=1 на [0; 2π)?`;v=2*a;s=`\\cos(${a}x)=\\pm1;\\quad N=2\\cdot${a}=${v}`;}return result584(q,v,s);});
+tier('spacevectors10:0 distances:0',({n,k,key})=>{let a=n(-40,40),b=n(-40,40),c=n(-40,40),m=n(1,60),d=3*m,e=4*m,f=12*m,A=`A(${a};${b};${c})`,B=`B(${a+d};${b+e};${c+f})`,q,v,s;
+if(k===1){q=`Дано точки ${A}, ${B}. Знайди відстань між ними.`;v=13*m;s=`AB=\\sqrt{${d}^2+${e}^2+${f}^2}=${v}`;}
+else if(k===2){if(key==='distances:0'){q=`Дано точки ${A}, ${B}. Точка M — середина AB. Знайди відстань AM.`;v=frac(13*m,2);s=`AM=\\frac{AB}{2}=\\frac{\\sqrt{${d}^2+${e}^2+${f}^2}}2=${v}`;}else{q=`Дано точки ${A}, ${B}. Знайди координату z середини відрізка AB.`;v=c+f/2;s=`z=\\frac{${c}+(${c+f})}{2}=${v}`;}}
+else if(k===3){q=`Дано точки ${A}, B(${a+d};${b+e};z). Відстань AB дорівнює ${13*m}, причому z_B>z_A. Знайди z.`;v=c+f;s=`(z-(${c}))^2=${(13*m)**2}-${d}^2-${e}^2=${f*f};\\quad z=${c}+${f}=${v}`;}
+else{q=`Учень у формулі відстані забув третю координату. Дано точки ${A}, ${B}. Знайди правильний квадрат відстані AB.`;v=(13*m)**2;s=`AB^2=${d}^2+${e}^2+${f}^2=${v}`;}return result584(q,v,s);});
+tier('spacevectors10:1',({n,k})=>{let a=n(-25,25),b=n(-25,25),c=n(-25,25),d=n(-25,25),e=n(-25,25),f=n(-25,25),q,v,s,U=`u=(${a};${b};${c})`,V=`v=(${d};${e};${f})`;
+if(k===1){q=`Дано вектори ${U}, ${V}. Знайди скалярний добуток.`;v=a*d+b*e+c*f;s=`(${a})\\cdot(${d})+(${b})\\cdot(${e})+(${c})\\cdot(${f})=${v}`;}
+else if(k===2){let i=n(1,25),j=n(1,25),l=n(1,25),p=n(1,15);q=`Вектори u=(${i};${j};${l}) і v=(x;${i*p};${i}) перпендикулярні. Знайди x.`;v=-j*p-l;s=`${i}x+${j}\\cdot${i*p}+${l}\\cdot${i}=0;\\quad x=${v}`;}
+else if(k===3){q=`Дано вектори ${U}, ${V}. Знайди квадрат модуля вектора u+v.`;v=(a+d)**2+(b+e)**2+(c+f)**2;s=`|u+v|^2=(${a+d})^2+(${b+e})^2+(${c+f})^2=${v}`;}
+else{q=`Учень перемножив лише перші дві пари координат. Дано вектори ${U}, ${V}. Знайди правильний скалярний добуток.`;v=a*d+b*e+c*f;s=`(${a})\\cdot(${d})+(${b})\\cdot(${e})+(${c})\\cdot(${f})=${v}`;}return result584(q,v,s);});
+
+const authored553=new Set(Object.keys(T).filter(k=>!prior553.has(k)));
+// V585 — functions, powers and radicals: explicit domains and distinct methods by level.
+const authored585=new Set(['functions10','power10','roots10','rationalpower10'].flatMap(m=>Array.from({length:6},(_,i)=>m+':'+i)));
+const hint585=key=>key==='functions10:1'||key.endsWith(':4')&&/roots|rationalpower/.test(key)?'Спочатку знайди ОДЗ: під парним коренем вираз невід’ємний, у знаменнику — строго додатний.':key.endsWith(':5')?'Виконай рівносильні перетворення та перевір підстановкою отриманий корінь.':key.startsWith('functions')?'Скористайся означенням функції та її властивостями, врахуй знак коефіцієнта.':'Перевір область допустимих значень і застосуй властивості коренів та степенів.';
+const m585=s=>tx558(s.replace(/(-?\d+)\/(\d+)/g,(_,a,b)=>`\\frac{${a}}{${b}}`)), res585=(q,v,s)=>out(q,v,m585(s),String(v));
+const rad585=(s,p=2)=>p===2?`\\sqrt{${s}}`:`\\sqrt[${p}]{${s}}`;
+const pow585=(s,p)=>`\\left(${s}\\right)^{${p}}`;
+const sq585=(a)=>`(${a})^2`;
+tier('functions10:0',({n,k})=>{let a=n(2,80),b=n(1,70),c=n(-40,40),d=n(1,60),q,v,s;
+if(k===1){q=`Дано ${m585(`f(x)=${a}x+${b}`)}. Знайди ${m585(`f(${c})`)}.`;v=a*c+b;s=`${a}\\cdot(${c})+${b}=${v}`;}
+else if(k===2){q=`Дано ${m585(`f(x)=x^2-${a}x+${b}`)}. Знайди ${m585(`f(${c})`)}.`;v=c*c-a*c+b;s=`${sq585(c)}-${a}\\cdot(${c})+${b}=${v}`;}
+else if(k===3){q=`Дано ${m585(`f(x)=${a}x+${b}`)}. За якого x значення функції дорівнює ${a*d+b}?`;v=d;s=`${a}x=${a*d+b}-${b};\\quad x=${v}`;}
+else{q=`Учень переплутав аргумент зі значенням функції. Дано ${m585(`f(x)=${a}x+${b}`)}. Знайди ${m585(`f(-${d})-f(${d})`)}.`;v=-2*a*d;s=`(-${a*d}+${b})-(${a*d}+${b})=${v}`;}return res585(q,v,s);});
+tier('functions10:1 roots10:4 rationalpower10:4',({n,k,key})=>{let a=n(1,80),b=n(1,60),c=a+n(2,70),d=n(1,70),q,v,s;const root=z=>key.startsWith('rational')?pow585(z,'1/2'):rad585(z);
+if(k===1){q=`Знайди ліву межу області визначення функції ${m585(`y=${root(`x-${a}`)}`)}.`;v=a;s=`x-${a}\\ge0;\\quad x\\ge${a}`;}
+else if(k===2){q=`Знайди праву межу області визначення функції ${m585(`y=${root(`${a}-x`)}`)}.`;v=a;s=`${a}-x\\ge0;\\quad x\\le${a}`;}
+else if(k===3){q=`Скільки цілих чисел належать області визначення функції ${m585(`y=${root(`(x-${a})(${c}-x)`)}`)}?`;v=c-a+1;s=`(x-${a})(${c}-x)\\ge0;\\quad x\\in[${a};${c}];\\quad N=${c}-${a}+1=${v}`;}
+else{q=`Учень дозволив нуль у знаменнику. Скільки цілих чисел належать ОДЗ функції ${m585(`y=\\frac{${d}}{${root(`x-${a}`)}}`)} на відрізку ${m585(`[${a};${c}]`)}?`;v=c-a;s=`x>${a};\\quad N=${c}-${a}=${v}`;}return res585(q,v,s);});
+tier('functions10:2',({n,k})=>{let a=n(1,80),b=n(1,90),c=n(1,20),q,v,s;
+if(k===1){q=`Знайди найменше значення ${m585(`y=(x-${a})^2+${b}`)}.`;v=b;s=`(x-${a})^2\\ge0;\\quad y_{\\min}=${b}`;}
+else if(k===2){q=`Знайди найбільше значення ${m585(`y=-${c}(x-${a})^2-${b}`)}.`;v=-b;s=`-${c}(x-${a})^2\\le0;\\quad y_{\\max}=-${b}`;}
+else if(k===3){q=`Знайди найменше значення ${m585(`y=(x-${a})^2+${b}`)} на відрізку ${m585(`[${a+c};${a+c+3}]`)}.`;v=c*c+b;s=`x\\ge${a+c}>${a};\\quad y(${a+c})=${c}^2+${b}=${v}`;}
+else{q=`Учень вважає, що множення на від’ємне число не змінює характер екстремуму. Знайди найбільше значення ${m585(`y=-${c}(x+${a})^2+${b}`)}.`;v=b;s=`-${c}(x+${a})^2\\le0;\\quad y(-${a})=${b}`;}return res585(q,v,s);});
+tier('functions10:3',({n,k})=>{let a=n(1,90),b=n(1,70),c=n(1,70),q,v,s;const ask=' Введи 1 для парної, -1 для непарної, 0 для ні парної, ні непарної.';
+if(k===1){q=`Досліди парність на R: ${m585(`f(x)=${a}x^2+${b}`)}.`+ask;v=1;s=`f(-x)=${a}x^2+${b}=f(x)`;}
+else if(k===2){q=`Досліди парність на R: ${m585(`f(x)=${a}x^3-${b}x`)}.`+ask;v=-1;s=`f(-x)=-${a}x^3+${b}x=-f(x)`;}
+else if(k===3){q=`Досліди парність на R: ${m585(`f(x)=${a}x^2+${b}x+${c}`)}.`+ask;v=0;s=`f(-x)=${a}x^2-${b}x+${c};\\quad f(-x)\\ne\\pm f(x)\\;\\text{тотожно}`;}
+else{q=`Учень врахував лише парність степеня, а не область визначення. Досліди парність ${m585(`f(x)=x^2+${a},\\quad x\\ge${b}`)}.`+ask;v=0;s=`D=[${b};+\\infty);\\quad D\\text{ не симетрична відносно нуля}`;}return res585(q,v,s);});
+tier('functions10:4',({n,k})=>{let a=n(1,90),b=n(1,80),c=n(1,15),q,v,s;
+if(k===1){q=`Знайди ліву межу максимального проміжку зростання ${m585(`y=(x-${a})^2+${b}`)}.`;v=a;s=`x\\in[${a};+\\infty)`;}
+else if(k===2){q=`Знайди праву межу максимального проміжку зростання ${m585(`y=-${c}(x+${a})^2+${b}`)}.`;v=-a;s=`x\\in(-\\infty;-${a}]`;}
+else if(k===3){q=`Знайди праву межу максимального проміжку спадання ${m585(`y=${c}(x-${a})^2-${b}`)}.`;v=a;s=`x\\in(-\\infty;${a}]`;}
+else{q=`Учень переплутав напрям віток. Знайди ліву межу максимального проміжку спадання ${m585(`y=-${c}(x+${a})^2-${b}`)}.`;v=-a;s=`x\\in[-${a};+\\infty)`;}return res585(q,v,s);});
+tier('functions10:5 power10:4',({n,k})=>{let a=n(1,90),b=n(1,80),c=n(1,20),q,v,s;
+if(k===1){q=`Знайди абсцису вершини графіка ${m585(`y=(x-${a})^2+${b}`)}.`;v=a;s=`W=(${a};${b})`;}
+else if(k===2){q=`Знайди ординату вершини графіка ${m585(`y=-${c}(x+${a})^2-${b}`)}.`;v=-b;s=`W=(-${a};-${b})`;}
+else if(k===3){q=`Графік ${m585(`y=(x-${a})^2+${b}`)} перенесли на ${c} одиниць ліворуч. Знайди нову абсцису вершини.`;v=a-c;s=`x_W=${a}-${c}=${v}`;}
+else{q=`Учень змінив абсцису вершини при відбитті відносно Ox. Знайди ординату вершини після такого відбиття графіка ${m585(`y=(x-${a})^2+${b}`)}.`;v=-b;s=`y=-(x-${a})^2-${b};\\quad y_W=-${b}`;}return res585(q,v,s);});
+tier('power10:0 power10:1 power10:2 power10:3',({n,k,key})=>{let a=n(2,60),b=n(1,50),p=key==='power10:1'?2:key==='power10:2'?3:key==='power10:3'?-2:n(2,3),q,v,s;const val=x=>p<0?frac(1,x**(-p)):x**p;
+if(k===1){q=`Обчисли ${m585(pow585(-a,p))}.`;v=val(-a);s=`${pow585(-a,p)}=${v}`;}
+else if(k===2){q=`Дано ${m585(`f(x)=x^{${p}}`)}. Знайди ${m585(`f(${a}+${b})`)}.`;v=val(a+b);s=`${pow585(a+b,p)}=${v}`;}
+else if(k===3){q=`Дано ${m585(`f(x)=x^{${p}}`)}. Знайди ${m585(`\\frac{f(${a}\\cdot${b})}{f(${a})}`)}.`;v=val(b);s=`\\frac{(${a}\\cdot${b})^{${p}}}{${a}^{${p}}}=${b}^{${p}}=${v}`;}
+else{q=`Учень не врахував дужки в основі степеня. Обчисли ${m585(`${pow585(-a,p)}-${pow585(b,p)}`)}.`;if(p<0)v=frac(b*b-a*a,a*a*b*b);else v=val(-a)-val(b);s=`${val(-a)}-(${val(b)})=${v}`;}return res585(q,v,s);});
+tier('roots10:0 roots10:1',({n,k,key})=>{let a=n(2,60),b=n(2,35),p=key==='roots10:1'?2:n(2,5),q,v,s;
+if(k===1){q=`Обчисли ${m585(rad585(a**p,p))}.`;v=a;s=`${a}^{${p}}=${a**p};\\quad ${rad585(a**p,p)}=${a}`;}
+else if(k===2){q=`Обчисли ${m585(rad585(pow585(-a,p),p))}.`;v=p%2?-a:a;s=p%2?`${rad585(pow585(-a,p),p)}=-${a}`:`${rad585(pow585(-a,p),p)}=|-${a}|=${a}`;}
+else if(k===3){q=`Знайди x з рівності ${m585(`${rad585('x',p)}+${b}=${a+b}`)}.`;v=a**p;s=`${rad585('x',p)}=${a};\\quad x=${a}^{${p}}=${v}`;}
+else{q=`Учень не врахував порядок дій. Обчисли ${m585(`-${rad585(a**p,p)}+${b}`)}.`;v=b-a;s=`-${a}+${b}=${v}`;}return res585(q,v,s);});
+tier('roots10:2',({n,k})=>{let a=n(2,50),b=n(2,30),p=n(2,3),q,v,s;
+if(k===1){q=`Обчисли ${m585(`${rad585(a**p,p)}\\cdot${rad585(b**p,p)}`)}.`;v=a*b;s=`${a}\\cdot${b}=${v}`;}
+else if(k===2){q=`Обчисли ${m585(rad585(`\\frac{${(a*b)**p}}{${b**p}}`,p))}.`;v=a;s=`${rad585(`(${a})^{${p}}`,p)}=${v}`;}
+else if(k===3){v=a%20+2;q=`Обчисли ${m585(`${rad585(rad585(v**6,3),2)}+${b}`)}.`;s=`${rad585(v*v)}+${b}=${v}+${b}=${v+b}`;v+=b;}
+else{q=`Учень додав підкореневі вирази замість коренів. Обчисли ${m585(`${rad585(a**p,p)}+${rad585(b**p,p)}`)}.`;v=a+b;s=`${a}+${b}=${v}`;}return res585(q,v,s);});
+tier('roots10:3',({n,k})=>{let a=n(2,65),b=n(2,60),p=[2,3,5,7,11,13,17,19][n(0,7)],q,v,s;
+if(k===1){q=`Винеси множник: ${m585(`${rad585(a*a*p)}=m${rad585(p)}`)}. Знайди m.`;v=a;s=`${rad585(`${a}^2\\cdot${p}`)}=${a}${rad585(p)}`;}
+else if(k===2){q=`Зведи подібні радикали: ${m585(`${rad585(a*a*p)}+${b}${rad585(p)}=m${rad585(p)}`)}. Знайди m.`;v=a+b;s=`(${a}+${b})${rad585(p)}=${v}${rad585(p)}`;}
+else if(k===3){q=`Спрости ${m585(`(${rad585(a*a*p)}-${b}${rad585(p)})${rad585(p)}`)}.`;v=(a-b)*p;s=`(${a}-${b})\\cdot${p}=${v}`;}
+else{q=`Учень виніс квадратний множник без добування кореня. Знайди m: ${m585(`${rad585(a*a*p)}-${rad585(b*b*p)}=m${rad585(p)}`)}.`;v=a-b;s=`(${a}-${b})${rad585(p)}=${v}${rad585(p)}`;}return res585(q,v,s);});
+tier('rationalpower10:0 rationalpower10:1',({n,k,key})=>{let a=n(2,60),b=n(2,30),d=k===2?3:n(2,3),p=key.endsWith(':1')?-1:1,q,v,s;const val=x=>p<0?frac(1,x):x;
+if(k===1){q=`Обчисли ${m585(pow585(a**d,`${p}/${d}`))}.`;v=val(a);s=`${pow585(a,p)}=${v}`;}
+else if(k===2){q=`Обчисли ${m585(pow585(a**d,`${2*p}/${d}`))}.`;v=val(a*a);s=`${pow585(a,2*p)}=${v}`;}
+else if(k===3){q=`Обчисли ${m585(`${pow585((a*b)**d,`${p}/${d}`)}\\div${pow585(a**d,`${p}/${d}`)}`)}.`;v=val(b);s=`${pow585(b,p)}=${v}`;}
+else{q=`Учень переплутав чисельник і знаменник показника. Обчисли ${m585(`${pow585(a**d,`${p}/${d}`)}+${pow585(b**d,`${p}/${d}`)}`)}.`;v=p<0?frac(a+b,a*b):a+b;s=`${val(a)}+${val(b)}=${v}`;}return res585(q,v,s);});
+tier('rationalpower10:2',({n,k})=>{let a=n(2,50),b=n(1,90),c=n(1,80),d=n(2,9),q,v,s;
+if(k===1){q=`Знайди показник m: ${m585(`${a}^{${b}/${d}}\\cdot${a}^{${c}/${d}}=${a}^m`)}.`;v=frac(b+c,d);s=`m=\\frac{${b}+${c}}{${d}}=${v}`;}
+else if(k===2){q=`Знайди показник m: ${m585(`\\frac{${a}^{${b}/${d}}}{${a}^{${c}/${d}}}=${a}^m`)}.`;v=frac(b-c,d);s=`m=\\frac{${b}-${c}}{${d}}=${v}`;}
+else if(k===3){q=`Знайди показник m: ${m585(`(${a}^{${b}/${d}})^{${c}}=${a}^m`)}.`;v=frac(b*c,d);s=`m=\\frac{${b}\\cdot${c}}{${d}}=${v}`;}
+else{q=`Учень додав показники при діленні. Знайди m: ${m585(`\\frac{${a}^{${b}/${d}}}{${a}^{-${c}/${d}}}=${a}^m`)}.`;v=frac(b+c,d);s=`m=\\frac{${b}}{${d}}-\\left(-\\frac{${c}}{${d}}\\right)=${v}`;}return res585(q,v,s);});
+tier('rationalpower10:3',({n,k})=>{let a=n(2,60),b=n(1,65),q,v,s;
+if(k===1){q=`Спрости та обчисли при ${m585(`x=${a}`)}: ${m585('x^{3/2}/x^{1/2}')} (x>0).`;v=a;s=`x^{3/2-1/2}=x=${a}`;}
+else if(k===2){q=`Спрости та обчисли при ${m585(`x=${a}`)}: ${m585(`\\frac{x^{5/2}}{x^{1/2}}-${b}x`)} (x>0).`;v=a*a-b*a;s=`x^2-${b}x=${a}^2-${b}\\cdot${a}=${v}`;}
+else if(k===3){q=`Спрости та обчисли при ${m585(`x=${a}`)}: ${m585(`\\frac{x^{3/2}+${b}x^{1/2}}{x^{1/2}}`)} (x>0).`;v=a+b;s=`x+${b}=${v}`;}
+else{q=`Учень скоротив лише перший доданок. Спрости та обчисли при ${m585(`x=${a}`)}: ${m585(`\\frac{x^{5/2}-${b}x^{1/2}}{x^{1/2}}`)} (x>0).`;v=a*a-b;s=`x^2-${b}=${v}`;}return res585(q,v,s);});
+tier('power10:5',({n,k})=>{let a=n(2,70),b=n(1,60),c=n(1,40),q,v,s;
+if(k===1){q=`Розв’яжи ${m585(`(x+${b})^3=${a**3}`)}.`;v=a-b;s=`x+${b}=${a};\\quad x=${v}`;}
+else if(k===2){q=`Знайди більший корінь ${m585(`(x-${b})^4=${a**4}`)}.`;v=b+a;s=`x-${b}=\\pm${a};\\quad x_{\\max}=${v}`;}
+else if(k===3){q=`Знайди x: ${m585(`${c}(x-${b})^3=-${c*a**3}`)}.`;v=b-a;s=`(x-${b})^3=-${a**3};\\quad x=${b}-${a}=${v}`;}
+else{q=`Учень залишив лише додатне значення виразу в дужках. Знайди менший корінь ${m585(`(x+${b})^4=${a**4}`)}.`;v=-b-a;s=`x+${b}=-${a};\\quad x=${v}`;}return res585(q,v,s);});
+tier('roots10:5 rationalpower10:5',({n,k,key})=>{let a=n(2,60),b=n(1,80),c=n(2,40),q,v,s;const root=z=>key.startsWith('rational')?pow585(z,'1/2'):rad585(z);
+if(k===1){q=`Розв’яжи ${m585(`${root(`x+${b}`)}=${a}`)}.`;v=a*a-b;s=`x+${b}=${a}^2;\\quad x=${v}`;}
+else if(k===2){q=`Знайди x: ${m585(`${root(`${c}x-${c*b}`)}=${c*a}`)}.`;v=c*a*a+b;s=`${c}x-${c*b}=${(c*a)**2};\\quad x=${v}`;}
+else if(k===3){q=`Знайди x: ${m585(`${root(`x+${b}`)}-${root('x+'+(b+2*a+1))}=-1`)}.`;v=a*a-b;s=`\\sqrt{x+${b+2*a+1}}=\\sqrt{x+${b}}+1;\\quad ${2*a+1}=2\\sqrt{x+${b}}+1;\\quad x=${v}`;}
+else{q=`Учень підніс обидві частини до квадрата, але забув про знак правої частини. Знайди єдиний корінь ${m585(`${root(`x-${b}+${a*(a-1)}`)}=x-${b}`)}.`;v=b+a;s=`t=x-${b}\\ge0;\\quad t^2-t-${a*(a-1)}=0;\\quad (t-${a})(t+${a-1})=0;\\quad t=${a}\\;\\text{або}\\;t=${1-a}<0;\\quad x=${v}`;}return res585(q,v,s);});
+
+// V586 — exponential and logarithmic functions, equations and inequalities.
+const authored586=new Set(['exponential11:0','logarithm11:0','expeq11:0','expeq11:1','logeq11:0','logeq11:1']);
+const hint586=key=>key.startsWith('log')?'Перевір ОДЗ: аргумент логарифма строго додатний. Якщо основа менша за 1, напрям нерівності змінюється.':'Зведи степені до однакової основи. Для основи між 0 і 1 показникова функція спадна.';
+const m586=s=>tx558(s), f586=(a,b)=>fr558(frac(a,b)), p586=(a,e)=>`${a}^{${e}}`, L586=(a,z)=>`\\log_{${a}}\\left(${z}\\right)`, B586=a=>`\\left(\\frac{1}{${a}}\\right)`;
+const R586=(q,v,s)=>out(q,v,m586(s),String(v));
+tier('exponential11:0',({n,k})=>{let a=n(2,9),b=n(2,40),h=n(1,35),p=n(1,5),q,v,s;
+if(k===1){q=`Дано ${m586(`f(x)=${a}^x+${b}`)}. Знайди ${m586(`f(${p})`)}.`;v=a**p+b;s=`${p586(a,p)}+${b}=${v}`;}
+else if(k===2){q=`Дано ${m586(`f(x)=${B586(a)}^{x-${h}}`)}. Знайди ${m586(`f(${h+p})`)}.`;v=frac(1,a**p);s=`${B586(a)}^{${p}}=${f586(1,a**p)}`;}
+else if(k===3){q=`Дано ${m586(`f(x)=${a}^{x-${h}}+${b}`)}. За якого x значення функції дорівнює ${a**p+b}?`;v=h+p;s=`${a}^{x-${h}}=${a**p};\\quad x-${h}=${p};\\quad x=${v}`;}
+else{q=`Учень вважає, що показникова функція з основою меншою за 1 зростає. Знайди найбільше значення ${m586(`f(x)=${B586(a)}^{x-${h}}+${b}`)} на відрізку ${m586(`[${h-p};${h+p}]`)}.`;v=a**p+b;s=`f\\text{ спадна};\\quad f(${h-p})=${B586(a)}^{-${p}}+${b}=${v}`;}return R586(q,v,s);});
+tier('logarithm11:0',({n,k})=>{let a=n(2,9),b=n(1,70),h=n(1,60),p=n(1,5),q,v,s;
+if(k===1){q=`Обчисли ${m586(`${L586(a,a**p)}+${b}`)}.`;v=p+b;s=`${L586(a,a**p)}=${p};\\quad ${p}+${b}=${v}`;}
+else if(k===2){q=`Обчисли ${m586(`${L586(f586(1,a),a**p)}-${b}`)}.`;v=-p-b;s=`${B586(a)}^{-${p}}=${a**p};\\quad -${p}-${b}=${v}`;}
+else if(k===3){q=`Знайди x, якщо ${m586(`f(x)=${L586(a,`x-${h}`)}+${b}`)} і ${m586(`f(x)=${p+b}`)}.`;v=h+a**p;s=`x>${h};\\quad ${L586(a,`x-${h}`)}=${p};\\quad x-${h}=${a**p};\\quad x=${v}`;}
+else{q=`Учень включив нульовий аргумент логарифма до ОДЗ. Скільки цілих чисел з відрізка ${m586(`[${h-p};${h+b}]`)} належать області визначення ${m586(`y=${L586(a,`x-${h}`)}`)}?`;v=b;s=`x-${h}>0;\\quad x>${h};\\quad N=${h+b}-${h}=${v}`;}return R586(q,v,s);});
+tier('expeq11:0',({n,k})=>{let a=n(2,7),b=n(1,65),h=n(1,60),p=n(1,5),q,v,s;
+if(k===1){q=`Розв’яжи ${m586(`${a}^{x-${h}}=${a**p}`)}.`;v=h+p;s=`x-${h}=${p};\\quad x=${v}`;}
+else if(k===2){q=`Розв’яжи ${m586(`${B586(a)}^{x+${h}}=${f586(1,a**p)}`)}.`;v=p-h;s=`x+${h}=${p};\\quad x=${v}`;}
+else if(k===3){q=`Знайди x: ${m586(`${a}^{x-${h}}+${a}^{x-${h}+1}=${(1+a)*a**p}`)}.`;v=h+p;s=`${a}^{x-${h}}(1+${a})=${(1+a)*a**p};\\quad ${a}^{x-${h}}=${a**p};\\quad x=${v}`;}
+else{q=`Учень забув, що значення степеня завжди додатне. За якого m рівняння ${m586(`${a}^{2x-2\\cdot${h}}-2\\cdot${a**p}\\cdot${a}^{x-${h}}+m=0`)} має рівно один дійсний корінь за умови ${m586(`m>0`)}?`;v=a**(2*p);s=`t=${a}^{x-${h}}>0;\\quad t^2-${2*a**p}t+m=0;\\quad m>0;\\quad D=0;\\quad m=${a**(2*p)};\\quad t=${a**p}>0`;}return R586(q,v,s);});
+tier('expeq11:1',({n,k})=>{let a=n(2,7),h=n(1,70),p=n(1,5),b=n(2,45),q,v,s;
+if(k===1){q=`Розв’яжи ${m586(`${a}^{x-${h}}<${a**p}`)}. Введи межу проміжку розв’язків.`;v=h+p;s=`x-${h}<${p};\\quad x<${v}`;}
+else if(k===2){q=`Розв’яжи ${m586(`${B586(a)}^{x-${h}}\\le${f586(1,a**p)}`)}. Введи межу проміжку розв’язків.`;v=h+p;s=`0<${f586(1,a)}<1;\\quad x-${h}\\ge${p};\\quad x\\ge${v}`;}
+else if(k===3){q=`Скільки цілих чисел з відрізка ${m586(`[${h-b};${h+p+b}]`)} задовольняють ${m586(`${a}^{x-${h}}+${a}^{x-${h}+1}\\ge${(a+1)*a**p}`)}?`;v=b+1;s=`${a}^{x-${h}}\\ge${a**p};\\quad x\\ge${h+p};\\quad N=${b}+1=${v}`;}
+else{q=`Учень не змінив напрям нерівності для спадної функції. Скільки цілих чисел з відрізка ${m586(`[${h-b};${h+p+b+1}]`)} задовольняють ${m586(`${B586(a)}^{x-${h}}>${f586(1,a**p)}`)}?`;v=b+p;s=`x-${h}<${p};\\quad x<${h+p};\\quad N=${h+p}-(${h-b})=${v}`;}return R586(q,v,s);});
+tier('logeq11:0',({n,k})=>{let a=n(2,7),h=n(1,80),p=n(1,5),b=n(1,60),q,v,s;
+if(k===1){q=`Розв’яжи ${m586(`${L586(a,`x-${h}`)}=${p}`)}.`;v=h+a**p;s=`x>${h};\\quad x-${h}=${a**p};\\quad x=${v}`;}
+else if(k===2){q=`Розв’яжи ${m586(`${L586(f586(1,a),`x+${h}`)}=-${p}`)}.`;v=a**p-h;s=`x>-${h};\\quad x+${h}=${a**p};\\quad x=${v}`;}
+else if(k===3){q=`Знайди m, якщо ${m586(`x=${h}`)} є коренем рівняння ${m586(`${L586(a,`x+m`)}+${b}=${p+b}`)}.`;v=a**p-h;s=`${h}+m>0;\\quad ${L586(a,`${h}+m`)}=${p};\\quad m=${a**p}-${h}=${v}`;}
+else{q=`Учень об’єднав логарифми й не перевірив ОДЗ. Знайди єдиний допустимий корінь ${m586(`${L586(a,`x-${h}`)}+${L586(a,`x-${h+a**p-1}`)}=${p}`)}.`;v=h+a**p;s=`x>${h+a**p-1};\\quad t=x-${h};\\quad t(t-${a**p-1})=${a**p};\\quad (t-${a**p})(t+1)=0;\\quad t=${a**p};\\quad x=${v}`;}return R586(q,v,s);});
+tier('logeq11:1',({n,k})=>{let a=n(2,6),h=n(1,65),p=n(1,4),b=n(2,40),q,v,s;
+if(k===1){q=`Розв’яжи ${m586(`${L586(a,`x-${h}`)}<${p}`)}. Введи праву межу проміжку розв’язків.`;v=h+a**p;s=`0<x-${h}<${a**p};\\quad ${h}<x<${v}`;}
+else if(k===2){q=`Розв’яжи ${m586(`${L586(f586(1,a),`x+${h}`)}\\ge-${p}`)}. Введи праву межу проміжку розв’язків.`;v=a**p-h;s=`0<x+${h}\\le${a**p};\\quad -${h}<x\\le${v}`;}
+else if(k===3){q=`Скільки цілих чисел з відрізка ${m586(`[${h-b};${h+a**p+b}]`)} задовольняють ${m586(`${L586(a,`x-${h}`)}\\le${p}`)}?`;v=a**p;s=`0<x-${h}\\le${a**p};\\quad N=${v}`;}
+else{q=`Учень забув змінити напрям нерівності та перевірити ОДЗ. Скільки цілих чисел з відрізка ${m586(`[${h-b};${h+a**p+b}]`)} задовольняють ${m586(`${L586(f586(1,a),`x-${h}`)}<-${p}`)}?`;v=b;s=`x-${h}>${a**p}>0;\\quad N=${b}`;}return R586(q,v,s);});
+
+// V587 — calculus, combinatorics, probability and descriptive statistics, grade 11 UA.
+const authored587=new Set(['antiderivative11:0','integral11:0','integral11:1','probability11:0','probability11:1','probability11:2','ua-curriculum:counting','ua-curriculum:statistics']);
+const m587=tx558, f587=(a,b)=>fr558(frac(a,b)), r587=(q,v,s)=>out(q,v,m587(s),String(v));
+const hint587=key=>key.startsWith('antiderivative')?'Знайди первісну, а потім визнач сталу C за початковою умовою.':key==='integral11:0'?'Застосуй формулу Ньютона — Лейбніца: F(b)−F(a).':key==='integral11:1'?'Площа невід’ємна. Знайди точки перетину та інтегруй верхню функцію мінус нижню.':key.includes('counting')||key==='probability11:0'?'Визнач, чи важливий порядок вибору. Для незалежних послідовних виборів застосуй правило добутку.':key==='probability11:1'?'Визнач кількість рівноймовірних результатів та сприятливих результатів. Для вибору без повернення кількість предметів змінюється.':'Упорядкуй дані. Розрізняй середнє, медіану, розмах і частоту.';
+const C587=(n,k)=>{let r=1;for(let i=1;i<=k;i++)r=r*(n-i+1)/i;return Math.round(r)};
+tier('antiderivative11:0',({n,k})=>{let a=n(2,35),b=n(1,28),p=n(2,5),h=n(1,6),j=n(-40,40),q,v,s;
+if(k===1){q=`Знайди коефіцієнт m, якщо ${m587(`F(x)=mx^{${p}}`)} є первісною функції ${m587(`f(x)=${a*p}x^{${p-1}}`)}.`;v=a;s=`F'(x)=${p}mx^{${p-1}};\\quad ${p}m=${a*p};\\quad m=${v}`;}
+else if(k===2){q=`Знайди ${m587(`F(${h})`)}, якщо ${m587(`F'(x)=${a*p}x^{${p-1}}+${b}`)} та ${m587(`F(0)=${b}`)}.`;v=a*h**p+b*h+b;s=`F(x)=${a}x^{${p}}+${b}x+C;\\quad C=${b};\\quad F(${h})=${v}`;}
+else if(k===3){q=`Знайди ${m587('F(0)')}, якщо ${m587(`F'(x)=${2*a}x-${b}`)} та ${m587(`F(${h})=${a*h*h-b*h+j}`)}.`;v=j;s=`F(x)=${a}x^2-${b}x+C;\\quad ${a*h*h-b*h}+C=${a*h*h-b*h+j};\\quad C=${j}`;}
+else{q=`Учень забув сталу інтегрування. Знайди ${m587(`F(${h+1})`)}, якщо ${m587(`F'(x)=${2*a}x+${b}`)} та ${m587(`F(${h})=${a*h*h+b*h+j}`)}.`;v=a*(h+1)**2+b*(h+1)+j;s=`F(x)=${a}x^2+${b}x+C;\\quad C=${j};\\quad F(${h+1})=${v}`;}return r587(q,v,s);});
+tier('integral11:0',({n,k})=>{let a=n(1,20),b=n(1,25),h=n(1,12),p=n(2,4),l=n(1,8),u=l+h,q,v,s;
+if(k===1){q=`Обчисли ${m587(`\\int_{0}^{${h}}(${2*a}x+${b})\\,dx`)}.`;v=a*h*h+b*h;s=`[${a}x^2+${b}x]_0^{${h}}=${v}`;}
+else if(k===2){q=`Обчисли ${m587(`\\int_{${l}}^{${u}}(${a*p}x^{${p-1}}-${b})\\,dx`)}.`;v=a*(u**p-l**p)-b*h;s=`[${a}x^{${p}}-${b}x]_{${l}}^{${u}}=${v}`;}
+else if(k===3){q=`За якого m виконується рівність ${m587(`\\int_{0}^{${h}}(${2*a}x+m)\\,dx=${a*h*h+b*h}`)}?`;v=b;s=`${a*h*h}+${h}m=${a*h*h+b*h};\\quad m=${v}`;}
+else{q=`Учень вважає, що визначений інтеграл не може бути від’ємним. Обчисли ${m587(`\\int_{${l}}^{${u}}(-${2*a}x-${b})\\,dx`)}.`;v=-a*(u*u-l*l)-b*h;s=`[-${a}x^2-${b}x]_{${l}}^{${u}}=${v}`;}return r587(q,v,s);});
+tier('integral11:1',({n,k})=>{let a=n(1,18),b=n(1,20),h=n(1,12),l=n(1,8),u=l+h,q,v,s;
+if(k===1){q=`Знайди площу фігури між графіком ${m587(`y=${2*a}x+${b}`)} та віссю Ox на відрізку ${m587(`[0;${h}]`)}.`;v=a*h*h+b*h;s=`S=\\int_0^{${h}}(${2*a}x+${b})\\,dx=${v}`;}
+else if(k===2){q=`Знайди площу фігури між графіками ${m587(`y=${2*a}x+${b+h}`)} та ${m587(`y=${2*a}x+${b}`)} на відрізку ${m587(`[${l};${u}]`)}.`;v=h*h;s=`S=\\int_{${l}}^{${u}}${h}\\,dx=${v}`;}
+else if(k===3){q=`Знайди площу фігури, обмеженої графіками ${m587(`y=${a*h}x`)} і ${m587(`y=${a}x^2`)} (між точками їх перетину).`;v=frac(a*h**3,6);s=`${a*h}x=${a}x^2;\\quad x=0,${h};\\quad S=\\int_0^{${h}}(${a*h}x-${a}x^2)\\,dx=${f587(a*h**3,6)}`;}
+else{q=`Учень обчислив інтеграл без урахування зміни знака. Знайди геометричну площу між графіком ${m587(`y=${2*a}x-${2*a*h}`)} та віссю Ox на відрізку ${m587(`[0;${h+l}]`)}.`;v=a*(h*h+l*l);s=`x_0=${h};\\quad S=-\\int_0^{${h}}(${2*a}x-${2*a*h})\\,dx+\\int_{${h}}^{${h+l}}(${2*a}x-${2*a*h})\\,dx=${a*h*h}+${a*l*l}=${v}`;}return r587(q,v,s);});
+tier('probability11:0 ua-curriculum:counting',({n,k})=>{let a=n(4,k===2?96:60),b=n(3,14),c=n(2,8),q,v,s;
+if(k===1){q=`Є ${a} видів блокнотів і ${b} видів ручок. Скільки комплектів з одного блокнота та однієї ручки можна скласти?`;v=a*b;s=`${a}\\cdot${b}=${v}`;}
+else if(k===2){q=`З ${a} учасників обирають голову, заступника та секретаря. Одна особа може займати лише одну посаду. Скільки способів вибору?`;v=a*(a-1)*(a-2);s=`A_{${a}}^3=${a}\\cdot${a-1}\\cdot${a-2}=${v}`;}
+else if(k===3){q=`У групі ${a} дівчат і ${b} хлопців. Скільки команд із двох дівчат і двох хлопців можна обрати? Порядок неважливий.`;v=C587(a,2)*C587(b,2);s=`\\binom{${a}}{2}\\binom{${b}}{2}=${C587(a,2)}\\cdot${C587(b,2)}=${v}`;}
+else{a=Math.max(a,c+3);q=`Учень порахував усі команди, але не врахував обмеження. Є ${a} учасників, серед яких ${c} волонтерів (інші не є волонтерами). Скільки трійок без розподілу ролей містять хоча б одного волонтера?`;v=C587(a,3)-C587(a-c,3);s=`\\binom{${a}}{3}-\\binom{${a-c}}{3}=${C587(a,3)}-${C587(a-c,3)}=${v}`;}return r587(q,v,s);});
+tier('probability11:1',({n,k})=>{let a=n(2,30),b=n(2,30),c=n(1,16),q,v,s;
+if(k===1){q=`У коробці ${a} червоних та ${b} синіх кульок. Навмання беруть одну кульку. Яка ймовірність вибрати червону?`;v=frac(a,a+b);s=`P=\\frac{${a}}{${a+b}}=${fr558(v)}`;}
+else if(k===2){q=`У коробці ${a} червоних та ${b} синіх кульок. Навмання беруть одну кульку. Яка ймовірність НЕ вибрати червону?`;v=frac(b,a+b);s=`P=1-\\frac{${a}}{${a+b}}=${fr558(v)}`;}
+else if(k===3){q=`У коробці ${a} червоних і ${b} синіх кульок. Навмання виймають дві кульки без повернення. Яка ймовірність, що обидві червоні?`;v=frac(a*(a-1),(a+b)*(a+b-1));s=`P=\\frac{${a}}{${a+b}}\\cdot\\frac{${a-1}}{${a+b-1}}=${fr558(v)}`;}
+else{q=`Учень додав імовірності двох червоних кульок, але треба врахувати протилежну подію. У коробці ${a} червоних, ${b} синіх і ${c} зелених кульок. Навмання виймають дві без повернення. Яка ймовірність, що хоча б одна червона?`;let N=a+b+c,M=b+c;v=frac(N*(N-1)-M*(M-1),N*(N-1));s=`P=1-\\frac{${M}}{${N}}\\cdot\\frac{${M-1}}{${N-1}}=${fr558(v)}`;}return r587(q,v,s);});
+tier('probability11:2',({n,k})=>{let a=n(2,40),b=n(1,20),c=n(1,15),d=n(1,12),q,v,s;
+if(k===1){let z=[a,a+b,a+2*b];q=`Знайди середнє арифметичне чисел ${z.join('; ')}.`;v=a+b;s=`\\overline{x}=\\frac{${z.join('+')}}{3}=${v}`;}
+else if(k===2){let z=[a+b+c,a,a+b,a+b+c+d];q=`Знайди медіану вибірки: ${z.join('; ')}.`;v=frac(2*(a+b)+c,2);s=`Me=\\frac{${a+b}+${a+b+c}}{2}=${fr558(v)}`;}
+else if(k===3){q=`Середнє арифметичне чотирьох чисел ${a}; ${a+b}; ${a+c}; x дорівнює ${a+b+c+d}. Знайди x.`;v=4*(a+b+c+d)-3*a-b-c;s=`x=4\\cdot${a+b+c+d}-(${a}+${a+b}+${a+c})=${v}`;}
+else{q=`Учень обчислив середнє замість медіани. Знайди медіану вибірки: ${a+b+c+d}; ${a}; ${a+b}; ${a+b+c}; ${a+b+c+2*d}.`;v=a+b+c;s=`\\text{Упорядкування: }${a};${a+b};${a+b+c};${a+b+c+d};${a+b+c+2*d};\\quad Me=${v}`;}return r587(q,v,s);});
+tier('ua-curriculum:statistics',({n,k})=>{let a=n(2,40),b=n(1,20),c=n(1,15),d=n(1,25),q,v,s;
+if(k===1){q=`Знайди розмах вибірки: ${a+b}; ${a}; ${a+b+c}; ${a+c}.`;v=b+c;s=`R=${a+b+c}-${a}=${v}`;}
+else if(k===2){q=`У вибірці з ${a+b+c} спостережень значення ${d} зустрічається ${a} разів. Знайди його відносну частоту (звичайний дріб).`;v=frac(a,a+b+c);s=`w=\\frac{${a}}{${a+b+c}}=${fr558(v)}`;}
+else if(k===3){q=`У вибірці значення 1 зустрічається ${a} разів, значення 2 — ${b} разів, значення 3 — ${c} разів. Знайди середнє арифметичне вибірки.`;v=frac(a+2*b+3*c,a+b+c);s=`\\overline{x}=\\frac{${a}+2\\cdot${b}+3\\cdot${c}}{${a+b+c}}=${fr558(v)}`;}
+else{q=`Учень поділив частоту на кількість різних значень. У вибірці значення ${d} зустрічається ${a} разів, значення ${d+1} — ${b} разів, значення ${d+2} — ${c} разів. Знайди відносну частоту значення ${d+1}.`;v=frac(b,a+b+c);s=`N=${a}+${b}+${c}=${a+b+c};\\quad w=\\frac{${b}}{${a+b+c}}=${fr558(v)}`;}return r587(q,v,s);});
+
 // Explicitly reused Technikum modules share their Liceum unit IDs.
-const aliases={technumbers1:'plnumbers1',techalgebra1:'plalgebra1',techfunctions1:'plfunctions1',techexp3:'plexp3',techanalytic3:'planalytic3',techseq3:'plseq3',techstats3:'plstats3',techcalc3:'plcalc3',techprob4:'plprob4',techsolid4:'plsolid4',techgeo2:'plgeo2',techquadratic2:'plquadratic2',techrotate4:'plrotate4',techreviewalgebra:'techreviewalgebra'};
+const aliases={technumbers1:'plnumbers1',techalgebra1:'plalgebra1',techfunctions1:'plfunctions1',techexp3:'plexp3',techanalytic3:'planalytic3',techseq3:'plseq3',techstats3:'plstats3',techcalc3:'plcalc3',techprob4:'plprob4',techsolid4:'plsolid4',techpoly2:'plpoly2',techgeo2:'plgeo2',techquadratic2:'plquadratic2',techrotate4:'plrotate4',techreviewalgebra:'techreviewalgebra'};
 function keyFor(topic,unit){const direct=topic+':'+unit;return T[direct]?direct:(aliases[topic]||topic)+':'+unit;}
 function sources(c){return base.pool(c).filter(v=>T[keyFor(v.topic,v.unit)]);}
-function make(c,source,rng){const key=keyFor(source.topic,source.unit);const k='ABCD'.indexOf(source.level)+1;const n=(lo,hi)=>lo+Math.floor(rng()*(hi-lo+1));const t=(u,p)=>c.lang==='pl'?p:u;const z=T[key]({n,k,t,key});return {...source,...z,template:key,graded:graded.has(key),method:graded.has(key)?key+':'+source.level:null,generated:true};}
+// V588 — exact stereometry problems, UA grades 10–11.
+const authored588=new Set('perpendicular10:0 perpendicular10:1 spaceangles10:0 spaceangles10:1 prisms11:0 prisms11:1 pyramids11:0 pyramids11:1 cylinder11:0 cones11:0 cones11:1 balls11:0 sections11:0 sections11:1'.split(' '));
+const m588=tx558,f588=(a,b)=>fr558(frac(a,b)),r588=(q,v,s)=>out(q,v,m588(s),String(v));
+const hint588=key=>key.startsWith('spaceangles')?'Побудуй лінійний кут або ортогональну проєкцію. Вибери потрібне відношення сторін.':key.startsWith('perpendicular')?'Перпендикуляр до площини перпендикулярний до кожної прямої в ній через його основу. Застосуй теорему Піфагора.':key==='prisms11:0'?'Порахуй вершини, ребра й грані; для опуклого многогранника V−E+F=2.':key.startsWith('sections')?'Визнач форму перерізу. Використай подібність або прямокутний трикутник.':'Вибери формулу площі або об’єму саме цього тіла. Розрізняй висоту, радіус, діаметр і твірну.';
+const triple588=n=>{const t=[[3,4,5],[5,12,13],[8,15,17],[7,24,25]][n(0,3)],j=n(1,30);return t.map(v=>v*j)};
+tier('perpendicular10:0',({n,k})=>{let [a,b,c]=triple588(n),q,v,s;
+if(k===1){q=`З точки A до площини проведено перпендикуляр AH довжиною ${a} см і похилу AB, проєкція HB якої дорівнює ${b} см. Знайди AB.`;v=c;s=`AB=\\sqrt{${a}^2+${b}^2}=${v}`;}
+else if(k===2){q=`З точки A до площини проведено перпендикуляр AH та похилу AB довжиною ${c} см. Її проєкція HB дорівнює ${b} см. Знайди AH.`;v=a;s=`AH=\\sqrt{${c}^2-${b}^2}=${v}`;}
+else if(k===3){q=`Точка A розташована на відстані ${a} см від площини. H — основа перпендикуляра, B — точка площини, HB=${b} см. Знайди квадрат відстані AB.`;v=c*c;s=`AB^2=${a}^2+${b}^2=${v}`;}
+else{q=`Учень вважає похилу відстанню до площини. Похила AB=${c} см, її проєкція HB=${b} см. На скільки сантиметрів похила довша за відстань від A до площини?`;v=c-a;s=`AH=\\sqrt{${c}^2-${b}^2}=${a};\\quad AB-AH=${v}`;}return r588(q,v,s);});
+tier('perpendicular10:1',({n,k})=>{let [a,b,c]=triple588(n),d=n(1,30),q,v,s;
+if(k===1){q=`Похила AB=${c} см, перпендикуляр AH=${a} см. Знайди проєкцію HB.`;v=b;s=`HB=\\sqrt{${c}^2-${a}^2}=${v}`;}
+else if(k===2){q=`Перпендикуляр AH=${a} см, проєкція похилої HB=${b} см. Знайди квадрат довжини похилої AB.`;v=c*c;s=`AB^2=${a}^2+${b}^2=${v}`;}
+else if(k===3){q=`З точки A до однієї площини проведено похилі з проєкціями ${b} см і ${b+d} см. Знайди різницю квадратів довжин більшої та меншої похилих.`;v=(b+d)**2-b*b;s=`AB_2^2-AB_1^2=(${b+d})^2-${b}^2=${v}`;}
+else{q=`Учень додав довжину перпендикуляра і проєкції. Перпендикуляр AH=${a} см, проєкція HB=${b} см. На скільки сантиметрів його результат більший за справжню довжину AB?`;v=a+b-c;s=`AB=\\sqrt{${a}^2+${b}^2}=${c};\\quad ${a}+${b}-${c}=${v}`;}return r588(q,v,s);});
+tier('spaceangles10:0',({n,k})=>{let [a,b,c]=triple588(n),d=n(2,80),q,v,s;
+if(k===1){q=`Похила AB має довжину ${c} см, її проєкція HB — ${b} см. Знайди косинус кута між похилою та площиною.`;v=frac(b,c);s=`\\cos\\alpha=${f588(b,c)}`;}
+else if(k===2){q=`Похила AB=${c} см, перпендикуляр AH=${a} см. Знайди тангенс кута між похилою та площиною.`;v=frac(a,b);s=`HB=\\sqrt{${c}^2-${a}^2}=${b};\\quad \\tan\\alpha=${f588(a,b)}`;}
+else if(k===3){q=`Похила утворює з площиною кут 30°. Довжина похилої ${2*d} см. Знайди відстань від її верхнього кінця до площини.`;v=d;s=`AH=${2*d}\\sin30^\\circ=${v}`;}
+else{q=`Учень переплутав синус і косинус кута між прямою та площиною. Похила AB=${c} см, її проєкція HB=${b} см. Знайди синус цього кута.`;v=frac(a,c);s=`AH=\\sqrt{${c}^2-${b}^2}=${a};\\quad\\sin\\alpha=${f588(a,c)}`;}return r588(q,v,s);});
+tier('spaceangles10:1',({n,k})=>{let [a,b,c]=triple588(n),d=n(2,80),q,v,s;
+if(k===1){q=`У перерізі, перпендикулярному до ребра двогранного кута, лінійний кут AOB гострий. AO=${c} см, OB=${b} см, AB перпендикулярний OB. Знайди косинус двогранного кута.`;v=frac(b,c);s=`\\cos\\angle AOB=${f588(b,c)}`;}
+else if(k===2){q=`Лінійний кут AOB двогранного кута гострий. AO=${c} см, AB=${a} см, AB перпендикулярний OB. Знайди синус двогранного кута.`;v=frac(a,c);s=`\\sin\\angle AOB=${f588(a,c)}`;}
+else if(k===3){q=`Двогранний кут дорівнює 30°. Точка A однієї грані віддалена від ребра на ${2*d} см. Знайди відстань від A до площини іншої грані.`;v=d;s=`AH=${2*d}\\sin30^\\circ=${v}`;}
+else{q=`Учень не врахував, що двогранний кут тупий. У перерізі, перпендикулярному ребру, AO=${c} см, проєкція AO на пряму іншого променя має довжину ${b} см. Знайди косинус тупого лінійного кута.`;v=frac(-b,c);s=`\\cos\\alpha=-${f588(b,c)}`;}return r588(q,v,s);});
+tier('prisms11:0',({n,k})=>{let a=n(3,96),q,v,s;
+if(k===1){q=`Призма має ${a}-кутну основу. Скільки вершин має призма?`;v=2*a;s=`V=2\\cdot${a}=${v}`;}
+else if(k===2){q=`Піраміда має ${a+1} граней. Скільки ребер має піраміда?`;v=2*a;s=`n=${a+1}-1=${a};\\quad E=2n=${v}`;}
+else if(k===3){q=`Опуклий многогранник має ${2*a} вершин і ${3*a} ребер. Знайди кількість граней.`;v=a+2;s=`F=2-${2*a}+${3*a}=${v}`;}
+else{q=`Учень не врахував бічні ребра. Призма має ${a+2} граней. Скільки всього ребер має призма?`;v=3*a;s=`n=${a+2}-2=${a};\\quad E=3n=${v}`;}return r588(q,v,s);});
+tier('prisms11:1',({n,k})=>{let a=n(2,35),b=n(2,30),h=n(2,25),q,v,s;
+if(k===1){q=`Пряма призма має площу основи ${a*b} см², висоту ${h} см. Знайди об’єм у см³.`;v=a*b*h;s=`V=${a*b}\\cdot${h}=${v}`;}
+else if(k===2){q=`Прямокутний паралелепіпед має ребра ${a}, ${b}, ${h} см. Знайди площу повної поверхні у см².`;v=2*(a*b+a*h+b*h);s=`S=2(${a}\\cdot${b}+${a}\\cdot${h}+${b}\\cdot${h})=${v}`;}
+else if(k===3){q=`Пряма призма має об’єм ${a*b*h} см³ і площу основи ${a*b} см². Знайди висоту.`;v=h;s=`h=\\frac{${a*b*h}}{${a*b}}=${v}`;}
+else{q=`Учень обчислив лише бічну поверхню прямої призми. Периметр основи ${2*(a+b)} см, площа основи ${a*b} см², висота ${h} см. Знайди повну площу поверхні у см².`;v=2*(a+b)*h+2*a*b;s=`S=${2*(a+b)}\\cdot${h}+2\\cdot${a*b}=${v}`;}return r588(q,v,s);});
+tier('pyramids11:0',({n,k})=>{let a=n(2,35),h=n(2,30),[r,z,l]=triple588(n),q,v,s;
+if(k===1){q=`Площа основи піраміди ${a} см², висота ${h} см. Знайди об’єм у см³.`;v=frac(a*h,3);s=`V=\\frac{${a}\\cdot${h}}3=${f588(a*h,3)}`;}
+else if(k===2){q=`Правильна чотирикутна піраміда має сторону основи ${2*r} см і апофему ${l} см. Знайди бічну площу у см².`;v=4*r*l;s=`S_{\\text{біч}}=\\frac12\\cdot${8*r}\\cdot${l}=${v}`;}
+else if(k===3){q=`Правильна чотирикутна піраміда має сторону основи ${2*r} см, апофему ${l} см. Знайди висоту.`;v=z;s=`h=\\sqrt{${l}^2-${r}^2}=${v}`;}
+else{q=`Учень застосував формулу об’єму призми. Піраміда має площу основи ${3*a} см², висоту ${h} см. На скільки см³ його результат перевищує правильний об’єм?`;v=2*a*h;s=`V_{\\text{пом}}=${3*a*h};\\quad V=${a*h};\\quad \\Delta V=${v}`;}return r588(q,v,s);});
+tier('pyramids11:1',({n,k})=>{let a=n(2,30),b=a+n(1,25),h=n(2,30),[r,z,l]=triple588(n),q,v,s;
+if(k===1){q=`Основи зрізаної правильної піраміди — квадрати зі сторонами ${a} і ${b} см. Висота ${h} см. Знайди об’єм у см³.`;v=frac(h*(a*a+a*b+b*b),3);s=`V=\\frac{${h}}3(${a}^2+${a}\\cdot${b}+${b}^2)=${fr558(v)}`;}
+else if(k===2){q=`Зрізана правильна чотирикутна піраміда має сторони основ ${a} і ${b} см та апофему ${h+b-a} см. Знайди площу бічної поверхні у см².`;v=2*(a+b)*(h+b-a);s=`S_{\\text{біч}}=\\frac{${4*a}+${4*b}}2\\cdot${h+b-a}=${v}`;}
+else if(k===3){q=`Зрізана правильна чотирикутна піраміда має сторони основ ${a} і ${a+2*r} см та апофему ${l} см. Знайди висоту.`;v=z;s=`h=\\sqrt{${l}^2-(${2*r}/2)^2}=${v}`;}
+else{q=`Учень не додав площі основ. Зрізана правильна чотирикутна піраміда має сторони основ ${a} і ${b} см та апофему ${h+b-a} см. Знайди повну площу поверхні у см².`;v=2*(a+b)*(h+b-a)+a*a+b*b;s=`S=2(${a}+${b})\\cdot${h+b-a}+${a}^2+${b}^2=${v}`;}return r588(q,v,s);});
+tier('cylinder11:0',({n,k})=>{let r=n(2,35),h=n(2,35),q,v,s;
+if(k===1){q=`Циліндр має радіус ${r} см і висоту ${h} см. Знайди коефіцієнт при π в об’ємі (см³).`;v=r*r*h;s=`V=\\pi\\cdot${r}^2\\cdot${h}=${v}\\pi`;}
+else if(k===2){q=`Циліндр має діаметр ${2*r} см і висоту ${h} см. Знайди коефіцієнт при π у площі бічної поверхні (см²).`;v=2*r*h;s=`r=${r};\\quad S_{\\text{біч}}=2\\pi\\cdot${r}\\cdot${h}=${v}\\pi`;}
+else if(k===3){q=`Об’єм циліндра ${r*r*h}π см³, радіус ${r} см. Знайди висоту.`;v=h;s=`h=\\frac{${r*r*h}}{${r}^2}=${v}`;}
+else{q=`Учень не врахував обидві основи. Циліндр має радіус ${r} см і висоту ${h} см. Знайди коефіцієнт при π у площі повної поверхні (см²).`;v=2*r*(r+h);s=`S=2\\pi\\cdot${r}(${r}+${h})=${v}\\pi`;}return r588(q,v,s);});
+tier('cones11:0',({n,k})=>{let [r,h,l]=triple588(n),q,v,s;
+if(k===1){q=`Конус має радіус ${r} см і висоту ${h} см. Знайди коефіцієнт при π в об’ємі (см³).`;v=frac(r*r*h,3);s=`V=\\frac13\\pi\\cdot${r}^2\\cdot${h}=${fr558(v)}\\pi`;}
+else if(k===2){q=`Конус має радіус ${r} см і висоту ${h} см. Знайди твірну.`;v=l;s=`l=\\sqrt{${r}^2+${h}^2}=${v}`;}
+else if(k===3){q=`Конус має діаметр основи ${2*r} см і твірну ${l} см. Знайди висоту.`;v=h;s=`h=\\sqrt{${l}^2-${r}^2}=${v}`;}
+else{q=`Учень замінив твірну висотою. Конус має радіус ${r} см та висоту ${h} см. Знайди коефіцієнт при π у площі повної поверхні (см²).`;v=r*(r+l);s=`l=\\sqrt{${r}^2+${h}^2}=${l};\\quad S=\\pi\\cdot${r}(${r}+${l})=${v}\\pi`;}return r588(q,v,s);});
+tier('cones11:1',({n,k})=>{let a=n(2,30),b=a+n(1,25),h=n(2,30),[r,z,l]=triple588(n),q,v,s;
+if(k===1){q=`Зрізаний конус має радіуси основ ${a} і ${b} см та висоту ${h} см. Знайди коефіцієнт при π в об’ємі (см³).`;v=frac(h*(a*a+a*b+b*b),3);s=`V=\\frac{${h}\\pi}{3}(${a}^2+${a}\\cdot${b}+${b}^2)=${fr558(v)}\\pi`;}
+else if(k===2){q=`Зрізаний конус має радіуси основ ${a} і ${a+r} см, висоту ${z} см. Знайди твірну.`;v=l;s=`l=\\sqrt{${z}^2+${r}^2}=${v}`;}
+else if(k===3){q=`Зрізаний конус має радіуси основ ${a} і ${a+r} см та твірну ${l} см. Знайди висоту.`;v=z;s=`h=\\sqrt{${l}^2-${r}^2}=${v}`;}
+else{q=`Учень знайшов лише бічну площу. Зрізаний конус має радіуси ${a} і ${b} см, твірну ${h+b-a} см. Знайди коефіцієнт при π у повній площі поверхні (см²).`;v=(a+b)*(h+b-a)+a*a+b*b;s=`S=\\pi[(${a}+${b})\\cdot${h+b-a}+${a}^2+${b}^2]=${v}\\pi`;}return r588(q,v,s);});
+tier('balls11:0',({n,k})=>{let r=n(2,96),q,v,s;
+if(k===1){q=`Куля має радіус ${r} см. Знайди коефіцієнт при π в об’ємі (см³).`;v=frac(4*r**3,3);s=`V=\\frac43\\pi\\cdot${r}^3=${fr558(v)}\\pi`;}
+else if(k===2){q=`Сфера має діаметр ${2*r} см. Знайди коефіцієнт при π у площі поверхні (см²).`;v=4*r*r;s=`R=${r};\\quad S=4\\pi\\cdot${r}^2=${v}\\pi`;}
+else if(k===3){q=`Площа поверхні сфери ${4*r*r}π см². Знайди її радіус.`;v=r;s=`R=\\sqrt{\\frac{${4*r*r}}4}=${v}`;}
+else{q=`Учень обчислив площу великого круга замість площі сфери. Радіус сфери ${r} см. На скільки одиниць відрізняються коефіцієнти при π у цих площах (см²)?`;v=3*r*r;s=`4\\cdot${r}^2-${r}^2=${v}`;}return r588(q,v,s);});
+tier('sections11:0',({n,k})=>{let r=n(2,35),h=n(2,35),[a,b,c]=triple588(n),q,v,s;
+if(k===1){q=`Циліндр має радіус ${r} см і висоту ${h} см. Знайди площу осьового перерізу у см².`;v=2*r*h;s=`S=2\\cdot${r}\\cdot${h}=${v}`;}
+else if(k===2){q=`Пряма призма має прямокутну основу зі сторонами ${a} і ${b} см та висоту ${h} см. Знайди площу діагонального перерізу у см².`;v=c*h;s=`d=\\sqrt{${a}^2+${b}^2}=${c};\\quad S=${c}\\cdot${h}=${v}`;}
+else if(k===3){q=`Циліндр має радіус ${c} см і висоту ${h} см. Площина перерізу паралельна осі та віддалена від неї на ${a} см. Знайди площу перерізу у см².`;v=2*b*h;s=`l=2\\sqrt{${c}^2-${a}^2}=${2*b};\\quad S=${2*b}\\cdot${h}=${v}`;}
+else{q=`Учень узяв радіус замість діаметра в осьовому перерізі циліндра. Його радіус ${r} см, висота ${h} см. На скільки см² правильна площа більша?`;v=r*h;s=`\\Delta S=2\\cdot${r}\\cdot${h}-${r}\\cdot${h}=${v}`;}return r588(q,v,s);});
+tier('sections11:1',({n,k})=>{let [d,r,R]=triple588(n),a=n(2,30),b=n(2,30),u=n(2,10),v=n(1,u-1),q,val,s;
+if(k===1){q=`Куля має радіус ${R} см. Площина перерізу віддалена від центра на ${d} см. Знайди радіус перерізу.`;val=r;s=`r=\\sqrt{${R}^2-${d}^2}=${val}`;}
+else if(k===2){q=`Конус має радіус ${a} см та висоту ${b} см. Знайди площу осьового перерізу у см².`;val=a*b;s=`S=\\frac12\\cdot2\\cdot${a}\\cdot${b}=${val}`;}
+else if(k===3){q=`Конус має радіус основи ${a*u} см і висоту ${b*u} см. Паралельний основі переріз віддалений від вершини на ${b*v} см. Знайди радіус перерізу.`;val=a*v;s=`r=${a*u}\\cdot\\frac{${b*v}}{${b*u}}=${val}`;}
+else{q=`Учень прийняв радіус кулі за радіус перерізу. Куля має радіус ${R} см, площина перерізу віддалена від центра на ${d} см. Знайди коефіцієнт при π у площі перерізу (см²).`;val=r*r;s=`S=\\pi(${R}^2-${d}^2)=${val}\\pi`;}return r588(q,val,s);});
+
+// V589 — calculus: direct conditions, no fictional error narrative.
+const authored589=new Set(['derivative10:0','derivative10:1','ua-curriculum:monotonic','ua-curriculum:optimization','plcalc3:1']);
+const m589=tx558, r589=(q,v,s)=>out(q,v,m589(s),String(v));
+const hint589=key=>key==='derivative10:0'?'Застосуй правила диференціювання. Спочатку знайди похідну, потім підстав аргумент.':key==='derivative10:1'?'Кутовий коефіцієнт дотичної та миттєва швидкість — значення похідної. Для рівняння дотичної потрібні також координати точки.':'Знайди критичні точки, досліди знак похідної та перевір кінці заданого відрізка.';
+tier('derivative10:0',({n,k})=>{let a=n(2,30),b=n(1,25),c=n(2,20),x=n(1,10),q,v,s;
+if(k===1){q=`Знайди ${m589(`f'(${x})`)}, якщо ${m589(`f(x)=${a}x^3`)}.`;v=3*a*x*x;s=`f'(x)=${3*a}x^2;\\quad f'(${x})=${v}`;}
+else if(k===2){q=`Знайди ${m589(`f'(${x})`)}, якщо ${m589(`f(x)=${a}x^3-${b}x^2+${c}x`)}.`;v=3*a*x*x-2*b*x+c;s=`f'(x)=${3*a}x^2-${2*b}x+${c};\\quad f'(${x})=${v}`;}
+else if(k===3){q=`Знайди ${m589(`f'(${x})`)}, якщо ${m589(`f(x)=(x+${a})(${b}x^2+${c})`)}.`;v=b*x*x+c+(x+a)*2*b*x;s=`f'(x)=${b}x^2+${c}+(x+${a})\\cdot${2*b}x;\\quad f'(${x})=${v}`;}
+else{q=`Знайди ${m589(`f'(${x})`)}, якщо ${m589(`f(x)=(${a}x^2+${b})^3`)}.`;v=6*a*x*(a*x*x+b)**2;s=`f'(x)=3(${a}x^2+${b})^2\\cdot${2*a}x;\\quad f'(${x})=${v}`;}return r589(q,v,s);});
+tier('derivative10:1',({n,k})=>{let a=n(2,25),b=n(1,25),c=n(1,30),x=n(1,12),q,v,s;
+if(k===1){q=`Знайди кутовий коефіцієнт дотичної до графіка ${m589(`y=${a}x^2+${b}x+${c}`)} в точці з абсцисою ${x}.`;v=2*a*x+b;s=`y'=${2*a}x+${b};\\quad k=y'(${x})=${v}`;}
+else if(k===2){q=`Дотична до графіка ${m589(`y=${a}x^2+${b}x+${c}`)} у точці з абсцисою ${x} має рівняння ${m589('y=kx+m')}. Знайди m.`;v=c-a*x*x;let slope=2*a*x+b,yy=a*x*x+b*x+c;s=`k=${slope},\\quad y_0=${yy};\\quad m=y_0-kx_0=${yy}-${slope}\\cdot${x}=${v}`;}
+else if(k===3){q=`Тіло рухається за законом ${m589(`s(t)=${a}t^3+${b}t^2+${c}t`)} (s у метрах, t у секундах). Знайди миттєву швидкість у м/с при t=${x} с.`;v=3*a*x*x+2*b*x+c;s=`v(t)=s'(t)=${3*a}t^2+${2*b}t+${c};\\quad v(${x})=${v}`;}
+else{let m=2*a*x+b;q=`Для функції ${m589(`y=${a}x^2+${b}x+${c}`)} знайди абсцису точки, у якій дотична паралельна прямій ${m589(`y=${m}x-7`)}.`;v=x;s=`y'=${2*a}x+${b};\\quad ${2*a}x+${b}=${m};\\quad x=${v}`;}return r589(q,v,s);});
+tier('ua-curriculum:monotonic',({n,k})=>{let a=n(2,30),b=n(1,25),p=n(1,20),q,v,s;
+if(k===1){q=`Знайди абсцису точки мінімуму функції ${m589(`f(x)=${a}x^2-${2*a*p}x+${b}`)}.`;v=p;s=`f'(x)=${2*a}x-${2*a*p};\\quad f'(x)=0\\Rightarrow x=${p}`;}
+else if(k===2){q=`Знайди абсцису точки максимуму функції ${m589(`f(x)=-${a}x^2+${2*a*p}x+${b}`)}.`;v=p;s=`f'(x)=-${2*a}x+${2*a*p};\\quad f'(x)=0\\Rightarrow x=${p}`;}
+else if(k===3){q=`Знайди довжину проміжку спадання функції ${m589(`f(x)=x^3-${3*p*p}x+${b}`)}.`;v=2*p;s=`f'(x)=3(x^2-${p*p});\\quad f'(x)<0\\Leftrightarrow -${p}<x<${p};\\quad l=${2*p}`;}
+else{q=`Функція ${m589(`f(x)=${a}x^3-${3*a*p*p}x+${b}`)} має дві точки екстремуму. Знайди різницю значення локального максимуму і локального мінімуму.`;v=4*a*p**3;s=`f'(x)=3\\cdot${a}(x^2-${p*p});\\quad x_1=-${p},\ x_2=${p};\\quad f(-${p})-f(${p})=${v}`;}return r589(q,v,s);});
+tier('ua-curriculum:optimization plcalc3:1',({n,k,t,key})=>{let a=n(2,30),b=n(1,25),p=n(3,85),h=n(1,p-1),q,v,s;
+if(k===1){q=t(`Знайди найменше значення ${m589(`f(x)=${a}(x-${p})^2+${b}`)}.`,`Wyznacz wartość najmniejszą ${m589(`f(x)=${a}(x-${p})^2+${b}`)}.`);v=b;s=`f'=${2*a}(x-${p});\\quad f(${p})=${b}`;}
+else if(k===2){q=t(`Знайди найбільше значення ${m589(`f(x)=-${a}(x-${p})^2+${b}`)} на відрізку ${m589(`[0;${h}]`)}.`,`Wyznacz wartość największą ${m589(`f(x)=-${a}(x-${p})^2+${b}`)} na przedziale ${m589(`[0;${h}]`)}.`);v=b-a*(h-p)**2;s=`f'(x)=-${2*a}(x-${p});\\quad f'\\gt0\;\\text{${key==='plcalc3:1'?'na przedziale':'на відрізку'}};\\quad f(${h})=${v}`;}
+else if(k===3){let N=2*p+a;q=t(`Прямокутник має периметр ${2*N} см. Знайди найбільшу можливу площу в см².`,`Prostokąt ma obwód ${2*N} cm. Wyznacz największe możliwe pole w cm².`);v=frac(N*N,4);s=`S(x)=x(${N}-x);\\quad S'(x)=${N}-2x;\\quad x=\\frac{${N}}2;\\quad S_{max}=${fr558(v)}`;}
+else{let L=4*p;q=t(`Для огорожі прямокутної ділянки біля прямої стіни є ${L} м сітки. Огороджують лише три сторони. Знайди найбільшу можливу площу в м².`,`Do ogrodzenia prostokątnej działki przy prostej ścianie jest ${L} m siatki. Ogrodzenie obejmuje tylko trzy boki. Wyznacz największe możliwe pole w m².`);v=2*p*p;s=`S(x)=x(${L}-2x);\\quad S'(x)=${L}-4x;\\quad x=${p};\\quad S_{max}=${v}`;}return r589(q,v,s);});
+
+// V590 — Polish algebra and functions; direct conditions, explicit LaTeX.
+const authored590=new Set('plalgebra1:0 techreviewalgebra:2 plfunctions1:0 plfunctions1:1 techreviewfunctions:0 plfunctions1:2 plquadratic2:0 plquadratic2:1 techreviewfunctions:1 plpoly2:0 plpoly2:1 techreviewalgebra:3'.split(' '));
+const m590=tx558, r590=(q,v,s)=>out(q,v,m590(s),String(v));
+const hint590=key=>key.includes('poly2:1')||key==='techreviewalgebra:3'?'Wyklucz miejsca zerowe mianownika przed przekształceniem równania.':key.includes('quadratic')||key==='techreviewfunctions:1'?'Skorzystaj z postaci kanonicznej, miejsc zerowych lub delty.':key==='plfunctions1:2'?'Wyznacz niewiadomą przez podstawienie lub metodę przeciwnych współczynników.':key.includes('algebra')?'Uwzględnij końce przedziałów oraz znak współczynnika.':'Zapisz wzór, wykonaj przekształcenia i sprawdź wynik.';
+tier('plalgebra1:0 techreviewalgebra:2',({n,k})=>{let a=n(2,55),b=n(2,35),c=n(2,20),q,v,s;
+if(k===1){q=`Ile liczb całkowitych należy do przedziału ${m590(`[-${a};${b}]`)}?`;v=a+b+1;s=`${b}-(-${a})+1=${v}`;}
+else if(k===2){q=`Ile liczb całkowitych należy do części wspólnej przedziałów ${m590(`[-${a};${b+c}]`)} i ${m590(`(-${a+1};${b})`)}?`;v=a+b;s=`[-${a};${b});\\quad ${b}-(-${a})=${v}`;}
+else if(k===3){q=`Rozwiąż nierówność ${m590(`-${c}x+${b}\\le ${b+c*a}`)}. Podaj najmniejszą liczbę całkowitą spełniającą nierówność.`;v=-a;s=`-${c}x\\le ${c*a};\\quad x\\ge -${a}`;}
+else{q=`Ile liczb całkowitych z przedziału ${m590(`[-${a};${a}]`)} spełnia nierówność ${m590(`${c}(x+${b})>${c*(b+a-2)}`)}?`;v=2;s=`x>${a-2};\\quad x\\in\\{${a-1},${a}\\}`;}return r590(q,v,s);});
+tier('plfunctions1:0',({n,k})=>{let a=n(2,35),b=n(2,30),c=n(1,20),q,v,s;
+if(k===1){q=`Oblicz wartość ${m590(`f(${c})`)}, jeśli ${m590(`f(x)=${a}x-${b}`)}.`;v=a*c-b;s=`f(${c})=${a}\\cdot${c}-${b}=${v}`;}
+else if(k===2){q=`Wyznacz miejsce zerowe funkcji ${m590(`f(x)=${a}x-${a*b}`)}.`;v=b;s=`${a}x=${a*b};\\quad x=${b}`;}
+else if(k===3){q=`Ile liczb całkowitych z przedziału ${m590(`[-${a};${b}]`)} należy do dziedziny funkcji ${m590(`f(x)=\\sqrt{x+${a-1}}`)}?`;v=a+b;s=`x\\ge -${a-1};\\quad ${b}+${a-1}+1=${v}`;}
+else{q=`Wyznacz argument, dla którego ${m590(`f(x)=${a}x^2+${b}`)} przyjmuje wartość ${a*c*c+b}. Podaj dodatni argument.`;v=c;s=`${a}x^2=${a*c*c};\\quad x^2=${c*c};\\quad x=${c}`;}return r590(q,v,s);});
+tier('plfunctions1:1 techreviewfunctions:0',({n,k})=>{let a=n(2,35),b=n(2,40),p=n(1,25),d=n(2,12),q,v,s;
+if(k===1){q=`Podaj współczynnik kierunkowy prostej ${m590(`y=-${a}x+${b}`)}.`;v=-a;s=`y=kx+b;\\quad k=-${a}`;}
+else if(k===2){q=`Prosta przechodzi przez punkty ${m590(`A(${p};${b})`)} i ${m590(`B(${p+d};${b+a*d})`)}. Wyznacz współczynnik kierunkowy.`;v=a;s=`k=\\frac{${b+a*d}-${b}}{${p+d}-${p}}=${a}`;}
+else if(k===3){q=`Prosta ${m590(`y=${a}x+m`)} przechodzi przez punkt ${m590(`P(${p};${b})`)}. Wyznacz m.`;v=b-a*p;s=`${b}=${a}\\cdot${p}+m;\\quad m=${v}`;}
+else{q=`Wyznacz odciętą punktu przecięcia prostych ${m590(`y=${a}x+${b}`)} oraz ${m590(`y=${a+d}x+${b-d*p>=0?'':'('}${b-d*p}${b-d*p>=0?'':')'}`)}.`;v=p;s=`${d}x=${d*p};\\quad x=${p}`;}return r590(q,v,s);});
+tier('plfunctions1:2',({n,k})=>{let a=n(2,35),b=n(2,35),p=n(2,20),r=n(1,20),q,v,s;
+if(k===1){q=`Rozwiąż układ ${m590(`\\begin{cases}x+y=${p+r}\\\\x-y=${p-r}\\end{cases}`)}. Podaj x.`;v=p;s=`2x=${2*p};\\quad x=${p}`;}
+else if(k===2){q=`Rozwiąż układ ${m590(`\\begin{cases}y=${a}x+${b}\\\\x+y=${(a+1)*p+b}\\end{cases}`)}. Podaj x.`;v=p;s=`(${a}+1)x=${(a+1)*p};\\quad x=${p}`;}
+else if(k===3){q=`Rozwiąż układ ${m590(`\\begin{cases}${a}x+${b}y=${a*p+b*r}\\\\${a+1}x+${b}y=${(a+1)*p+b*r}\\end{cases}`)}. Podaj y.`;v=r;s=`x=${p};\\quad ${b}y=${b*r};\\quad y=${r}`;}
+else{q=`Dla jakiego m układ ${m590(`\\begin{cases}${a}x+${b}y=${a*p+b*r}\\\\x+y=m\\end{cases}`)} ma rozwiązanie ${m590(`(x;y)=(${p};${r})`)}?`;v=p+r;s=`m=${p}+${r}=${v}`;}return r590(q,v,s);});
+tier('plquadratic2:0',({n,k})=>{let a=n(2,25),p=n(1,35),b=n(2,40),r=p+n(1,20),q,v,s;
+if(k===1){q=`Podaj odciętą wierzchołka paraboli ${m590(`y=${a}(x-${p})^2+${b}`)}.`;v=p;s=`W=(${p};${b})`;}
+else if(k===2){q=`Podaj odciętą wierzchołka paraboli ${m590(`y=${a}x^2-${2*a*p}x+${b}`)}.`;v=p;s=`p=-\\frac{-${2*a*p}}{2\\cdot${a}}=${p}`;}
+else if(k===3){q=`Wyznacz oś symetrii paraboli ${m590(`y=${a}(x-${p})(x-${r})`)}. Podaj jej współrzędną x.`;v=frac(p+r,2);s=`x=\\frac{${p}+${r}}2=${fr558(v)}`;}
+else{q=`Wykres ${m590(`y=m(x-${p})^2+${b}`)} przechodzi przez punkt ${m590(`P(${r};${a*(r-p)**2+b})`)}. Wyznacz m.`;v=a;s=`m=\\frac{${a*(r-p)**2+b}-${b}}{(${r}-${p})^2}=${a}`;}return r590(q,v,s);});
+tier('plquadratic2:1 techreviewfunctions:1',({n,k})=>{let a=n(2,32),p=n(1,30),r=p+n(2,22),b=n(2,40),q,v,s;
+if(k===1){q=`Oblicz wyróżnik równania ${m590(`${a}x^2-${p}x+${b}=0`)}.`;v=p*p-4*a*b;s=`\\Delta=(-${p})^2-4\\cdot${a}\\cdot${b}=${v}`;}
+else if(k===2){q=`Ile liczb całkowitych spełnia nierówność ${m590(`(x-${p})(x-${r})<0`)}?`;v=r-p-1;s=`${p}<x<${r};\\quad ${r}-${p}-1=${v}`;}
+else if(k===3){q=`Prostokąt ma obwód ${2*(a+p)} cm. Oblicz największe możliwe pole (w cm²).`;v=frac((a+p)**2,4);s=`P(x)=x(${a+p}-x);\\quad P_{max}=\\frac{${a+p}^2}{4}=${fr558(v)}`;}
+else{q=`Dla jakiego m równanie ${m590(`${a}x^2-${2*a*p}x+m=0`)} ma dokładnie jeden pierwiastek rzeczywisty?`;v=a*p*p;s=`\\Delta=${(2*a*p)**2}-4\\cdot${a}m=0;\\quad m=${v}`;}return r590(q,v,s);});
+tier('plpoly2:0',({n,k})=>{let a=n(2,35),b=n(2,30),c=n(1,25),p=n(1,15),q,v,s;
+if(k===1){q=`Oblicz wartość wielomianu ${m590(`W(x)=${a}x^3-${b}x+${c}`)} dla x=${p}.`;v=a*p**3-b*p+c;s=`W(${p})=${a}\\cdot${p}^3-${b}\\cdot${p}+${c}=${v}`;}
+else if(k===2){q=`Podaj współczynnik przy x po wymnożeniu ${m590(`(x+${a})(x-${b})`)}.`;v=a-b;s=`x^2+(${a}-${b})x-${a*b};\\quad ${a}-${b}=${v}`;}
+else if(k===3){q=`Wyznacz największy pierwiastek wielomianu ${m590(`W(x)=(x+${a})(x-${b})(x-${b+c})`)}.`;v=b+c;s=`x\\in\\{-${a},${b},${b+c}\\};\\quad x_{max}=${v}`;}
+else{q=`Dla jakiego m liczba ${p} jest pierwiastkiem wielomianu ${m590(`W(x)=x^3-${a}x^2+${b}x+m`)}?`;v=-(p**3)+a*p*p-b*p;s=`${p}^3-${a}\\cdot${p}^2+${b}\\cdot${p}+m=0;\\quad m=${v}`;}return r590(q,v,s);});
+tier('plpoly2:1 techreviewalgebra:3',({n,k})=>{let a=n(2,40),b=n(2,35),c=n(2,20),r=a+c,q,v,s;
+if(k===1){q=`Podaj argument wykluczony z dziedziny ${m590(`f(x)=\\frac{${b}}{x-${a}}`)}.`;v=a;s=`x-${a}\\ne0;\\quad x\\ne${a}`;}
+else if(k===2){q=`Ile liczb całkowitych z przedziału ${m590(`[-${a};${r}]`)} należy do dziedziny ${m590(`f(x)=\\frac{${b}}{(x+${a})(x-${r})}`)}?`;v=a+r-1;s=`x\\ne-${a},${r};\\quad ${r}+${a}+1-2=${v}`;}
+else if(k===3){q=`Rozwiąż równanie ${m590(`\\frac{${b*c}}{x-${a}}=${b}`)}. Podaj x.`;v=r;s=`x\\ne${a};\\quad ${b*c}=${b}(x-${a});\\quad x=${r}`;}
+else{q=`Rozwiąż równanie ${m590(`\\frac{(x-${a})(x-${r})}{x-${a}}=0`)}. Podaj dopuszczalny pierwiastek.`;v=r;s=`x\\ne${a};\\quad x-${r}=0;\\quad x=${r}`;}return r590(q,v,s);});
+
+// V591 — Polish powers, logarithms, sequences and financial mathematics.
+const authored591=new Set('plnumbers1:1 techreviewalgebra:0 plnumbers1:2 techreviewalgebra:1 plexp3:0 techreviewfunctions:2 plexp3:1 plexp3:2 techpractice3:1 plseq3:2 plseq3:3 techreviewfunctions:4 plseq3:0'.split(' '));
+const m591=tx558, r591=(q,v,s)=>out(q,v,m591(s),String(v));
+const hint591=key=>key.includes('numbers1:2')||key.includes('algebra:1')||key==='plexp3:1'?'Skorzystaj z definicji logarytmu i sprawdź dodatniość argumentu.':key.includes('seq')||key==='techreviewfunctions:4'?'Zapisz wzór na wyraz lub sumę ciągu i podstaw dane.':key==='plexp3:2'||key==='techpractice3:1'?'Każdą zmianę procentową zapisz jako osobny mnożnik.':'Zastosuj własności potęg i pierwiastków.';
+tier('plnumbers1:1 techreviewalgebra:0',({n,k})=>{let a=n(2,7),b=n(2,12),c=n(2,8),p=n(1,6),q,v,s;
+if(k===1){q=`Oblicz ${m591(`${a}^{${p+1}}\\cdot${a}^{${c}}:${a}^{${p}}`)}.`;v=a**(c+1);s=`${a}^{${p+1+c-p}}=${v}`;}
+else if(k===2){q=`Oblicz ${m591(`\\frac{\\sqrt{${a*a*b*b}}}{${a}}`)}.`;v=b;s=`\\frac{${a*b}}{${a}}=${b}`;}
+else if(k===3){q=`Zapisz iloczyn ${m591(`(${a}\\cdot10^{${p}})(${c}\\cdot10^{${b}})`)} w notacji wykładniczej. Podaj wykładnik potęgi liczby 10.`;v=p+b+(a*c>=10?1:0);s=`${a*c}\\cdot10^{${p+b}}=${a*c>=10?String(a*c/10).replace('.','{,}'):a*c}\\cdot10^{${v}}`;}
+else{q=`Oblicz ${m591(`\\frac{${a}^{-${p}}}{${a}^{-${p+c}}}+\\sqrt[3]{${b**3}}`)}.`;v=a**c+b;s=`${a}^{${c}}+${b}=${v}`;}return r591(q,v,s);});
+tier('plnumbers1:2 techreviewalgebra:1',({n,k})=>{let a=n(2,8),p=n(1,7),b=n(2,7),c=n(1,8),q,v,s;
+if(k===1){q=`Oblicz ${m591(`\\log_{${a}}${a**p}`)}.`;v=p;s=`${a}^{${p}}=${a**p};\\quad \\log_{${a}}${a**p}=${p}`;}
+else if(k===2){q=`Oblicz ${m591(`\\log_{${a}}\\frac{1}{${a**p}}+\\log_{${a}}${a**b}`)}.`;v=b-p;s=`-${p}+${b}=${v}`;}
+else if(k===3){q=`Oblicz ${m591(`\\log_{${a}}${a**(p+b)}-2\\log_{${a}}${a**b}`)}.`;v=p-b;s=`${p+b}-2\\cdot${b}=${v}`;}
+else{q=`Wyznacz x z równania ${m591(`\\log_{${a}}(x-${c})=${p}`)}.`;v=a**p+c;s=`x>${c};\\quad x-${c}=${a**p};\\quad x=${v}`;}return r591(q,v,s);});
+tier('plexp3:0 techreviewfunctions:2',({n,k})=>{let a=n(2,8),p=n(1,6),b=n(2,12),c=n(1,7),q,v,s;
+if(k===1){q=`Oblicz wartość ${m591(`f(${p})`)}, gdy ${m591(`f(x)=${a}^x+${b}`)}.`;v=a**p+b;s=`${a}^{${p}}+${b}=${v}`;}
+else if(k===2){q=`Wyznacz wartość ${m591(`f(${p})`)}, gdy ${m591(`f(x)=\\left(\\frac1{${a}}\\right)^x`)}.`;v=frac(1,a**p);s=`\\frac1{${a**p}}`;}
+else if(k===3){q=`Wyznacz argument x, dla którego ${m591(`f(x)=${a}^{x-${c}}+${b}`)} przyjmuje wartość ${a**p+b}.`;v=p+c;s=`${a}^{x-${c}}=${a**p};\\quad x-${c}=${p};\\quad x=${v}`;}
+else{q=`Ile liczb całkowitych z przedziału ${m591(`[-${b};${b}]`)} spełnia nierówność ${m591(`\\left(\\frac1{${a}}\\right)^x>\\frac1{${a**p}}`)}?`;v=b+Math.min(p-1,b)+1;s=`x<${p};\\quad x\\in[-${b};${Math.min(p-1,b)}]\\cap\\mathbb Z;\\quad ${v}`;}return r591(q,v,s);});
+tier('plexp3:1',({n,k})=>{let a=n(2,8),p=n(1,6),b=n(2,30),c=n(1,9),q,v,s;
+if(k===1){q=`Oblicz ${m591(`f(${a**p})`)}, gdy ${m591(`f(x)=\\log_{${a}}x+${b}`)}.`;v=p+b;s=`${p}+${b}=${v}`;}
+else if(k===2){q=`Podaj miejsce zerowe funkcji ${m591(`f(x)=\\log_{${a}}(x-${b})-${p}`)}.`;v=a**p+b;s=`x>${b};\\quad x-${b}=${a**p};\\quad x=${v}`;}
+else if(k===3){q=`Ile liczb całkowitych z przedziału ${m591(`[0;${b+c}]`)} należy do dziedziny ${m591(`f(x)=\\log_{${a}}(x-${b})`)}?`;v=c;s=`x>${b};\\quad ${b+c}-${b}=${v}`;}
+else{q=`Ile dodatnich liczb całkowitych spełnia nierówność ${m591(`\\log_{\\frac1{${a}}}x>-${p}`)}?`;v=a**p-1;s=`0<x<${a**p};\\quad ${a**p}-1=${v}`;}return r591(q,v,s);});
+tier('plexp3:2 techpractice3:1',({n,k})=>{let a=n(2,60)*1000,p=k===3?n(1,12):n(1,9)*5,c=n(1,8)*5,q,v,s;
+if(k===1){q=`Kapitał ${a} zł zwiększono o ${p}%. Oblicz nową kwotę (w zł).`;v=a*(100+p)/100;s=`${a}\\cdot\\frac{${100+p}}{100}=${v}`;}
+else if(k===2){q=`Maszyna kosztuje ${a} zł. Jej wartość spada o ${p}% rocznie. Oblicz wartość po 2 latach (w zł), bez zaokrąglania.`;v=frac(a*(100-p)**2,10000);s=`${a}\\left(\\frac{${100-p}}{100}\\right)^2=${fr558(v)}`;}
+else if(k===3){q=`Na lokatę wpłacono ${a} zł. Oprocentowanie wynosi ${p}% rocznie, z kapitalizacją roczną. Oblicz kwotę po 3 latach (w zł), pomijając podatek i opłaty. Zaokrąglij do groszy.`;v=frac(Math.round(a*(100+p)**3/10000),100);s=`${a}\\left(\\frac{${100+p}}{100}\\right)^3\\approx${fr558(v)}`;}
+else{q=`Cena ${a} zł wzrosła o ${p}%, a następnie spadła o ${c}% nowej ceny. Oblicz cenę końcową (w zł), bez zaokrąglania.`;v=frac(a*(100+p)*(100-c),10000);s=`${a}\\cdot\\frac{${100+p}}{100}\\cdot\\frac{${100-c}}{100}=${fr558(v)}`;}return r591(q,v,s);});
+tier('plseq3:2',({n,k})=>{let a=n(2,40),d=n(2,15),p=n(5,25),b=n(2,12),q,v,s;
+if(k===1){q=`Oblicz sumę ${p} początkowych wyrazów ciągu arytmetycznego, jeśli ${m591(`a_1=${a},\\ d=${d}`)}.`;v=p*(2*a+(p-1)*d)/2;s=`S_{${p}}=\\frac{${p}}2(2\\cdot${a}+${p-1}\\cdot${d})=${v}`;}
+else if(k===2){q=`W ciągu arytmetycznym ${m591(`a_1=${a},\\ a_{${p}}=${a+(p-1)*d}`)}. Oblicz sumę ${p} początkowych wyrazów.`;v=p*(2*a+(p-1)*d)/2;s=`S_{${p}}=\\frac{${p}}2(${a}+${a+(p-1)*d})=${v}`;}
+else if(k===3){q=`W ciągu arytmetycznym ${m591(`a_1=${a},\\ S_{${p}}=${p*(2*a+(p-1)*d)/2}`)}. Wyznacz różnicę d.`;v=d;s=`2a_1+(${p}-1)d=\\frac{2S_{${p}}}{${p}};\\quad d=${d}`;}
+else{q=`Oblicz sumę wyrazów od ${b}. do ${b+p-1}. włącznie w ciągu arytmetycznym ${m591(`a_1=${a},\\ d=${d}`)}.`;v=p*(2*a+(2*b+p-3)*d)/2;s=`a_{${b}}=${a+(b-1)*d};\\quad a_{${b+p-1}}=${a+(b+p-2)*d};\\quad S=\\frac{${p}}2(${a+(b-1)*d}+${a+(b+p-2)*d})=${v}`;}return r591(q,v,s);});
+tier('plseq3:3 techreviewfunctions:4',({n,k})=>{let a=n(2,35),d=n(2,4),p=n(3,8),b=n(2,6),q,v,s;
+if(k===1){q=`Oblicz ${p}. wyraz ciągu geometrycznego, jeśli ${m591(`a_1=${a},\\ q=${d}`)}.`;v=a*d**(p-1);s=`a_{${p}}=${a}\\cdot${d}^{${p-1}}=${v}`;}
+else if(k===2){q=`Oblicz sumę ${p} początkowych wyrazów ciągu geometrycznego, jeśli ${m591(`a_1=${a},\\ q=${d}`)}.`;v=a*(d**p-1)/(d-1);s=`S_{${p}}=${a}\\cdot\\frac{${d}^{${p}}-1}{${d}-1}=${v}`;}
+else if(k===3){q=`Oblicz sumę ${p} początkowych wyrazów ciągu geometrycznego, jeśli ${m591(`a_1=${a},\\ q=-${d}`)}.`;v=a*((-d)**p-1)/(-d-1);s=`S_{${p}}=${a}\\cdot\\frac{(-${d})^{${p}}-1}{-${d}-1}=${v}`;}
+else{q=`W ciągu geometrycznym ${m591(`a_{${b}}=${a*d**(b-1)},\\ a_{${b+1}}=${a*d**b}`)}. Wyznacz pierwszy wyraz.`;v=a;s=`q=\\frac{${a*d**b}}{${a*d**(b-1)}}=${d};\\quad a_1=\\frac{${a*d**(b-1)}}{${d}^{${b-1}}}=${v}`;}return r591(q,v,s);});
+tier('plseq3:0',({n,k})=>{let a=n(2,35),d=n(2,20),p=n(3,15),b=n(2,10),q,v,s;
+if(k===1){q=`Oblicz ${p}. wyraz ciągu określonego wzorem ${m591(`a_n=${a}n-${d}`)}.`;v=a*p-d;s=`a_{${p}}=${a}\\cdot${p}-${d}=${v}`;}
+else if(k===2){q=`Oblicz ${p}. wyraz ciągu określonego wzorem ${m591(`a_n=(-1)^n(${a}n+${d})`)}.`;v=(-1)**p*(a*p+d);s=`a_{${p}}=(-1)^{${p}}(${a}\\cdot${p}+${d})=${v}`;}
+else if(k===3){q=`Ciąg określono rekurencyjnie: ${m591(`a_1=${a},\\ a_{n+1}=a_n+${d}`)}. Oblicz ${p}. wyraz.`;v=a+(p-1)*d;s=`a_{${p}}=${a}+${p-1}\\cdot${d}=${v}`;}
+else{q=`Ciąg określono rekurencyjnie: ${m591(`a_1=${a},\\ a_{n+1}=2a_n+${b}`)}. Oblicz ${p>8?8:p}. wyraz.`;let z=Math.min(p,8);v=2**(z-1)*(a+b)-b;s=`a_{n+1}+${b}=2(a_n+${b});\\quad a_{${z}}=2^{${z-1}}(${a}+${b})-${b}=${v}`;}return r591(q,v,s);});
+
+// V592 — Polish plane geometry, trigonometry and analytic geometry.
+const authored592=new Set('pl-curriculum:circle pl-curriculum:planimetry plgeo2:1 plgeo2:2 techreviewgeometry:0 techreviewgeometry:1 planalytic3:0 planalytic3:1 planalytic3:2'.split(' '));
+const m592=tx558, r592=(q,v,s)=>out(q,v,m592(s),String(v));
+const hint592=key=>key==='techreviewgeometry:0'?'Ustal, która przyprostokątna leży naprzeciw kąta.':key==='planalytic3:2'?'Zmień znaki odpowiednich współrzędnych.':/circle|geo2:1|analytic3:1|geometry:1/.test(key)?'Zastosuj wzór na pole, obwód lub równanie okręgu.':'Zapisz odpowiednią zależność geometryczną i podstaw dane.';
+tier('pl-curriculum:circle plgeo2:1',({n,k,key})=>{let a=n(2,45),b=n(1,a-1),c=n(2,65),q,v,s;
+if(k===1){q=`Promień koła wynosi ${a} cm. Oblicz pole koła i podaj współczynnik przy π.`;v=a*a;s=`P=\\pi\\cdot${a}^2=${v}\\pi`;}
+else if(k===2){q=`Obwód koła wynosi ${m592(`${2*a}\\pi`)} cm. Oblicz jego promień w cm.`;v=a;s=`r=\\frac{${2*a}\\pi}{2\\pi}=${v}`;}
+else if(k===3){q=`Dwa współśrodkowe okręgi mają promienie ${a} cm i ${b} cm. Oblicz pole pierścienia i podaj współczynnik przy π.`;v=a*a-b*b;s=`P=\\pi(${a}^2-${b}^2)=${v}\\pi`;}
+else if(key==='plgeo2:1'){q=`Kąt środkowy ma miarę ${2*c+40}°. Oblicz miarę kąta wpisanego opartego na tym samym łuku, w stopniach.`;v=c+20;s=`\\alpha=\\frac{${2*c+40}^\\circ}{2}=${v}^\\circ`;}
+else{q=`Pole koła wynosi ${m592(`${a*a}\\pi`)} cm². Oblicz średnicę w cm.`;v=2*a;s=`r=\\sqrt{${a*a}}=${a};\\quad d=2r=${v}`;}return r592(q,v,s);});
+tier('pl-curriculum:planimetry',({n,k})=>{let a=n(3,30),b=n(2,25),c=n(2,12),q,v,s;
+if(k===1){q=`Podstawa trójkąta ma ${a} cm, a wysokość opuszczona na nią ${2*b} cm. Oblicz pole w cm².`;v=a*b;s=`P=\\frac{${a}\\cdot${2*b}}2=${v}`;}
+else if(k===2){q=`Trójkąt ma kąty ${a+20}° i ${b+40}°. Oblicz trzeci kąt w stopniach.`;v=120-a-b;s=`180^\\circ-${a+20}^\\circ-${b+40}^\\circ=${v}^\\circ`;}
+else if(k===3){q=`Dwa podobne trójkąty mają odpowiadające sobie boki ${a} cm i ${a*c} cm. Pole mniejszego wynosi ${b} cm². Oblicz pole większego w cm².`;v=b*c*c;s=`k=\\frac{${a*c}}{${a}}=${c};\\quad P=${b}\\cdot${c}^2=${v}`;}
+else{q=`Pole trapezu wynosi ${b*(a+a+c)} cm², wysokość ${2*b} cm, a krótsza podstawa ${a} cm. Oblicz dłuższą podstawę w cm.`;v=a+c;s=`\\frac{2\\cdot${b*(2*a+c)}}{${2*b}}-${a}=${v}`;}return r592(q,v,s);});
+tier('plgeo2:2 planalytic3:0',({n,k})=>{let a=n(-20,20),b=n(-20,20),c=n(2,18),d=n(2,15),q,v,s;
+if(k===1){q=`Oblicz odległość punktów A=(${a};${b}) i B=(${a+3*c};${b+4*c}).`;v=5*c;s=`|AB|=\\sqrt{${3*c}^2+${4*c}^2}=${v}`;}
+else if(k===2){q=`Punkty A=(${a};${b}) i B=(${a+2*c};${b-2*d}) są końcami odcinka. Podaj współrzędną y jego środka.`;v=b-d;s=`y_S=\\frac{${b}+(${b-2*d})}{2}=${v}`;}
+else if(k===3){q=`Prosta przechodzi przez A=(${a};${b}) i B=(${a+c};${b+c*d}). Oblicz jej współczynnik kierunkowy.`;v=d;s=`a=\\frac{${b+c*d}-(${b})}{${a+c}-(${a})}=${v}`;}
+else{q=`Prosta przechodzi przez A=(${a};${b}) i B=(${a+c};${b-c*d}). Wyznacz wyraz wolny w równaniu y=mx+n.`;v=b+d*a;s=`m=\\frac{${b-c*d}-(${b})}{${a+c}-(${a})}=-${d};\\quad n=${b}+${d}\\cdot(${a})=${v}`;}return r592(q,v,s);});
+tier('techreviewgeometry:0',({n,k})=>{let a=n(2,22),b=n(1,a-1),p=a*a-b*b,t=2*a*b,h=a*a+b*b,q,v,s;
+if(k===1){q=`W trójkącie prostokątnym przyprostokątna naprzeciw kąta α ma ${p} cm, przeciwprostokątna ${h} cm. Oblicz sin α.`;v=frac(p,h);s=`\\sin\\alpha=\\frac{${p}}{${h}}=${fr558(v)}`;}
+else if(k===2){q=`Przyprostokątne mają ${p} cm i ${t} cm. Oblicz tg α, jeśli bok ${t} cm leży naprzeciw kąta α.`;v=frac(t,p);s=`\\operatorname{tg}\\alpha=\\frac{${t}}{${p}}=${fr558(v)}`;}
+else if(k===3){q=`W trójkącie prostokątnym przeciwprostokątna ma ${h} cm, a przyprostokątna przyległa do kąta α ma ${p} cm. Oblicz sin α.`;v=frac(t,h);s=`b=\\sqrt{${h}^2-${p}^2}=${t};\\quad \\sin\\alpha=${fr558(v)}`;}
+else{q=`Drabina długości ${h} dm opiera się o pionową ścianę na wysokości ${t} dm. Oblicz cos kąta między drabiną i poziomym podłożem.`;v=frac(p,h);s=`d=\\sqrt{${h}^2-${t}^2}=${p};\\quad \\cos\\alpha=${fr558(v)}`;}return r592(q,v,s);});
+tier('techreviewgeometry:1 planalytic3:1',({n,k})=>{let a=n(1,24),b=n(1,24),c=n(2,35),d=n(1,12),q,v,s;
+if(k===1){q=`Podaj promień okręgu ${m592(`(x-${a})^2+(y+${b})^2=${c*c}`)}.`;v=c;s=`r=\\sqrt{${c*c}}=${c}`;}
+else if(k===2){q=`Podaj współrzędną y środka okręgu ${m592(`(x+${a})^2+(y-${b})^2=${c*c}`)}.`;v=b;s=`S=(-${a};${b});\\quad y_S=${b}`;}
+else if(k===3){q=`Okrąg o środku S=(${a};${b}) przechodzi przez punkt P=(${a+3*d};${b-4*d}). Oblicz kwadrat promienia.`;v=25*d*d;s=`r^2=${3*d}^2+(-${4*d})^2=${v}`;}
+else{q=`Okrąg ${m592(`(x-${a})^2+(y-${b})^2=${c*c}`)}. Oblicz większą współrzędną x punktu przecięcia z prostą ${m592(`y=${b}`)}.`;v=a+c;s=`(x-${a})^2=${c*c};\\quad x=${a}\\pm${c};\\quad x_{\\max}=${v}`;}return r592(q,v,s);});
+tier('planalytic3:2',({n,k})=>{let a=n(-40,40),b=n(-40,40),c=n(2,70),q,v,s;
+if(k===1){q=`Odbij punkt A=(${a};${b}) względem osi Ox. Podaj współrzędną y obrazu.`;v=-b;s=`A'=(${a};${-b})`;}
+else if(k===2){q=`Odbij punkt A=(${a};${b}) względem osi Oy. Podaj współrzędną x obrazu.`;v=-a;s=`A'=(${-a};${b})`;}
+else if(k===3){q=`Odbij punkt A=(${a};${b}) względem początku układu. Oblicz sumę współrzędnych obrazu.`;v=-a-b;s=`A'=(${-a};${-b});\\quad ${-a}+(${-b})=${v}`;}
+else{q=`Punkt A=(${3*c};${4*c}) odbito względem osi Oy, a następnie względem początku układu. Oblicz odległość obu otrzymanych obrazów.`;v=10*c;s=`A'=(-${3*c};${4*c}),\ A''=(${3*c};-${4*c});\\quad |A'A''|=\\sqrt{${6*c}^2+${8*c}^2}=${v}`;}return r592(q,v,s);});
+
+// V593 — differentiated Polish stereometry and practical capacity.
+const authored593=new Set('plsolid4:0 plsolid4:1 plsolid4:2 plrotate4:0 plrotate4:1 techrotate4:1 techreviewgeometry:2 techreviewgeometry:3 techpractice4:0'.split(' '));
+const m593=tx558,f593=(a,b)=>fr558(frac(a,b)),r593=(q,v,s)=>out(q,v,m593(s),String(v));
+const hint593=key=>key==='plsolid4:2'?'Rozpoznaj rzut prostokątny lub skalę podobieństwa. Pola zmieniają się jak kwadrat skali, objętości jak jej sześcian.':key==='techpractice4:0'?'Sprowadź wymiary do tych samych jednostek. Jeden decymetr sześcienny to jeden litr.':'Wybierz wzór dla danej bryły. Rozróżnij wysokość, promień, tworzącą i przekątną.';
+tier('plsolid4:0 techreviewgeometry:2',({n,k})=>{let a=n(2,35),b=n(2,25),c=n(2,20),q,v,s;
+if(k===1){q=`Graniastosłup prosty ma pole podstawy ${a*b} cm² i wysokość ${c} cm. Oblicz objętość w cm³.`;v=a*b*c;s=`V=P_pH=${a*b}\\cdot${c}=${v}`;}
+else if(k===2){q=`Prostopadłościan ma krawędzie ${2*a}, ${3*a} i ${6*a} cm. Oblicz długość przekątnej bryły w cm.`;v=7*a;s=`d=\\sqrt{${2*a}^2+${3*a}^2+${6*a}^2}=${v}`;}
+else if(k===3){q=`Objętość prostopadłościanu wynosi ${a*b*c} cm³, a krawędzie podstawy mają ${a} cm i ${b} cm. Oblicz pole powierzchni całkowitej w cm².`;v=2*(a*b+a*c+b*c);s=`H=\\frac{${a*b*c}}{${a}\\cdot${b}}=${c};\\quad P_c=2(${a}\\cdot${b}+${a}\\cdot${c}+${b}\\cdot${c})=${v}`;}
+else{q=`Graniastosłup prawidłowy czworokątny ma krawędź podstawy ${a} cm i pole powierzchni całkowitej ${2*a*a+4*a*b} cm². Oblicz objętość w cm³.`;v=a*a*b;s=`H=\\frac{${2*a*a+4*a*b}-2\\cdot${a}^2}{4\\cdot${a}}=${b};\\quad V=${a}^2\\cdot${b}=${v}`;}return r593(q,v,s);});
+tier('plsolid4:1',({n,k})=>{let a=n(2,30),b=n(2,25),[p,h,l]=triple588(n),q,v,s;
+if(k===1){q=`Ostrosłup ma pole podstawy ${a*b} cm² i wysokość ${3*h} cm. Oblicz objętość w cm³.`;v=a*b*h;s=`V=\\frac13\\cdot${a*b}\\cdot${3*h}=${v}`;}
+else if(k===2){q=`Ostrosłup ma objętość ${a*b*h} cm³ i pole podstawy ${a*b} cm². Oblicz wysokość w cm.`;v=3*h;s=`H=\\frac{3\\cdot${a*b*h}}{${a*b}}=${v}`;}
+else if(k===3){q=`Ostrosłup prawidłowy czworokątny ma krawędź podstawy ${2*p} cm i wysokość ${h} cm. Oblicz pole powierzchni bocznej w cm².`;v=4*p*l;s=`l=\\sqrt{${p}^2+${h}^2}=${l};\\quad P_b=4\\cdot\\frac{${2*p}\\cdot${l}}2=${v}`;}
+else{q=`Ostrosłup prawidłowy czworokątny ma krawędź podstawy ${2*p} cm i wysokość ściany bocznej ${l} cm. Oblicz objętość w cm³.`;v=frac(4*p*p*h,3);s=`H=\\sqrt{${l}^2-${p}^2}=${h};\\quad V=\\frac{${2*p}^2\\cdot${h}}3=${fr558(v)}`;}return r593(q,v,s);});
+tier('plsolid4:2',({n,k})=>{let [a,b,c]=triple588(n),p=n(2,30),j=n(2,12),q,v,s;
+if(k===1){q=`Przekątna prostopadłościanu ma długość ${c} cm, a jego wysokość ${a} cm. Oblicz sin kąta między przekątną bryły a płaszczyzną podstawy.`;v=frac(a,c);s=`\\sin\\alpha=\\frac{${a}}{${c}}=${fr558(v)}`; // scale does not change ratio; condition still varies
+}
+else if(k===2){q=`Przekątna podstawy prostopadłościanu ma ${b} cm, a przekątna bryły ${c} cm. Oblicz tg kąta między przekątną bryły i podstawą.`;v=frac(a,b);s=`H=\\sqrt{${c}^2-${b}^2}=${a};\\quad \\operatorname{tg}\\alpha=${fr558(v)}`;}
+else if(k===3){q=`Dwie bryły podobne mają skalę długości większej do mniejszej równą ${j}. Pole powierzchni mniejszej wynosi ${p} cm². Oblicz pole powierzchni większej w cm².`;v=p*j*j;s=`P_2=${p}\\cdot${j}^2=${v}`;}
+else{q=`Dwie bryły podobne mają objętości ${p} cm³ i ${p*j**3} cm³. Oblicz skalę długości większej bryły do mniejszej.`;v=j;s=`k=\\sqrt[3]{\\frac{${p*j**3}}{${p}}}=${j}`;}return r593(q,v,s);});
+tier('plrotate4:0 techreviewgeometry:3',({n,k})=>{let a=n(2,35),b=n(2,25),[p,h,l]=triple588(n),q,v,s;
+if(k===1){q=`Walec ma promień podstawy ${a} cm i wysokość ${b} cm. Oblicz objętość i podaj współczynnik przy π.`;v=a*a*b;s=`V=\\pi\\cdot${a}^2\\cdot${b}=${v}\\pi`;}
+else if(k===2){q=`Stożek ma promień podstawy ${a} cm i wysokość ${b} cm. Oblicz objętość i podaj współczynnik przy π.`;v=frac(a*a*b,3);s=`V=\\frac{\\pi\\cdot${a}^2\\cdot${b}}3=${fr558(v)}\\pi`;}
+else if(k===3){q=`Stożek prosty ma promień podstawy ${p} cm i wysokość ${h} cm. Oblicz pole powierzchni całkowitej i podaj współczynnik przy π.`;v=p*(p+l);s=`l=\\sqrt{${p}^2+${h}^2}=${l};\\quad P_c=\\pi\\cdot${p}(${p}+${l})=${v}\\pi`;}
+else{q=`Walec ma promień podstawy ${a} cm i objętość ${m593(`${a*a*b}\\pi`)} cm³. Oblicz pole przekroju osiowego w cm².`;v=2*a*b;s=`H=\\frac{${a*a*b}\\pi}{${a}^2\\pi}=${b};\\quad P=2\\cdot${a}\\cdot${b}=${v}`;}return r593(q,v,s);});
+tier('plrotate4:1 techrotate4:1',({n,k})=>{let a=n(2,45),[p,d,R]=triple588(n),q,v,s;
+if(k===1){q=`Sfera ma promień ${a} cm. Oblicz jej pole powierzchni i podaj współczynnik przy π.`;v=4*a*a;s=`P=4\\pi\\cdot${a}^2=${v}\\pi`;}
+else if(k===2){q=`Kula ma średnicę ${2*a} cm. Oblicz objętość i podaj współczynnik przy π.`;v=frac(4*a**3,3);s=`r=${a};\\quad V=\\frac{4\\pi\\cdot${a}^3}3=${fr558(v)}\\pi`;}
+else if(k===3){q=`Kula ma promień ${R} cm. Płaszczyzna przekroju jest oddalona od środka o ${d} cm. Oblicz promień przekroju w cm.`;v=p;s=`r=\\sqrt{${R}^2-${d}^2}=${p}`;}
+else{q=`Kula ma promień ${R} cm. Płaszczyzna przekroju jest oddalona od środka o ${d} cm. Oblicz pole przekroju i podaj współczynnik przy π.`;v=p*p;s=`P=\\pi(${R}^2-${d}^2)=${v}\\pi`;}return r593(q,v,s);});
+tier('techpractice4:0',({n,k})=>{let a=n(2,24),b=n(2,25),c=n(2,20),p=n(1,9)*10,q,v,s;
+if(k===1){q=`Zbiornik prostopadłościenny ma wymiary wewnętrzne ${a}, ${b} i ${c} dm. Ile litrów mieści?`;v=a*b*c;s=`V=${a}\\cdot${b}\\cdot${c}=${v}\\;\\mathrm{dm}^3=${v}\\;\\mathrm l`;}
+else if(k===2){q=`Pojemnik ma objętość ${a*b*c*100} cm³. Wyraź jego pojemność w litrach.`;v=frac(a*b*c,10);s=`V=\\frac{${a*b*c*100}}{1000}=${fr558(v)}\\;\\mathrm l`;}
+else if(k===3){q=`Zbiornik prostopadłościenny o wymiarach wewnętrznych ${a}, ${b} i ${c} dm napełniono wodą w ${p}%. Ile litrów wody w nim jest?`;v=frac(a*b*c*p,100);s=`V=${a}\\cdot${b}\\cdot${c}\\cdot\\frac{${p}}{100}=${fr558(v)}\\;\\mathrm l`;}
+else{q=`Zbiornik prostopadłościenny ma pojemność ${a*b*c} l i prostokątną podstawę o wymiarach wewnętrznych ${10*a} i ${10*b} cm. Oblicz jego wysokość wewnętrzną w cm.`;v=10*c;s=`H=\\frac{${a*b*c}\\cdot1000}{${10*a}\\cdot${10*b}}=${v}\\;\\mathrm{cm}`;}return r593(q,v,s);});
+
+// V594 — Polish statistics, counting and probability, with distinct methods by level.
+const authored594=new Set('plstats3:0 techreviewdata:0 plcount4:0 techcount4:0 techreviewdata:1 plcount4:1 techcount4:1 plprob4:0 techreviewdata:2 plprob4:1 plprobpr4:0 techprobpr4:0 plprobpr4:1 techprobpr4:1 techreviewdata:3 plprobpr4:2 techprobpr4:2 techpractice4:1'.split(' '));
+const m594=tx558,f594=(a,b)=>fr558(frac(a,b)),r594=(q,v,s)=>out(q,v,m594(s),String(v));
+const hint594=key=>/stats|data:0/.test(key)?'Uporządkuj dane. Rozróżnij średnią, medianę i dominantę.':/count|data:1|pr4:0/.test(key)?'Ustal, czy kolejność ma znaczenie i czy można powtarzać elementy.':'Ustal przestrzeń zdarzeń i zdarzenie, którego prawdopodobieństwo obliczasz. Przy warunku ogranicz przestrzeń do zdarzenia warunkującego.';
+tier('plstats3:0 techreviewdata:0',({n,k})=>{let a=n(2,35),b=n(1,30),c=n(1,25),d=n(1,20),q,v,s;
+if(k===1){q=`Oblicz średnią arytmetyczną liczb ${a}; ${b}; ${c}.`;v=frac(a+b+c,3);s=`\\bar x=\\frac{${a}+${b}+${c}}3=${fr558(v)}`;}
+else if(k===2){q=`Wyznacz medianę liczb ${a+b+c}; ${a}; ${a+b+c+d}; ${a+b}.`;v=frac(2*a+2*b+c,2);s=`\\operatorname{Me}=\\frac{${a+b}+${a+b+c}}2=${fr558(v)}`;}
+else if(k===3){q=`Średnia arytmetyczna czterech liczb wynosi ${a+b+c}. Trzy z nich to ${a}; ${b}; ${c}. Oblicz czwartą liczbę.`;v=3*(a+b+c);s=`x=4\\cdot${a+b+c}-(${a}+${b}+${c})=${v}`;}
+else{q=`W zbiorze danych liczba ${a} występuje ${b} razy, a liczba ${a+c} występuje ${d} razy. Oblicz średnią arytmetyczną wszystkich danych.`;v=frac(a*b+(a+c)*d,b+d);s=`\\bar x=\\frac{${a}\\cdot${b}+${a+c}\\cdot${d}}{${b}+${d}}=${fr558(v)}`;}return r594(q,v,s);});
+tier('plcount4:0 techcount4:0 techreviewdata:1',({n,k})=>{let a=n(2,20),b=n(2,20),c=n(2,15),d=n(2,15),q,v,s;
+if(k===1){q=`W sklepie jest ${a} modeli plecaków i ${b} modeli toreb. Wybieramy jeden plecak albo jedną torbę. Ile jest możliwości?`;v=a+b;s=`${a}+${b}=${v}`;}
+else if(k===2){q=`Do zestawu wybieramy jedną z ${a} koszul, jedną z ${b} par spodni i jedną z ${c} par butów. Ile jest zestawów?`;v=a*b*c;s=`${a}\\cdot${b}\\cdot${c}=${v}`;}
+else if(k===3){q=`Do miasta kursuje ${a} autobusów i ${b} pociągów. Z miasta do celu kursuje ${c} tramwajów. Ile jest sposobów podróży z jedną przesiadką?`;v=(a+b)*c;s=`(${a}+${b})\\cdot${c}=${v}`;}
+else{q=`Restauracja oferuje ${a} zup, ${b} dań głównych i ${c} deserów. Można wybrać zupę i danie główne albo danie główne i deser, bez trzeciej potrawy. Dodatkowo dostępnych jest ${d} odrębnych gotowych zestawów. Ile jest możliwości?`;v=a*b+b*c+d;s=`${a}\\cdot${b}+${b}\\cdot${c}+${d}=${v}`;}return r594(q,v,s);});
+tier('plcount4:1 techcount4:1',({n,k})=>{let a=n(3,9),b=n(2,7),q,v,s;
+if(k===1){q=`Ile liczb o ${b} cyfrach można utworzyć z cyfr od 1 do ${a}, gdy cyfry mogą się powtarzać?`;v=a**b;s=`${a}^{${b}}=${v}`;}
+else if(k===2){b=n(2,a);q=`Ile liczb o ${b} cyfrach można utworzyć z cyfr od 1 do ${a}, gdy cyfry nie mogą się powtarzać?`;v=fact554(a)/fact554(a-b);s=`\\frac{${a}!}{${a-b}!}=${v}`;}
+else if(k===3){q=`Ile liczb o ${b} cyfrach można utworzyć z cyfr od 0 do ${a}, gdy cyfry mogą się powtarzać?`;v=a*(a+1)**(b-1);s=`${a}\\cdot${a+1}^{${b-1}}=${v}`;}
+else{b=n(2,a);q=`Ile liczb o ${b} cyfrach można utworzyć z cyfr od 0 do ${a}, gdy cyfry nie mogą się powtarzać?`;v=a*fact554(a)/fact554(a-b+1);s=`${a}\\cdot\\frac{${a}!}{${a-b+1}!}=${v}`;}return r594(q,v,s);});
+tier('plprob4:0 techreviewdata:2',({n,k})=>{let a=n(2,24),b=n(2,24),c=n(2,20),q,v,s;
+if(k===1){q=`W urnie jest ${a} kul czerwonych i ${b} niebieskich. Losujemy jedną kulę. Oblicz prawdopodobieństwo wylosowania czerwonej.`;v=frac(a,a+b);s=`P=\\frac{${a}}{${a}+${b}}=${fr558(v)}`;}
+else if(k===2){q=`W urnie jest ${a} kul czerwonych, ${b} niebieskich i ${c} zielonych. Losujemy jedną kulę. Oblicz prawdopodobieństwo, że nie będzie zielona.`;v=frac(a+b,a+b+c);s=`P=\\frac{${a}+${b}}{${a}+${b}+${c}}=${fr558(v)}`;}
+else if(k===3){q=`W urnie jest ${a} kul czerwonych i ${b} niebieskich. Losujemy kolejno dwie kule bez zwracania. Oblicz prawdopodobieństwo, że obie będą czerwone.`;v=frac(a*(a-1),(a+b)*(a+b-1));s=`P=\\frac{${a}}{${a+b}}\\cdot\\frac{${a-1}}{${a+b-1}}=${fr558(v)}`;}
+else{q=`W urnie jest ${a} kul czerwonych i ${b} niebieskich. Losujemy kolejno dwie kule bez zwracania. Oblicz prawdopodobieństwo, że będą różnych kolorów.`;v=frac(2*a*b,(a+b)*(a+b-1));s=`P=2\\cdot\\frac{${a}}{${a+b}}\\cdot\\frac{${b}}{${a+b-1}}=${fr558(v)}`;}return r594(q,v,s);});
+tier('plprob4:1',({n,k})=>{let a=n(1,20),b=n(1,20),c=n(1,20),d=n(1,20),N=a+b+c+d,q,v,s;
+if(k===1){q=`P(A) = ${m594(f594(a,N))}. Oblicz prawdopodobieństwo zdarzenia przeciwnego.`;v=frac(N-a,N);s=`P(A')=1-${fr558(frac(a,N))}=${fr558(v)}`;}
+else if(k===2){q=`Wśród ${N} równoprawdopodobnych wyników zdarzenie A obejmuje ${a} wyników, a rozłączne z nim B obejmuje ${b}. Oblicz P(A ∪ B).`;v=frac(a+b,N);s=`P(A\\cup B)=\\frac{${a}+${b}}{${N}}=${fr558(v)}`;}
+else if(k===3){q=`Wśród ${N} równoprawdopodobnych wyników zdarzenie A obejmuje ${a+b} wyników, B obejmuje ${b+c}, a ich część wspólna ${b}. Oblicz P(A ∪ B).`;v=frac(a+b+c,N);s=`P(A\\cup B)=\\frac{${a+b}+${b+c}-${b}}{${N}}=${fr558(v)}`;}
+else{q=`Wśród ${N} równoprawdopodobnych wyników zdarzenie A obejmuje ${a+b} wyników, B obejmuje ${b+c}, a ich część wspólna ${b}. Oblicz prawdopodobieństwo, że nie zajdzie żadne z nich.`;v=frac(d,N);s=`P((A\\cup B)')=1-\\frac{${a+b}+${b+c}-${b}}{${N}}=${fr558(v)}`;}return r594(q,v,s);});
+tier('plprobpr4:0 techprobpr4:0',({n,k})=>{let a=n(5,15),b=n(2,a-2),q,v,s;
+if(k===1){if(n(0,3)===0){q=`Na ile sposobów można ustawić w kolejce ${a} różnych osób?`;v=fact554(a);s=`${a}!=${v}`;}else{q=`Ile uporządkowanych wyborów ${b} różnych osób spośród ${a} osób można utworzyć?`;v=fact554(a)/fact554(a-b);s=`V=\\frac{${a}!}{${a-b}!}=${v}`;}}
+else if(k===2){q=`Ile nieuporządkowanych grup po ${b} osób można wybrać spośród ${a} osób?`;v=comb554(a,b);s=`\\binom{${a}}{${b}}=${v}`;}
+else if(k===3){q=`Spośród ${a} osób wybieramy komisję złożoną z ${b} osób. Jedna wskazana osoba musi należeć do komisji. Ile jest możliwości?`;v=comb554(a-1,b-1);s=`\\binom{${a-1}}{${b-1}}=${v}`;}
+else{q=`Spośród ${a} osób wybieramy komisję złożoną z ${b} osób. Dwie wskazane osoby nie mogą należeć do niej jednocześnie. Ile jest możliwości?`;v=comb554(a,b)-comb554(a-2,b-2);s=`\\binom{${a}}{${b}}-\\binom{${a-2}}{${b-2}}=${v}`;}return r594(q,v,s);});
+tier('plprobpr4:1 techprobpr4:1 techreviewdata:3',({n,k})=>{let a=n(1,20),b=n(1,20),c=n(1,20),d=n(1,20),N=a+b+c+d,q,v,s;
+if(k===1){q=`W partii jest ${a} wadliwych i ${b} dobrych elementów. Losujemy jeden. Oblicz prawdopodobieństwo wylosowania wadliwego elementu.`;v=frac(a,a+b);s=`P(W)=\\frac{${a}}{${a+b}}=${fr558(v)}`;}
+else if(k===2){q=`Partia A zawiera ${a} wadliwych i ${b} dobrych elementów, partia B zawiera ${c} wadliwych i ${d} dobrych. Losujemy jeden element z połączonych partii. Oblicz prawdopodobieństwo, że jest wadliwy.`;v=frac(a+c,N);s=`P(W)=\\frac{${a}+${c}}{${N}}=${fr558(v)}`;}
+else if(k===3){q=`Partia A zawiera ${a} wadliwych i ${b} dobrych elementów, partia B zawiera ${c} wadliwych i ${d} dobrych. Losujemy jeden element z połączonych partii. Wiadomo, że jest wadliwy. Oblicz prawdopodobieństwo, że pochodzi z A.`;v=frac(a,a+c);s=`P(A\\mid W)=\\frac{${a}}{${a}+${c}}=${fr558(v)}`;}
+else{let p=n(1,9),u=n(1,9),w=n(1,9);q=`Maszyna A wytwarza ${10*p}% produkcji, resztę maszyna B. Wadliwe jest ${u}% wyrobów A oraz ${w}% wyrobów B. Losowo wybrany wyrób okazał się wadliwy. Oblicz prawdopodobieństwo, że pochodzi z A.`;v=frac(p*u,p*u+(10-p)*w);s=`P(A\\mid W)=\\frac{${10*p}\\cdot${u}}{${10*p}\\cdot${u}+${100-10*p}\\cdot${w}}=${fr558(v)}`;}return r594(q,v,s);});
+tier('plprobpr4:2 techprobpr4:2',({n,k})=>{let a=n(3,9),d=n(2,9),c=n(1,d-1),b=n(1,a-1),q,v,s,den=d**a;
+if(k===1){q=`W ${a} niezależnych próbach prawdopodobieństwo sukcesu w każdej wynosi ${m594(f594(c,d))}. Oblicz prawdopodobieństwo braku sukcesów.`;v=frac((d-c)**a,den);s=`P(X=0)=\\left(${f594(d-c,d)}\\right)^{${a}}=${fr558(v)}`;}
+else if(k===2){q=`W ${a} niezależnych próbach prawdopodobieństwo sukcesu w każdej wynosi ${m594(f594(c,d))}. Oblicz prawdopodobieństwo dokładnie ${b} sukcesów.`;v=frac(comb554(a,b)*c**b*(d-c)**(a-b),den);s=`P(X=${b})=\\binom{${a}}{${b}}\\left(${f594(c,d)}\\right)^{${b}}\\left(${f594(d-c,d)}\\right)^{${a-b}}=${fr558(v)}`;}
+else if(k===3){q=`W ${a} niezależnych próbach prawdopodobieństwo sukcesu w każdej wynosi ${m594(f594(c,d))}. Oblicz prawdopodobieństwo co najmniej jednego sukcesu.`;v=frac(den-(d-c)**a,den);s=`P(X\\ge1)=1-\\left(${f594(d-c,d)}\\right)^{${a}}=${fr558(v)}`;}
+else{q=`W ${a} niezależnych próbach prawdopodobieństwo sukcesu w każdej wynosi ${m594(f594(c,d))}. Oblicz prawdopodobieństwo co najwyżej jednego sukcesu.`;v=frac((d-c)**a+a*c*(d-c)**(a-1),den);s=`P(X\\le1)=\\left(${f594(d-c,d)}\\right)^{${a}}+${a}\\cdot${f594(c,d)}\\left(${f594(d-c,d)}\\right)^{${a-1}}=${fr558(v)}`;}return r594(q,v,s);});
+
+tier('techpractice4:1',({n,k})=>{let a=n(2,24),b=n(2,24),c=n(2,20),d=n(2,20),N=a+b+c+d,q,v,s;
+if(k===1){q=`Partia zawiera ${a} wadliwych i ${b} dobrych elementów. Losujemy jeden element. Oblicz prawdopodobieństwo, że jest dobry.`;v=frac(b,a+b);s=`P=\\frac{${b}}{${a+b}}=${fr558(v)}`;}
+else if(k===2){q=`Partia A zawiera ${a} wadliwych i ${b} dobrych elementów, partia B zawiera ${c} wadliwych i ${d} dobrych. Losujemy jeden element z połączonych partii. Oblicz prawdopodobieństwo wylosowania dobrego elementu.`;v=frac(b+d,N);s=`P=\\frac{${b}+${d}}{${N}}=${fr558(v)}`;}
+else if(k===3){q=`Partia zawiera ${a} wadliwych i ${b} dobrych elementów. Losujemy dwa elementy bez zwracania. Oblicz prawdopodobieństwo, że oba są dobre.`;v=frac(b*(b-1),(a+b)*(a+b-1));s=`P=\\frac{${b}\\cdot${b-1}}{${a+b}\\cdot${a+b-1}}=${fr558(v)}`;}
+else{q=`Partia zawiera ${a} wadliwych i ${b} dobrych elementów. Losujemy dwa elementy bez zwracania. Oblicz prawdopodobieństwo, że co najmniej jeden jest wadliwy.`;v=frac((a+b)*(a+b-1)-b*(b-1),(a+b)*(a+b-1));s=`P=1-\\frac{${b}\\cdot${b-1}}{${a+b}\\cdot${a+b-1}}=${fr558(v)}`;}return r594(q,v,s);});
+
+// V595 — Polish extended calculus: distinct methods, exact numeric keys.
+const authored595=new Set('pllimits3:0 techlimits3:0 pllimits3:1 techlimits3:1 plcalc3:0 plcalc3:1 techpractice5:2'.split(' '));
+const m595=tx558, r595=(q,v,s)=>out(q,v,m595(s),String(v));
+const hint595=key=>key.includes('limits')?'Podziel przez najwyższą potęgę n lub zastosuj wzór na sumę szeregu geometrycznego.':key.endsWith(':1')?'Wyznacz pochodną, zbadaj jej znak i sprawdź końce przedziału.':'Ustal, czy potrzebna jest granica, pochodna, czy równanie stycznej.';
+tier('pllimits3:0 techlimits3:0',({n,k})=>{let a=n(2,30),b=n(2,25),c=n(2,20),d=n(1,20),q,v,s;
+if(k===1){q=`Oblicz granicę ${m595(`\\lim_{n\\to\\infty}\\frac{${a}n+${b}}{${c}n+${d}}`)}.`;v=frac(a,c);s=`\\lim_{n\\to\\infty}\\frac{${a}+${b}/n}{${c}+${d}/n}=${fr558(v)}`;}
+else if(k===2){q=`Oblicz granicę ${m595(`\\lim_{n\\to\\infty}\\frac{${a}n^2-${b}n+${d}}{${c}n^2+${b}}`)}.`;v=frac(a,c);s=`\\lim_{n\\to\\infty}\\frac{${a}-${b}/n+${d}/n^2}{${c}+${b}/n^2}=${fr558(v)}`;}
+else if(k===3){q=`Oblicz granicę ${m595(`\\lim_{n\\to\\infty}(\\sqrt{${a*a}n^2+${b}n}-${a}n)`)}.`;v=frac(b,2*a);s=`\\lim_{n\\to\\infty}\\frac{${b}}{\\sqrt{${a*a}+${b}/n}+${a}}=${fr558(v)}`;}
+else{q=`Oblicz granicę ${m595(`\\lim_{n\\to\\infty}n\\left(\\frac{${a}n+${b}}{${c}n+${d}}-\\frac{${a}}{${c}}\\right)`)}.`;v=frac(b*c-a*d,c*c);s=`\\lim_{n\\to\\infty}\\frac{${b*c-a*d}}{${c*c}+${c*d}/n}=${fr558(v)}`;}return r595(q,v,s);});
+tier('pllimits3:1 techlimits3:1',({n,k})=>{let a=n(2,35),d=n(2,15),b=n(1,d-1),q,v,s;
+if(k===1){q=`Pierwszy wyraz szeregu geometrycznego wynosi ${a}, a iloraz to ${m595(`\\frac{1}{${d}}`)}. Oblicz sumę szeregu.`;v=frac(a*d,d-1);s=`S=\\frac{a_1}{1-q}=\\frac{${a}}{1-1/${d}}=${fr558(v)}`;}
+else if(k===2){q=`Pierwszy wyraz szeregu geometrycznego wynosi ${a}, a iloraz to ${m595(`-\\frac{${b}}{${d}}`)}. Oblicz sumę szeregu.`;v=frac(a*d,d+b);s=`S=\\frac{${a}}{1+${b}/${d}}=${fr558(v)}`;}
+else if(k===3){q=`Suma zbieżnego szeregu geometrycznego wynosi ${a*d}, a pierwszy wyraz to ${a*b}. Wyznacz iloraz.`;v=frac(d-b,d);s=`q=1-\\frac{a_1}{S}=1-\\frac{${a*b}}{${a*d}}=${fr558(v)}`;}
+else{q=`Pierwszy wyraz szeregu geometrycznego wynosi ${a}, a iloraz to ${m595(`\\frac{${b}}{${d}}`)}. Oblicz sumę wszystkich wyrazów od trzeciego włącznie.`;v=frac(a*b*b,d*(d-b));s=`S_{\\ge3}=\\frac{a_1q^2}{1-q}=\\frac{${a}(${b}/${d})^2}{1-${b}/${d}}=${fr558(v)}`;}return r595(q,v,s);});
+tier('plcalc3:0',({n,k})=>{let a=n(2,25),b=n(1,20),c=n(1,20),p=n(1,12),q,v,s;
+if(k===1){q=`Oblicz granicę ${m595(`\\lim_{x\\to ${p}}\\frac{${a}(x^2-${p*p})}{x-${p}}`)}.`;v=2*a*p;s=`\\frac{${a}(x^2-${p*p})}{x-${p}}=${a}(x+${p})\\quad(x\\ne${p});\\quad L=${v}`;}
+else if(k===2){q=`Oblicz ${m595(`f'(${p})`)}, jeżeli ${m595(`f(x)=${a}x^3-${b}x^2+${c}x`)}.`;v=3*a*p*p-2*b*p+c;s=`f'(x)=${3*a}x^2-${2*b}x+${c};\\quad f'(${p})=${v}`;}
+else if(k===3){q=`Styczna do wykresu ${m595(`f(x)=${a}x^2+${b}x+${c}`)} w punkcie o odciętej ${p} ma równanie ${m595('y=kx+m')}. Wyznacz m.`;let slope=2*a*p+b,y=a*p*p+b*p+c;v=y-slope*p;s=`k=f'(${p})=${slope};\\quad f(${p})=${y};\\quad m=${y}-${slope}\\cdot${p}=${v}`;}
+else{q=`Oblicz ${m595(`f'(${p})`)}, jeżeli ${m595(`f(x)=(${a}x^2+${b})^3`)}.`;v=6*a*p*(a*p*p+b)**2;s=`f'(x)=3(${a}x^2+${b})^2\\cdot${2*a}x;\\quad f'(${p})=${v}`;}return r595(q,v,s);});
+// Preserve V589 optimization prompts (historical verification remains valid).
+const opt595=T['plcalc3:1'];tier('plcalc3:1',ctx=>{if(ctx.k!==1)return opt595(ctx);let a=ctx.n(2,30),p=ctx.n(1,20),b=ctx.n(1,25);return r595(`Funkcja ${m595(`f(x)=${a}x^2-${2*a*p}x+${b}`)} ma minimum globalne. Wyznacz odciętą punktu minimum.`,p,`f'(x)=${2*a}(x-${p});\\quad f'(x)<0\\iff x<${p};\\quad f'(x)>0\\iff x>${p};\\quad x=${p}`);});
+tier('techpractice5:2',({n,k})=>{let a=n(2,25),b=n(1,20),p=n(1,15),c=n(1,30),q,v,s;
+if(k===1){q=`Dla funkcji ${m595(`f(x)=${a}x^2+${b}x+${c}`)} oblicz współczynnik kierunkowy stycznej w punkcie o odciętej ${p}.`;v=2*a*p+b;s=`f'(x)=${2*a}x+${b};\\quad k=f'(${p})=${v}`;}
+else if(k===2){q=`Funkcja ${m595(`f(x)=${a}x^3-${3*a*p*p}x+${b}`)} jest malejąca na pewnym przedziale. Oblicz długość maksymalnego przedziału malejącości.`;v=2*p;s=`f'(x)= ${3*a}(x^2-${p*p});\\quad f'(x)<0\\iff -${p}<x<${p};\\quad l=${v}`;}
+else if(k===3){q=`Oblicz ${m595(`f'(${p})`)}, jeżeli ${m595(`f(x)=\\frac{${a}x+${b}}{x+${c}}`)}.`;v=frac(a*c-b,(p+c)**2);s=`f'(x)=\\frac{${a}(x+${c})-(${a}x+${b})}{(x+${c})^2}=\\frac{${a*c-b}}{(x+${c})^2};\\quad f'(${p})=${fr558(v)}`;}
+else{let L=12*p+2*a;q=`Z prostokątnego arkusza o wymiarach ${L} cm na ${L} cm wycina się w narożnikach jednakowe kwadraty i zagina boki, tworząc otwarte pudełko. Wyznacz długość boku wycinanego kwadratu w cm, dla której objętość jest największa.`;q=q.replace('prostokątnego','kwadratowego');v=frac(L,6);s=`V(x)=x(${L}-2x)^2;\\quad 0<x<${L/2};\\quad V'(x)=(${L}-2x)(${L}-6x);\\quad x=${fr558(v)}`;}return r595(q,v,s);});
+
+// V596 — Polish PR algebra, exact scalar answer tasks with complete derivations.
+const authored596=new Set('pll1-abspr:0 plt1-abspr:0 pll2-vieteparam:0 plt2-vieteparam:0 pll2-polyineq:0 plt2-polyineq:0 pll2-rationalineq:0 plt2-rationalineq:0 pll2-nonlinear:0 plt2-nonlinear:0 pll3-absgraph:0 plt3-absgraph:0 plalgebra1:2'.split(' '));
+const m596=tx558, r596=(q,v,s)=>out(q,v,m596(s),String(v));
+const hint596=key=>key.includes('viete')?'Sprawdź wyróżnik, sumę i iloczyn pierwiastków; przy ograniczeniu dolnym podstaw x=t+z.':key.includes('rational')?'Wyklucz zera mianownika przed przekształceniami.':key.includes('nonlinear')?'Podstaw jedno równanie do drugiego; sprawdź oba równania.':key.includes('polyineq')?'Rozłóż na czynniki i zaznacz znaki na osi.':key.includes('abs')?'Rozpatrz znaki wyrażeń pod modułem.':'Zastosuj odpowiedni wzór skróconego mnożenia.';
+tier('pll1-abspr:0 plt1-abspr:0',({n,k})=>{let a=n(2,25),b=n(2,25),c=n(1,20),d=n(2,15),q,v,s;
+if(k===1){q=`Podaj większe rozwiązanie równania ${m596(`|${a}x-${b}|=${c}`)}.`;v=frac(b+c,a);s=`${a}x-${b}=\\pm${c};\\quad x_{max}=\\frac{${b}+${c}}{${a}}=${fr558(v)}`;}
+else if(k===2){q=`Ile liczb całkowitych spełnia nierówność ${m596(`|${d}x-${a}|\\leq${b}`)}?`;let lo=Math.ceil((a-b)/d),hi=Math.floor((a+b)/d);v=Math.max(0,hi-lo+1);s=`\\frac{${a}-${b}}{${d}}\\le x\\le\\frac{${a}+${b}}{${d}};\\quad N=\\max(0,${hi}-(${lo})+1)=${v}`;}
+else if(k===3){b=c+d;q=`Oblicz sumę kwadratów wszystkich rozwiązań równania ${m596(`||x-${a}|-${b}|=${c}`)}.`;v=4*a*a+4*b*b+4*c*c;s=`|x-${a}|=${b-c}\\ \\lor\\ |x-${a}|=${b+c};\\quad x=${a}\\pm${b-c},\\ ${a}\\pm${b+c};\\quad \\sum x_i^2=${v}`;}
+else{b=a+d;q=`Ile liczb całkowitych spełnia nierówność ${m596(`|x-${a}|+|x-${b}|\\leq${d+2*c}`)}?`;v=d+2*c+1;s=`${a-c}\\le x\\le ${b+c};\\quad N=${b+c}-(${a-c})+1=${v}`;}return r596(q,v,s);});
+tier('pll2-vieteparam:0 plt2-vieteparam:0',({n,k})=>{let a=n(2,30),b=n(2,20),t=n(1,20),q,v,s;
+if(k===1){q=`Dla jakiego m równanie ${m596(`${a}x^2-${2*a*b}x+m=0`)} ma dokładnie jeden pierwiastek rzeczywisty?`;v=a*b*b;s=`\\Delta=${2*a*b}^2-4\\cdot${a}m=0;\\quad m=${v}`;}
+else if(k===2){q=`Ile całkowitych wartości m daje dwa różne dodatnie pierwiastki równania ${m596(`x^2-${2*a}x+m+${b}=0`)}?`;v=a*a-1;s=`\\Delta>0\\iff m<${a*a-b};\\quad x_1+x_2=${2*a}>0;\\quad m+${b}>0;\\quad -${b}<m<${a*a-b};\\quad N=${v}`;}
+else if(k===3){q=`Podaj największą całkowitą wartość m, dla której równanie ${m596(`${b}x^2+${a}x+m-${t}=0`)} ma pierwiastki przeciwnych znaków.`;v=t-1;s=`x_1x_2=\\frac{m-${t}}{${b}}<0\\iff m<${t};\\quad \\Delta>0;\\quad m_{max}=${v}`;}
+else{let h=a+t;q=`Ile całkowitych wartości m daje dwa różne pierwiastki równania ${m596(`x^2-${2*h}x+m=0`)} większe od ${t}?`;let lo=2*h*t-t*t;v=h*h-lo-1;s=`x=z+${t};\\quad z^2-${2*a}z+m-${lo}=0;\\quad z_1+z_2=${2*a}>0;\\quad m>${lo};\\quad \\Delta>0\\iff m<${h*h};\\quad N=${v}`;}return r596(q,v,s);});
+tier('pll2-polyineq:0 plt2-polyineq:0',({n,k})=>{let a=n(2,24),b=a+n(2,22),c=b+n(2,20),d=n(1,20),q,v,s;
+if(k===1){q=`Podaj sumę dodatnich rozwiązań równania ${m596(`(x^2-${a*a})(x^2-${b*b})=0`)}.`;v=a+b;s=`x^2=${a*a}\\ \\lor\\ x^2=${b*b};\\quad ${a}+${b}=${v}`;}
+else if(k===2){q=`Ile liczb całkowitych z przedziału ${m596(`[0;${c+d}]`)} spełnia nierówność ${m596(`(x-${a})(x-${b})(x-${c})<0`)}?`;v=a+c-b-1;s=`x\\in(-\\infty;${a})\\cup(${b};${c});\\quad N=${a}+${c-b-1}=${v}`;}
+else if(k===3){q=`Podaj sumę kwadratów wszystkich rzeczywistych rozwiązań równania ${m596(`x^4-${a*a+b*b}x^2+${a*a*b*b}=0`)}.`;v=2*(a*a+b*b);s=`t=x^2;\\quad (t-${a*a})(t-${b*b})=0;\\quad x=\\pm${a},\\ \\pm${b};\\quad \\sum x_i^2=${v}`;}
+else{q=`Ile liczb całkowitych spełnia nierówność ${m596(`(x-${a})^2(x-${b})(x-${c})\\leq0`)}?`;v=c-b+2;s=`x=${a}\\ \\lor\\ ${b}\\le x\\le ${c};\\quad N=1+${c}-${b}+1=${v}`;}return r596(q,v,s);});
+tier('pll2-rationalineq:0 plt2-rationalineq:0',({n,k})=>{let a=n(2,25),b=a+n(2,22),c=b+n(2,20),d=n(2,18),q,v,s;
+if(k===1){q=`Rozwiąż równanie ${m596(`\\frac{x-${a}}{x-${b}}=${d}`)}. Podaj x.`;v=frac(d*b-a,d-1);s=`x\\ne${b};\\quad x-${a}=${d}(x-${b});\\quad x=${fr558(v)}`;}
+else if(k===2){q=`Ile liczb całkowitych spełnia nierówność ${m596(`\\frac{(x-${a})(x-${c})}{(x-${b})^2}<0`)}?`;v=c-a-2;s=`x\\ne${b};\\quad ${a}<x<${c};\\quad N=${c}-${a}-1-1=${v}`;}
+else if(k===3){q=`Ile liczb całkowitych spełnia nierówność ${m596(`\\frac{(x-${a})(x-${b})}{x-${a}}\\leq0`)} i warunek ${m596(`0\\leq x\\leq${c}`)}?`;v=b;s=`x\\ne${a};\\quad x-${b}\\le0;\\quad x\\in[0;${b}]\\setminus\\{${a}\\};\\quad N=${v}`;}
+else{q=`Ile liczb całkowitych z przedziału ${m596(`[0;${c+d}]`)} spełnia nierówność ${m596(`\\frac{x-${b}}{(x-${a})(x-${c})}\\geq0`)}?`;v=b-a+d;s=`x\\in(${a};${b}]\\cup(${c};\\infty);\\quad N=${b}-${a}+${d}=${v}`;}return r596(q,v,s);});
+tier('pll2-nonlinear:0 plt2-nonlinear:0',({n,k})=>{let a=n(2,25),b=n(1,20),c=n(1,20),q,v,s;
+if(k===1){// distinct roots
+let B=a+b; q=`Dany układ ${m596(`\\begin{cases}y=x^2+${c}\\\\y=${a+B}x${c-a*B<0?c-a*B:'+'+(c-a*B)}\\end{cases}`)}. Podaj większą współrzędną x rozwiązania.`;v=B;s=`(x-${a})(x-${B})=0;\\quad x_{max}=${B}`;}
+else if(k===2){q=`Dany układ ${m596(`\\begin{cases}y=x^2+${c}\\\\y=-x^2+${2*a*a+c}\\end{cases}`)}. Oblicz odległość między punktami rozwiązania.`;v=2*a;s=`2x^2=${2*a*a};\\quad x=\\pm${a};\\quad y=${a*a+c};\\quad d=${v}`;}
+else if(k===3){let B=a+b;q=`Dany układ ${m596(`\\begin{cases}x+y=${a+B}\\\\xy=${a*B}\\end{cases}`)}. Oblicz ${m596('x^3+y^3')}.`;v=a**3+B**3;s=`x^3+y^3=(x+y)^3-3xy(x+y)=${a+B}^3-3\\cdot${a*B}\\cdot${a+B}=${v}`;}
+else{q=`Dla jakiej wartości m układ ${m596(`\\begin{cases}y=x^2+${c}\\\\y=${2*a}x+m\\end{cases}`)} ma dokładnie jedno rozwiązanie?`;v=c-a*a;s=`x^2-${2*a}x+${c}-m=0;\\quad \\Delta=${4*a*a}-4(${c}-m)=0;\\quad m=${v}`;}return r596(q,v,s);});
+tier('pll3-absgraph:0 plt3-absgraph:0',({n,k})=>{let a=n(2,25),b=n(2,20),c=n(1,20),q,v,s;
+if(k===1){q=`Podaj większe miejsce zerowe funkcji ${m596(`f(x)=|(x-${a})^2-${b*b}|`)}.`;v=a+b;s=`(x-${a})^2=${b*b};\\quad x=${a}\\pm${b};\\quad x_{max}=${v}`;}
+else if(k===2){q=`Oblicz wartość funkcji ${m596(`f(x)=${a}|x-${b}|+${c}`)} w punkcie ${m596(`x=-${c}`)}.`;v=a*(b+c)+c;s=`f(-${c})=${a}(${b}+${c})+${c}=${v}`;}
+else if(k===3){q=`Ile całkowitych wartości x spełnia ${m596(`|(x-${a})^2-${b*b}|\\leq${b*b}`)}?`;v=2*Math.floor(Math.sqrt(2*b*b))+1;s=`0\\le (x-${a})^2\\le ${2*b*b};\\quad N=2\\lfloor\\sqrt{${2*b*b}}\\rfloor+1=${v}`;}
+else{q=`Podaj największą całkowitą wartość m, dla której równanie ${m596(`|(x-${a})^2-${b*b}|=m`)} ma cztery różne rozwiązania rzeczywiste.`;v=b*b-1;s=`(x-${a})^2=${b*b}+m\\ \\lor\\ (x-${a})^2=${b*b}-m;\\quad 0<m<${b*b};\\quad m_{max}=${v}`;}return r596(q,v,s);});
+tier('plalgebra1:2',({n,k})=>{let a=n(2,40),b=n(2,30),c=n(1,25),q,v,s;
+if(k===1){q=`Podaj współczynnik przy x po rozwinięciu ${m596(`(${a}x+${b})^2`)}.`;v=2*a*b;s=`(${a}x+${b})^2=${a*a}x^2+${v}x+${b*b}`;}
+else if(k===2){q=`Oblicz, korzystając z różnicy kwadratów, ${m596(`${100+a+b}\\cdot${100+a-b}`)}.`;v=(100+a)**2-b*b;s=`(${100+a}+${b})(${100+a}-${b})=${100+a}^2-${b}^2=${v}`;}
+else if(k===3){q=`Podaj współczynnik przy x po uproszczeniu ${m596(`(x+${a})^2-(x-${b})^2`)}.`;v=2*(a+b);s=`x^2+${2*a}x+${a*a}-(x^2-${2*b}x+${b*b});\\quad k=${v}`;}
+else{q=`Podaj wyraz wolny po uproszczeniu ${m596(`(${a}x+${b})^2-(${a}x-${c})^2`)}.`;v=b*b-c*c;s=`(${b}+${c})(2\\cdot${a}x+${b}-${c});\\quad c_0=${v}`;}return r596(q,v,s);});
+
+
+// V597 — Polish PR exponential, logarithmic and trigonometric tasks.
+const authored597=new Set('pll3-expreq:0 plt3-expreq:0 pll3-logeq:0 plt3-logeq:0 pll3-logineq:0 plt3-logineq:0 pll2-trigeqpr:0 plt2-trigeqpr:0 pll3-trigeqpr:0 plt3-trigeqpr:0 pll3-trigparam:0 plt3-trigparam:0'.split(' '));
+const m597=tx558,r597=(q,v,s)=>out(q,v,m597(s),String(v));
+const hint597=key=>key.includes('log')?'Najpierw zapisz dziedzinę. Sprawdź monotoniczność podstawy i odrzuć niedopuszczalne rozwiązania.':key.includes('exp')?'Podstaw t=a^x>0. Przy podstawie mniejszej od 1 zmień zwrot nierówności.':'Korzystaj z okręgu jednostkowego, okresowości i uwzględnij końce przedziału.';
+tier('pll3-expreq:0 plt3-expreq:0',({n,k})=>{let a=n(2,5),b=n(2,32),c=n(1,20),d=n(1,12),q,v,s;
+if(k===1){q=`Rozwiąż równanie ${m597(`${a}^{${b}x+${c}}=${a}^{${b*d+c}}`)}. Podaj x.`;v=d;s=`${b}x+${c}=${b*d+c};\\quad x=${v}`;}
+else if(k===2){q=`Ile liczb całkowitych z przedziału ${m597(`[0;${b+c}]`)} spełnia nierówność ${m597(`(\\frac1{${a}})^{x+${d}}>(\\frac1{${a}})^{${b+d}}`)}?`;v=b;s=`0<\\frac1{${a}}<1;\\quad x+${d}<${b+d};\\quad 0\\le x<${b};\\quad N=${v}`;}
+else if(k===3){let u=n(1,3),w=u+n(1,3),p=a**u,z=a**w;q=`Oblicz sumę wszystkich rozwiązań równania ${m597(`${a}^{2x}-${p+z}\\cdot${a}^x+${p*z}=0`)}.`;v=u+w;s=`t=${a}^x>0;\\quad (t-${p})(t-${z})=0;\\quad x=${u}\\ \\lor\\ x=${w};\\quad S=${v}`;}
+else{let p=a**n(1,3);q=`Podaj największą całkowitą wartość m, dla której równanie ${m597(`${a}^{2x}-${2*p}\\cdot${a}^x+m+${b}=0`)} ma dwa różne rozwiązania rzeczywiste.`;v=p*p-b-1;s=`t=${a}^x>0;\\quad t^2-${2*p}t+m+${b}=0;\\quad m+${b}>0;\\quad \\Delta>0\\iff m<${p*p-b};\\quad m_{max}=${v}`;}
+return r597(q,v,s);});
+tier('pll3-logeq:0 plt3-logeq:0',({n,k})=>{let a=n(2,5),b=n(1,45),c=n(1,30),d=n(1,5),q,v,s;
+if(k===1){q=`Rozwiąż równanie ${m597(`\\log_{${a}}(x-${b})=${d}`)}. Podaj x.`;v=b+a**d;s=`x>${b};\\quad x-${b}=${a}^{${d}};\\quad x=${v}`;}
+else if(k===2){let p=a**d,r=b+p;q=`Rozwiąż równanie ${m597(`\\log_{${a}}(x-${b})+\\log_{${a}}(x-${r})=\\log_{${a}}(${p*(2*p)})`)}. Podaj x.`;v=r+p;s=`x>${r};\\quad (x-${b})(x-${r})=${2*p*p};\\quad x=${v}\\ \\lor\\ x=${b-p};\\quad x=${v}`;}
+else if(k===3){let h=n(2,20),p=h**d;q=`Rozwiąż równanie ${m597(`\\log_{x-${b}}(${p})=${d}`)}. Podaj x.`;v=b+h;s=`x>${b},\\quad x\\ne${b+1};\\quad (x-${b})^{${d}}=${p};\\quad x=${v}`;}
+else{q=`Dla jakiej całkowitej wartości m liczba ${m597(`x=${b+c}`)} jest rozwiązaniem równania ${m597(`\\log_{${a}}(x-${b})+\\log_{${a}}(m-x)=\\log_{${a}}(${c*a**d})`)}?`;v=b+c+a**d;s=`m>${b+c};\\quad ${c}(m-${b+c})=${c*a**d};\\quad m=${v}`;}
+return r597(q,v,s);});
+tier('pll3-logineq:0 plt3-logineq:0',({n,k})=>{let a=n(2,5),b=n(1,35),c=n(1,25),d=n(1,4),p=a**d,q,v,s;
+if(k===1){q=`Ile liczb całkowitych spełnia nierówność ${m597(`\\log_{${a}}(x-${b})<${d}`)}?`;v=p-1;s=`x>${b};\\quad x-${b}<${p};\\quad ${b}<x<${b+p};\\quad N=${v}`;}
+else if(k===2){q=`Ile liczb całkowitych spełnia nierówność ${m597(`\\log_{\\frac1{${a}}}(x-${b})\\ge -${d}`)}?`;v=p;s=`x>${b};\\quad x-${b}\\le ${p};\\quad ${b}<x\\le ${b+p};\\quad N=${v}`;}
+else if(k===3){let r=b+c;q=`Ile liczb całkowitych spełnia nierówność ${m597(`\\log_{${a}}((x-${b})(x-${r}))\\le\\log_{${a}}(${d*(c+d)})`)}?`;v=2*d;s=`0<(x-${b})(x-${r})\\le${d*(c+d)};\\quad x\\in[${b-d};${b})\\cup(${r};${r+d}];\\quad N=${v}`;}
+else{let r=b+c;q=`Ile liczb całkowitych spełnia nierówność ${m597(`\\log_{${a}}(x-${b})+\\log_{${a}}(${r+2*p}-x)\\ge\\log_{${a}}(${p*(c+p)})`)}?`;v=c+1;s=`${b}<x<${r+2*p};\\quad (x-${b})(${r+2*p}-x)\\ge ${p*(c+p)};\\quad ${b+p}\\le x\\le ${r+p};\\quad N=${v}`;}
+return r597(q,v,s);});
+tier('pll2-trigeqpr:0 plt2-trigeqpr:0 pll3-trigeqpr:0 plt3-trigeqpr:0',({n,k})=>{let a=n(1,15),b=n(1,15),N=2*b,q,v,s;
+if(k===1){q=`Ile rozwiązań ma równanie ${m597(`\\sin(${a}x)=0`)} w przedziale ${m597(`[0;${N}\\pi]`)}?`;v=a*N+1;s=`${a}x=j\\pi;\\quad j=0,1,\\ldots,${a*N};\\quad N=${v}`;}
+else if(k===2){q=`Ile rozwiązań ma równanie ${m597(`2\\cos(${a}x)=1`)} w przedziale ${m597(`[0;${N}\\pi]`)}?`;v=a*N;s=`${a}x=2j\\pi\\pm\\frac\\pi3;\\quad ${a*b}\\text{ pełnych okresów};\\quad N=${v}`;}
+else if(k===3){q=`Ile rozwiązań ma równanie ${m597(`2\\sin^2(${a}x)-\\sin(${a}x)=0`)} w przedziale ${m597(`[0;${N}\\pi]`)}?`;v=2*a*N+1;s=`\\sin(${a}x)=0\\ \\lor\\ \\sin(${a}x)=\\frac12;\\quad N=(${a*N}+1)+${a*N}=${v}`;}
+else{q=`Ile punktów postaci ${m597(`x=\\frac{j\\pi}{6},\\ j\\in\\mathbb Z`)} w przedziale ${m597(`[0;${N}\\pi]`)} spełnia nierówność ${m597(`\\sin(${6*a+1}x)\\ge\\frac12`)}?`;v=5*b;s=`\\sin((6\\cdot${a}+1)j\\pi/6)=(-1)^{${a}j}\\sin(j\\pi/6);\\quad 5\\text{ punktów na 12 kolejnych indeksów};\\quad N=${v}`;}
+return r597(q,v,s);});
+tier('pll3-trigparam:0 plt3-trigparam:0',({n,k})=>{let a=n(2,30),b=n(1,30),c=n(2,15),q,v,s;
+if(k===1){q=`Dla jakiego m liczba ${m597(`x=\\frac\\pi6`)} spełnia równanie ${m597(`${2*a}\\sin x+${b}=m`)}?`;v=a+b;s=`m=${2*a}\\cdot\\frac12+${b}=${v}`;}
+else if(k===2){q=`Ile całkowitych wartości m daje rozwiązanie rzeczywiste równania ${m597(`${a}\\cos x=m-${b}`)}?`;v=2*a+1;s=`-1\\le\\frac{m-${b}}{${a}}\\le1;\\quad ${b-a}\\le m\\le${b+a};\\quad N=${v}`;}
+else if(k===3){q=`Ile całkowitych wartości m daje dokładnie dwa rozwiązania równania ${m597(`${a}\\cos x=m+${b}`)} na przedziale ${m597(`[0;2\\pi)`)}?`;v=2*a-1;s=`-1<\\frac{m+${b}}{${a}}<1;\\quad -${a+b}<m<${a-b};\\quad N=${v}`;}
+else{q=`Ile całkowitych wartości m daje dokładnie cztery różne rozwiązania równania ${m597(`${a}\\sin^2 x=m-${b}`)} na przedziale ${m597(`[0;2\\pi)`)}?`;v=a-1;s=`0<\\frac{m-${b}}{${a}}<1;\\quad ${b}<m<${b+a};\\quad N=${v}`;}
+return r597(q,v,s);});
+
+// V633: primary arithmetic, independent methods A–D (UA/PL grade 5).
+const authored633=new Set('natural:0 natural:1 natural:2 natural:3 natural:5 fractions:1 fractions:2 fractions:3 fractions:4 decimals:0 decimals:1 decimals:2 decimals:3 decimals:4'.split(' '));
+const m633=tx558, f633=(a,b)=>`\\frac{${a}}{${b}}`, d633=(a,p)=>{let s=String(a).padStart(p+1,'0');return s.slice(0,-p)+'{,}'+s.slice(-p)}, rr633=(q,v,s)=>out(q,v,m633(s),String(v));
+const hint633=(key,t)=>key.startsWith('fractions')?t('Працюй з чисельником і знаменником окремо. Перевір основну властивість дробу.','Zwróć uwagę na licznik i mianownik. Skorzystaj z podstawowej własności ułamka.'):key.startsWith('decimals')?t('Стеж за позицією коми та розрядами. Перевір результат оберненою дією.','Zwróć uwagę na położenie przecinka i rzędy cyfr. Sprawdź wynik działaniem odwrotnym.'):t('Визнач потрібну дію, дотримуйся порядку дій і перевір відповідь.','Wybierz potrzebne działanie, zachowaj kolejność działań i sprawdź wynik.');
+tier('natural:0',({n,k,t})=>{let a=n(10000,999999),p=n(1,4),z=10**p,b=Math.floor(a/z)%10,q,v,s;
+if(k===1){q=t(`Яка цифра числа ${m633(a)} стоїть у розряді ${m633(z)}?`,`Jaka cyfra liczby ${m633(a)} stoi w rzędzie ${m633(z)}?`);v=b;s=`\\left\\lfloor${f633(a,z)}\\right\\rfloor=${Math.floor(a/z)};\\quad ${v}`;}
+else if(k===2){q=t(`Запиши розрядний доданок числа ${m633(a)}, що відповідає розряду ${m633(z)}.`,`Podaj składnik liczby ${m633(a)} odpowiadający rzędowi ${m633(z)}.`);v=b*z;s=`${b}\\cdot${z}=${v}`;}
+else if(k===3){let c=(b+n(1,9))%10;q=t(`У числі ${m633(a)} заміни цифру розряду ${m633(z)} на ${m633(c)}. Запиши нове число.`,`W liczbie ${m633(a)} zastąp cyfrę rzędu ${m633(z)} cyfrą ${m633(c)}. Podaj nową liczbę.`);v=a+(c-b)*z;s=`${a}-${b*z}+${c*z}=${v}`;}
+else{let c=a%10;if(c===b){a+=c===9?-1:1;c=a%10;}q=t(`У числі ${m633(a)} поміняй місцями цифру одиниць і цифру розряду ${m633(z)}. Запиши нове число.`,`W liczbie ${m633(a)} zamień miejscami cyfrę jedności i cyfrę rzędu ${m633(z)}. Podaj nową liczbę.`);v=a+(c-b)*z+b-c;s=`${a}-${b*z}-${c}+${c*z}+${b}=${v}`;}
+return rr633(q,v,s);});
+tier('natural:1',({n,k,t})=>{let a=n(100,99999),b=n(100,99999),z=10**n(2,3),R=x=>Math.floor((x+z/2)/z)*z,q,v,s;
+if(k===1){q=t(`Округли ${m633(a)} до десятків.`,`Zaokrąglij ${m633(a)} do dziesiątek.`);v=Math.floor((a+5)/10)*10;s=`${a}\\approx${v}`;}
+else if(k===2){q=t(`Округли ${m633(a)} до розряду ${m633(z)}.`,`Zaokrąglij ${m633(a)} do rzędu ${m633(z)}.`);v=R(a);s=`${a}\\approx${v}`;}
+else if(k===3){q=t(`Округли кожне з чисел ${m633(a)} і ${m633(b)} до розряду ${m633(z)}. Знайди суму округлених чисел.`,`Zaokrąglij każdą z liczb ${m633(a)} i ${m633(b)} do rzędu ${m633(z)}. Podaj sumę zaokrąglonych liczb.`);v=R(a)+R(b);s=`${R(a)}+${R(b)}=${v}`;}
+else{let c=n(10,100)*z;q=t(`Яке найбільше натуральне число після округлення до розряду ${m633(z)} дає ${m633(c)}?`,`Jaka największa liczba naturalna po zaokrągleniu do rzędu ${m633(z)} daje ${m633(c)}?`);v=c+z/2-1;s=`${c-z/2}\\le x<${c+z/2};\\quad x_{max}=${v}`;}
+return rr633(q,v,s);});
+tier('natural:2 natural:3 natural:5 decimals:2 decimals:3 decimals:4',({n,k,t,key})=>{let a=n(11,98),b=n(2,30),c=n(2,60),d=n(2,20),q,v,s,E,ask=e=>t(`Обчисли ${m633(e)}.`,`Oblicz ${m633(e)}.`),solve=e=>t(`Розв’яжи рівняння ${m633(e)}. Запиши x.`,`Rozwiąż równanie ${m633(e)}. Podaj x.`);
+if(key==='natural:2'){
+if(k===1){E=`${a}+${b}`;v=a+b;s=`${E}=${v}`;}
+else if(k===2){E=`${a+b}-${b}`;v=a;s=`${E}=${v}`;}
+else if(k===3){E=`${a+b+c}-(${b}+${c})`;v=a;s=`${a+b+c}-${b+c}=${v}`;}
+else{E=`${a+b+d}+${c}-(${b}+${d})`;v=a+c;s=`${a+b+d+c}-${b+d}=${v}`;}
+q=ask(E);}
+if(key==='natural:3'){
+if(k===1){E=`${a}\\cdot${b}`;v=a*b;s=`${E}=${v}`;}
+else if(k===2){E=`${a*b}:${b}`;v=a;s=`${E}=${v}`;}
+else if(k===3){E=`(${a}+${c})\\cdot${b}`;v=(a+c)*b;s=`${a+c}\\cdot${b}=${v}`;}
+else{E=`${a*b*c}:(${b}\\cdot${c})`;v=a;s=`${a*b*c}:${b*c}=${v}`;}
+q=ask(E);}
+if(key==='natural:5'){
+if(k===1){E=`x+${b}=${a+b}`;v=a;s=`x=${a+b}-${b}=${v}`;}
+else if(k===2){E=`${b}\\cdot x=${a*b}`;v=a;s=`x=${a*b}:${b}=${v}`;}
+else if(k===3){E=`(x-${b})\\cdot${c}=${a*c}`;v=a+b;s=`x-${b}=${a};\\quad x=${v}`;}
+else{E=`(x+${b}):${c}=${a}`;v=a*c-b;s=`x+${b}=${a*c};\\quad x=${v}`;}
+// natural x remains positive (a>=11,c>=2, b up to 30); regenerate invalid case via a larger quotient.
+if(v<=0){a+=30;E=`(x+${b}):${c}=${a}`;v=a*c-b;s=`x+${b}=${a*c};\\quad x=${v}`;}
+q=solve(E);}
+if(key==='decimals:2'){
+let A=d633(a,1),B=d633(b,2),C=d633(c,2),D=d633(d,2);
+if(k===1){E=`${A}+${B}`;v=frac(10*a+b,100);s=`${d633(a*10,2)}+${B}=${d633(10*a+b,2)}`;}
+else if(k===2){E=`${A}-${B}`;v=frac(10*a-b,100);s=`${d633(a*10,2)}-${B}=${d633(10*a-b,2)}`;}
+else if(k===3){E=`${A}-(${B}+${C})`;v=frac(10*a-b-c,100);s=`${A}-${d633(b+c,2)}=${d633(10*a-b-c,2)}`;}
+else{E=`${A}+${B}-(${C}+${D})`;v=frac(10*a+b-c-d,100);s=`${d633(10*a+b,2)}-${d633(c+d,2)}=${d633(10*a+b-c-d,2)}`;}
+q=ask(E);}
+if(key==='decimals:3'){
+let A=d633(a,1),B=d633(b,2),C=d633(c,1);
+if(k===1){E=`${A}\\cdot${b}`;v=frac(a*b,10);s=`${a}\\cdot${b}=${a*b};\\quad ${d633(a*b,1)}`;}
+else if(k===2){E=`${A}\\cdot${B}`;v=frac(a*b,1000);s=`${a}\\cdot${b}=${a*b};\\quad ${d633(a*b,3)}`;}
+else if(k===3){E=`(${A}+${C})\\cdot${B}`;v=frac((a+c)*b,1000);s=`${d633(a+c,1)}\\cdot${B}=${d633((a+c)*b,3)}`;}
+else{E=`${A}\\cdot${B}\\cdot${d}`;v=frac(a*b*d,1000);s=`${d633(a*b,3)}\\cdot${d}=${d633(a*b*d,3)}`;}
+q=ask(E);}
+if(key==='decimals:4'){
+let A=d633(a,1),B=d633(b,1);
+if(k===1){E=`${d633(a*b,1)}:${b}`;v=frac(a,10);s=`${a*b}:${b}=${a};\\quad ${A}`;}
+else if(k===2){E=`${d633(a*b,2)}:${B}`;v=frac(a,10);s=`${d633(a*b,1)}:${b}=${A}`;}
+else if(k===3){E=`(${d633(a*b+c,2)}-${d633(c,2)}):${B}`;v=frac(a,10);s=`${d633(a*b,2)}:${B}=${A}`;}
+else{E=`${d633(a*b*c,3)}:(${B}\\cdot${d633(c,1)})`;v=frac(a,10);s=`${d633(a*b*c,3)}:${d633(b*c,2)}=${A}`;}
+q=ask(E);}
+return rr633(q,v,s);});
+tier('fractions:1 fractions:2 fractions:3 fractions:4',({n,k,t,key})=>{let a=n(2,22),b=n(a+1,a+30),c=n(2,15),d=n(2,15),q,v,s,F=f633,M=m633;
+if(key==='fractions:1'){let g=gcd(a,b),u=a/g,w=b/g;
+if(k===1){q=t(`Розшири дріб ${M(F(a,b))} у ${M(c)} разів. Запиши новий чисельник.`,`Rozszerz ułamek ${M(F(a,b))} przez ${M(c)}. Podaj nowy licznik.`);v=a*c;s=`${F(a,b)}=${F(a*c,b*c)};\\quad ${v}`;}
+else if(k===2){q=t(`Запиши знаменник нескоротного дробу, рівного ${M(F(a*c,b*c))}.`,`Podaj mianownik ułamka nieskracalnego równego ${M(F(a*c,b*c))}.`);v=w;s=`${F(a*c,b*c)}=${F(u,w)}`;}
+else if(k===3){q=t(`Знайди x: ${M(`${F(a,b)}=${F('x',b*c)}`)}.`,`Wyznacz x: ${M(`${F(a,b)}=${F('x',b*c)}`)}.`);v=a*c;s=`${b*c}:${b}=${c};\\quad x=${a}\\cdot${c}=${v}`;}
+else{q=t(`Для дробу ${M(F(a*c,b*c))} знайди нескоротну форму, потім розшир її у ${M(d)} разів. Запиши суму нового чисельника і знаменника.`,`Dla ułamka ${M(F(a*c,b*c))} znajdź postać nieskracalną, następnie rozszerz ją przez ${M(d)}. Podaj sumę nowego licznika i mianownika.`);v=(u+w)*d;s=`${F(a*c,b*c)}=${F(u,w)}=${F(u*d,w*d)};\\quad ${u*d}+${w*d}=${v}`;}}
+if(key==='fractions:2'){
+if(k===1){q=t(`Запиши більший із дробів ${M(F(a,b))} і ${M(F(a+1,b))}.`,`Podaj większy z ułamków ${M(F(a,b))} i ${M(F(a+1,b))}.`);v=frac(a+1,b);s=`${F(a,b)}<${F(a+1,b)}`;}
+else if(k===2){q=t(`Запиши менший із дробів ${M(F(a,b))} і ${M(F(a,b+c))}.`,`Podaj mniejszy z ułamków ${M(F(a,b))} i ${M(F(a,b+c))}.`);v=frac(a,b+c);s=`${F(a,b+c)}<${F(a,b)}`;}
+else if(k===3){q=t(`Запиши більший із дробів ${M(F(a,b))} і ${M(F(c,d))}.`,`Podaj większy z ułamków ${M(F(a,b))} i ${M(F(c,d))}.`);v=a*d>=c*b?frac(a,b):frac(c,d);s=`${a}\\cdot${d}=${a*d};\\quad ${c}\\cdot${b}=${c*b};\\quad ${v}`; if(a*d===c*b){d++;q=t(`Запиши більший із дробів ${M(F(a,b))} і ${M(F(c,d))}.`,`Podaj większy z ułamków ${M(F(a,b))} i ${M(F(c,d))}.`);v=frac(a,b);s=`${a}\\cdot${d}=${a*d}>${c*b}=${c}\\cdot${b}`;}}
+else{q=t(`Скільки дробів зі знаменником ${M(b+c)} і натуральним чисельником лежить строго між ${M(F(a,b+c))} і ${M(F(a+c,b+c))}?`,`Ile ułamków o mianowniku ${M(b+c)} i liczniku naturalnym leży ściśle między ${M(F(a,b+c))} i ${M(F(a+c,b+c))}?`);v=c-1;s=`${a}<x<${a+c};\\quad N=${v}`;}}
+if(key==='fractions:3'){let p=a*b+1+(c%(b-1)); if(k===1){q=t(`Скільки цілих одиниць містить дріб ${M(F(p,b))}?`,`Ile całych jednostek zawiera ułamek ${M(F(p,b))}?`);v=Math.floor(p/b);s=`${p}=${v}\\cdot${b}+${p%b}`;}
+else if(k===2){q=t(`Перетвори ${M(F(p,b))} на мішане число. Запиши чисельник дробової частини до скорочення.`,`Zamień ${M(F(p,b))} na liczbę mieszaną. Podaj licznik części ułamkowej przed skróceniem.`);v=p%b;s=`${p}=${Math.floor(p/b)}\\cdot${b}+${v}`;}
+else if(k===3){q=t(`Який найменший натуральний чисельник дробу зі знаменником ${M(b)} дає значення строго більше ${M(a)}?`,`Jaki najmniejszy licznik naturalny ułamka o mianowniku ${M(b)} daje wartość ściśle większą od ${M(a)}?`);v=a*b+1;s=`x>${a*b};\\quad x_{min}=${v}`;}
+else{q=t(`Скільки неправильних дробів зі знаменником ${M(b)} мають значення менше ${M(a)}?`,`Ile ułamków niewłaściwych o mianowniku ${M(b)} ma wartość mniejszą od ${M(a)}?`);v=(a-1)*b;s=`${b}\\le x<${a*b};\\quad N=${v}`;}}
+if(key==='fractions:4'){let u=n(1,b-1),w=n(1,b-1),z=`${a}${F(u,b)}`,h=`${c}${F(w,b)}`;
+if(k===1){q=t(`Перетвори ${M(z)} на неправильний дріб зі знаменником ${M(b)}. Запиши чисельник.`,`Zamień ${M(z)} na ułamek niewłaściwy o mianowniku ${M(b)}. Podaj licznik.`);v=a*b+u;s=`${a}\\cdot${b}+${u}=${v}`;}
+else if(k===2){let p=a*b+u;q=t(`Перетвори ${M(F(p,b))} на мішане число. Запиши цілу частину.`,`Zamień ${M(F(p,b))} na liczbę mieszaną. Podaj część całkowitą.`);v=a;s=`${p}=${a}\\cdot${b}+${u}`;}
+else if(k===3){q=t(`Обчисли ${M(`${z}+${h}`)}. Відповідь запиши дробом або десятковим числом.`,`Oblicz ${M(`${z}+${h}`)}. Odpowiedź podaj jako ułamek lub liczbę dziesiętną.`);v=frac((a+c)*b+u+w,b);s=`${F(a*b+u,b)}+${F(c*b+w,b)}=${F((a+c)*b+u+w,b)}`;}
+else{let z2=`${a+c+1}${F(u,b)}`;q=t(`Обчисли ${M(`${z2}-${h}`)}. Відповідь запиши дробом або десятковим числом.`,`Oblicz ${M(`${z2}-${h}`)}. Odpowiedź podaj jako ułamek lub liczbę dziesiętną.`);v=frac((a+1)*b+u-w,b);s=`${F((a+c+1)*b+u,b)}-${F(c*b+w,b)}=${F((a+1)*b+u-w,b)}`;}}
+return rr633(q,v,s);});
+tier('decimals:0 decimals:1',({n,k,t,key})=>{let a=n(101,99999),b=n(101,99999),p=n(1,2),fmt=x=>d633(x,3),z=10**(3-p),R=x=>Math.floor((x+z/2)/z)*z,q,v,s;
+if(key==='decimals:0'){
+if(k===1){q=t(`Запиши більше число: ${m633(fmt(a))} чи ${m633(fmt(b))}.`,`Podaj większą liczbę: ${m633(fmt(a))} czy ${m633(fmt(b))}.`);if(a===b)b++;q=t(`Запиши більше число: ${m633(fmt(a))} чи ${m633(fmt(b))}.`,`Podaj większą liczbę: ${m633(fmt(a))} czy ${m633(fmt(b))}.`);v=frac(Math.max(a,b),1000);s=`${fmt(Math.max(a,b))}>${fmt(Math.min(a,b))}`;}
+else if(k===2){q=t(`Яка цифра стоїть у розряді сотих числа ${m633(fmt(a))}?`,`Jaka cyfra stoi w rzędzie części setnych liczby ${m633(fmt(a))}?`);v=Math.floor(a/10)%10;s=`${fmt(a)};\\quad ${v}`;}
+else if(k===3){let c=n(2,90);q=t(`Скільки чисел, кратних 0,001, лежить строго між ${m633(fmt(a))} і ${m633(fmt(a+c))}?`,`Ile liczb będących wielokrotnościami 0,001 leży ściśle między ${m633(fmt(a))} i ${m633(fmt(a+c))}?`);v=c-1;s=`${a}<1000x<${a+c};\\quad N=${v}`;}
+else{let u=Math.floor(a/10)%10,c=(u+n(1,9))%10;q=t(`У числі ${m633(fmt(a))} заміни цифру сотих на ${m633(c)}. Запиши нове число.`,`W liczbie ${m633(fmt(a))} zastąp cyfrę części setnych cyfrą ${m633(c)}. Podaj nową liczbę.`);v=frac(a+(c-u)*10,1000);s=`${fmt(a)}-${fmt(u*10)}+${fmt(c*10)}=${fmt(a+(c-u)*10)}`;}}
+if(key==='decimals:1'){
+if(k===1){q=t(`Округли ${m633(fmt(a))} до десятих.`,`Zaokrąglij ${m633(fmt(a))} do części dziesiątych.`);let h=Math.floor((a+50)/100)*100;v=frac(h,1000);s=`${fmt(a)}\\approx${d633(h/100,1)}`;}
+else if(k===2){q=t(`Округли ${m633(fmt(a))} до сотих.`,`Zaokrąglij ${m633(fmt(a))} do części setnych.`);let h=Math.floor((a+5)/10)*10;v=frac(h,1000);s=`${fmt(a)}\\approx${d633(h/10,2)}`;}
+else if(k===3){q=t(`Округли числа ${m633(fmt(a))} і ${m633(fmt(b))} до сотих. Запиши суму округлених чисел.`,`Zaokrąglij liczby ${m633(fmt(a))} i ${m633(fmt(b))} do części setnych. Podaj sumę zaokrąglonych liczb.`);let h=Math.floor((a+5)/10)*10,j=Math.floor((b+5)/10)*10;v=frac(h+j,1000);s=`${fmt(h)}+${fmt(j)}=${fmt(h+j)}`;}
+else{let h=n(10,999)*100;q=t(`Яке найбільше число з трьома десятковими знаками після округлення до десятих дає ${m633(d633(h/100,1))}?`,`Jaka największa liczba z trzema miejscami po przecinku po zaokrągleniu do części dziesiątych daje ${m633(d633(h/100,1))}?`);v=frac(h+49,1000);s=`${fmt(h-50)}\\le x<${fmt(h+50)};\\quad x_{max}=${fmt(h+49)}`;}}
+return rr633(q,v,s);});
+
+// V634: divisibility, fractions and proportional reasoning.
+const authored634=new Set('divisibility:0 divisibility:1 divisibility:2 divisibility:3 divisibility:4 fractions6:0 fractions6:1 fractions6:7 fractions6:8 proportions:0 proportions:2 proportions:3 proportions:5 proportions:6'.split(' '));
+const M634=tx558,F634=(a,b)=>`\\frac{${a}}{${b}}`,R634=(q,v,s)=>out(q,v,M634(s),String(v));
+const primes634=[2,3,5,7,11,13,17,19,23,29,31,37,41,43,47];
+const prime634=x=>x>=2&&Array.from({length:Math.max(0,Math.floor(Math.sqrt(x))-1)},(_,i)=>i+2).every(d=>x%d!==0);
+const lcm634=(a,b)=>a*b/gcd(a,b);
+const hint634=(key,t)=>key.startsWith('divisibility')?t('Перевір подільність без остачі. За потреби розклади числа на прості множники.','Sprawdź podzielność bez reszty. W razie potrzeby rozłóż liczby na czynniki pierwsze.'):key.startsWith('fractions6')?t('Запиши, що відомо про частину й ціле. Використай основну властивість дробу.','Zapisz, co wiadomo o części i całości. Skorzystaj z podstawowej własności ułamka.'):t('Визнач залежність величин. Запиши відношення або рівняння і перевір результат.','Ustal zależność wielkości. Zapisz stosunek lub równanie i sprawdź wynik.');
+tier('divisibility:0 divisibility:1 divisibility:2 divisibility:3 divisibility:4',({n,k,t,key})=>{let a=n(2,35),b=n(2,30),c=n(2,20),h=n(2,25),N=a*b,q,v,s,M=M634;
+if(key==='divisibility:0'){
+if(k===1){q=t(`Запиши ${M(b)}-те додатне кратне числа ${M(a)}.`,`Podaj ${M(b)}. dodatnią wielokrotność liczby ${M(a)}.`);v=N;s=`${a}\\cdot${b}=${v}`;}
+else if(k===2){let z=N+c;q=t(`Знайди найменше кратне числа ${M(a)}, що не менше ${M(z)}.`,`Podaj najmniejszą wielokrotność liczby ${M(a)}, która jest nie mniejsza niż ${M(z)}.`);v=Math.ceil(z/a)*a;s=`${a}\\cdot${Math.ceil(z/a)}=${v}`;}
+else if(k===3){let lo=n(10,300),hi=lo+n(30,200);q=t(`Скільки кратних числа ${M(a)} лежить на відрізку ${M(`[${lo};${hi}]`)}?`,`Ile wielokrotności liczby ${M(a)} należy do przedziału ${M(`[${lo};${hi}]`)}?`);v=Math.floor(hi/a)-Math.floor((lo-1)/a);s=`${Math.floor(hi/a)}-${Math.floor((lo-1)/a)}=${v}`;}
+else{q=t(`Скільки додатних дільників має число ${M(N*h)}?`,`Ile dodatnich dzielników ma liczba ${M(N*h)}?`);let ds=Array.from({length:Math.floor(Math.sqrt(N*h))},(_,i)=>i+1).filter(d=>N*h%d===0);v=ds.reduce((x,d)=>x+(d*d===N*h?1:2),0);s=`d\\le\\sqrt{${N*h}};\\quad d\\in\\{${ds.join(',')}\\};\\quad N=${v}`;}}
+if(key==='divisibility:1'){
+let z=n(100,9999),d=[2,3,5,9,10][n(0,4)];
+if(k===1){q=t(`Яка остача від ділення ${M(z)} на ${M(d)}?`,`Jaka jest reszta z dzielenia ${M(z)} przez ${M(d)}?`);v=z%d;s=`${z}=${d}\\cdot${Math.floor(z/d)}+${v}`;}
+else if(k===2){q=t(`Яке найменше невід’ємне число треба додати до ${M(z)}, щоб результат ділився на ${M(d)}?`,`Jaką najmniejszą liczbę nieujemną trzeba dodać do ${M(z)}, aby wynik był podzielny przez ${M(d)}?`);v=(d-z%d)%d;s=`${z}+${v}=${z+v};\\quad ${z+v}:${d}=${(z+v)/d}`;}
+else if(k===3){let p=n(10,999),D=[3,9][n(0,1)];let opts=Array.from({length:10},(_,i)=>i).filter(i=>(10*p+i)%D===0);q=t(`Скільки цифр можна поставити замість зірочки в числі ${M(`${p}*`)}, щоб воно ділилося на ${M(D)}?`,`Ile cyfr można wstawić zamiast gwiazdki w liczbie ${M(`${p}*`)}, aby była podzielna przez ${M(D)}?`);v=opts.length;s=`${10*p}+x\\equiv0\\pmod{${D}};\\quad x\\in\\{${opts.join(',')}\\};\\quad N=${v}`;}
+else{let p=n(10,999);q=t(`Яке найменше ціле число, не менше ${M(p)}, ділиться одночасно на ${M(3)} і ${M(5)}?`,`Jaka najmniejsza liczba całkowita nie mniejsza niż ${M(p)} jest podzielna jednocześnie przez ${M(3)} i ${M(5)}?`);v=Math.ceil(p/15)*15;s=`15\\cdot${Math.ceil(p/15)}=${v}`;}}
+if(key==='divisibility:2'){
+let lo=n(2,200),hi=lo+n(5,35),ps=Array.from({length:hi-lo+1},(_,i)=>lo+i).filter(prime634);
+if(k===1){q=t(`Знайди найменше просте число, не менше ${M(lo)}.`,`Podaj najmniejszą liczbę pierwszą nie mniejszą niż ${M(lo)}.`);v=lo;while(!prime634(v))v++;s=`${v}\\text{ — ${t('просте число','liczba pierwsza')}}`;}
+else if(k===2){q=t(`Скільки простих чисел на відрізку ${M(`[${lo};${hi}]`)}?`,`Ile liczb pierwszych należy do przedziału ${M(`[${lo};${hi}]`)}?`);v=ps.length;s=`P=\\{${ps.join(',')}\\};\\quad N=${v}`;}
+else if(k===3){q=t(`Скільки складених чисел на відрізку ${M(`[${lo};${hi}]`)}?`,`Ile liczb złożonych należy do przedziału ${M(`[${lo};${hi}]`)}?`);v=hi-lo+1-ps.length;s=`${hi-lo+1}-${ps.length}=${v}`;}
+else{q=t(`Знайди суму простих чисел на відрізку ${M(`[${lo};${hi}]`)}. Якщо їх немає, запиши 0.`,`Oblicz sumę liczb pierwszych w przedziale ${M(`[${lo};${hi}]`)}. Jeśli ich nie ma, wpisz 0.`);v=ps.reduce((x,y)=>x+y,0);s=ps.length?`${ps.join('+')}=${v}`:'N=0;\\quad S=0';}}
+if(key==='divisibility:3'){
+let p=primes634[n(0,7)],j=primes634[n(0,7)];if(p===j)j=primes634[(primes634.indexOf(p)+1)%8];let e=n(1,k<=2?2:3),f=n(1,k<=2?2:3),z=p**e*j**f;
+if(k===1){q=t(`Запиши найменший простий дільник числа ${M(z)}.`,`Podaj najmniejszy dzielnik pierwszy liczby ${M(z)}.`);v=Math.min(p,j);s=`${z}=${p}^{${e}}\\cdot${j}^{${f}};\\quad ${v}`;}
+else if(k===2){q=t(`Запиши найбільший простий дільник числа ${M(z)}.`,`Podaj największy dzielnik pierwszy liczby ${M(z)}.`);v=Math.max(p,j);s=`${z}=${p}^{${e}}\\cdot${j}^{${f}};\\quad ${v}`;}
+else if(k===3){q=t(`Розклади ${M(z)} на прості множники. Скільки множників у добутку з урахуванням повторень?`,`Rozłóż ${M(z)} na czynniki pierwsze. Ile czynników jest w iloczynie z uwzględnieniem powtórzeń?`);v=e+f;s=`${z}=${p}^{${e}}\\cdot${j}^{${f}};\\quad ${e}+${f}=${v}`;}
+else{q=t(`Розклади ${M(z)} на прості множники. На яке найменше додатне натуральне число треба помножити, щоб добуток був точним квадратом?`,`Rozłóż ${M(z)} na czynniki pierwsze. Przez jaką najmniejszą liczbę naturalną dodatnią należy pomnożyć tę liczbę, aby otrzymać kwadrat liczby całkowitej?`);v=p**(e%2)*j**(f%2);s=`${z}=${p}^{${e}}\\cdot${j}^{${f}};\\quad ${p}^{${e%2}}\\cdot${j}^{${f%2}}=${v}`;}}
+if(key==='divisibility:4'){
+let A=a*h,B=b*h,C=c*h,G=gcd(A,B),L=lcm634(A,B);
+if(k===1){q=t(`Знайди НСД чисел ${M(A)} і ${M(B)}.`,`Oblicz NWD liczb ${M(A)} i ${M(B)}.`);v=G;s=`\\gcd(${A},${B})=${v}`;}
+else if(k===2){q=t(`Знайди НСК чисел ${M(A)} і ${M(B)}.`,`Oblicz NWW liczb ${M(A)} i ${M(B)}.`);v=L;s=`${F634(A+'\\cdot'+B,G)}=${v}`;}
+else if(k===3){q=t(`Знайди НСД трьох чисел ${M(A)}, ${M(B)} і ${M(C)}.`,`Oblicz NWD trzech liczb ${M(A)}, ${M(B)} i ${M(C)}.`);v=gcd(G,C);s=`\\gcd(${A},${B})=${G};\\quad\\gcd(${G},${C})=${v}`;}
+else{q=t(`Два сигнали повторюються кожні ${M(A)} і ${M(B)} секунд. Вони прозвучали разом зараз. Через скільки секунд вони знову прозвучать одночасно вперше?`,`Dwa sygnały powtarzają się co ${M(A)} i ${M(B)} sekund. Rozległy się właśnie jednocześnie. Za ile sekund po raz pierwszy ponownie zabrzmią razem?`);v=L;s=`${t('НСД','NWD')}=${G};\\quad ${F634(A+'\\cdot'+B,G)}=${v}`;}}
+return R634(q,v,s);});
+tier('fractions6:0 fractions6:1 fractions6:7 fractions6:8 proportions:0 proportions:2 proportions:3 proportions:5 proportions:6',({n,k,t,key})=>{let a=n(2,25),b=n(a+1,a+30),c=n(2,25),d=n(2,20),h=n(2,20),q,v,s,M=M634,F=F634,G=gcd(a,b),u=a/G,w=b/G;
+if(key==='fractions6:0'){
+if(k===1){q=t(`Розшири дріб ${M(F(a,b))} у ${M(c)} разів. Запиши новий знаменник.`,`Rozszerz ułamek ${M(F(a,b))} przez ${M(c)}. Podaj nowy mianownik.`);v=b*c;s=`${F(a,b)}=${F(a*c,b*c)};\\quad ${v}`;}
+else if(k===2){q=t(`Знайди x: ${M(`${F(a,b)}=${F(a*c,'x')}`)}.`,`Wyznacz x: ${M(`${F(a,b)}=${F(a*c,'x')}`)}.`);v=b*c;s=`x=${F(b+'\\cdot'+a*c,a)}=${v}`;}
+else if(k===3){q=t(`Знайди x: ${M(`${F(a*c,b*c)}=${F('x',w*d)}`)}.`,`Wyznacz x: ${M(`${F(a*c,b*c)}=${F('x',w*d)}`)}.`);v=u*d;s=`${F(a*c,b*c)}=${F(u,w)}=${F(v,w*d)}`;}
+else{q=t(`Знайди найменший натуральний знаменник дробу, рівного ${M(F(a*c,b*c))}, який кратний ${M(d)}.`,`Podaj najmniejszy dodatni mianownik ułamka równego ${M(F(a*c,b*c))}, który jest wielokrotnością ${M(d)}.`);v=lcm634(w,d);s=`${F(a*c,b*c)}=${F(u,w)};\\quad ${t('НСК','NWW')}(${w},${d})=${v}`;}}
+if(key==='fractions6:1'){
+if(k===1){q=t(`Скороти дріб ${M(F(a*c,b*c))}. Запиши нескоротний дріб.`,`Skróć ułamek ${M(F(a*c,b*c))}. Podaj ułamek nieskracalny.`);v=frac(a,b);s=`${F(a*c,b*c)}=${F(u,w)}`;}
+else if(k===2){q=t(`Запиши чисельник нескоротного дробу, рівного ${M(F(a*c,b*c))}.`,`Podaj licznik ułamka nieskracalnego równego ${M(F(a*c,b*c))}.`);v=u;s=`${F(a*c,b*c)}=${F(u,w)};\\quad ${v}`;}
+else if(k===3){q=t(`На яке найбільше натуральне число можна одночасно поділити чисельник і знаменник дробу ${M(F(a*c,b*c))}?`,`Przez jaką największą liczbę naturalną można jednocześnie podzielić licznik i mianownik ułamka ${M(F(a*c,b*c))}?`);v=G*c;s=`\\gcd(${a*c},${b*c})=${v}`;}
+else{q=t(`Запиши суму чисельника та знаменника нескоротного дробу, рівного ${M(F(a*c,b*c))}.`,`Podaj sumę licznika i mianownika ułamka nieskracalnego równego ${M(F(a*c,b*c))}.`);v=u+w;s=`${F(a*c,b*c)}=${F(u,w)};\\quad ${u}+${w}=${v}`;}}
+if(key==='fractions6:7'){
+if(k===1){q=t(`Знайди число, якщо ${M(F(1,b))} цього числа дорівнює ${M(c)}.`,`Znajdź liczbę, której ${M(F(1,b))} wynosi ${M(c)}.`);v=b*c;s=`${c}\\cdot${b}=${v}`;}
+else if(k===2){q=t(`Знайди число, якщо ${M(F(a,b))} цього числа дорівнює ${M(a*c)}.`,`Znajdź liczbę, której ${M(F(a,b))} wynosi ${M(a*c)}.`);v=b*c;s=`${a*c}:${a}\\cdot${b}=${v}`;}
+else if(k===3){q=t(`Використали ${M(F(a,b))} запасу борошна. Залишилося ${M((b-a)*c)} кг. Скільки кг було спочатку?`,`Zużyto ${M(F(a,b))} zapasu mąki. Pozostało ${M((b-a)*c)} kg. Ile kg było na początku?`);v=b*c;s=`1-${F(a,b)}=${F(b-a,b)};\\quad ${(b-a)*c}:${b-a}\\cdot${b}=${v}`;}
+else{q=t(`Спочатку використали ${M(F(a,b))} запасу, а потім ${M(F(1,d))} залишку. Після цього залишилося ${M((b-a)*(d-1)*c)} кг. Скільки кг було спочатку?`,`Najpierw zużyto ${M(F(a,b))} zapasu, potem ${M(F(1,d))} reszty. Pozostało ${M((b-a)*(d-1)*c)} kg. Ile kg było na początku?`);v=b*d*c;s=`${F(b-a,b)}\\cdot${F(d-1,d)}=${F((b-a)*(d-1),b*d)};\\quad ${(b-a)*(d-1)*c} : ${F((b-a)*(d-1),b*d)}=${v}`;}}
+if(key==='fractions6:8'){
+if(k===1){q=t(`Скороти відношення ${M(`${a}:${b}`)}. Запиши нескоротний дріб.`,`Skróć stosunek ${M(`${a}:${b}`)}. Podaj ułamek nieskracalny.`);v=frac(a,b);s=`${F(a,b)}=${F(u,w)}`;}
+else if(k===2){q=t(`Поділи ${M((a+b)*c)} на дві частини у відношенні ${M(`${a}:${b}`)}. Запиши меншу частину.`,`Podziel ${M((a+b)*c)} na dwie części w stosunku ${M(`${a}:${b}`)}. Podaj mniejszą część.`);v=a*c;s=`${(a+b)*c}:(${a}+${b})=${c};\\quad ${a}\\cdot${c}=${v}`;}
+else if(k===3){q=t(`Два числа відносяться як ${M(`${a}:${b}`)}, а їх різниця дорівнює ${M((b-a)*c)}. Знайди більше число.`,`Stosunek dwóch liczb wynosi ${M(`${a}:${b}`)}, a ich różnica to ${M((b-a)*c)}. Podaj większą liczbę.`);v=b*c;s=`${(b-a)*c}:(${b}-${a})=${c};\\quad ${b}\\cdot${c}=${v}`;}
+else{q=t(`Три числа відносяться як ${M(`${a}:${b}:${d}`)}, їх сума дорівнює ${M((a+b+d)*c)}. Знайди друге число.`,`Trzy liczby są w stosunku ${M(`${a}:${b}:${d}`)}, a ich suma wynosi ${M((a+b+d)*c)}. Podaj drugą liczbę.`);v=b*c;s=`${(a+b+d)*c}:(${a}+${b}+${d})=${c};\\quad ${b}\\cdot${c}=${v}`;}}
+if(key==='proportions:0'){
+let E;if(k===1){E=`${F(a,b)}=${F('x',b*c)}`;v=a*c;}
+else if(k===2){E=`${F(a,b)}=${F(a*c,'x')}`;v=b*c;}
+else if(k===3){E=`${F(`x+${d}`,b)}=${F(a*c,b*c)}`;v=a-d;if(v<=0){a=d+n(1,20);E=`${F(`x+${d}`,b)}=${F(a*c,b*c)}`;v=a-d;}}
+else{E=`${F(`x+${h}`,a)}=${F(`x+${h+(b-a)*c}`,b)}`;v=a*c-h;if(v<=0){h=1;E=`${F(`x+${h}`,a)}=${F(`x+${h+(b-a)*c}`,b)}`;v=a*c-h;}}
+q=t(`Розв’яжи пропорцію ${M(E)}. Запиши x.`,`Rozwiąż proporcję ${M(E)}. Podaj x.`);s=k===1?`x=${a}\\cdot${c}=${v}`:k===2?`x=${b}\\cdot${c}=${v}`:k===3?`x+${d}=${a};\\quad x=${v}`:`${b}(x+${h})=${a}(x+${h+(b-a)*c});\\quad x=${v}`;}
+if(key==='proportions:2'){
+if(k===1){q=t(`${M(a)} однакових зошитів коштують ${M(a*c)} грн. Скільки коштує ${M(b)} таких зошитів?`,`Za ${M(a)} jednakowych zeszytów zapłacono ${M(a*c)} zł. Ile kosztuje ${M(b)} takich zeszytów?`);v=b*c;s=`${a*c}:${a}\\cdot${b}=${v}`;}
+else if(k===2){q=t(`За ${M(a*c)} грн купили ${M(a)} однакових зошитів. Скільки таких зошитів можна купити за ${M(b*c)}?`,`Za ${M(a*c)} zł kupiono ${M(a)} jednakowych zeszytów. Ile takich zeszytów można kupić za ${M(b*c)} zł?`);v=b;s=`${a*c}:${a}=${c};\\quad ${b*c}:${c}=${v}`;}
+else if(k===3){q=t(`Робот за ${M(a)} хв проїхав ${M(a*c)} м з постійною швидкістю. Скільки метрів проїде за ${M(b)} хв і ще ${M(d)} хв?`,`Robot w ${M(a)} min przejechał ${M(a*c)} m ze stałą prędkością. Ile metrów przejedzie w ciągu ${M(b)} min i jeszcze ${M(d)} min?`);v=(b+d)*c;s=`${a*c}:${a}\\cdot(${b}+${d})=${v}`;}
+else{q=t(`Для ${M(a)} порцій потрібно ${M(a*c)} г борошна. Є ${M(b*c+d*c-1)} г. Скільки повних порцій можна приготувати?`,`Na ${M(a)} porcji potrzeba ${M(a*c)} g mąki. Jest ${M(b*c+d*c-1)} g. Ile pełnych porcji można przygotować?`);v=b+d-1;s=`${a*c}:${a}=${c};\\quad \\left\\lfloor${F(b*c+d*c-1,c)}\\right\\rfloor=${v}`;}}
+if(key==='proportions:3'){
+let A=a,B=b,T=b*c,U=a*c;
+if(k===1){q=`${M(A)} однакових насосів спорожнюють резервуар за ${M(T)} хв. За скільки хв це зроблять ${M(B)} таких насосів?`;v=U;s=`${A}\\cdot${T}:${B}=${v}`;}
+else if(k===2){q=`${M(A)} однакових насосів спорожнюють резервуар за ${M(T)} хв. Скільки таких насосів потрібно, щоб спорожнити його за ${M(U)} хв?`;v=B;s=`${A}\\cdot${T}:${U}=${v}`;}
+else if(k===3){let total=A*(A+d)*c;q=`${M(A)} однакових насосів спорожнюють резервуар за ${M((A+d)*c)} хв. На скільки хв швидше впораються ${M(A+d)} таких насосів?`;v=d*c;s=`${(A+d)*c}-${total}:${A+d}=${v}`;}
+else{let total=A*T;let limit=n(2,T-1);q=`${M(A)} однакових насосів спорожнюють резервуар за ${M(T)} хв. Скільки щонайменше таких насосів треба, щоб спорожнити його не довше ніж за ${M(limit)} хв?`;v=Math.ceil(total/limit);s=`\\left\\lceil${F(total,limit)}\\right\\rceil=${v}`;}}
+if(key==='proportions:5'){
+let p=n(5,75),N=100*c;
+if(k===1){q=t(`Знайди число, якщо ${M(p+'\\%')} від нього становить ${M(p*c)}.`,`Znajdź liczbę, której ${M(p+'\\%')} wynosi ${M(p*c)}.`);v=N;s=`${p*c}:${F(p,100)}=${v}`;}
+else if(k===2){q=t(`Після знижки ${M(p+'\\%')} ціна дорівнює ${M((100-p)*c)}. Яка була початкова ціна?`,`Po obniżce o ${M(p+'\\%')} cena wynosi ${M((100-p)*c)}. Jaka była cena początkowa?`);v=N;s=`${(100-p)*c}:${F(100-p,100)}=${v}`;}
+else if(k===3){q=t(`Після збільшення на ${M(p+'\\%')} число дорівнює ${M((100+p)*c)}. На скільки одиниць воно збільшилося?`,`Po zwiększeniu o ${M(p+'\\%')} liczba wynosi ${M((100+p)*c)}. O ile jednostek się zwiększyła?`);v=p*c;s=`${(100+p)*c}:${F(100+p,100)}=${N};\\quad ${(100+p)*c}-${N}=${v}`;}
+else{let r=n(5,50),N=10000*c,final=(100-p)*(100-r)*c;q=t(`Ціну двічі знизили: спочатку на ${M(p+'\\%')}, потім ще на ${M(r+'\\%')} від нової ціни. Остаточна ціна ${M(final)}. Знайди початкову ціну.`,`Cenę obniżono dwukrotnie: najpierw o ${M(p+'\\%')}, potem o ${M(r+'\\%')} od nowej ceny. Cena końcowa to ${M(final)}. Oblicz cenę początkową.`);v=N;s=`${final}:${F(100-r,100)}:${F(100-p,100)}=${v}`;}}
+if(key==='proportions:6'){
+let p=n(5,95),N=100*c;
+if(k===1){q=t(`Скільки відсотків від ${M(N)} становить ${M(p*c)}?`,`Ile procent liczby ${M(N)} stanowi ${M(p*c)}?`);v=p;s=`${F(p*c,N)}\\cdot100=${v}`;}
+else if(k===2){q=t(`Було ${M(N)} одиниць, залишилося ${M(p*c)}. На скільки відсотків зменшилася кількість?`,`Było ${M(N)} jednostek, pozostało ${M(p*c)}. O ile procent zmniejszyła się liczba jednostek?`);v=100-p;s=`${F(N-p*c,N)}\\cdot100=${v}`;}
+else if(k===3){q=t(`Кількість зросла з ${M(N)} до ${M((100+p)*c)}. На скільки відсотків вона зросла?`,`Liczba wzrosła z ${M(N)} do ${M((100+p)*c)}. O ile procent wzrosła?`);v=p;s=`${F(p*c,N)}\\cdot100=${v}`;}
+else{let r=n(5,50),N=10000*c,final=(100-p)*(100+r)*c;q=t(`Ціна була ${M(N)}, після знижки на ${M(p+'\\%')} її збільшили на ${M(r+'\\%')} від нової ціни. Скільки відсотків від початкової ціни становить остаточна ціна?`,`Cena wynosiła ${M(N)}, po obniżce o ${M(p+'\\%')} podwyższono ją o ${M(r+'\\%')} od nowej ceny. Ile procent ceny początkowej stanowi cena końcowa?`);v=frac((100-p)*(100+r),100);s=`${F(100-p,100)}\\cdot${F(100+r,100)}\\cdot100=${F((100-p)*(100+r),100)}`;}}
+return R634(q,v,s);});
+
+// V635: rational numbers, coordinates and grade 6 curriculum.
+const authored635=new Set('rational:0 rational:1 rational:2 rational:3 rational:4 rational:5 rational:6 rational:7 rational:8 coordinates:0 coordinates:1 coordinates:2 coordinates:4 ua-curriculum:circle ua-curriculum:pie ua-curriculum:expressions pl-curriculum:time pl-curriculum:volume pl-curriculum:charts'.split(' '));
+const M635=tx558,F635=(a,b)=>`\\frac{${a}}{${b}}`,R635=(q,v,s)=>out(q,v,M635(s),String(v));
+const hint635=(key,t)=>key.startsWith('rational')?t('Познач числа на прямій або застосуй правила знаків. Виконуй дії в правильному порядку.','Zaznacz liczby na osi lub zastosuj reguły znaków. Zachowaj kolejność działań.'):key.startsWith('coordinates')?t('Побудуй точки в зошиті. Перша координата відповідає горизонтальному напряму, друга — вертикальному.','Zaznacz punkty w zeszycie. Pierwsza współrzędna odpowiada kierunkowi poziomemu, druga pionowemu.'):t('Запиши дані, визнач потрібну величину та застосуй відповідну формулу.','Zapisz dane, ustal szukaną wielkość i zastosuj odpowiedni wzór.');
+tier('rational:0 rational:1 rational:2 rational:3 rational:4 rational:5 rational:6 rational:7 rational:8',({n,k,t,key})=>{let a=n(2,65),b=n(2,60),c=n(2,45),d=n(2,18),q,v,s,M=M635,F=F635,P=x=>`(${x})`,sg=x=>x<0?`(${x})`:String(x),calc=E=>t(`Обчисли ${M(E)}.`,`Oblicz ${M(E)}.`);let i=Number(key.split(':')[1]);
+if(i===0){
+if(k===1){q=t(`Температура була ${M(-a)} °C. Вона зросла на ${M(b)} °C. Яка температура тепер?`,`Temperatura wynosiła ${M(-a)} °C. Wzrosła o ${M(b)} °C. Ile wynosi teraz?`);v=b-a;s=`-${a}+${b}=${v}`;}
+else if(k===2){a=n(1,8);b=n(1,12);c=n(1,12);q=t(`Ліфт стоїть на поверсі ${M(-a)}. Піднявся на ${M(b)} поверхів, а потім опустився на ${M(c)}. На якому поверсі він тепер? Вважай, що поверх 0 існує.`,`Winda znajduje się na poziomie ${M(-a)}. Wjechała o ${M(b)} poziomów wyżej, a potem zjechała o ${M(c)}. Na którym poziomie jest teraz? Przyjmij, że poziom 0 istnieje.`);v=-a+b-c;s=`-${a}+${b}-${c}=${v}`;}
+else if(k===3){q=t(`Вранці було ${M(-a)} °C, а вдень ${M(b)} °C. На скільки градусів зросла температура?`,`Rano było ${M(-a)} °C, a w dzień ${M(b)} °C. O ile stopni wzrosła temperatura?`);v=a+b;s=`${b}-(-${a})=${v}`;}
+else{q=t(`На рахунку був борг ${M(a)} грн (баланс від'ємний). Внесли ${M(b)} грн, потім списали ${M(c)} грн. Яку суму треба внести, щоб баланс став ${M(d)} грн?`,`Na koncie był dług ${M(a)} zł (saldo ujemne). Wpłacono ${M(b)} zł, następnie pobrano ${M(c)} zł. Ile trzeba wpłacić, aby saldo wynosiło ${M(d)} zł?`);if(d+a-b+c<=0){c+=b; q=t(`На рахунку був борг ${M(a)} грн (баланс від'ємний). Внесли ${M(b)} грн, потім списали ${M(c)} грн. Яку суму треба внести, щоб баланс став ${M(d)} грн?`,`Na koncie był dług ${M(a)} zł (saldo ujemne). Wpłacono ${M(b)} zł, następnie pobrano ${M(c)} zł. Ile trzeba wpłacić, aby saldo wynosiło ${M(d)} zł?`);}v=d+a-b+c;s=`${d}-(-${a}+${b}-${c})=${v}`;}}
+if(i===1){if(k===2)a=n(2,96);let E;if(k===1){let z=n(-99,99);q=t(`Запиши число, протилежне до ${M(z)}.`,`Podaj liczbę przeciwną do ${M(z)}.`);v=-z;s=`-(${z})=${v}`;}else if(k===2){E=`-(-${a})`;q=calc(E);v=a;s=`${E}=${v}`;}else if(k===3){E=`-(${a}-${b})`;q=calc(E);v=b-a;s=`${E}=${b}-${a}=${v}`;}else{q=t(`Число ${M(`x+${a}`)} є протилежним до ${M(-b)}. Знайди x.`,`Liczba ${M(`x+${a}`)} jest przeciwna do ${M(-b)}. Wyznacz x.`);v=b-a;s=`x+${a}=${b};\\quad x=${v}`;}}
+if(i===2){if(k===1)a=n(2,96);let E;if(k===1){E=`|-${a}|`;v=a;}else if(k===2){E=`|${a}-${b}|`;v=Math.abs(a-b);}else if(k===3){E=`|-${a}|- |${b}-${c}|`;v=a-Math.abs(b-c);}else{E=`|${a}-${b}|+|-${c}|-|${d}-${a}|`;v=Math.abs(a-b)+c-Math.abs(d-a);}q=calc(E);s=`${E}=${v}`;}
+if(i===3){if(k===1){if(a===b)b++;q=t(`Запиши більше число: ${M(-a)} чи ${M(-b)}.`,`Podaj większą liczbę: ${M(-a)} czy ${M(-b)}.`);v=-Math.min(a,b);s=`\\max(-${a},-${b})=${v}`;}else if(k===2){q=t(`Запиши найменше з чисел ${M(-a)}, ${M(b)}, ${M(-c)}.`,`Podaj najmniejszą z liczb ${M(-a)}, ${M(b)}, ${M(-c)}.`);v=-Math.max(a,c);s=`\\min(-${a},${b},-${c})=${v}`;}else if(k===3){q=t(`Скільки цілих чисел строго між ${M(-a)} і ${M(b)}?`,`Ile liczb całkowitych leży ściśle między ${M(-a)} i ${M(b)}?`);v=a+b-1;s=`${b}-(-${a})-1=${v}`;}else{q=t(`Знайди суму всіх цілих чисел від ${M(-a)} до ${M(b)} включно.`,`Oblicz sumę wszystkich liczb całkowitych od ${M(-a)} do ${M(b)} włącznie.`);v=(b*(b+1)-a*(a+1))/2;s=`${F(`${b}\\cdot${b+1}-${a}\\cdot${a+1}`,2)}=${v}`;}}
+if(i>=4){if(a===b)b++;let E;
+if(i===4){if(k===1){E=`(-${a})+${b}`;v=b-a;}else if(k===2){E=`(-${a})+(-${b})+${c}`;v=c-a-b;}else if(k===3){E=`${F(-a,d)}+${F(b,d)}`;v=frac(b-a,d);}else{E=`${F(-a,d)}+${F(b,c)}+${F(-b,d)}`;v=frac((-a-b)*c+b*d,d*c);}}
+if(i===5){if(k===1){E=`(-${a})-(-${b})`;v=b-a;}else if(k===2){E=`${a}-(-${b})-${c}`;v=a+b-c;}else if(k===3){E=`${F(-a,d)}-${F(-b,d)}`;v=frac(b-a,d);}else{E=`${F(-a,d)}-(${F(b,c)}-${F(a,d)})`;v=frac(-b,c);}}
+if(i===6){if(k===1){E=`(-${a})\\cdot${b}`;v=-a*b;}else if(k===2){E=`(-${a})\\cdot(-${b})\\cdot(-${d})`;v=-a*b*d;}else if(k===3){E=`${F(-a,d)}\\cdot${F(b,c)}`;v=frac(-a*b,d*c);}else{E=`${F(-a,d)}\\cdot${F(-d,c)}\\cdot${F(c,b)}`;v=frac(a,b);}}
+if(i===7){if(k===1){E=`(-${a*b}):${b}`;v=-a;}else if(k===2){E=`(-${a*b*d}):(-${b}):(-${d})`;v=-a;}else if(k===3){E=`${F(-a,d)}:${F(b,c)}`;v=frac(-a*c,d*b);}else{E=`${F(-a,d)}:(${F(-b,d)}:${F(c,d)})`;v=frac(a*c,d*b);}}
+if(i===8){if(k===1){E=`(-${a})+${b}\\cdot(-${d})`;v=-a-b*d;}else if(k===2){E=`(${a}-${b})\\cdot(-${d})+${c}`;v=(b-a)*d+c;}else if(k===3){E=`(-${d})^2-(${a}+${b}):${c}`;v=frac(d*d*c-a-b,c);}else{E=`${F(-a,d)}+(${F(b,c)}-${F(a,c)})\\cdot${F(c,d)}`;v=frac(b-2*a,d);}}
+q=calc(E);let mid='';if(i===4){mid=k===1?`${b}-${a}`:k===2?`-${a+b}+${c}`:k===3?F(b-a,d):F(`${-a*c}+${b*d}-${b*c}`,d*c);}if(i===5){mid=k===1?`-${a}+${b}`:k===2?`${a+b}-${c}`:k===3?F(b-a,d):`${F(-a,d)}-${F(b,c)}+${F(a,d)}`;}if(i===6){mid=k===1?`-(${a}\\cdot${b})`:k===2?`-(${a*b}\\cdot${d})`:k===3?F(-a*b,d*c):F(a,b);}if(i===7){mid=k===1?`-(${a*b}:${b})`:k===2?`${a*d}:(-${d})`:k===3?`${F(-a,d)}\\cdot${F(c,b)}`:`${F(-a,d)}:${F(-b,c)}`;}if(i===8){mid=k===1?`-${a}-${b*d}`:k===2?`(${a-b})\\cdot(-${d})+${c}`:k===3?`${d*d}-${F(a+b,c)}`:`${F(-a,d)}+${F(b-a,c)}\\cdot${F(c,d)}`;}let answer=String(v).includes('/')?F(...String(v).split('/')):String(v);s=[E,mid,answer].filter((z,j,arr)=>z&&z!==arr[j-1]).join('=');}
+return R635(q,v,s);});
+tier('coordinates:0 coordinates:1 coordinates:2 coordinates:4',({n,k,t,key})=>{let a=n(1,35),b=n(1,35),x=n(-25,25),y=n(-25,25),c=n(1,20),d=n(1,20),q,v,s,M=M635,F=F635,pt=(x,y)=>`(${x};${y})`,Q=(x,y)=>x>0?(y>0?1:4):(y>0?2:3);let i=Number(key.split(':')[1]);
+if(i===0){if(k===1){q=t(`Познач точку ${M('A'+pt(x,y))}. Запиши її ординату.`,`Zaznacz punkt ${M('A'+pt(x,y))}. Podaj jego rzędną.`);v=y;s=`y_A=${v}`;}else if(k===2){q=t(`Точка ${M('A'+pt(x,y))} перемістилася на ${M(a)} одиниць ліворуч. Запиши нову абсцису.`,`Punkt ${M('A'+pt(x,y))} przesunięto o ${M(a)} jednostek w lewo. Podaj nową odciętą.`);v=x-a;s=`x'=${x}-${a}=${v}`;}else if(k===3){q=t(`Познач ${M('A'+pt(x,y))} і ${M('B'+pt(x+a,y+b))}. Знайди різницю ординат B та A.`,`Zaznacz ${M('A'+pt(x,y))} i ${M('B'+pt(x+a,y+b))}. Oblicz różnicę rzędnych B i A.`);v=b;s=`${y+b}-(${y})=${v}`;}else{q=t(`Точка A після переміщення на ${M(a)} одиниць праворуч і ${M(b)} вгору стала точкою ${M('B'+pt(x,y))}. Знайди суму координат A.`,`Punkt A po przesunięciu o ${M(a)} jednostek w prawo i ${M(b)} w górę stał się punktem ${M('B'+pt(x,y))}. Oblicz sumę współrzędnych A.`);v=x-a+y-b;s=`A${pt(x-a,y-b)};\\quad ${x-a}+(${y-b})=${v}`;}}
+if(i===1){x=n(0,1)?a:-a;y=n(0,1)?b:-b;if(k===1){q=t(`У якій чверті точка ${M(pt(x,y))}? Запиши номер від 1 до 4.`,`W której ćwiartce leży punkt ${M(pt(x,y))}? Podaj numer od 1 do 4.`);v=Q(x,y);s=`${pt(x,y)}\\Rightarrow ${v}`;}else if(k===2){q=t(`Точку ${M(pt(x,y))} відбили відносно осі Ox. Запиши номер чверті образу.`,`Punkt ${M(pt(x,y))} odbito względem osi Ox. Podaj numer ćwiartki obrazu.`);v=Q(x,-y);s=`${pt(x,y)}\\to${pt(x,-y)}\\Rightarrow ${v}`;}else if(k===3){q=t(`Точку ${M(pt(x,y))} відбили відносно початку координат. Запиши номер чверті образу.`,`Punkt ${M(pt(x,y))} odbito względem początku układu. Podaj numer ćwiartki obrazu.`);v=Q(-x,-y);s=`${pt(x,y)}\\to${pt(-x,-y)}\\Rightarrow ${v}`;}else{q=t(`Точка ${M(pt(x,y))} та ще три точки утворені зміною знаків її координат усіма можливими способами. Скільки з цих чотирьох точок мають суму координат строго більшу за нуль?`,`Punkt ${M(pt(x,y))} oraz trzy inne punkty powstały przez wszystkie możliwe zmiany znaków współrzędnych. Ile z tych czterech punktów ma sumę współrzędnych ściśle większą od zera?`);v=a===b?1:2;s=`${a}+${b}>0;\\quad ${a}-${b};\\quad ${b}-${a};\\quad -${a}-${b}<0;\\quad N=${v}`;}}
+if(i===2){if(k===1){q=t(`Познач точку ${M('A'+pt(x,0))}. Знайди її відстань до початку координат.`,`Zaznacz punkt ${M('A'+pt(x,0))}. Oblicz jego odległość od początku układu.`);v=Math.abs(x);s=`|${x}|=${v}`;}else if(k===2){q=t(`На осі Oy познач точки ${M('A'+pt(0,x))} і ${M('B'+pt(0,y))}. Знайди довжину AB.`,`Na osi Oy zaznacz punkty ${M('A'+pt(0,x))} i ${M('B'+pt(0,y))}. Oblicz długość AB.`);v=Math.abs(x-y);s=`|${x}-(${y})|=${v}`;}else if(k===3){q=t(`На осі Ox познач ${M('A'+pt(x,0))} і ${M('B'+pt(x+2*a,0))}. Знайди абсцису середини AB.`,`Na osi Ox zaznacz ${M('A'+pt(x,0))} i ${M('B'+pt(x+2*a,0))}. Podaj odciętą środka AB.`);v=x+a;s=`${F(`${x}+(${x+2*a})`,2)}=${v}`;}else{q=t(`На осі Oy познач ${M('A'+pt(0,-a))} і ${M('B'+pt(0,b))}. Скільки точок із цілими координатами лежить на відрізку AB, включно з кінцями?`,`Na osi Oy zaznacz ${M('A'+pt(0,-a))} i ${M('B'+pt(0,b))}. Ile punktów o całkowitych współrzędnych leży na odcinku AB wraz z końcami?`);v=a+b+1;s=`${b}-(-${a})+1=${v}`;}}
+if(i===4){x=n(-8,4);y=n(-8,4);a=n(2,12);b=n(2,12);let A=pt(x,y),B=pt(x+a,y),C=pt(x+a,y+b),D=pt(x,y+b);if(k===1){q=t(`Побудуй відрізок AB: ${M('A'+A)}, ${M('B'+B)}. Знайди його довжину.`,`Narysuj odcinek AB: ${M('A'+A)}, ${M('B'+B)}. Oblicz jego długość.`);v=a;s=`|${x+a}-(${x})|=${v}`;}else if(k===2){q=t(`Побудуй прямокутник ${M('A'+A)}, ${M('B'+B)}, ${M('C'+C)}, ${M('D'+D)}. Знайди периметр.`,`Narysuj prostokąt ${M('A'+A)}, ${M('B'+B)}, ${M('C'+C)}, ${M('D'+D)}. Oblicz obwód.`);v=2*(a+b);s=`2(${a}+${b})=${v}`;}else if(k===3){q=t(`Побудуй трикутник ${M('A'+A)}, ${M('B'+B)}, ${M('C'+C)}. Знайди площу.`,`Narysuj trójkąt ${M('A'+A)}, ${M('B'+B)}, ${M('C'+C)}. Oblicz pole.`);v=frac(a*b,2);s=`${F(`${a}\\cdot${b}`,2)}=${F(a*b,2)}`;}else{q=t(`Побудуй прямокутник ${M('A'+A)}, ${M('B'+B)}, ${M('C'+C)}, ${M('D'+D)}. Скільки точок з цілими координатами лежать строго всередині, не на межі?`,`Narysuj prostokąt ${M('A'+A)}, ${M('B'+B)}, ${M('C'+C)}, ${M('D'+D)}. Ile punktów o całkowitych współrzędnych leży ściśle wewnątrz, bez brzegu?`);v=(a-1)*(b-1);s=`(${a}-1)(${b}-1)=${v}`;}}
+return R635(q,v,s);});
+tier('ua-curriculum:circle ua-curriculum:pie ua-curriculum:expressions pl-curriculum:time pl-curriculum:volume pl-curriculum:charts',({n,k,t,key})=>{let a=n(2,80),b=n(2,40),c=n(2,25),d=n(2,20),q,v,s,M=M635,F=F635;
+if(key==='ua-curriculum:circle'){a=n(2,96);if(k===1){q=`Радіус кола ${M(a)} см. Знайди коефіцієнт при π у довжині кола.`;v=2*a;s=`C=2\\pi\\cdot${a}=${v}\\pi`;}else if(k===2){q=`Діаметр круга ${M(2*a)} см. Знайди коефіцієнт при π у площі круга.`;v=a*a;s=`r=${a};\\quad S=${a}^2\\pi=${v}\\pi`;}else if(k===3){q=`Довжина кола ${M(2*a+'\\pi')} см. Знайди коефіцієнт при π у площі круга.`;v=a*a;s=`r=${a};\\quad S=${v}\\pi`;}else{q=`Радіуси двох концентричних кіл ${M(a+b)} см і ${M(a)} см. Знайди коефіцієнт при π у площі кільця між ними.`;v=(a+b)**2-a*a;s=`S=\\pi(${a+b}^2-${a}^2)=${v}\\pi`;}}
+if(key==='ua-curriculum:pie'){let p=n(1,10),r=n(1,11-p),total=12*a;if(k===1){q=`У школі опитали ${M(total)} учнів, з них ${M(p*a)} обрали футбол. Знайди кут відповідного сектора кругової діаграми в градусах.`;v=30*p;s=`360\\cdot${F(p*a,total)}=${v}`;}else if(k===2){q=`На круговій діаграмі сектор футболу має кут ${M(30*p+'^\\circ')}. Усього ${M(total)} учнів. Скільки обрали футбол?`;v=p*a;s=`${total}\\cdot${F(30*p,360)}=${v}`;}else if(k===3){q=`Сектор кругової діаграми ${M(30*p+'^\\circ')} відповідає ${M(p*a)} учням. Скільки учнів усього?`;v=total;s=`${p*a}:${F(30*p,360)}=${v}`;}else{q=`У круговій діаграмі для ${M(total)} учнів перший сектор має кут ${M(30*p+'^\\circ')}, другий — ${M(30*r+'^\\circ')}. Скільки учнів належать до решти секторів?`;v=(12-p-r)*a;s=`${total}\\cdot${F(360-30*p-30*r,360)}=${v}`;}}
+if(key==='ua-curriculum:expressions'){if(k===1){q=`Зведи подібні доданки ${M(`${a}x-${b}x`)}. Запиши коефіцієнт при x.`;v=a-b;s=`(${a}-${b})x=${v}x`;}else if(k===2){q=`Зведи подібні доданки ${M(`${a}x-${b}(x+${c})`)}. Запиши коефіцієнт при x.`;v=a-b;s=`${a}x-${b}x-${b*c}=${v}x-${b*c}`;}else if(k===3){q=`Розв'яжи рівняння ${M(`${a}x+${b}x=${(a+b)*c}`)}.`;v=c;s=`${a+b}x=${(a+b)*c};\\quad x=${v}`;}else{q=`Розв'яжи рівняння ${M(`${a}(x+${b})-${a+1}x=${a*b-c}`)}.`;v=c;s=`-x+${a*b}=${a*b-c};\\quad x=${v}`;}}
+if(key==='pl-curriculum:time'){if(k===1){let h=n(1,20),m=n(1,59);q=`Ile minut to ${M(h)} godz. i ${M(m)} min?`;v=h*60+m;s=`${h}\\cdot60+${m}=${v}`;}else if(k===2){let h=n(0,19),m=n(0,59),duration=n(20,180);q=`Podróż rozpoczęła się o godzinie ${M(`${h}:${String(m).padStart(2,'0')}`)} i trwała ${M(duration)} minut. Ile minut po północy tego samego dnia zakończyła się podróż?`;v=h*60+m+duration;s=`${h}\\cdot60+${m}+${duration}=${v}`;}else if(k===3){let h=n(15,23),m=n(0,59),end=n(0,8),em=n(0,59);q=`Pociąg wyjechał o ${M(`${h}:${String(m).padStart(2,'0')}`)} i przyjechał następnego dnia o ${M(`${end}:${String(em).padStart(2,'0')}`)}. Ile minut trwała podróż?`;v=1440-h*60-m+end*60+em;s=`1440-(${h}\\cdot60+${m})+${end}\\cdot60+${em}=${v}`;}else{let h=n(1,23),m=n(1,59);q=`Wydarzenie trwało ${M(a)} dni, ${M(h)} godz. i ${M(m)} min. Ile minut trwało łącznie?`;v=a*1440+h*60+m;s=`${a}\\cdot1440+${h}\\cdot60+${m}=${v}`;}}
+if(key==='pl-curriculum:volume'){if(k===1){q=`Przelicz ${M(a)} l na ml.`;v=a*1000;s=`${a}\\cdot1000=${v}`;}else if(k===2){q=`Przelicz ${M(a)} l i ${M(10*b)} ml na ml.`;v=a*1000+10*b;s=`${a}\\cdot1000+${10*b}=${v}`;}else if(k===3){q=`Zbiornik zawiera ${M(a)} l wody. Odlano ${M(10*b)} ml. Ile ml wody pozostało?`;v=a*1000-10*b;s=`${a}\\cdot1000-${10*b}=${v}`;}else{let size=n(2,9)*100; q=`W zbiorniku jest ${M(a)} l i ${M(10*b)} ml wody. Ile pełnych butelek o pojemności ${M(size)} ml można napełnić?`;v=Math.floor((a*1000+10*b)/size);s=`\\left\\lfloor${F(a*1000+10*b,size)}\\right\\rfloor=${v}`;}}
+if(key==='pl-curriculum:charts'){if(k===1){q=`Na wykresie jedna działka odpowiada ${M(a)} uczniom. Słupek ma ${M(b)} działek. Ilu uczniów przedstawia?`;v=a*b;s=`${a}\\cdot${b}=${v}`;}else if(k===2){q=`W tabeli podano liczbę książek: poniedziałek ${M(a)}, wtorek ${M(b)}, środa ${M(c)}. Ile książek sprzedano łącznie?`;v=a+b+c;s=`${a}+${b}+${c}=${v}`;}else if(k===3){q=`W tabeli zapisano temperatury: rano ${M(-a)} °C, w południe ${M(b)} °C, wieczorem ${M(c)} °C. Oblicz różnicę między najwyższą a najniższą temperaturą.`;v=Math.max(b,c)+a;s=`${Math.max(b,c)}-(-${a})=${v}`;}else{q=`Z tabeli odczytano liczbę sprzedanych książek w czterech dniach: ${M(a)}, ${M(b)}, ${M(c)}, ${M(d)}. O ile największa wartość jest większa od średniej arytmetycznej?`;v=frac(4*Math.max(a,b,c,d)-a-b-c-d,4);s=`${Math.max(a,b,c,d)}-${F(`${a}+${b}+${c}+${d}`,4)}=${F(4*Math.max(a,b,c,d)-a-b-c-d,4)}`;}}
+return R635(q,v,s);});
+
+// V636 — grade 7 algebra: distinct operations and reasoning, not only larger numbers.
+const authored636=new Set('algebra7:0 algebra7:1 algebra7:2 algebra7:3 algebra7:4 algebra7:5 equations7:2 equations7:3 equations7:4 equations7:5 ua-curriculum:factor'.split(' '));
+const hint636=(key,t)=>key==='algebra7:1'?t('Застосуй властивості степенів з однаковою основою.','Zastosuj własności potęg o tej samej podstawie.'):key.startsWith('equations7')?t('Познач невідоме, виконай рівносильні перетворення та перевір корінь.','Oznacz niewiadomą, wykonaj przekształcenia równoważne i sprawdź rozwiązanie.'):t('Розкрий дужки, зведи подібні доданки або винеси спільний множник.','Usuń nawiasy, zredukuj wyrazy podobne lub wyłącz wspólny czynnik.');
+tier([...authored636].join(' '),({n,k,t,key})=>{const M=tx558,F=(a,b)=>`\\frac{${a}}{${b}}`;let a=n(2,25),b=n(2,20),c=n(2,17),d=n(2,15),r=n(2,19),u=n(2,17),q,v,s,E,L,R;
+const calc=(e)=>t(`Обчисли ${M(e)}.`,`Oblicz ${M(e)}.`),coef=(e,p)=>t(`Спрости ${M(e)}. Запиши коефіцієнт при ${M(p)}.`,`Uprość ${M(e)}. Podaj współczynnik przy ${M(p)}.`),eq=(l,r)=>t(`Розв'яжи рівняння ${M(l+'='+r)}.`,`Rozwiąż równanie ${M(l+'='+r)}.`),val=(e,x)=>t(`Обчисли значення ${M(e)} при ${M('x='+x)}.`,`Oblicz wartość ${M(e)} dla ${M('x='+x)}.`);
+if(key==='algebra7:0'){
+ if(k===1){E=`${a}x+${b}`;q=val(E,r);v=a*r+b;s=`${a}\\cdot${r}+${b}=${v}`;}
+ else if(k===2){E=`${a}x^2-${b}x+${c}`;q=val(E,-r);v=a*r*r+b*r+c;s=`${a}\\cdot(-${r})^2-${b}\\cdot(-${r})+${c}=${a*r*r}+${b*r}+${c}=${v}`;}
+ else if(k===3){E=`${a}(x+${b})-${c}x`;q=coef(E,'x');v=a-c;s=`${a}x+${a*b}-${c}x=(${a}-${c})x+${a*b};\\quad ${a}-${c}=${v}`;}
+ else{E=`${a}(x+${b})-${a}x`;q=t(`Для будь-якого x вираз ${M(E)} має однакове значення. Знайди його.`,`Wyrażenie ${M(E)} ma tę samą wartość dla każdego x. Oblicz ją.`);v=a*b;s=`${a}x+${a*b}-${a}x=${v}`;}}
+if(key==='algebra7:1'){a=n(2,9);b=n(2,12);c=n(2,10);d=n(2,8);
+ if(k===1){E=`${a}^{${b}}\\cdot${a}^{${c}}`;q=t(`Запиши ${M(E)} як один степінь з основою ${M(a)}. Подай показник.`,`Zapisz ${M(E)} jako jedną potęgę o podstawie ${M(a)}. Podaj wykładnik.`);v=b+c;s=`${E}=${a}^{${b}+${c}}=${a}^{${v}}`;}
+ else if(k===2){E=`(${a}^{${b}})^{${c}}`;q=t(`Запиши ${M(E)} як один степінь з основою ${M(a)}. Подай показник.`,`Zapisz ${M(E)} jako jedną potęgę o podstawie ${M(a)}. Podaj wykładnik.`);v=b*c;s=`${E}=${a}^{${b}\\cdot${c}}=${a}^{${v}}`;}
+ else if(k===3){E=`${F(`${a}^{${b+c}}\\cdot${a}^{${d}}`,`${a}^{${c}}`)}`;q=t(`Запиши ${M(E)} як один степінь з основою ${M(a)}. Подай показник.`,`Zapisz ${M(E)} jako jedną potęgę o podstawie ${M(a)}. Podaj wykładnik.`);v=b+d;s=`${a}^{${b+c}+${d}-${c}}=${a}^{${v}}`;}
+ else{E=`${a}^{x}\\cdot${a}^{${c}}=${a}^{${b+c+d}}`;q=t(`Знайди невідомий показник x: ${M(E)}.`,`Wyznacz niewiadomy wykładnik x: ${M(E)}.`);v=b+d;s=`x+${c}=${b+c+d};\\quad x=${v}`;}}
+if(key==='algebra7:2'){
+ if(k===1){E=`${a}x^{${b}}y^{${c}}`;q=t(`Знайди степінь одночлена ${M(E)}.`,`Podaj stopień jednomianu ${M(E)}.`);v=b+c;s=`${b}+${c}=${v}`;}
+ else if(k===2){E=`(-${a}x^2)\\cdot(${b}x^3)`;q=coef(E,'x^5');v=-a*b;s=`-${a}\\cdot${b}x^{2+3}=${v}x^5`;}
+ else if(k===3){E=`(${a}x^2y^{${c}})^2`;q=t(`Знайди степінь одночлена після піднесення до степеня: ${M(E)}.`,`Podaj stopień jednomianu po potęgowaniu: ${M(E)}.`);v=4+2*c;s=`${a*a}x^4y^{${2*c}};\\quad4+${2*c}=${v}`;}
+ else{E=`${F(`${a*b}x^{${c+d}}y^${'{'+(b+1)+'}'}`,`${a}x^{${c}}y`)}`;q=t(`Спрости ${M(E)}, де x та y ненульові. Запиши степінь отриманого одночлена.`,`Uprość ${M(E)}, gdzie x i y są niezerowe. Podaj stopień otrzymanego jednomianu.`);v=d+b;s=`${b}x^{${d}}y^{${b}};\\quad ${d}+${b}=${v}`;}}
+if(key==='algebra7:3'){
+ if(k===1){E=`${a}x^2+${b}x^2-${c}x`;q=coef(E,'x^2');v=a+b;s=`(${a}+${b})x^2-${c}x;\\quad ${v}`;}
+ else if(k===2){E=`(${a}x^2+${b}x)-(${c}x^2-${d}x)`;q=coef(E,'x^2');v=a-c;s=`(${a}-${c})x^2+(${b}+${d})x;\\quad ${v}`;}
+ else if(k===3){E=`(${a}x+${b})(x-${c})`;q=coef(E,'x');v=b-a*c;s=`${a}x^2-${a*c}x+${b}x-${b*c};\\quad ${b}-${a*c}=${v}`;}
+ else{E=`(${a}x+${b})(x+${c})-(${a}x^2+${d}x)`;q=coef(E,'x');v=a*c+b-d;s=`${a}x^2+(${a*c}+${b})x+${b*c}-${a}x^2-${d}x;\\quad ${a*c}+${b}-${d}=${v}`;}}
+if(key==='algebra7:4'){
+ if(k===1){E=`${a}(x+${b})`;q=coef(E,'x^0');v=a*b;s=`${a}x+${a*b};\\quad ${v}`;q=t(`Розкрий дужки ${M(E)}. Запиши вільний член.`,`Usuń nawias ${M(E)}. Podaj wyraz wolny.`);}
+ else if(k===2){E=`-${a}(x-${b})+${c}x`;q=coef(E,'x');v=c-a;s=`-${a}x+${a*b}+${c}x;\\quad ${c}-${a}=${v}`;}
+ else if(k===3){E=`${a}(x-${b}(x+${c}))`;q=coef(E,'x');v=a*(1-b);s=`${a}x-${a*b}x-${a*b*c};\\quad ${a}-${a*b}=${v}`;}
+ else{E=`${a}(${b}x-${c})-${b}(${a}x+${d})`;q=t(`Розкрий дужки й зведи подібні доданки ${M(E)}. Запиши отримане число.`,`Usuń nawiasy i zredukuj wyrazy podobne ${M(E)}. Podaj otrzymaną liczbę.`);v=-a*c-b*d;s=`${a*b}x-${a*c}-${a*b}x-${b*d}=${v}`;}}
+if(key==='algebra7:5'){
+ if(k===1){a=n(2,90);E=`(x+${a})^2`;q=coef(E,'x');v=2*a;s=`x^2+2\\cdot${a}x+${a*a};\\quad ${v}`;}
+ else if(k===2){E=`(${a}x-${b})^2`;q=coef(E,'x');v=-2*a*b;s=`${a*a}x^2-2\\cdot${a}\\cdot${b}x+${b*b};\\quad ${v}`;}
+ else if(k===3){E=`(${a}x+${b})(${a}x-${b})`;q=t(`Спрости ${M(E)} за формулою різниці квадратів. Запиши вільний член.`,`Uprość ${M(E)} wzorem na różnicę kwadratów. Podaj wyraz wolny.`);v=-b*b;s=`${a*a}x^2-${b*b};\\quad ${v}`;}
+ else{E=`(x+${a})^2-(x-${b})^2`;q=coef(E,'x');v=2*(a+b);s=`(x^2+${2*a}x+${a*a})-(x^2-${2*b}x+${b*b});\\quad ${2*a}+${2*b}=${v}`;}}
+if(key==='equations7:2'){
+ if(k===1){L=F('x',a);R=String(r);v=a*r;s=`x=${a}\\cdot${r}=${v}`;}
+ else if(k===2){L=`${F('x',a)}+${b}`;R=String(r+b);v=a*r;s=`${F('x',a)}=${r};\\quad x=${v}`;}
+ else if(k===3){L=`${F(`x+${b}`,a)}-${F(`x+${b}`,2*a)}`;R=String(r);v=2*a*r-b;s=`2(x+${b})-(x+${b})=${2*a*r};\\quad x+${b}=${2*a*r};\\quad x=${v}`;}
+ else{a=n(2,12);b=n(2,10);c=n(2,10);L=`${F(`x-${b}`,a)}+${F(`x+${c}`,a+1)}`;v=r;const rhs=(v-b)*(a+1)+(v+c)*a,rr=frac(rhs,a*(a+1));R=rr.includes('/')?F(...rr.split('/')):rr;s=`${a+1}(x-${b})+${a}(x+${c})=${rhs};\\quad ${2*a+1}x=${(2*a+1)*v};\\quad x=${v}`;}q=eq(L,R);}
+if(key==='equations7:3'){
+ if(k===1){L=`${a+1}x+${b}`;R=`x+${a*r+b}`;v=r;s=`${a}x=${a*r};\\quad x=${v}`;}
+ else if(k===2){L=`${a}x-${b}`;R=`${a+1}x+${c}`;v=-b-c;s=`-x=${c+b};\\quad x=${v}`;}
+ else if(k===3){L=`${a}(x+${b})`;R=`${a+1}x${a*b-r<0?'':'+'}${a*b-r}`;v=r;s=`${a}x+${a*b}=${R};\\quad -x=-${r};\\quad x=${v}`;}
+ else{L=`${a}(x-${b})+${c}`;R=`${a+2}(x+${d})`;v=frac(c-a*b-(a+2)*d,2);s=`-2x=${(a+2)*d+a*b-c};\\quad x=${String(v).includes('/')?F(...String(v).split('/')):v}`;}q=eq(L,R);}
+if(key==='equations7:4'){
+ if(k===1){L=`x+y=${r+u};\\quad x-y=${r-u}`;v=r;s=`2x=${2*r};\\quad x=${v}`;}
+ else if(k===2){L=`y=${a}x+${b};\\quad x+y=${(a+1)*r+b}`;v=r;s=`x+${a}x+${b}=${(a+1)*r+b};\\quad x=${v}`;}
+ else if(k===3){L=`${a}x+${b}y=${a*r+b*u};\\quad ${a+1}x+${b}y=${(a+1)*r+b*u}`;v=r;s=`(${a+1}-${a})x=${r};\\quad x=${v}`;}
+ else{L=`${a}x+${b}y=${a*r+b*u};\\quad ${a+1}x+${b+1}y=${(a+1)*r+(b+1)*u}`;if(a===b){b++;L=`${a}x+${b}y=${a*r+b*u};\\quad ${a+1}x+${b+1}y=${(a+1)*r+(b+1)*u}`;}v=r+u;s=`x+y=${v};\\quad (${a}-${b})x=${(a-b)*r};\\quad x=${r},\\ y=${u};\\quad x+y=${v}`;}q=k===4?t(`Розв'яжи систему ${M(L)}. Запиши суму x+y.`,`Rozwiąż układ ${M(L)}. Podaj sumę x+y.`):t(`Розв'яжи систему ${M(L)}. Запиши x.`,`Rozwiąż układ ${M(L)}. Podaj x.`);}
+if(key==='equations7:5'){
+ if(k===1){q=t(`За ${M(a)} однакових зошитів і ручку за ${M(b)} грн заплатили ${M(a*r+b)} грн. Скільки гривень коштує зошит?`,`Za ${M(a)} jednakowych zeszytów i długopis za ${M(b)} zł zapłacono ${M(a*r+b)} zł. Ile złotych kosztuje zeszyt?`);v=r;s=`${a}x+${b}=${a*r+b};\\quad x=${v}`;}
+ else if(k===2){q=t(`Сума двох чисел ${M(2*r+b)}. Друге більше за перше на ${M(b)}. Знайди менше число.`,`Suma dwóch liczb wynosi ${M(2*r+b)}. Druga jest większa od pierwszej o ${M(b)}. Podaj mniejszą liczbę.`);v=r;s=`x+(x+${b})=${2*r+b};\\quad x=${v}`;}
+ else if(k===3){q=t(`Периметр прямокутника ${M(2*(2*r+b))} см. Довжина на ${M(b)} см більша за ширину. Знайди ширину в сантиметрах.`,`Obwód prostokąta wynosi ${M(2*(2*r+b))} cm. Długość jest o ${M(b)} cm większa od szerokości. Oblicz szerokość w cm.`);v=r;s=`2(x+x+${b})=${2*(2*r+b)};\\quad x=${v}`;}
+ else{q=t(`У двох коробках ${M((a+1)*r+b)} олівців. У другій на ${M(b)} олівців більше, ніж кількість олівців у першій, помножена на ${M(a)}. Скільки олівців у першій?`,`W dwóch pudełkach jest ${M((a+1)*r+b)} ołówków. W drugim jest o ${M(b)} więcej niż ${M(a)}-krotność liczby ołówków w pierwszym. Ile ołówków jest w pierwszym?`);v=r;s=`x+${a}x+${b}=${(a+1)*r+b};\\quad x=${v}`;}}
+if(key==='ua-curriculum:factor'){
+ if(k===1){E=`${a}x^2+${b}x`;q=t(`Винеси x за дужки у ${M(E)}. Запиши значення виразу в дужках при ${M('x='+r)}.`,`Wyłącz x przed nawias w ${M(E)}. Podaj wartość nawiasu dla ${M('x='+r)}.`);v=a*r+b;s=`x(${a}x+${b});\\quad ${a}\\cdot${r}+${b}=${v}`;}
+ else if(k===2){E=`${a*b}x+${a*c}`;q=t(`Винеси найбільший спільний додатний числовий множник у ${M(E)}. Запиши цей множник.`,`Wyłącz największy wspólny dodatni czynnik liczbowy z ${M(E)}. Podaj go.`);v=gcd(a*b,a*c);s=`${v}(${a*b/v}x+${a*c/v});\\quad ${v}`;}
+ else if(k===3){a=n(2,90);E=`x^2-${a*a}`;q=t(`Розклади ${M(E)} на множники за формулою різниці квадратів. Запиши додатний корінь рівняння ${M(E+'=0')}.`,`Rozłóż ${M(E)} na czynniki. Podaj dodatni pierwiastek równania ${M(E+'=0')}.`);v=a;s=`(x-${a})(x+${a})=0;\\quad x=${a}\\text{ або }x=-${a}`;}
+ else{if(a===b)b++;E=`x^2+${a+b}x+${a*b}`;q=t(`Розклади ${M(E)} на множники. Знайди добуток коренів рівняння ${M(E+'=0')}.`,`Rozłóż ${M(E)} na czynniki. Podaj iloczyn pierwiastków równania ${M(E+'=0')}.`);v=a*b;s=`(x+${a})(x+${b})=0;\\quad (-${a})(-${b})=${v}`;}}
+const steps=s.split(/;\\quad\s*/);return out(q,v,M(steps.length>1?'\\begin{gathered}'+steps.join('\\\\')+'\\end{gathered}':s),String(v));});
+
+// V637 — functions: substitution, inverse problems, tables, slopes and intersections.
+const authored637=new Set('functions7:0 functions7:1 functions7:2 functions7:3 functions7:4 functions7:5'.split(' '));
+const hint637=(key,t)=>({
+'functions7:0':t('Підстав аргумент у формулу. Якщо відоме значення функції, склади рівняння.','Podstaw argument do wzoru. Gdy znasz wartość funkcji, ułóż równanie.'),
+'functions7:1':t('Обчисли значення для кожного аргументу. Якщо бракує аргументу, склади рівняння.','Oblicz wartość dla każdego argumentu. Brakujący argument wyznacz z równania.'),
+'functions7:2':t('Для прямої y=kx+b маємо k=(y₂−y₁)/(x₂−x₁), b=y₁−kx₁.','Dla prostej y=kx+b: k=(y₂−y₁)/(x₂−x₁), b=y₁−kx₁.'),
+'functions7:3':t('При прямій пропорційності y=kx, а відношення y/x для x≠0 постійне.','W proporcjonalności prostej y=kx, a iloraz y/x dla x≠0 jest stały.'),
+'functions7:4':t('На Ox маємо y=0, на Oy — x=0. Довжини відрізків додатні.','Na osi Ox mamy y=0, na Oy — x=0. Długości odcinków są dodatnie.'),
+'functions7:5':t('Побудуй дві прямі за двома точками кожної. У точці перетину їхні значення однакові.','Narysuj obie proste przez po dwa punkty. W punkcie przecięcia ich wartości są równe.')
+})[key];
+tier([...authored637].join(' '),({n,k,t,key})=>{const M=tx558,F=(a,b)=>`\\frac{${a}}{${b}}`,N=x=>x<0?`(${x})`:String(x),add=x=>x<0?String(x):'+'+x,lin=(a,b)=>`${a===1?'':a===-1?'-':a}x${b?add(b):''}`,G=(a,b)=>`y=${lin(a,b)}`,P=(x,y)=>`(${x};${y})`,Q=(a,b)=>{const s=frac(a,b);return s.includes('/')?F(...s.split('/')):s};let a=n(2,12),b=n(2,15),c=n(2,10),r=n(1,12),u=n(1,9),v,q,s,E;
+const evaluate=(e,x)=>t(`Для функції ${M('f(x)='+e)} обчисли ${M('f('+x+')')}.`,`Dla funkcji ${M('f(x)='+e)} oblicz ${M('f('+x+')')}.`);
+if(key==='functions7:0'){
+ if(k===1){q=evaluate(lin(a,b),r);v=a*r+b;s=`f(${r})=${a}\\cdot${r}+${b}=${v}`;}
+ else if(k===2){q=evaluate(`${a}x^2-${b}x`,-r);v=a*r*r+b*r;s=`f(-${r})=${a}\\cdot(-${r})^2-${b}\\cdot(-${r});\\quad=${a*r*r}+${b*r}=${v}`;}
+ else if(k===3){q=t(`Дано ${M('f(x)='+lin(-a,b))}. Знайди аргумент x, для якого ${M('f(x)='+(b-a*r))}.`,`Dana jest ${M('f(x)='+lin(-a,b))}. Wyznacz x, dla którego ${M('f(x)='+(b-a*r))}.`);v=r;s=`-${a}x+${b}=${b-a*r};\\quad -${a}x=${-a*r};\\quad x=${v}`;}
+ else{q=t(`Дано ${M('f(x)='+a+'x^2-'+b+'x+'+c)}. Обчисли ${M(`f(-${r})-f(${r})`)}.`,`Dana jest ${M('f(x)='+a+'x^2-'+b+'x+'+c)}. Oblicz ${M(`f(-${r})-f(${r})`)}.`);v=2*b*r;s=`f(-${r})=${a*r*r+b*r+c};\\quad f(${r})=${a*r*r-b*r+c};\\quad ${a*r*r+b*r+c}-${N(a*r*r-b*r+c)}=${v}`;}}
+if(key==='functions7:1'){
+ if(u===r)u+=1;
+ if(k===1){q=t(`Заповни таблицю для ${M(G(a,-b))}: при ${M('x='+r)} знайди y.`,`Uzupełnij tabelę dla ${M(G(a,-b))}: dla ${M('x='+r)} oblicz y.`);v=a*r-b;s=`y=${a}\\cdot${r}-${b}=${v}`;}
+ else if(k===2){q=t(`Заповни пропуск у таблиці функції ${M(G(-a,b))}. Відомо ${M('y='+(a*r+b))}. Знайди x.`,`Uzupełnij brak w tabeli funkcji ${M(G(-a,b))}. Wiadomo, że ${M('y='+(a*r+b))}. Oblicz x.`);v=-r;s=`-${a}x+${b}=${a*r+b};\\quad -${a}x=${a*r};\\quad x=${v}`;}
+ else if(k===3){q=t(`Склади таблицю значень для ${M(G(a,b))} при ${M('x=-'+r+',\\ 0,\\ '+u)}. Запиши суму трьох значень y.`,`Utwórz tabelę wartości ${M(G(a,b))} dla ${M('x=-'+r+',\\ 0,\\ '+u)}. Podaj sumę trzech wartości y.`);v=a*(u-r)+3*b;s=`y_1=${-a*r+b},\\ y_2=${b},\\ y_3=${a*u+b};\\quad ${N(-a*r+b)}+${b}+${a*u+b}=${v}`;}
+ else{q=t(`У таблиці функції ${M('y=x^2-'+b)} є аргументи ${M('x=-'+r+',\\ 0,\\ '+u)}. Знайди різницю найбільшого й найменшого значення y у цих трьох стовпчиках.`,`W tabeli funkcji ${M('y=x^2-'+b)} są argumenty ${M('x=-'+r+',\\ 0,\\ '+u)}. Oblicz różnicę największej i najmniejszej wartości y w tych trzech kolumnach.`);v=Math.max(r*r,u*u);s=`y_1=${r*r-b},\\ y_2=${-b},\\ y_3=${u*u-b};\\quad ${Math.max(r*r,u*u)-b}-${N(-b)}=${v}`;}}
+if(key==='functions7:2'){
+ if(k===1){a=n(2,20);q=t(`Знайди кутовий коефіцієнт k прямої ${M(G(-a,b))}.`,`Podaj współczynnik kierunkowy k prostej ${M(G(-a,b))}.`);v=-a;s=`y=kx+b,\\quad k=${v}`;}
+ else if(k===2){q=t(`Графік ${M('y='+a+'x+b')} проходить через точку ${M(P(r,a*r-b))}. Знайди b.`,`Wykres ${M('y='+a+'x+b')} przechodzi przez punkt ${M(P(r,a*r-b))}. Wyznacz b.`);v=-b;s=`${a*r-b}=${a}\\cdot${r}+b;\\quad b=${v}`;}
+ else if(k===3){q=t(`Пряма проходить через точки ${M(P(-r,-a*r+b))} і ${M(P(u,a*u+b))}. Знайди кутовий коефіцієнт k.`,`Prosta przechodzi przez punkty ${M(P(-r,-a*r+b))} i ${M(P(u,a*u+b))}. Wyznacz k.`);v=a;s=`k=${F(`${a*u+b}-${N(-a*r+b)}`,`${u}+${r}`)};\\quad k=${v}`;}
+ else{q=t(`Лінійна функція проходить через точки ${M(P(-r,a*r-b))} і ${M(P(u,-a*u-b))}. Віднови формулу та обчисли її значення при ${M('x='+c)}.`,`Funkcja liniowa przechodzi przez punkty ${M(P(-r,a*r-b))} i ${M(P(u,-a*u-b))}. Wyznacz wzór i oblicz wartość dla ${M('x='+c)}.`);v=-a*c-b;s=`k=${F(`${-a*u-b}-${N(a*r-b)}`,`${u}+${r}`)}=${-a};\\quad b=${a*r-b}-${N(a*r)}=${-b};\\quad y=-${a}\\cdot${c}-${b}=${v}`;}}
+if(key==='functions7:3'){
+ if(k===1){q=t(`Відомо, що ${M('y='+a+'x')}. Знайди y при ${M('x='+r)}.`,`Wiadomo, że ${M('y='+a+'x')}. Oblicz y dla ${M('x='+r)}.`);v=a*r;s=`y=${a}\\cdot${r}=${v}`;}
+ else if(k===2){q=t(`Для прямої пропорційності ${M('y=kx')} при ${M('x=-'+r)} маємо ${M('y='+a*r)}. Знайди k.`,`Dla proporcjonalności prostej ${M('y=kx')} przy ${M('x=-'+r)} mamy ${M('y='+a*r)}. Oblicz k.`);v=-a;s=`k=${F(a*r,-r)}=${v}`;}
+ else if(k===3){q=t(`${M(r)} кг яблук коштують ${M(a*r)} грн. Скільки гривень коштують ${M(r+u)} кг за тією самою ціною?`,`Za ${M(r)} kg jabłek płaci się ${M(a*r)} zł. Ile złotych kosztuje ${M(r+u)} kg po tej samej cenie?`);v=a*(r+u);s=`${a*r}:${r}=${a};\\quad ${a}\\cdot${r+u}=${v}`;}
+ else{if(u===r)u+=1;q=t(`Для ${M('y=kx')} при ${M('x='+r)} маємо ${M('y=-'+b)}. Знайди y при ${M('x='+u)}.`,`Dla ${M('y=kx')} przy ${M('x='+r)} mamy ${M('y=-'+b)}. Oblicz y dla ${M('x='+u)}.`);v=frac(-b*u,r);s=`k=${F(-b,r)};\\quad y=${F(-b,r)}\\cdot${u}=${Q(-b*u,r)}`;}}
+if(key==='functions7:4'){
+ if(k===1){q=t(`Знайди ординату точки перетину прямої ${M(G(-a,b))} з віссю Oy.`,`Podaj rzędną punktu przecięcia prostej ${M(G(-a,b))} z osią Oy.`);v=b;s=`x=0;\\quad y=-${a}\\cdot0+${b}=${v}`;}
+ else if(k===2){q=t(`Знайди абсцису точки перетину прямої ${M(G(a,-a*r))} з віссю Ox.`,`Podaj odciętą punktu przecięcia prostej ${M(G(a,-a*r))} z osią Ox.`);v=r;s=`y=0;\\quad ${a}x-${a*r}=0;\\quad x=${v}`;}
+ else if(k===3){q=t(`Знайди абсцису точки перетину прямої ${M(G(a,b))} з віссю Ox. Відповідь запиши числом або дробом.`,`Podaj odciętą punktu przecięcia prostej ${M(G(a,b))} z osią Ox. Wynik zapisz jako liczbę lub ułamek.`);v=frac(-b,a);s=`${a}x+${b}=0;\\quad x=${Q(-b,a)}`;}
+ else{q=t(`Пряма ${M(G(-a,a*r))} разом з осями координат утворює трикутник. Знайди його площу.`,`Prosta ${M(G(-a,a*r))} wraz z osiami układu współrzędnych tworzy trójkąt. Oblicz jego pole.`);v=frac(a*r*r,2);s=`x_0=${r},\\ y_0=${a*r};\\quad S=${F(`${r}\\cdot${a*r}`,2)}=${Q(a*r*r,2)}`;}}
+if(key==='functions7:5'){
+ // Keep intersection in a small hand-drawable grid; vary slopes and intercepts.
+ a=n(1,3);b=n(1,8);r=n(1,5);u=n(1,3);c=n(1,10);
+ const draw=(l1,l2,ask,pask)=>t(`Побудуй у зошиті графіки ${M(l1)} і ${M(l2)}. ${ask}`,`Narysuj w zeszycie wykresy ${M(l1)} i ${M(l2)}. ${pask}`);
+ if(k===1){q=draw(G(a,b),`y=${a*r+b}`,'Знайди абсцису точки перетину.','Podaj odciętą punktu przecięcia.');v=r;s=`${lin(a,b)}=${a*r+b};\\quad ${a}x=${a*r};\\quad x=${r}`;}
+ else if(k===2){q=draw(G(a,b),G(-u,(a+u)*r+b),'Знайди абсцису точки перетину.','Podaj odciętą punktu przecięcia.');v=r;s=`${lin(a,b)}=${lin(-u,(a+u)*r+b)};\\quad ${a+u}x=${(a+u)*r};\\quad x=${r}`;}
+ else if(k===3){q=draw(G(a,-b),G(a+u,-b-u*r),'Знайди ординату точки перетину.','Podaj rzędną punktu przecięcia.');v=a*r-b;s=`${lin(a,-b)}=${lin(a+u,-b-u*r)};\\quad x=${r};\\quad y=${a}\\cdot${r}-${b}=${v}`;}
+ else{let d=c;if(d%(a+u)===0)d+=1;c=b+d;q=draw(G(a,b),G(-u,c),'Визнач точну абсцису точки перетину. Запиши число або дріб.','Wyznacz dokładną odciętą punktu przecięcia. Podaj liczbę lub ułamek.');v=frac(d,a+u);s=`${lin(a,b)}=${lin(-u,c)};\\quad ${a+u}x=${d};\\quad x=${Q(d,a+u)}`;}}
+const steps=s.split(/;\\quad\s*/);return out(q,v,M(steps.length>1?'\\begin{gathered}'+steps.join('\\\\')+'\\end{gathered}':s),String(v));});
+
+// V638 — grade 7 geometry: angle relations, altitudes, tangents and circle centres.
+const authored638=new Set('geometry7:0 geometry7:1 geometry7:7 ua-curriculum:tangent ua-curriculum:construction ua-curriculum:centers'.split(' '));
+const hint638=(key,t)=>({'geometry7:0':t('Суміжні кути в сумі дають 180°, вертикальні — рівні.','Kąty przyległe sumują się do 180°, wierzchołkowe są równe.'),'geometry7:1':t('Відповідні та внутрішні різносторонні кути рівні, внутрішні односторонні в сумі дають 180°.','Kąty odpowiadające i naprzemianległe są równe, jednostronne wewnętrzne sumują się do 180°.'),'geometry7:7':t('Висота перпендикулярна до сторони. Використай суму кутів прямокутного трикутника.','Wysokość jest prostopadła do boku. Skorzystaj z sumy kątów trójkąta prostokątnego.'),'ua-curriculum:tangent':t('Радіус у точці дотику перпендикулярний до дотичної. Дотичні з однієї точки рівні.','Promień w punkcie styczności jest prostopadły do stycznej. Odcinki stycznych z jednego punktu są równe.'),'ua-curriculum:construction':t('Точки серединного перпендикуляра рівновіддалені від кінців відрізка.','Punkty symetralnej są jednakowo oddalone od końców odcinka.'),'ua-curriculum:centers':t('Центр описаного кола рівновіддалений від вершин, центр вписаного — від сторін. Бісектриси ділять кути навпіл.','Środek okręgu opisanego jest równoodległy od wierzchołków, wpisanego od boków. Dwusieczne dzielą kąty na pół.')})[key];
+tier([...authored638].join(' '),({n,k,t,key})=>{let a=n(2,150),b=n(2,40),c=n(2,15),q,v,s;const M=tx558,fmt=(m,d)=>`${m===1?'':m}x${d<0?d:'+'+d}`,steps=(...xs)=>M('\\begin{gathered}'+xs.join('\\\\')+'\\end{gathered}');
+if(key==='geometry7:0'){
+ if(k===1){q=t(`Один із суміжних кутів дорівнює ${a}°. Знайди другий у градусах.`,`Jeden z kątów przyległych ma ${a}°. Oblicz drugi w stopniach.`);v=180-a;s=steps(`180^\\circ-${a}^\\circ=${v}^\\circ`);}
+ else if(k===2){q=t(`Дві прямі перетинаються. Один із кутів дорівнює ${a}°. Знайди вертикальний до нього кут у градусах.`,`Dwie proste się przecinają. Jeden z kątów ma ${a}°. Oblicz kąt wierzchołkowy w stopniach.`);v=a;s=steps(`\\alpha=${a}^\\circ`);}
+ else if(k===3){a=n(1,89);q=t(`Один із суміжних кутів більший за інший на ${2*a}°. Знайди менший кут у градусах.`,`Jeden z kątów przyległych jest większy od drugiego o ${2*a}°. Oblicz mniejszy kąt w stopniach.`);v=90-a;s=steps(`x+x+${2*a}=180`,`2x=${180-2*a}`,`x=${v}`);}
+ else{a=n(2,8);b=n(2,9);c=n(2,Math.floor(130/(a+b)));let d=n(1,Math.min(30,178-a*c)),e=180-(a+b)*c-d;q=t(`Суміжні кути мають градусні міри ${M(fmt(a,d))} та ${M(fmt(b,e))}. Знайди x.`,`Miary kątów przyległych w stopniach to ${M(fmt(a,d))} oraz ${M(fmt(b,e))}. Wyznacz x.`);v=c;s=steps(`${fmt(a,d)}+${fmt(b,e)}=180`,`${a+b}x=${(a+b)*c}`,`x=${v}`);}}
+if(key==='geometry7:1'){
+ if(k===1){q=t(`Дві паралельні прямі перетинає січна. Один із відповідних кутів дорівнює ${a}°. Знайди другий у градусах.`,`Dwie proste równoległe przecina sieczna. Jeden z kątów odpowiadających ma ${a}°. Oblicz drugi w stopniach.`);v=a;s=steps(`\\alpha=${a}^\\circ`);}
+ else if(k===2){q=t(`Дві паралельні прямі перетинає січна. Один внутрішній односторонній кут дорівнює ${a}°. Знайди другий у градусах.`,`Dwie proste równoległe przecina sieczna. Jeden z kątów jednostronnych wewnętrznych ma ${a}°. Oblicz drugi w stopniach.`);v=180-a;s=steps(`180-${a}=${v}`);}
+ else if(k===3){a=n(1,89);q=t(`Внутрішні односторонні кути при паралельних прямих відрізняються на ${2*a}°. Знайди більший кут у градусах.`,`Kąty jednostronne wewnętrzne przy prostych równoległych różnią się o ${2*a}°. Oblicz większy kąt w stopniach.`);v=90+a;s=steps(`x+(x+${2*a})=180`,`x=${90-a}`,`${90-a}+${2*a}=${v}`);}
+ else{a=n(2,8);b=n(1,a-1);c=n(2,Math.floor(150/a));let d=n(1,Math.min(20,179-a*c)),e=(a-b)*c+d;q=t(`Внутрішні різносторонні кути при паралельних прямих мають градусні міри ${M(fmt(a,d))} та ${M(fmt(b,e))}. Знайди x.`,`Miary kątów naprzemianległych wewnętrznych przy prostych równoległych to ${M(fmt(a,d))} oraz ${M(fmt(b,e))}. Wyznacz x.`);v=c;s=steps(`${fmt(a,d)}=${fmt(b,e)}`,`${a-b}x=${e-d}`,`x=${v}`);}}
+if(key==='geometry7:7'){
+ a=n(1,89);b=n(1,89);if(k===1){q=t(`У трикутнику ABC висота AH опущена на BC, H лежить між B і C. Кут B дорівнює ${a}°. Знайди кут BAH у градусах.`,`W trójkącie ABC wysokość AH opuszczono na BC, H leży między B i C. Kąt B ma ${a}°. Oblicz kąt BAH w stopniach.`);v=90-a;s=steps(`90-${a}=${v}`);}
+ else if(k===2){q=t(`У трикутнику ABC висота AH опущена на BC, H лежить між B і C. Кут HAC дорівнює ${a}°. Знайди кут C у градусах.`,`W trójkącie ABC wysokość AH opuszczono na BC, H leży między B i C. Kąt HAC ma ${a}°. Oblicz kąt C w stopniach.`);v=90-a;s=steps(`90-${a}=${v}`);}
+ else if(k===3){q=t(`У трикутнику ABC кути B і C дорівнюють відповідно ${a}° і ${b}°. Проведено висоту AH до BC. Знайди суму кутів BAH і HAC у градусах.`,`W trójkącie ABC kąty B i C mają odpowiednio ${a}° i ${b}°. Poprowadzono wysokość AH do BC. Oblicz sumę kątów BAH i HAC w stopniach.`);v=180-a-b;s=steps(`\\angle BAH=${90-a}^\\circ,\\quad \\angle HAC=${90-b}^\\circ`,`${90-a}+${90-b}=${v}`);}
+ else{a=n(3,85);b=n(3,85);if((a+b)%2)b+=1;if(a===b)b=a>=5?a-2:a+2;q=t(`У трикутнику ABC кути B і C дорівнюють відповідно ${a}° і ${b}°. З вершини A проведено висоту AH і бісектрису AL. Знайди кут HAL у градусах.`,`W trójkącie ABC kąty B i C mają odpowiednio ${a}° i ${b}°. Z wierzchołka A poprowadzono wysokość AH i dwusieczną AL. Oblicz kąt HAL w stopniach.`);v=Math.abs(a-b)/2;s=steps(`\\angle BAH=${90-a}^\\circ`,`\\angle BAL=\\frac{180-${a}-${b}}2=${(180-a-b)/2}^\\circ`,`\\angle HAL=\\left|${90-a}-${(180-a-b)/2}\\right|=${v}^\\circ`);}}
+if(key==='ua-curriculum:tangent'){
+ if(k===1){a=n(1,89);q=t(`З точки P проведено дотичну PT до кола з центром O, T — точка дотику. Кут TOP дорівнює ${a}°. Знайди кут OPT у градусах.`,`Z punktu P poprowadzono styczną PT do okręgu o środku O, T jest punktem styczności. Kąt TOP ma ${a}°. Oblicz kąt OPT w stopniach.`);v=90-a;s=steps(`OT\\perp PT`,`90-${a}=${v}`);}
+ else if(k===2){q=t(`З точки P проведено дотичні PA і PB до одного кола. PA = ${a} см. Знайди PB у сантиметрах.`,`Z punktu P poprowadzono styczne PA i PB do jednego okręgu. PA = ${a} cm. Oblicz PB w centymetrach.`);v=a;s=steps(`PB=PA=${v}`);}
+ else if(k===3){b=n(1,2*a-1);q=t(`З точки P проведено дотичні PA і PB до кола, A і B — точки дотику. Периметр трикутника PAB дорівнює ${2*a+b} см, AB = ${b} см. Знайди PA у сантиметрах.`,`Z punktu P poprowadzono styczne PA i PB do okręgu, A i B to punkty styczności. Obwód trójkąta PAB wynosi ${2*a+b} cm, AB = ${b} cm. Oblicz PA w centymetrach.`);v=a;s=steps(`PA=PB`,`2PA+${b}=${2*a+b}`,`PA=${v}`);}
+ else{a=n(2,8);c=n(2,Math.floor(145/a));b=n(1,Math.min(20,179-a*c));let e=180-a*c-b;q=t(`З точки P проведено дотичні PA і PB до кола з центром O. Градусна міра кута AOB дорівнює ${M(fmt(a,b))}, а кута APB — ${e}°. Знайди x.`,`Z punktu P poprowadzono styczne PA i PB do okręgu o środku O. Miara kąta AOB w stopniach to ${M(fmt(a,b))}, a kąta APB — ${e}°. Wyznacz x.`);v=c;s=steps(`\\angle OAP=\\angle OBP=90^\\circ`,`${fmt(a,b)}+${e}=180`,`${a}x=${a*c}`,`x=${v}`);}}
+if(key==='ua-curriculum:construction'){
+ if(k===1){q=t(`Серединний перпендикуляр до відрізка AB перетинає його в точці M. AB = ${2*a} см. Знайди AM у сантиметрах.`,`Symetralna odcinka AB przecina go w punkcie M. AB = ${2*a} cm. Oblicz AM w centymetrach.`);v=a;s=steps(`AM=\\frac{${2*a}}2=${v}`);}
+ else if(k===2){q=t(`Точка P лежить на серединному перпендикулярі до відрізка AB. PA = ${a} см. Знайди суму PA і PB у сантиметрах.`,`Punkt P leży na symetralnej odcinka AB. PA = ${a} cm. Oblicz sumę PA i PB w centymetrach.`);v=2*a;s=steps(`PB=PA=${a}`,`${a}+${a}=${v}`);}
+ else if(k===3){b=n(1,2*a-1);q=t(`Точка P не лежить на прямій AB, але лежить на серединному перпендикулярі до AB. Периметр трикутника PAB дорівнює ${2*a+b} см, AB = ${b} см. Знайди PB у сантиметрах.`,`Punkt P nie leży na prostej AB, lecz leży na symetralnej AB. Obwód trójkąta PAB wynosi ${2*a+b} cm, AB = ${b} cm. Oblicz PB w centymetrach.`);v=a;s=steps(`PA=PB`,`2PB=${2*a+b}-${b}`,`PB=${v}`);}
+ else{a=n(3,15);b=n(1,a-1);c=n(2,30);let d=n(1,20),e=(a-b)*c+d;q=t(`Точка P лежить на серединному перпендикулярі до AB. Довжини PA і PB у сантиметрах дорівнюють відповідно ${M(fmt(a,d))} та ${M(fmt(b,e))}. Знайди x.`,`Punkt P leży na symetralnej AB. Długości PA i PB w centymetrach to odpowiednio ${M(fmt(a,d))} oraz ${M(fmt(b,e))}. Wyznacz x.`);v=c;s=steps(`PA=PB`,`${fmt(a,d)}=${fmt(b,e)}`,`${a-b}x=${e-d}`,`x=${v}`);}}
+if(key==='ua-curriculum:centers'){
+ if(k===1){q=t(`Навколо трикутника ABC описано коло з центром O. Діаметр кола дорівнює ${2*a} см. Знайди OA у сантиметрах.`,`Na trójkącie ABC opisano okrąg o środku O. Średnica wynosi ${2*a} cm. Oblicz OA w centymetrach.`);v=a;s=steps(`OA=\\frac{${2*a}}2=${v}`);}
+ else if(k===2){b=n(1,2*a-1);q=t(`O — центр кола, описаного навколо трикутника ABC; точки O, A, B не лежать на одній прямій. Периметр трикутника OAB дорівнює ${2*a+b} см, AB = ${b} см. Знайди радіус кола у сантиметрах.`,`O jest środkiem okręgu opisanego na trójkącie ABC; punkty O, A, B nie są współliniowe. Obwód trójkąta OAB wynosi ${2*a+b} cm, AB = ${b} cm. Oblicz promień w centymetrach.`);v=a;s=steps(`OA=OB=R`,`2R=${2*a+b}-${b}`,`R=${v}`);}
+ else if(k===3){a=n(1,89);q=t(`I — центр вписаного кола трикутника ABC. Кут A дорівнює ${2*a}°. Знайди кут BIC у градусах.`,`I jest środkiem okręgu wpisanego w trójkąt ABC. Kąt A ma ${2*a}°. Oblicz kąt BIC w stopniach.`);v=90+a;s=steps(`\\angle IBC+\\angle ICB=\\frac{180-${2*a}}2=${90-a}^\\circ`,`\\angle BIC=180-${90-a}=${v}^\\circ`);}
+ else{a=n(3,85);b=n(1,89-a);q=t(`I — центр вписаного кола трикутника ABC. Кут BIC дорівнює ${180-a}°. Кут B більший за кут C на ${2*b}°. Знайди кут B у градусах.`,`I jest środkiem okręgu wpisanego w trójkąt ABC. Kąt BIC ma ${180-a}°. Kąt B jest większy od C o ${2*b}°. Oblicz kąt B w stopniach.`);if(b>=a){b=n(1,a-1);q=t(`I — центр вписаного кола трикутника ABC. Кут BIC дорівнює ${180-a}°. Кут B більший за кут C на ${2*b}°. Знайди кут B у градусах.`,`I jest środkiem okręgu wpisanego w trójkąt ABC. Kąt BIC ma ${180-a}°. Kąt B jest większy od C o ${2*b}°. Oblicz kąt B w stopniach.`);}v=a+b;s=steps(`\\angle B+\\angle C=2(180-${180-a})=${2*a}^\\circ`,`x+(x-${2*b})=${2*a}`,`x=${v}`);}}
+return out(q,v,s,String(v));});
+
+// V639 — square and cube roots, rationality and rationalization.
+const authored639=new Set('roots8:0 roots8:1 roots8:2 roots8:3 roots8:4 roots8:5 pl-curriculum:roots'.split(' '));
+const hint639=(key,t)=>({'roots8:0':t('Арифметичний квадратний корінь невід’ємний; корінь із квадрата дорівнює модулю.','Pierwiastek kwadratowy jest nieujemny; pierwiastek z kwadratu to wartość bezwzględna.'),'roots8:1':t('Корінь із натурального числа раціональний тоді й лише тоді, коли це число — повний квадрат. Спрощуй кожен вираз окремо.','Pierwiastek z liczby naturalnej jest wymierny wtedy i tylko wtedy, gdy jest ona pełnym kwadratem. Uprość każde wyrażenie osobno.'),'roots8:2':t('Для невід’ємних підкореневих виразів застосуй властивості добутку і частки. Не забувай про модуль.','Dla nieujemnych liczb podpierwiastkowych zastosuj wzory na iloczyn i iloraz. Pamiętaj o wartości bezwzględnej.'),'roots8:3':t('Виділи повний квадрат під коренем, потім зведи подібні радикали.','Wyłącz pełny kwadrat przed pierwiastek, a następnie zredukuj wyrazy podobne.'),'roots8:4':t('Додатний множник внеси під корінь у квадраті; мінус залиш перед коренем.','Dodatni czynnik wprowadź pod pierwiastek po podniesieniu do kwadratu; minus pozostaw przed pierwiastkiem.'),'roots8:5':t('Домнож чисельник і знаменник на корінь або на спряжений вираз.','Pomnóż licznik i mianownik przez pierwiastek lub wyrażenie sprzężone.'),'pl-curriculum:roots':t('Квадратний корінь невід’ємний, кубічний корінь з від’ємного числа від’ємний.','Pierwiastek kwadratowy jest nieujemny, a sześcienny z liczby ujemnej jest ujemny.')})[key];
+tier([...authored639].join(' '),({n,k,t,key})=>{let a=n(2,20),b=n(2,20),c=n(2,15),d=[2,3,5,6,7,10,11,13][n(0,7)],q,v,s;const M=tx558,R=x=>`\\sqrt{${x}}`,C=x=>`\\sqrt[3]{${x}}`,F=(x,y)=>`\\frac{${x}}{${y}}`,steps=(...xs)=>M('\\begin{gathered}'+xs.join('\\\\')+'\\end{gathered}'),calc=e=>t(`Обчисли ${M(e)}.`,`Oblicz ${M(e)}.`),find=e=>t(`Знайди m, якщо ${M(e)}.`,`Wyznacz m, jeśli ${M(e)}.`),sq=x=>x*x,cube=x=>x*x*x;
+if(key==='roots8:0'){
+ if(k===1){a=n(2,110);q=calc(R(sq(a)));v=a;s=steps(`${R(sq(a))}=${a}`,`${a}^2=${sq(a)}`);}
+ else if(k===2){q=calc(`${R(sq(a))}-${R(sq(b))}`);v=a-b;s=steps(`${a}-${b}=${v}`);}
+ else if(k===3){b=a+n(1,20);q=calc(R(`(${a}-${b})^2`));v=b-a;s=steps(`${R(`(${a}-${b})^2`)}=|${a}-${b}|`,`|${a-b}|=${v}`);}
+ else{if(a===b)b+=1;q=calc(`${R(`${a}^2+2\\cdot${a}\\cdot${b}+${b}^2`)}-${R(`(${a}-${b})^2`)}`);v=a+b-Math.abs(a-b);s=steps(`${R(`(${a}+${b})^2`)}-|${a}-${b}|`,`${a+b}-${Math.abs(a-b)}=${v}`);}}
+if(key==='roots8:1'){
+ const isSq=x=>Number.isInteger(Math.sqrt(x)),rad=()=>n(0,1)?sq(n(2,40)):n(2,160)*d;
+ if(k===1){a=rad();q=t(`Чи є ${M(R(a))} раціональним числом? 1 — так, 0 — ні.`,`Czy ${M(R(a))} jest liczbą wymierną? 1 — tak, 0 — nie.`);v=+isSq(a);s=v?steps(`${R(a)}=${Math.sqrt(a)}`):steps(`${Math.floor(Math.sqrt(a))}^2<${a}<${Math.ceil(Math.sqrt(a))}^2`,`${R(a)}\\notin\\mathbb Q`);}
+ else if(k===2){let xs=[rad(),rad(),rad()];q=t(`Скільки серед чисел ${xs.map(x=>M(R(x))).join(', ')} раціональних?`,`Ile spośród liczb ${xs.map(x=>M(R(x))).join(', ')} jest wymiernych?`);v=xs.filter(isSq).length;s=steps(...xs.map(x=>isSq(x)?`${R(x)}=${Math.sqrt(x)}\\in\\mathbb Q`:`${Math.floor(Math.sqrt(x))}^2<${x}<${Math.ceil(Math.sqrt(x))}^2`),`N=${v}`);}
+ else if(k===3){a=n(2,35);b=sq(a)+n(1,2*a);q=t(`Знайди найбільше ціле число, яке менше за ${M(R(b))}.`,`Podaj największą liczbę całkowitą mniejszą od ${M(R(b))}.`);v=a;s=steps(`${sq(a)}<${b}<${sq(a+1)}`,`${a}<${R(b)}<${a+1}`,`m=${v}`);}
+ else{b=n(0,1)?a:n(2,20);let e=n(0,1)?d:[2,3,5,6,7,10,11,13].filter(x=>x!==d)[n(0,6)],z=rad();let xs=[`${R(sq(a)*d)}-${b}${R(d)}`,`${R(d)}\\cdot${R(e)}`,R(z)];v=+(a===b)+isSq(d*e)+isSq(z);q=t(`Скільки серед чисел ${xs.map(M).join(', ')} раціональних?`,`Ile spośród liczb ${xs.map(M).join(', ')} jest wymiernych?`);s=steps(`${xs[0]}=${a-b===0?'0':`${a-b}${R(d)}`}`,`${xs[1]}=${R(d*e)}`,isSq(z)?`${R(z)}=${Math.sqrt(z)}`:`${Math.floor(Math.sqrt(z))}^2<${z}<${Math.ceil(Math.sqrt(z))}^2`,`N=${v}`);}}
+if(key==='roots8:2'){
+ if(k===1){q=calc(R(`${sq(a)}\\cdot${sq(b)}`));v=a*b;s=steps(`${R(sq(a))}\\cdot${R(sq(b))}`,`${a}\\cdot${b}=${v}`);}
+ else if(k===2){q=calc(R(F(sq(a*b),sq(b))));v=a;s=steps(`${F(R(sq(a*b)),R(sq(b)))}`,`${F(a*b,b)}=${v}`);}
+ else if(k===3){if(b===c)c+=1;q=calc(`${R(`(-${a})^2`)}-${R(`(${b}-${c})^2`)}`);v=a-Math.abs(b-c);s=steps(`|-${a}|-|${b}-${c}|`,`${a}-${Math.abs(b-c)}=${v}`);}
+ else{if(a===b)b+=1;q=calc(`${R(`(${a}+${b})^2`)}+${F(R(sq(c)*d),R(d))}-${R(`(${a}-${b})^2`)}`);v=a+b+c-Math.abs(a-b);s=steps(`${a+b}+${R(sq(c))}-|${a}-${b}|`,`${a+b}+${c}-${Math.abs(a-b)}=${v}`);}}
+if(key==='roots8:3'){
+ if(k===1){q=find(`${R(sq(a)*d)}=m${R(d)}`);v=a;s=steps(`${R(`${sq(a)}\\cdot${d}`)}=${a}${R(d)}`,`m=${v}`);}
+ else if(k===2){q=find(`${R(sq(a)*d)}+${R(sq(b)*d)}=m${R(d)}`);v=a+b;s=steps(`${a}${R(d)}+${b}${R(d)}=${v}${R(d)}`,`m=${v}`);}
+ else if(k===3){if(a===b)b+=1;q=find(`${R(sq(a)*d)}-${R(sq(b)*d)}=m${R(d)}`);v=a-b;s=steps(`${a}${R(d)}-${b}${R(d)}=(${a}-${b})${R(d)}`,`m=${v}`);}
+ else{q=find(`2${R(sq(a)*d)}-3${R(sq(b)*d)}+${R(sq(c)*d)}=m${R(d)}`);v=2*a-3*b+c;s=steps(`${2*a}${R(d)}-${3*b}${R(d)}+${c}${R(d)}`,`m=${2*a}-${3*b}+${c}=${v}`);}}
+if(key==='roots8:4'){
+ if(k===1){q=find(`${a}${R(d)}=${R('m')}`);v=sq(a)*d;s=steps(`${R(`${a}^2\\cdot${d}`)}=${R(v)}`,`m=${v}`);}
+ else if(k===2){q=find(`-${a}${R(d)}=-${R('m')}`);v=sq(a)*d;s=steps(`-${R(`${a}^2\\cdot${d}`)}=-${R(v)}`,`m=${v}`);}
+ else if(k===3){q=find(`${F(a,b)}${R(sq(b)*d)}=${R('m')}`);v=sq(a)*d;s=steps(`${F(a,b)}\\cdot${b}${R(d)}=${a}${R(d)}`,`m=${a}^2\\cdot${d}=${v}`);}
+ else{c=n(1,a-1);q=find(`${F(a,b)}${R(sq(b)*d)}-${c}${R(d)}=${R('m')}`);v=sq(a-c)*d;s=steps(`${a}${R(d)}-${c}${R(d)}=${a-c}${R(d)}`,`m=(${a}-${c})^2\\cdot${d}=${v}`);}}
+if(key==='roots8:5'){
+ if(k===1){d=n(2,150);if(Number.isInteger(Math.sqrt(d)))d+=1;q=find(`${F(1,R(d))}=${F(R(d),'m')}`);v=d;s=steps(`${F(1,R(d))}\\cdot${F(R(d),R(d))}=${F(R(d),d)}`,`m=${v}`);}
+ else if(k===2){q=find(`${F(a,`${a*b}${R(d)}`)}=${F(R(d),'m')}`);v=b*d;s=steps(`${F(1,`${b}${R(d)}`)}\\cdot${F(R(d),R(d))}`,`${F(R(d),v)}`,`m=${v}`);}
+ else if(k===3){a=n(4,20);q=find(`${F(1,`${a}+${R(d)}`)}=${F(`${a}-${R(d)}`,'m')}`);v=sq(a)-d;s=steps(`${F(1,`${a}+${R(d)}`)}\\cdot${F(`${a}-${R(d)}`,`${a}-${R(d)}`)}`,`m=${a}^2-${d}=${v}`);}
+ else{b=n(4,16);let e=sq(b)-d;q=t(`Після раціоналізації знаменника ${M(`${F(a,`${b}-${R(d)}`)}=${F(`m+n${R(d)}`,e)}`)}, де m і n — цілі числа. Знайди m+n.`,`Po usunięciu niewymierności z mianownika ${M(`${F(a,`${b}-${R(d)}`)}=${F(`m+n${R(d)}`,e)}`)}, gdzie m i n są całkowite. Oblicz m+n.`);v=a*b+a;s=steps(`${F(a,`${b}-${R(d)}`)}\\cdot${F(`${b}+${R(d)}`,`${b}+${R(d)}`)}`,`${F(`${a*b}+${a}${R(d)}`,e)}`,`m+n=${a*b}+${a}=${v}`);}}
+if(key==='pl-curriculum:roots'){
+ if(k===1){a=n(2,110);q=calc(R(sq(a)));v=a;s=steps(`${a}^2=${sq(a)}`,`${R(sq(a))}=${v}`);}
+ else if(k===2){a=n(2,105);q=calc(C(-cube(a)));v=-a;s=steps(`(-${a})^3=${-cube(a)}`,`${C(-cube(a))}=${v}`);}
+ else if(k===3){q=calc(C(`(${cube(a)})\\cdot(${ -cube(b)})`));v=-a*b;s=steps(`${C(cube(a))}\\cdot${C(-cube(b))}`,`${a}\\cdot(-${b})=${v}`);}
+ else{q=calc(`${F(R(sq(a)*d),R(d))}+${C(-cube(b))}`);v=a-b;s=steps(`${R(sq(a))}-${b}`,`${a}-${b}=${v}`);}}
+return out(q,v,s,String(v));});
+
+// V640 — rational expressions, inverse Vieta, integer exponents and scientific notation.
+const authored640=new Set('rational8:2 rational8:3 rational8:4 vieta8:1 vieta8:3 ua-curriculum:integerpower ua-curriculum:scientific pl-curriculum:scientific'.split(' '));
+const hint640=(key,t)=>({'rational8:2':t('Розклади знаменники на множники, запиши ОДЗ і знайди додатковий множник.','Rozłóż mianowniki na czynniki, określ dziedzinę i znajdź czynnik rozszerzający.'),'rational8:3':t('Знайди спільний знаменник, додай або відніми чисельники, скороти і підстав значення.','Znajdź wspólny mianownik, dodaj lub odejmij liczniki, skróć i podstaw wartość.'),'rational8:4':t('При діленні поміняй місцями чисельник і знаменник другого дробу; зберігай усі обмеження.','Przy dzieleniu odwróć drugi ułamek; zachowaj wszystkie ograniczenia.'),'vieta8:1':t('Для зведеного рівняння сума коренів дорівнює мінус коефіцієнту при x, добуток — вільному члену.','W równaniu monicznym suma pierwiastków jest przeciwna do współczynnika przy x, iloczyn to wyraz wolny.'),'vieta8:3':t('Знайди корені тричлена і скористайся формулою розкладання.','Znajdź pierwiastki trójmianu i zastosuj rozkład na czynniki.'),'ua-curriculum:integerpower':t('Від’ємний показник означає обернене число. При діленні степенів однакової основи віднімай показники.','Ujemny wykładnik oznacza odwrotność. Przy dzieleniu potęg o tej samej podstawie odejmij wykładniki.'),'ua-curriculum:scientific':t('Після дій запиши число як a·10ⁿ, де 1≤a<10.','Po wykonaniu działań zapisz liczbę jako a·10ⁿ, gdzie 1≤a<10.'),'pl-curriculum:scientific':t('Після дій запиши число як a·10ⁿ, де 1≤a<10.','Po wykonaniu działań zapisz liczbę jako a·10ⁿ, gdzie 1≤a<10.')})[key];
+tier([...authored640].join(' '),({n,k,t,key})=>{let a=n(2,18),b=n(2,18),c=n(1,12),z=n(1,12),q,v,s;const M=tx558,F=(u,d)=>`\\frac{${u}}{${d}}`,steps=(...xs)=>M('\\begin{gathered}'+xs.join('\\\\')+'\\end{gathered}'),lin=h=>h===0?'x':`(x${h<0?h:'+'+h})`,fac=h=>lin(-h),term=(h,p='')=>h===0?'':`${h<0?h:'+'+h}${p}`,R=(u,d)=>frac(u,d),FM=(u,d)=>{let r=R(u,d);return r.includes('/')?F(...r.split('/')):r},neq=(...xs)=>`x\\ne ${[...new Set(xs)].join(',')}`,power=(u,e)=>`${u}^{${e}}`,given=(expr)=>t(`Обчисли ${M(expr)}.`,`Oblicz ${M(expr)}.`),at=(expr)=>t(`Спрости ${M(expr)}. Обчисли значення при ${M('x='+z)}.`,`Uprość ${M(expr)}. Oblicz wartość dla ${M('x='+z)}.`);
+if(key==='rational8:2'){
+ let first,second,den,num,dom,check;
+ if(b===a)b+=1;
+ if(k===1){first=F(c,lin(a));second=F(1,lin(b));den=lin(a)+lin(b);num=`${c}${lin(b)}`;v=c*(z+b);dom=neq(-a,-b);}
+ else if(k===2){first=F(c,`${a}x`);second=F(1,`${a*b}x^2`);den=`${a*b}x^2`;num=`${c*b}x`;v=c*b*z;dom=neq(0);}
+ else if(k===3){first=F(c,lin(a));second=F(1,`x^2-${a*a}`);den=`x^2-${a*a}`;num=`${c}${lin(-a)}`;if(z===a)z+=1;v=c*(z-a);dom=neq(-a,a);}
+ else{first=F(`x+${c}`,lin(a)+lin(b));second=F(1,lin(b)+lin(a+1));if(b===a+1){b+=1;first=F(`x+${c}`,lin(a)+lin(b));second=F(1,lin(b)+lin(a+1));}den=lin(a)+lin(b)+lin(a+1);num=lin(c)+lin(a+1);v=(z+c)*(z+a+1);dom=neq(-a,-b,-a-1);}
+ q=t(`Зведи дроби ${M(first)} та ${M(second)} до спільного знаменника ${M(den)} (не скорочуй після зведення). Знайди чисельник першого дробу при ${M('x='+z)}.`,`Sprowadź ułamki ${M(first)} i ${M(second)} do wspólnego mianownika ${M(den)} (nie skracaj po rozszerzeniu). Oblicz licznik pierwszego ułamka dla ${M('x='+z)}.`);s=steps(dom,`${first}=${F(num,den)}`,`N(${z})=${v}`);}
+if(key==='rational8:3'){
+ let e,dom,mid,u,d;if(b===a)b+=1;
+ if(k===1){e=`${F(a,lin(c))}+${F(b,lin(c))}`;dom=neq(-c);mid=F(a+b,lin(c));u=a+b;d=z+c;}
+ else if(k===2){e=`${F(a,lin(c))}-${F(b,lin(c+1))}`;dom=neq(-c,-c-1);mid=F(`${a}${lin(c+1)}-${b}${lin(c)}`,lin(c)+lin(c+1));u=a*(z+c+1)-b*(z+c);d=(z+c)*(z+c+1);}
+ else if(k===3){if(z===c)z+=1;e=`${F(a,lin(-c))}+${F(b,lin(c))}`;dom=neq(c,-c);mid=F(`${a}${lin(c)}+${b}${lin(-c)}`,`x^2-${c*c}`);u=a*(z+c)+b*(z-c);d=z*z-c*c;}
+ else{if(z===c)z+=1;e=`${F(a,lin(-c))}-${F(b,lin(c))}+${F(a+b,`x^2-${c*c}`)}`;dom=neq(c,-c);mid=F(`${a}${lin(c)}-${b}${lin(-c)}+${a+b}`,`x^2-${c*c}`);u=a*(z+c)-b*(z-c)+a+b;d=z*z-c*c;}
+ q=at(e);v=R(u,d);s=steps(dom,mid,`${F(u,d)}=${FM(u,d)}`);}
+if(key==='rational8:4'){
+ let e,dom,mid,u,d;if(b===a)b+=1;
+ if(k===1){e=`${F(a+'x',b)}\\cdot${F(b,'x^2')}`;dom=neq(0);mid=F(a,'x');u=a;d=z;}
+ else if(k===2){e=`${F(a+'x',lin(c))}:${F(b+'x',lin(c))}`;dom=neq(0,-c);mid=`${F(a+'x',lin(c))}\\cdot${F(lin(c),b+'x')}=${F(a,b)}`;u=a;d=b;}
+ else if(k===3){if(z===c)z+=1;e=`${F(`x^2-${c*c}`,lin(a))}\\cdot${F(b,lin(-c))}`;dom=neq(-a,c);mid=F(`${b}${lin(c)}`,lin(a));u=b*(z+c);d=z+a;}
+ else{if(z===c)z+=1;e=`${F(`x^2-${c*c}`,lin(a))}:${F(lin(-c),`${b}${lin(a)}`)}`;dom=neq(-a,c);mid=`${F(lin(-c)+lin(c),lin(a))}\\cdot${F(`${b}${lin(a)}`,lin(-c))}=${b}${lin(c)}`;u=b*(z+c);d=1;}
+ q=at(e);v=R(u,d);s=steps(dom,mid,`${F(u,d)}=${FM(u,d)}`);}
+if(key==='vieta8:1'){
+ let r=n(1,25),h=n(1,25);if(k>=2)r=-r;if(k===3)h=-h;if(k===4){r=n(-20,20);h=r+n(1,12);}let p=-(r+h),w=r*h,poly=`x^2${term(p,'x')}${term(w)}`;
+ if(k===1){q=t(`Склади зведене квадратне рівняння з коренями ${M(r+';'+h)}. Знайди вільний член.`,`Ułóż równanie kwadratowe moniczne o pierwiastkach ${M(r+';'+h)}. Podaj wyraz wolny.`);v=w;}
+ else if(k===2){q=t(`Склади зведене квадратне рівняння з коренями ${M(r+';'+h)}. Знайди коефіцієнт при x.`,`Ułóż równanie kwadratowe moniczne o pierwiastkach ${M(r+';'+h)}. Podaj współczynnik przy x.`);v=p;}
+ else if(k===3){q=t(`Зведене квадратне рівняння має корені ${M(r+';'+h)}. Знайди значення його лівої частини при ${M('x='+z)}.`,`Równanie kwadratowe moniczne ma pierwiastki ${M(r+';'+h)}. Oblicz wartość lewej strony dla ${M('x='+z)}.`);v=(z-r)*(z-h);}
+ else{let m=n(2,8);q=t(`Квадратне рівняння зі старшим коефіцієнтом ${M(String(m))} має корені ${M(r+';'+h)}. Знайди суму двох інших коефіцієнтів.`,`Równanie kwadratowe o współczynniku wiodącym ${M(String(m))} ma pierwiastki ${M(r+';'+h)}. Oblicz sumę dwóch pozostałych współczynników.`);v=m*(p+w);s=steps(`${m}${fac(r)}${fac(h)}`,`${m}x^2${term(m*p,'x')}${term(m*w)}`,`${m*p}+(${m*w})=${v}`);}
+ if(!s)s=steps(`p=-(${r}+(${h}))=${p}`,`q=${r}\\cdot(${h})=${w}`,`${poly}=0`,...(k===3?[`P(${z})=${v}`]:[]));}
+if(key==='vieta8:3'){
+ let r=n(1,30),h=n(1,30),m=1;if(k===2)r=-r;if(k===3){r=n(-15,15);h=r;}if(k===4){r=-r;m=n(2,8);}let p=-m*(r+h),w=m*r*h,poly=`${m===1?'':m}x^2${term(p,'x')}${term(w)}`;
+ if(k===1){q=t(`Розклади тричлен ${M(poly)} на лінійні множники. Знайди більший корінь (якщо корені рівні, запиши спільний).`,`Rozłóż trójmian ${M(poly)} na czynniki liniowe. Podaj większy pierwiastek (przy równych podaj wspólny).`);v=Math.max(r,h);}
+ else if(k===2){q=t(`Розклади тричлен ${M(poly)} на множники. Знайди менший корінь.`,`Rozłóż trójmian ${M(poly)} na czynniki. Podaj mniejszy pierwiastek.`);v=Math.min(r,h);}
+ else if(k===3){q=t(`Розклади тричлен ${M(poly)} на множники. Обчисли значення при ${M('x='+z)}.`,`Rozłóż trójmian ${M(poly)} na czynniki. Oblicz wartość dla ${M('x='+z)}.`);v=(z-r)**2;}
+ else{q=t(`Розклади тричлен ${M(poly)} на лінійні множники. Знайди різницю більшого і меншого коренів.`,`Rozłóż trójmian ${M(poly)} na czynniki liniowe. Oblicz różnicę większego i mniejszego pierwiastka.`);v=Math.abs(r-h);}
+ s=steps(`x_1+x_2=${r+h},\\quad x_1x_2=${r*h}`,`${poly}=${m===1?'':m}${fac(r)}${fac(h)}`,`x_1=${r},\\quad x_2=${h}`,...(k===3?[`P(${z})=${v}`]:[]));}
+if(key==='ua-curriculum:integerpower'){
+ let e,u,d,mid;a=n(2,12);b=n(1,9);c=n(1,8);
+ if(k===1){a=n(2,24);b=n(1,4);e=power(a,-b);u=1;d=a**b;mid=F(1,power(a,b));}
+ else if(k===2){e=`${power(a,-b)}\\cdot${power(a,c)}`;let p=c-b;u=a**Math.max(p,0);d=a**Math.max(-p,0);mid=power(a,p);}
+ else if(k===3){a=n(2,10);b=n(1,5);c=n(1,5);e=`${F(power(a,-b),power(a,-c))}`;let p=c-b;u=a**Math.max(p,0);d=a**Math.max(-p,0);mid=power(a,p);}
+ else{a=n(2,6);b=n(1,4);c=n(1,4);let h=n(1,5),p=b*h-c;e=`${power('('+power(a,-b)+')',-h)}\\cdot${power(a,-c)}`;if(p>12){h=2;p=b*h-c;e=`${power('('+power(a,-b)+')',-h)}\\cdot${power(a,-c)}`;}u=a**Math.max(p,0);d=a**Math.max(-p,0);mid=power(a,p);}
+ q=given(e);v=R(u,d);s=steps(`${e}=${mid}`,FM(u,d));}
+if(key.endsWith(':scientific')){
+ let A=n(10,99),B=n(10,99),p=n(2,9),h=n(1,8),e,coef,expo;const dec=j=>`${Math.floor(j/10)}{,}${j%10}`,sc=(j,k)=>`${dec(j)}\\cdot10^{${k}}`,plain=(j,k)=>{let str=String(j);let pos=1+k;if(pos<=0)return '0{,}'+'0'.repeat(-pos)+str;if(pos>=str.length)return str+'0'.repeat(pos-str.length);return str.slice(0,pos)+'{,}'+str.slice(pos);};
+ if(k===1){e=plain(A,p);coef=A/10;expo=p;}
+ else if(k===2){e=plain(A,-p);coef=A/10;expo=-p;}
+ else if(k===3){e=`(${sc(A,p)})\\cdot(${sc(B,-h)})`;coef=A*B/100;expo=p-h;}
+ else{e=F(sc(A,-p),sc(B,h));coef=A/B;expo=-p-h;}
+ let shift=coef>=10?1:coef<1?-1:0;v=expo+shift;
+ q=t(`Запиши число ${M(e)} у стандартному вигляді ${M('a\\cdot10^n')}, де ${M('1\\le a<10')}. Знайди n.`,`Zapisz liczbę ${M(e)} w notacji wykładniczej ${M('a\\cdot10^n')}, gdzie ${M('1\\le a<10')}. Podaj n.`);
+ if(k<=2)s=steps(`${e}=${sc(A,expo)}`,`n=${v}`);else if(k===3)s=steps(`(${dec(A)}\\cdot${dec(B)})\\cdot10^{${expo}}`,`n=${expo}${term(shift)}=${v}`);else s=steps(`${F(dec(A),dec(B))}\\cdot10^{${expo}}`,`n=${expo}${term(shift)}=${v}`);}
+return out(q,v,s,String(v));});
+
+// V641 — plane geometry: areas, proportional segments, midlines and circles.
+const authored641=new Set('areas8:0 areas8:1 areas8:2 areas8:3 areas8:4 similarity8:6 ua-curriculum:midline ua-curriculum:inscribed ua-curriculum:cyclic ua-curriculum:metric'.split(' '));
+const hint641=(key,t)=>({
+'areas8:0':t('Використай площу ab та периметр 2(a+b).','Użyj pola ab i obwodu 2(a+b).'),
+'areas8:1':t('Площа — добуток основи та відповідної висоти.','Pole to iloczyn podstawy i odpowiadającej jej wysokości.'),
+'areas8:2':t('Площа — половина добутку основи та висоти.','Pole to połowa iloczynu podstawy i wysokości.'),
+'areas8:3':t('Площа ромба — половина добутку діагоналей або добуток сторони та висоти.','Pole rombu to połowa iloczynu przekątnych lub iloczyn boku i wysokości.'),
+'areas8:4':t('Помнож півсуму основ на висоту.','Pomnóż połowę sumy podstaw przez wysokość.'),
+'similarity8:6':t('Відрізки на січних пропорційні.','Odcinki na siecznych są proporcjonalne.'),
+'ua-curriculum:midline':t('Середня лінія дорівнює половині паралельної сторони.','Odcinek środkowy ma połowę długości równoległego boku.'),
+'ua-curriculum:inscribed':t('Вписаний кут дорівнює половині градусної міри дуги, яка не містить його вершини.','Kąt wpisany jest połową miary łuku niezawierającego jego wierzchołka.'),
+'ua-curriculum:cyclic':t('Протилежні кути вписаного чотирикутника дають 180°, а в описаному суми протилежних сторін рівні.','Przeciwległe kąty czworokąta wpisanego sumują się do 180°, a w opisanym sumy przeciwległych boków są równe.'),
+'ua-curriculum:metric':t('Для проєкцій p і q на гіпотенузу: h²=pq, a²=(p+q)p.','Dla rzutów p i q na przeciwprostokątną: h²=pq, a²=(p+q)p.')})[key];
+tier([...authored641].join(' '),({n,k,t,key})=>{let a=n(3,25),b=n(2,20),c=n(2,18),q,v,s;const M=tx558,F=(u,d)=>`\\frac{${u}}{${d}}`,steps=(...xs)=>M('\\begin{gathered}'+xs.join('\\\\')+'\\end{gathered}'),R=(u,d)=>frac(u,d),fm=(u,d)=>{let r=R(u,d);return r.includes('/')?F(...r.split('/')):r};
+if(key==='areas8:0'){
+ if(k===1){q=t(`Сторони прямокутника ${a} і ${b} см. Знайди площу в квадратних сантиметрах.`,`Boki prostokąta mają ${a} i ${b} cm. Oblicz pole w centymetrach kwadratowych.`);v=a*b;s=steps(`S=ab`, `S=${a}\\cdot${b}=${v}`);}
+ else if(k===2){q=t(`Площа прямокутника ${a*b} квадратних сантиметрів, одна сторона ${a} см. Знайди іншу сторону в сантиметрах.`,`Pole prostokąta wynosi ${a*b} centymetrów kwadratowych, jeden bok ma ${a} cm. Oblicz drugi bok w centymetrach.`);v=b;s=steps(`b=S:a`, `b=${a*b}:${a}=${v}`);}
+ else if(k===3){q=t(`Периметр прямокутника ${2*(a+b)} см, одна сторона ${a} см. Знайди площу в квадратних сантиметрах.`,`Obwód prostokąta wynosi ${2*(a+b)} cm, jeden bok ma ${a} cm. Oblicz pole w centymetrach kwadratowych.`);v=a*b;s=steps(`b=${2*(a+b)}:2-${a}=${b}`, `S=${a}\\cdot${b}=${v}`);}
+ else{q=t(`Довжина прямокутника на ${c} см більша за ширину, периметр ${2*(2*a+c)} см. Знайди площу в квадратних сантиметрах.`,`Długość prostokąta jest o ${c} cm większa od szerokości, obwód wynosi ${2*(2*a+c)} cm. Oblicz pole w centymetrach kwadratowych.`);v=a*(a+c);s=steps(`x+x+${c}=${2*a+c}`,`x=${a}`,`S=${a}\\cdot${a+c}=${v}`);}}
+if(key==='areas8:1'){
+ if(k===1){q=t(`Основа паралелограма ${a} см, відповідна висота ${b} см. Знайди площу.`,`Podstawa równoległoboku ma ${a} cm, odpowiadająca wysokość ${b} cm. Oblicz pole.`);v=a*b;s=steps('S=ah',`S=${a}\\cdot${b}=${v}`);}
+ else if(k===2){q=t(`Площа паралелограма ${a*b} квадратних сантиметрів, основа ${a} см. Знайди висоту.`,`Pole równoległoboku wynosi ${a*b} centymetrów kwadratowych, podstawa ma ${a} cm. Oblicz wysokość.`);v=b;s=steps(`h=S:a`, `h=${a*b}:${a}=${v}`);}
+ else if(k===3){q=t(`Сторони паралелограма ${2*a} і ${a+b} см. Висота до першої сторони ${b} см. Знайди висоту до другої сторони.`,`Boki równoległoboku mają ${2*a} i ${a+b} cm. Wysokość do pierwszego boku ma ${b} cm. Oblicz wysokość do drugiego boku.`);v=R(2*a*b,a+b);s=steps(`S=${2*a}\\cdot${b}=${2*a*b}`,`h=${F(2*a*b,a+b)}=${fm(2*a*b,a+b)}`);}
+ else{q=t(`Периметр паралелограма ${2*(a+a+c)} см, одна сторона на ${c} см довша за іншу. Висота до більшої сторони ${b} см. Знайди площу.`,`Obwód równoległoboku wynosi ${2*(a+a+c)} cm, jeden bok jest o ${c} cm dłuższy od drugiego. Wysokość do dłuższego boku ma ${b} cm. Oblicz pole.`); /* ensure possible height */ if(b>=a){b=n(1,a-1);q=t(`Периметр паралелограма ${2*(a+a+c)} см, одна сторона на ${c} см довша за іншу. Висота до більшої сторони ${b} см. Знайди площу.`,`Obwód równoległoboku wynosi ${2*(a+a+c)} cm, jeden bok jest o ${c} cm dłuższy od drugiego. Wysokość do dłuższego boku ma ${b} cm. Oblicz pole.`);}v=(a+c)*b;s=steps(`x+x+${c}=${2*a+c}`,`x=${a}`,`S=${a+c}\\cdot${b}=${v}`);}}
+if(key==='areas8:2'){
+ if(k===1){q=t(`Основа трикутника ${a} см, висота до неї ${b} см. Знайди площу.`,`Podstawa trójkąta ma ${a} cm, wysokość do niej ${b} cm. Oblicz pole.`);v=R(a*b,2);s=steps(`S=${F('ah',2)}`,`S=${F(a+'\\cdot'+b,2)}=${fm(a*b,2)}`);}
+ else if(k===2){q=t(`Площа трикутника ${a*b} квадратних сантиметрів, основа ${a} см. Знайди висоту.`,`Pole trójkąta wynosi ${a*b} centymetrów kwadratowych, podstawa ma ${a} cm. Oblicz wysokość.`);v=2*b;s=steps(`h=${F('2S','a')}`,`h=${F('2\\cdot'+a*b,a)}=${v}`);}
+ else if(k===3){q=t(`Катети прямокутного трикутника ${3*a} і ${4*a} см. Знайди висоту до гіпотенузи.`,`Przyprostokątne trójkąta prostokątnego mają ${3*a} i ${4*a} cm. Oblicz wysokość na przeciwprostokątną.`); /* vary scales and legs */ let m=n(2,7),u=m*m-1,w=2*m,h=m*m+1;q=t(`Катети прямокутного трикутника ${u*a} і ${w*a} см. Знайди висоту до гіпотенузи.`,`Przyprostokątne trójkąta prostokątnego mają ${u*a} i ${w*a} cm. Oblicz wysokość na przeciwprostokątną.`);v=R(u*w*a,h);s=steps(`c=\\sqrt{${(u*a)**2}+${(w*a)**2}}=${h*a}`,`h=${F(u*a+'\\cdot'+w*a,h*a)}=${fm(u*w*a,h)}`);}
+ else{let m=n(2,7),u=(m*m-1)*a,w=2*m*a,l=(m*m+1)*a;q=t(`Гіпотенуза прямокутного трикутника ${l} см, один катет ${u} см. Знайди площу одного з двох трикутників, утворених медіаною до гіпотенузи.`,`Przeciwprostokątna trójkąta prostokątnego ma ${l} cm, jedna przyprostokątna ${u} cm. Oblicz pole jednego z dwóch trójkątów powstałych po poprowadzeniu środkowej do przeciwprostokątnej.`);v=R(u*w,4);s=steps(`b=\\sqrt{${l*l}-${u*u}}=${w}`,`S=${F(u+'\\cdot'+w,2)}=${fm(u*w,2)}`,`S_1=${F(u+'\\cdot'+w,4)}=${fm(u*w,4)}`);}}
+if(key==='areas8:3'){
+ if(k===1){q=t(`Діагоналі ромба ${a} і ${b} см. Знайди площу.`,`Przekątne rombu mają ${a} i ${b} cm. Oblicz pole.`);v=R(a*b,2);s=steps(`S=${F('d_1d_2',2)}`,`S=${F(a+'\\cdot'+b,2)}=${fm(a*b,2)}`);}
+ else if(k===2){q=t(`Площа ромба ${a*b} квадратних сантиметрів, одна діагональ ${a} см. Знайди іншу діагональ.`,`Pole rombu wynosi ${a*b} centymetrów kwadratowych, jedna przekątna ma ${a} cm. Oblicz drugą przekątną.`);v=2*b;s=steps(`d_2=${F('2S','d_1')}`,`d_2=${F('2\\cdot'+a*b,a)}=${v}`);}
+ else if(k===3){let m=n(2,7),u=(m*m-1)*a,w=2*m*a,h=(m*m+1)*a;q=t(`Сторона ромба ${h} см, одна діагональ ${2*u} см. Знайди площу.`,`Bok rombu ma ${h} cm, jedna przekątna ${2*u} cm. Oblicz pole.`);v=2*u*w;s=steps(`${F('d_2',2)}=\\sqrt{${h*h}-${u*u}}=${w}`,`S=${F(2*u+'\\cdot'+2*w,2)}=${v}`);}
+ else{let m=n(2,7),u=(m*m-1)*a,w=2*m*a,h=(m*m+1)*a;q=t(`Периметр ромба ${4*h} см, одна діагональ ${2*u} см. Знайди висоту ромба.`,`Obwód rombu wynosi ${4*h} cm, jedna przekątna ma ${2*u} cm. Oblicz wysokość rombu.`);v=R(2*u*w,h);s=steps(`a=${4*h}:4=${h}`,`${F('d_2',2)}=\\sqrt{${h*h}-${u*u}}=${w}`,`S=${2*u*w}`,`h=${F(2*u*w,h)}=${fm(2*u*w,h)}`);}}
+if(key==='areas8:4'){
+ let d=a+c;
+ if(k===1){q=t(`Основи трапеції ${a} і ${d} см, висота ${b} см. Знайди площу.`,`Podstawy trapezu mają ${a} i ${d} cm, wysokość ${b} cm. Oblicz pole.`);v=R((a+d)*b,2);s=steps(`S=${F('(a+b)h',2)}`,`S=${F('('+a+'+'+d+')\\cdot'+b,2)}=${fm((a+d)*b,2)}`);}
+ else if(k===2){q=t(`Площа трапеції ${a*b} квадратних сантиметрів, середня лінія ${a} см. Знайди висоту.`,`Pole trapezu wynosi ${a*b} centymetrów kwadratowych, odcinek środkowy ma ${a} cm. Oblicz wysokość.`);v=b;s=steps('S=mh',`h=${a*b}:${a}=${v}`);}
+ else if(k===3){q=t(`Площа трапеції ${((a+d)*b)} квадратних сантиметрів, висота ${2*b} см, менша основа ${a} см. Знайди більшу основу.`,`Pole trapezu wynosi ${(a+d)*b} centymetrów kwadratowych, wysokość ${2*b} cm, krótsza podstawa ${a} cm. Oblicz dłuższą podstawę.`);v=d;s=steps(`a+b=${F('2\\cdot'+(a+d)*b,2*b)}=${a+d}`,`b=${a+d}-${a}=${v}`);}
+ else{let m=n(2,7),u=(m*m-1)*c,h=2*m*c,l=(m*m+1)*c;q=t(`Основи рівнобічної трапеції ${a} і ${a+2*u} см, бічна сторона ${l} см. Знайди площу.`,`Podstawy trapezu równoramiennego mają ${a} i ${a+2*u} cm, ramię ${l} cm. Oblicz pole.`);v=(a+u)*h;s=steps(`p=${F(a+2*u+'-'+a,2)}=${u}`,`h=\\sqrt{${l*l}-${u*u}}=${h}`,`S=${a+u}\\cdot${h}=${v}`);}}
+if(key==='similarity8:6'){
+ const intro=t('Три паралельні прямі перетинають дві січні в точках A, B, C і D, E, F відповідно (A і D, B і E, C і F лежать на відповідних паралельних прямих; точки на кожній січній подано в порядку їх розташування). ','Trzy proste równoległe przecinają dwie sieczne w punktach A, B, C oraz D, E, F (A i D, B i E, C i F leżą na odpowiednich prostych równoległych; punkty każdej siecznej podano w kolejności ich położenia). ');
+ let p=n(2,15),h=n(2,15),u=a*p,w=b*p,r=a*h,z=b*h;
+ if(k===1){q=intro+t(`AB=${u}, BC=${w}, DE=${r}. Знайди EF.`,`AB=${u}, BC=${w}, DE=${r}. Oblicz EF.`);v=z;s=steps(`EF=${F(w+'\\cdot'+r,u)}=${v}`);}
+ else if(k===2){q=intro+t(`AB=${u}, AC=${u+w}, DF=${r+z}. Знайди DE.`,`AB=${u}, AC=${u+w}, DF=${r+z}. Oblicz DE.`);v=r;s=steps(`DE=${F(u+'\\cdot'+(r+z),u+w)}=${v}`);}
+ else if(k===3){q=intro+t(`AB=${u}, BC=${w}, EF=${z}. Знайди DF.`,`AB=${u}, BC=${w}, EF=${z}. Oblicz DF.`);v=r+z;s=steps(`DE=${F(u+'\\cdot'+z,w)}=${r}`,`DF=${r}+${z}=${v}`);}
+ else{if(a===b)b+=1;u=a*p;w=b*p;r=a*h;z=b*h;q=intro+t(`AB=${u}, BC=${w}, різниця довжин DE та EF дорівнює ${Math.abs(r-z)}. Знайди DF.`,`AB=${u}, BC=${w}, różnica długości DE i EF wynosi ${Math.abs(r-z)}. Oblicz DF.`);v=r+z;s=steps(`k=${F(Math.abs(r-z),Math.abs(u-w))}`,`DF=${F((u+w)+'\\cdot'+Math.abs(r-z),Math.abs(u-w))}=${v}`);}}
+if(key==='ua-curriculum:midline'){
+ if(k<=2){a=n(3,120);b=n(2,30);}
+ if(k===1){q=t(`Сторона трикутника ${2*a+b} см. Знайди паралельну їй середню лінію.`,`Bok trójkąta ma ${2*a+b} cm. Oblicz równoległy odcinek środkowy.`);v=R(2*a+b,2);s=steps(`m=${F(2*a+b,2)}=${fm(2*a+b,2)}`);}
+ else if(k===2){q=t(`Середня лінія трикутника має довжину ${a+b} см. Знайди паралельну їй сторону.`,`Odcinek środkowy trójkąta ma ${a+b} cm. Oblicz równoległy bok.`);v=2*(a+b);s=steps(`a=2\\cdot${a+b}=${v}`);}
+ else if(k===3){q=t(`Сторони трикутника ${a+b}, ${b+c}, ${a+c} см. Знайди периметр трикутника, утвореного трьома середніми лініями.`,`Boki trójkąta mają ${a+b}, ${b+c}, ${a+c} cm. Oblicz obwód trójkąta utworzonego przez trzy odcinki środkowe.`);v=a+b+c;s=steps(`P=${a+b}+${b+c}+${a+c}=${2*v}`,`P_1=${2*v}:2=${v}`);}
+ else{q=t(`Основа трикутника ${a} см, відповідна висота ${b} см. Середня лінія паралельна основі. Знайди площу відсіченої трапеції.`,`Podstawa trójkąta ma ${a} cm, odpowiadająca wysokość ${b} cm. Odcinek środkowy jest równoległy do podstawy. Oblicz pole odciętego trapezu.`);v=R(3*a*b,8);s=steps(`S=${F(a+'\\cdot'+b,2)}=${fm(a*b,2)}`,`S_1=${F(a+'\\cdot'+b,8)}`,`S_2=${F(3*a*b,8)}=${fm(3*a*b,8)}`);}}
+if(key==='ua-curriculum:inscribed'){
+ let u=n(15,159),w=n(12,150);
+ if(k===1){q=t(`Градусна міра дуги кола ${u}°. Знайди вписаний кут, що спирається на цю дугу.`,`Miara łuku okręgu wynosi ${u}°. Oblicz kąt wpisany oparty na tym łuku.`);v=R(u,2);s=steps(`\\alpha=${F(u,2)}=${fm(u,2)}^\\circ`);}
+ else if(k===2){q=t(`Вписаний кут дорівнює ${u}°. Знайди градусну міру дуги, на яку він спирається.`,`Kąt wpisany ma ${u}°. Oblicz miarę łuku, na którym jest oparty.`);v=2*u;s=steps(`\\beta=2\\cdot${u}=${v}^\\circ`);}
+ else if(k===3){q=t(`Менша дуга між A і B дорівнює ${u}°. Точка C лежить на меншій дузі AB. Знайди кут ACB.`,`Mniejszy łuk AB ma ${u}°. Punkt C leży na mniejszym łuku AB. Oblicz kąt ACB.`);v=R(360-u,2);s=steps(`\\beta=360^\\circ-${u}^\\circ=${360-u}^\\circ`,`\\angle ACB=${F(360-u,2)}^\\circ=${fm(360-u,2)}^\\circ`);}
+ else{q=t(`Хорда AB ділить коло на дві дуги. Менша дуга на ${2*u}° менша за більшу. Знайди вписаний кут, що спирається на більшу дугу.`,`Cięciwa AB dzieli okrąg na dwa łuki. Mniejszy łuk ma miarę o ${2*u}° mniejszą od większego. Oblicz kąt wpisany oparty na większym łuku.`);v=R(180+u,2);s=steps(`x+x+${2*u}=360`,`x=${180-u}`,`\\alpha=${F(180+u,2)}^\\circ=${fm(180+u,2)}^\\circ`);}}
+if(key==='ua-curriculum:cyclic'){
+ let u=n(15,165),w=n(1,179);
+ if(k===1){q=t(`Кут вписаного чотирикутника дорівнює ${u}°. Знайди протилежний кут.`,`Kąt czworokąta wpisanego wynosi ${u}°. Oblicz kąt przeciwległy.`);v=180-u;s=steps(`180^\\circ-${u}^\\circ=${v}^\\circ`);}
+ else if(k===2){q=t(`Один із протилежних кутів вписаного чотирикутника на ${w}° більший за інший. Знайди менший.`,`Jeden z przeciwległych kątów czworokąta wpisanego jest o ${w}° większy od drugiego. Oblicz mniejszy.`);v=R(180-w,2);s=steps(`x+x+${w}=180`,`x=${fm(180-w,2)}^\\circ`);}
+ else if(k===3){/* construct tangential side lengths from positive tangent segments */ let d=n(2,18);q=t(`Чотирикутник ABCD описаний навколо кола. AB=${a+b}, BC=${b+c}, CD=${c+d}. Знайди AD.`,`Czworokąt ABCD jest opisany na okręgu. AB=${a+b}, BC=${b+c}, CD=${c+d}. Oblicz AD.`);v=a+d;s=steps('AB+CD=BC+AD',`AD=${a+b}+${c+d}-${b+c}=${v}`);}
+ else{let d=n(2,18);q=t(`Чотирикутник ABCD описаний навколо кола. Його периметр ${2*(a+b+c+d)} см, AB=${a+b} см, BC=${b+c} см. Знайди CD.`,`Czworokąt ABCD jest opisany na okręgu. Jego obwód wynosi ${2*(a+b+c+d)} cm, AB=${a+b} cm, BC=${b+c} cm. Oblicz CD.`);v=c+d;s=steps('AB+CD=BC+AD',`AB+CD=${a+b+c+d}`,`CD=${a+b+c+d}-${a+b}=${v}`);}}
+if(key==='ua-curriculum:metric'){
+ let p=n(2,20),h=n(2,20);
+ if(k===1){q=t(`Висота прямокутного трикутника ділить гіпотенузу на відрізки ${p*p} і ${h*h} см. Знайди висоту.`,`Wysokość trójkąta prostokątnego dzieli przeciwprostokątną na odcinki ${p*p} i ${h*h} cm. Oblicz wysokość.`);v=p*h;s=steps(`h^2=${p*p}\\cdot${h*h}`,`h=\\sqrt{${p*p*h*h}}=${v}`);}
+ else if(k===2){q=t(`Висота до гіпотенузи прямокутного трикутника ${p*h} см, один із відрізків гіпотенузи ${p*p} см. Знайди другий відрізок.`,`Wysokość na przeciwprostokątną ma ${p*h} cm, jeden odcinek przeciwprostokątnej ${p*p} cm. Oblicz drugi odcinek.`);v=h*h;s=steps(`q=${F((p*h)**2,p*p)}=${v}`);}
+ else if(k===3){let m=n(2,7),u=(m*m-1)*a,w=2*m*a,l=(m*m+1)*a;q=t(`Гіпотенуза прямокутного трикутника ${l} см, катет ${u} см. Знайди проєкцію цього катета на гіпотенузу.`,`Przeciwprostokątna ma ${l} cm, przyprostokątna ${u} cm. Oblicz rzut tej przyprostokątnej na przeciwprostokątną.`);v=R(u*u,l);s=steps('a^2=cp',`p=${F(u*u,l)}=${fm(u*u,l)}`);}
+ else{let m=n(2,7),u=(m*m-1),w=2*m,l=m*m+1;q=t(`Висота до гіпотенузи ділить її на відрізки ${u*u*a} і ${w*w*a} см. Знайди периметр прямокутного трикутника.`,`Wysokość dzieli przeciwprostokątną na odcinki ${u*u*a} i ${w*w*a} cm. Oblicz obwód trójkąta prostokątnego.`);v=l*a*(l+u+w);s=steps(`c=${u*u*a}+${w*w*a}=${l*l*a}`,`a=\\sqrt{${l*l*a}\\cdot${u*u*a}}=${l*u*a}`,`b=\\sqrt{${l*l*a}\\cdot${w*w*a}}=${l*w*a}`,`P=${l*l*a}+${l*u*a}+${l*w*a}=${v}`);}}
+return out(q,v,s,String(v));});
+
+// V642 — differentiated counting, probability and descriptive statistics.
+const authored642=new Set('statistics9:0 statistics9:2 statistics9:3 statistics9:4 statistics9:5 ua-curriculum:bars pl-curriculum:data pl-curriculum:probability'.split(' '));
+const hint642=(key,t)=> /:0$/.test(key)?t('Визнач, чи вибори альтернативні, чи послідовні.','Ustal, czy wybory są alternatywne, czy kolejne.'): /:2$|probability/.test(key)?t('Порахуй сприятливі та всі рівноймовірні результати.','Policz wyniki sprzyjające i wszystkie równoprawdopodobne.'):t('Упорядкуй дані й обери відповідну статистичну характеристику.','Uporządkuj dane i wybierz właściwą charakterystykę statystyczną.');
+tier([...authored642].join(' '),({n,k,t,key})=>{let a=n(2,25),b=n(2,24),c=n(2,20),d=n(2,18),q,v,s;const F=(u,w)=>`\\frac{${u}}{${w}}`,R=(u,w)=>frac(u,w),fm=(u,w)=>{const r=R(u,w);return r.includes('/')?F(...r.split('/')):r},steps=(...xs)=>tx558('\\begin{gathered}'+xs.join('\\\\')+'\\end{gathered}');
+if(key==='statistics9:0'){
+ if(k===1){q=t(`У магазині ${a} видів ручок і ${b} видів олівців. Скількома способами можна вибрати один предмет?`,`W sklepie jest ${a} rodzajów długopisów i ${b} rodzajów ołówków. Na ile sposobów można wybrać jeden przedmiot?`);v=a+b;s=steps(`${a}+${b}=${v}`);}
+ else if(k===2){q=t(`Є ${a} видів футболок і ${b} видів штанів. Скільки комплектів з однієї футболки й одних штанів можна скласти?`,`Jest ${a} rodzajów koszulek i ${b} rodzajów spodni. Ile zestawów z jednej koszulki i jednej pary spodni można utworzyć?`);v=a*b;s=steps(`${a}\\cdot${b}=${v}`);}
+ else if(k===3){q=t(`У кафе ${a} видів супу, ${b} видів салату та ${c} видів напою. Скільки обідів із напою та однієї страви (супу або салату) можна скласти?`,`W kawiarni jest ${a} rodzajów zup, ${b} rodzajów sałatek i ${c} rodzajów napojów. Ile zestawów z napoju i jednego dania (zupy albo sałatki) można utworzyć?`);v=(a+b)*c;s=steps(`${a}+${b}=${a+b}`,`${a+b}\\cdot${c}=${v}`);}
+ else{q=t(`На конкурс подали заявки ${a} учасників. Скількома способами можна обрати різних переможця і його заступника, якщо є ${b} можливих призів для переможця?`,`Do konkursu zgłosiło się ${a} uczestników. Na ile sposobów można wybrać różnych zwycięzcę i zastępcę oraz jedną z ${b} nagród dla zwycięzcy?`);v=a*(a-1)*b;s=steps(`${a}\\cdot(${a}-1)=${a*(a-1)}`,`${a*(a-1)}\\cdot${b}=${v}`);}
+}
+if(key==='statistics9:2'||key==='pl-curriculum:probability'){
+ if(k===1){q=t(`У коробці ${a} червоних і ${b} синіх кульок. Навмання беруть одну. Знайди ймовірність червоної кульки.`,`W pudełku jest ${a} czerwonych i ${b} niebieskich kulek. Losujemy jedną. Oblicz prawdopodobieństwo czerwonej kulki.`);v=R(a,a+b);s=steps(`P=${F(a,a+b)}=${fm(a,a+b)}`);}
+ else if(k===2){q=t(`У коробці ${a} червоних, ${b} синіх і ${c} зелених кульок. Навмання беруть одну. Знайди ймовірність того, що вона не зелена.`,`W pudełku jest ${a} czerwonych, ${b} niebieskich i ${c} zielonych kulek. Losujemy jedną. Oblicz prawdopodobieństwo, że nie jest zielona.`);v=R(a+b,a+b+c);s=steps(`P=${F(a+'+'+b,a+'+'+b+'+'+c)}=${fm(a+b,a+b+c)}`);}
+ else if(k===3){q=t(`У коробці ${a} червоних і ${b} синіх кульок. Двічі навмання беруть кульку, щоразу повертаючи її назад. Знайди ймовірність двох червоних кульок.`,`W pudełku jest ${a} czerwonych i ${b} niebieskich kulek. Losujemy dwukrotnie ze zwracaniem. Oblicz prawdopodobieństwo dwóch czerwonych kulek.`);v=R(a*a,(a+b)**2);s=steps(`P=${F(a,a+b)}\\cdot${F(a,a+b)}`,`P=${fm(a*a,(a+b)**2)}`);}
+ else{q=t(`У коробці ${a} червоних і ${b} синіх кульок. Послідовно навмання беруть дві кульки без повернення. Знайди ймовірність того, що кульки різних кольорів.`,`W pudełku jest ${a} czerwonych i ${b} niebieskich kulek. Losujemy kolejno dwie bez zwracania. Oblicz prawdopodobieństwo dwóch różnych kolorów.`);v=R(2*a*b,(a+b)*(a+b-1));s=steps(`P=${F(a,a+b)}\\cdot${F(b,a+b-1)}+${F(b,a+b)}\\cdot${F(a,a+b-1)}`,`P=${fm(2*a*b,(a+b)*(a+b-1))}`);}
+}
+if(key==='statistics9:3'){
+ if(k===1){q=t(`Знайди середнє арифметичне чисел: ${a}; ${b}; ${c}.`,`Oblicz średnią arytmetyczną liczb: ${a}; ${b}; ${c}.`);v=R(a+b+c,3);s=steps(`${F(a+'+'+b+'+'+c,3)}=${fm(a+b+c,3)}`);}
+ else if(k===2){let m=a+b; q=t(`Середнє арифметичне трьох чисел дорівнює ${m}. Два з них: ${a} і ${c}. Знайди третє число.`,`Średnia arytmetyczna trzech liczb wynosi ${m}. Dwie z nich to ${a} i ${c}. Oblicz trzecią liczbę.`);v=3*m-a-c;s=steps(`x=3\\cdot${m}-${a}-${c}=${v}`);}
+ else if(k===3){q=t(`У першій групі ${a} осіб із середньою кількістю балів за конкурс ${c}, у другій ${b} осіб із середньою кількістю балів за конкурс ${d}. Знайди середній бал усіх осіб.`,`W pierwszej grupie jest ${a} osób ze średnią ${c}, w drugiej ${b} osób ze średnią ${d}. Oblicz średnią wszystkich osób.`);v=R(a*c+b*d,a+b);s=steps(`${F(a+'\\cdot'+c+'+'+b+'\\cdot'+d,a+'+'+b)}=${fm(a*c+b*d,a+b)}`);}
+ else{let m=a+b,h=m+c; q=t(`Середнє арифметичне ${a} чисел дорівнює ${m}. Додали ще одне число, і середнє стало ${h}. Знайди додане число.`,`Średnia arytmetyczna ${a} liczb wynosi ${m}. Dodano jedną liczbę i średnia wynosi ${h}. Oblicz dodaną liczbę.`);v=(a+1)*h-a*m;s=steps(`x=(${a}+1)\\cdot${h}-${a}\\cdot${m}`,`x=${v}`);}
+}
+if(key==='statistics9:4'){
+ const x=a,y=a+b,z=y+c,w=z+d;
+ if(k===1){q=t(`Знайди медіану чисел: ${z}; ${x}; ${y}.`,`Oblicz medianę liczb: ${z}; ${x}; ${y}.`);v=y;s=steps(`${x}<${y}<${z}`,`Me=${v}`);}
+ else if(k===2){q=t(`Знайди медіану чисел: ${w}; ${y}; ${x}; ${z}.`,`Oblicz medianę liczb: ${w}; ${y}; ${x}; ${z}.`);v=R(y+z,2);s=steps(`${x}<${y}<${z}<${w}`,`Me=${F(y+'+'+z,2)}=${fm(y+z,2)}`);}
+ else if(k===3){q=t(`Знайди моду вибірки: ${y}; ${x}; ${z}; ${y}; ${w}; ${y}; ${x}.`,`Wyznacz dominantę danych: ${y}; ${x}; ${z}; ${y}; ${w}; ${y}; ${x}.`);v=y;s=steps(`Mo=${y}`);}
+ else{q=t(`У впорядкованій вибірці ${x}; ${y}; u; ${w} медіана дорівнює ${R(y+z,2)}. Знайди u.`,`W uporządkowanych danych ${x}; ${y}; u; ${w} mediana wynosi ${R(y+z,2)}. Wyznacz u.`);v=z;s=steps(`${F(y+'+u',2)}=${fm(y+z,2)}`,`u=${z}`);}
+}
+if(key==='pl-curriculum:data'){
+ const x=a,y=a+b,z=y+c,w=z+d;
+ if(k===1){q=t(`Знайди розмах вибірки: ${w}; ${x}; ${y}; ${z}.`,`Oblicz rozstęp danych: ${w}; ${x}; ${y}; ${z}.`);v=w-x;s=steps(`${w}-${x}=${v}`);}
+ else if(k===2){q=t(`Знайди середнє арифметичне чисел: ${a}; ${b}; ${c}.`,`Oblicz średnią arytmetyczną liczb: ${a}; ${b}; ${c}.`);v=R(a+b+c,3);s=steps(`${F(a+'+'+b+'+'+c,3)}=${fm(a+b+c,3)}`);}
+ else if(k===3){q=t(`Знайди медіану чисел: ${w}; ${y}; ${x}; ${z}.`,`Oblicz medianę liczb: ${w}; ${y}; ${x}; ${z}.`);v=R(y+z,2);s=steps(`${x}<${y}<${z}<${w}`,`Me=${F(y+'+'+z,2)}=${fm(y+z,2)}`);}
+ else{q=t(`Середнє арифметичне чотирьох чисел дорівнює ${a+b}. Три з них: ${a}; ${b}; ${c}. Знайди четверте.`,`Średnia arytmetyczna czterech liczb wynosi ${a+b}. Trzy z nich to ${a}; ${b}; ${c}. Oblicz czwartą.`);v=4*(a+b)-a-b-c;s=steps(`x=4\\cdot${a+b}-${a}-${b}-${c}`,`x=${v}`);}
+}
+if(key==='statistics9:5'){
+ if(k===1){q=t(`Опитано три групи: ${a}, ${b} і ${c} осіб. Знайди відносну частоту другої групи (дробом).`,`Ankietowano trzy grupy: ${a}, ${b} i ${c} osób. Oblicz częstość względną drugiej grupy (ułamkiem).`);v=R(b,a+b+c);s=steps(`${F(b,a+b+c)}=${fm(b,a+b+c)}`);}
+ else if(k===2){let total=a+b+c;q=t(`Опитано ${total} осіб. Перший варіант обрали ${a}, другий — ${b}. Скільки осіб обрали третій варіант, якщо кожен обрав один?`,`Ankietowano ${total} osób. Pierwszą opcję wybrało ${a}, drugą ${b}. Ile osób wybrało trzecią opcję, jeżeli każdy wybrał jedną?`);v=c;s=steps(`${total}-${a}-${b}=${v}`);}
+ else if(k===3){q=t(`У вибірці ${a} червоних, ${b} синіх і ${c} зелених предметів. На скільки відсоткових пунктів частота червоних відрізняється від частоти синіх?`,`W próbie jest ${a} czerwonych, ${b} niebieskich i ${c} zielonych przedmiotów. O ile punktów procentowych różnią się częstości czerwonych i niebieskich?`);v=R(100*Math.abs(a-b),a+b+c);s=steps(`${F('100\\cdot'+Math.abs(a-b),a+b+c)}=${fm(100*Math.abs(a-b),a+b+c)}`);}
+ else{let total=a*(b+c);q=t(`У вибірці ${total} предметів, відносна частота синіх дорівнює ${b}/${b+c}. Серед синіх ${d} пошкоджених. Скільки непошкоджених синіх предметів?`,`W próbie jest ${total} przedmiotów, częstość względna niebieskich wynosi ${b}/${b+c}. Wśród niebieskich ${d} jest uszkodzonych. Ile jest nieuszkodzonych niebieskich?`);if(a*b<d){d=a*b-1;q=t(`У вибірці ${total} предметів, відносна частота синіх дорівнює ${b}/${b+c}. Серед синіх ${d} пошкоджених. Скільки непошкоджених синіх предметів?`,`W próbie jest ${total} przedmiotów, częstość względna niebieskich wynosi ${b}/${b+c}. Wśród niebieskich ${d} jest uszkodzonych. Ile jest nieuszkodzonych niebieskich?`);}v=a*b-d;s=steps(`${total}\\cdot${F(b,b+c)}=${a*b}`,`${a*b}-${d}=${v}`);}
+}
+if(key==='ua-curriculum:bars'){
+ if(k===1){q=t(`Одна поділка стовпчастої діаграми відповідає ${a} учням. Стовпчик має ${b} поділок. Скільки учнів він показує?`,`Jedna działka wykresu słupkowego odpowiada ${a} uczniom. Słupek ma ${b} działek. Ilu uczniów przedstawia?`);v=a*b;s=steps(`${a}\\cdot${b}=${v}`);}
+ else if(k===2){q=t(`Одна поділка діаграми відповідає ${a} учням. Висоти двох стовпчиків — ${b} і ${b+c} поділок. На скільки учнів вони відрізняються?`,`Jedna działka wykresu odpowiada ${a} uczniom. Wysokości słupków to ${b} i ${b+c} działek. O ilu uczniów się różnią?`);v=a*c;s=steps(`(${b+c}-${b})\\cdot${a}=${v}`);}
+ else if(k===3){q=t(`На діаграмі ${a} учнів відповідають одній поділці. Три стовпчики мають ${b}, ${c} і ${d} поділок. Скільки учнів показано разом?`,`Na wykresie ${a} uczniów odpowiada jednej działce. Trzy słupki mają ${b}, ${c} i ${d} działek. Ilu uczniów przedstawiono łącznie?`);v=a*(b+c+d);s=steps(`(${b}+${c}+${d})\\cdot${a}=${v}`);}
+ else{q=t(`Три стовпчики діаграми мають ${b}, ${c} і ${d} поділок. Разом вони показують ${a*(b+c+d)} учнів. Скільки учнів показує найвищий стовпчик?`,`Trzy słupki wykresu mają ${b}, ${c} i ${d} działek. Łącznie przedstawiają ${a*(b+c+d)} uczniów. Ilu uczniów przedstawia najwyższy słupek?`);v=a*Math.max(b,c,d);s=steps(`${F(a*(b+c+d),b+c+d)}=${a}`,`${a}\\cdot${Math.max(b,c,d)}=${v}`);}
+}
+return out(q,v,s,String(v));});
+
+// V643 — numeric inequalities, sets, systems and quadratic sign analysis.
+const authored643=new Set('inequalities9:0 inequalities9:1 inequalities9:2 inequalities9:3 inequalities9:4 linearineq9:3 linearineq9:4 linearineq9:5 quadraticineq9:1 quadraticineq9:2 quadraticineq9:3 quadraticineq9:5'.split(' '));
+const hint643=(key,t)=>key.startsWith('quadratic')?t('Знайди нулі, визнач знак виразу на проміжках і врахуй знак нерівності.','Wyznacz miejsca zerowe, znak wyrażenia na przedziałach i uwzględnij znak nierówności.'):t('Врахуй напрям нерівності, строгі та нестрогі межі.','Uwzględnij zwrot nierówności oraz końce otwarte i domknięte.');
+tier([...authored643].join(' '),({n,k,t,key})=>{
+ let a=n(-24,20), b=a+n(3,18), c=n(2,12), d=n(2,12), h=n(1,9), j=n(1,9), q,v,s;
+ const tex=tx558, F=(x,y)=>`\\frac{${x}}{${y}}`, steps=(...xs)=>tex('\\begin{gathered}'+xs.join('\\\\')+'\\end{gathered}'), p=x=>x<0?`(${x})`:String(x), shift=x=>x<0?`x+${-x}`:x>0?`x-${x}`:'x', lin=(m,z)=>`${m===1?'':m===-1?'-':m}x${z>0?'+'+z:z<0?z:''}`;
+ const ask=(expr,ua,pl)=>t(`${tex(expr)}. ${ua}`,`${tex(expr)}. ${pl}`), count=(expr,lo,hi)=>ask(expr,`Скільки цілих розв’язків належать відрізку [${lo}; ${hi}]?`,`Ile rozwiązań całkowitych należy do przedziału [${lo}; ${hi}]?`), ct=(lo,hi)=>Math.max(0,hi-lo+1), I=(lo,hi,l=true,r=true)=>`${l?'[':'('}${lo};${hi}${r?']':')'}`;
+ const right=t('Запиши праву частину отриманої нерівності.','Podaj prawą stronę otrzymanej nierówności.');
+ if(key==='inequalities9:0'){
+  if(k===1){q=ask(`${a}<${b}`,'На скільки права частина більша за ліву?','O ile prawa strona jest większa od lewej?');v=b-a;s=steps(`${b}-${p(a)}=${v}`);}
+  else if(k===2){q=ask(`${a}<x<${b}`,'Скільки цілих чисел задовольняють нерівність?','Ile liczb całkowitych spełnia nierówność?');v=b-a-1;s=steps(`x\\in${I(a,b,false,false)}`,`${b}-${p(a)}-1=${v}`);}
+  else if(k===3){q=ask(`${F(2*a+1,2)}<x\\le${F(2*b+1,2)}`,'Скільки цілих чисел задовольняють нерівність?','Ile liczb całkowitych spełnia nierówność?');v=b-a;s=steps(`${a+1}\\le x\\le${b}`,`${b}-${p(a+1)}+1=${v}`);}
+  else{q=ask(`${a}<x<${b}`,'Знайди суму найбільшого та найменшого цілих розв’язків.','Oblicz sumę największego i najmniejszego rozwiązania całkowitego.');v=a+b;s=steps(`x_{min}=${a+1},\\quad x_{max}=${b-1}`,`${p(a+1)}+${p(b-1)}=${v}`);}
+ }
+ if(key==='inequalities9:1'){
+  if(k===1){q=ask(`${a}<${b}`,`Додай ${p(c)} до обох частин. ${right}`,`Dodaj ${p(c)} do obu stron. ${right}`);v=b+c;s=steps(`${a+c}<${v}`);}
+  else if(k===2){q=ask(`${a}<${b}`,`Відніми ${c} від обох частин. ${right}`,`Odejmij ${c} od obu stron. ${right}`);v=b-c;s=steps(`${a-c}<${v}`);}
+  else if(k===3){q=ask(`${a}<${b}`,`Додай до обох частин −${c}, потім помнож на ${d}. ${right}`,`Dodaj −${c} do obu stron, następnie pomnóż przez ${d}. ${right}`);v=(b-c)*d;s=steps(`${a-c}<${b-c}`,`${(a-c)*d}<${v}`);}
+  else{q=ask(`${a}<${b}`,`Помнож обидві частини на −${c}, потім додай ${d}. ${right}`,`Pomnóż obie strony przez −${c}, następnie dodaj ${d}. ${right}`);v=-b*c+d;s=steps(`${-a*c}>${-b*c}`,`${-a*c+d}>${v}`);}
+ }
+ if(key==='inequalities9:2'){
+  if(k===1){q=ask(`${a}<${b}`,`Помнож обидві частини на ${c}. ${right}`,`Pomnóż obie strony przez ${c}. ${right}`);v=b*c;s=steps(`${a*c}<${v}`);}
+  else if(k===2){q=ask(`${a}\\le${b}`,`Помнож обидві частини на −${c}. ${right}`,`Pomnóż obie strony przez −${c}. ${right}`);v=-b*c;s=steps(`${-a*c}\\ge${v}`);}
+  else if(k===3){q=ask(`${a*c}<${b*c}`,`Поділи обидві частини на −${c}. ${right}`,`Podziel obie strony przez −${c}. ${right}`);v=-b;s=steps(`${-a}>${v}`);}
+  else{q=ask(`${a*c}\\le${b*c}`,`Поділи обидві частини на ${c}, потім помнож на −${d}. ${right}`,`Podziel obie strony przez ${c}, następnie pomnóż przez −${d}. ${right}`);v=-b*d;s=steps(`${a}\\le${b}`,`${-a*d}\\ge${v}`);}
+ }
+ if(key==='inequalities9:3'){
+  const e=n(-20,20), f=e+c;
+  if(k===1){q=ask(`${a}<${b},\\quad ${e}<${f}`,`Додай нерівності почленно. ${right}`,`Dodaj nierówności stronami. ${right}`);v=b+f;s=steps(`${a+e}<${v}`);}
+  else if(k===2){q=ask(`${a}\\le${b},\\quad ${e}<${f}`,`Додай нерівності почленно. Запиши ліву частину.`,`Dodaj nierówności stronami. Podaj lewą stronę.`);v=a+e;s=steps(`${v}<${b+f}`);}
+  else if(k===3){q=ask(`${a}<${b},\\quad ${e}<${f}`,`Помнож другу нерівність на ${d}, потім додай почленно. ${right}`,`Pomnóż drugą nierówność przez ${d}, następnie dodaj stronami. ${right}`);v=b+d*f;s=steps(`${d*e}<${d*f}`,`${a+d*e}<${v}`);}
+  else{q=ask(`${a}<${b},\\quad ${e}>${e-c}`,`Помнож другу нерівність на −${d}, потім додай почленно. ${right}`,`Pomnóż drugą nierówność przez −${d}, następnie dodaj stronami. ${right}`);v=b-d*(e-c);s=steps(`${-d*e}<${-d*(e-c)}`,`${a-d*e}<${v}`);}
+ }
+ if(key==='inequalities9:4'){
+  const left=k===1||k===4, rightClosed=k===1||k===3;
+  let lo=a,hi=b;if(k===3||k===4){lo=a+1;hi=b;}
+  const interval=k<=2?I(a,b,left,rightClosed):I(F(2*a+1,2),F(2*b+1,2),left,rightClosed);
+  if(k===2){lo=a+1;hi=b-1;}
+  q=ask(`x\\in${interval}`,k===4?'Знайди суму найменшого та найбільшого цілих чисел проміжку.':'Скільки цілих чисел належать проміжку?',k===4?'Oblicz sumę najmniejszej i największej liczby całkowitej z przedziału.':'Ile liczb całkowitych należy do przedziału?');v=k===4?lo+hi:ct(lo,hi);s=steps(`${lo}\\le x\\le${hi}`,k===4?`${p(lo)}+${p(hi)}=${v}`:`${hi}-${p(lo)}+1=${v}`);
+ }
+ if(key==='linearineq9:3'){
+  let lo=a,hi=b,expr;
+  if(k===1){expr=`x\\ge${a},\\quad x\\le${b}`;}
+  else if(k===2){expr=`${lin(c,h)}>${c*a+h},\\quad ${lin(d,-j)}\\le${d*b-j}`;lo++;}
+  else if(k===3){expr=`${lin(-c,h)}<${-c*a+h},\\quad ${lin(d,j)}<${d*b+j}`;lo++;hi--;}
+  else{expr=`${lin(c,h)}\\ge${c*a+h},\\quad ${lin(-d,j)}>${-d*b+j},\\quad x\\ge${a+1}`;lo++;hi--;}
+  q=ask(expr,'Розв’яжи систему нерівностей (усі умови одночасно). Скільки цілих розв’язків?','Rozwiąż układ nierówności (wszystkie warunki jednocześnie). Ile rozwiązań całkowitych?');v=ct(lo,hi);s=steps(`${lo}\\le x\\le${hi}\\quad(x\\in\\mathbb Z)`,`${hi}-${p(lo)}+1=${v}`);
+ }
+ if(key==='linearineq9:4'){
+  let lo=a,hi=b,expr;
+  if(k===1){expr=`${a}\\le x<${b}`;hi--;}
+  else if(k===2){expr=`${c*a+h}<${lin(c,h)}\\le${c*b+h}`;lo++;}
+  else if(k===3){expr=`${-c*b+j}\\le${lin(-c,j)}<${-c*a+j}`;lo++;}
+  else{expr=`${2*a+1}<2x-${h}<${2*b+1}`;lo=Math.floor((2*a+1+h)/2)+1;hi=Math.ceil((2*b+1+h)/2)-1;}
+  q=ask(expr,'Розв’яжи подвійну нерівність. Скільки цілих розв’язків?','Rozwiąż nierówność podwójną. Ile rozwiązań całkowitych?');v=ct(lo,hi);s=steps(`${lo}\\le x\\le${hi}\\quad(x\\in\\mathbb Z)`,`${hi}-${p(lo)}+1=${v}`);
+ }
+ if(key==='linearineq9:5'){
+  const e=b+c, f=e+d;let intervals,lo,hi;
+  if(k===1){intervals=I(a,b)+'\\cup'+I(b,e);v=e-a+1;s=steps(I(a,e),`${e}-${p(a)}+1=${v}`);}
+  else if(k===2){intervals=I(a,b,false,true)+'\\cup'+I(e,f,true,false);v=b-a+f-e;s=steps(`${b}-${p(a)}=${b-a}`,`${f}-${p(e)}=${f-e}`,`${b-a}+${f-e}=${v}`);}
+  else if(k===3){intervals=I(a,e,false,false)+'\\cup'+I(b,f,true,true);v=f-a;s=steps(I(a,f,false,true),`${f}-${p(a)}=${v}`);}
+  else{intervals=I(a,b,true,false)+'\\cup'+I(b,e,false,true);v=e-a;s=steps(`${e}-${p(a)}+1-1=${v}`,`x\\ne${b}`);}
+  q=ask(`x\\in${intervals}`,'Скільки різних цілих чисел належать об’єднанню проміжків?','Ile różnych liczb całkowitych należy do sumy przedziałów?');
+ }
+ if(key==='quadraticineq9:1'){
+  let expr,lo=a,hi=b;const poly=`(${shift(a)})(${shift(b)})`;
+  if(k===1){expr=`${poly}<0`;lo++;hi--;}
+  else if(k===2){expr=`${poly}\\le0`;}
+  else if(k===3){expr=`-${poly}>0`;lo++;hi--;}
+  else{expr=`${poly}\\ge0`;const L=a-h,H=b+j;q=count(expr,L,H);v=h+j+2;s=steps(`x\\le${a}\\quad\\text{або}\\quad x\\ge${b}`,`${h+1}+${j+1}=${v}`);}
+  if(k<4){q=ask(expr,'Скільки цілих розв’язків має нерівність?','Ile rozwiązań całkowitych ma nierówność?');v=ct(lo,hi);s=steps(`x_1=${a},\\quad x_2=${b}`,`${lo}\\le x\\le${hi}\\quad(x\\in\\mathbb Z)`,`${v}`);}
+ }
+ if(key==='quadraticineq9:2'){
+  const L=a-h,H=a+j;let expr;
+  if(k===1){expr=`${c}(${shift(a)})^2\\le0`;q=ask(expr,'Знайди єдиний дійсний розв’язок.','Wyznacz jedyne rozwiązanie rzeczywiste.');v=a;s=steps(`(${shift(a)})^2=0`,`x=${a}`);}
+  else if(k===2){expr=`-${c}(${shift(a)})^2\\ge0`;q=ask(expr,'Знайди єдиний дійсний розв’язок.','Wyznacz jedyne rozwiązanie rzeczywiste.');v=a;s=steps(`(${shift(a)})^2\\le0`,`x=${a}`);}
+  else if(k===3){expr=`${c}(${shift(a)})^2>0`;q=count(expr,L,H);v=H-L;s=steps(`x\\ne${a}`,`${H}-${p(L)}+1-1=${v}`);}
+  else{expr=`-(${shift(a)})^2<0`;q=count(expr,L,H);v=H-L;s=steps(`x\\ne${a}`,`${H}-${p(L)}+1-1=${v}`);}
+ }
+ if(key==='quadraticineq9:3'){
+  const L=a-h,H=a+j;let expr;
+  if(k===1){expr=`(${shift(a)})^2+${c}<0`;q=count(expr,L,H);v=0;s=steps(`(${shift(a)})^2+${c}\\ge${c}>0`,`N=0`);}
+  else if(k===2){expr=`(${shift(a)})^2+${c}\\ge0`;q=count(expr,L,H);v=H-L+1;s=steps(`(${shift(a)})^2+${c}>0`,`x\\in\\mathbb R`,`${H}-${p(L)}+1=${v}`);}
+  else if(k===3){expr=`-${d}(${shift(a)})^2-${c}<0`;q=count(expr,L,H);v=H-L+1;s=steps(`-${d}(${shift(a)})^2-${c}\\le-${c}<0`,`x\\in\\mathbb R`,`${H}-${p(L)}+1=${v}`);}
+  else{const u=n(-6,6),m=n(2,5),B=2*m*u,C=-m*u*u-c,all=n(0,1)===1;expr=`-${m}x^2${B>0?'+'+B+'x':B<0?B+'x':''}${C}${all?'<':'\\ge'}0`;q=count(expr,u-h,u+j);v=all?h+j+1:0;s=steps(`D=${p(B)}^2-4\\cdot(${ -m})\\cdot(${C})=${-4*m*c}`,`-${m}(${shift(u)})^2-${c}<0`,all?`${h}+${j}+1=${v}`:`N=0`);}
+ }
+ if(key==='quadraticineq9:5'){
+  let expr, L=a-h,H=b+j,poly=`(${shift(a)})(${shift(b)})`;
+  if(k===1){expr=`${poly}\\le0`;v=b-a+1;s=steps(`x\\in${I(a,b)}`,`${b}-${p(a)}+1=${v}`);}
+  else if(k===2){expr=`${poly}>0`;v=h+j;s=steps(`x<${a}\\quad\\text{або}\\quad x>${b}`,`${h}+${j}=${v}`);}
+  else if(k===3){const cut=a+n(2,b-a-1);expr=`${poly}<0,\\quad x\\ge${cut}`;v=b-cut;s=steps(`x\\in${I(a,b,false,false)}`,`${cut}\\le x\\le${b-1}\\quad(x\\in\\mathbb Z)`,`${b}-${p(cut)}=${v}`);}
+  else{const cut=a+n(1,b-a-1);expr=`${poly}\\le0,\\quad x\\ne${cut}`;v=b-a;s=steps(`x\\in${I(a,b)},\\quad x\\ne${cut}`,`${b}-${p(a)}+1-1=${v}`);}
+  q=count(expr,L,H);
+ }
+ // Localize text inside math as well as the surrounding question.
+ s=s.replaceAll('\\text{або}',t('\\text{або}','\\text{lub}'));
+ return out(q,v,s,String(v));
+});
+
+// V644: coordinate geometry, regular polygons and transformations.
+const authored644=new Set('coordinates9:3 coordinates9:4 coordinates9:5 polygons9:2 polygons9:3 ua-curriculum:reflection ua-curriculum:motion ua-curriculum:homothety pl-curriculum:symmetry'.split(' '));
+const hint644=(key,t)=>key.startsWith('polygons')?t('Використай формули радіусів і площ правильних многокутників.','Zastosuj wzory na promienie i pola wielokątów foremnych.'):t('Запиши координати та застосуй формулу для відповідного перетворення або рівняння.','Zapisz współrzędne i zastosuj wzór odpowiedniego przekształcenia lub równania.');
+tier([...authored644].join(' '),({n,k,t,key})=>{
+ const nz=()=>n(0,1)?n(1,12):-n(1,12),a=nz(),b=nz(),c=nz(),d=nz(),h=n(2,12),j=n(2,12),m=nz();let q,v,s;
+ const F=(x,y)=>`\\frac{${x}}{${y}}`,R=(x,y)=>frac(x,y),fm=(x,y)=>{const r=R(x,y);return r.includes('/')?F(...r.split('/')):r},steps=(...xs)=>tx558('\\begin{gathered}'+xs.join('\\\\')+'\\end{gathered}'),p=x=>x<0?`(${x})`:String(x),pt=(x,y)=>`(${x}; ${y})`,lin=(m,b)=>`${m===1?'':m===-1?'-':m}x${b>0?'+'+b:b<0?b:''}`;
+ if(key==='coordinates9:3'){
+  if(k===1){const y=b+m*h;q=`Пряма проходить через A${pt(0,b)} і B${pt(h,y)}. Знайди кутовий коефіцієнт.`;v=m;s=steps(`k=${F(y+'-'+p(b),h)}=${v}`);}
+  else if(k===2){const y1=m*a+b,y2=m*(a+h)+b;q=`Пряма проходить через A${pt(a,y1)} і B${pt(a+h,y2)}. Знайди вільний член рівняння y=kx+b.`;v=b;s=steps(`k=${F(y2+'-'+p(y1),a+h+'-'+p(a))}=${m}`,`b=${y1}-${m}\\cdot${p(a)}=${v}`);}
+  else if(k===3){q=`Пряма проходить через A${pt(a,b)} і B${pt(a+h,b+m)}. Знайди кутовий коефіцієнт.`;v=R(m,h);s=steps(`k=${F(b+m+'-'+p(b),a+h+'-'+p(a))}=${fm(m,h)}`);}
+  else{q=`Пряма проходить через A${pt(a,b)} і B${pt(a+h,b+m)}. Знайди кутовий коефіцієнт перпендикулярної до неї прямої.`;v=R(-h,m);s=steps(`k_1=${F(b+m+'-'+p(b),a+h+'-'+p(a))}=${fm(m,h)}`,`k_2=-${F(1,fm(m,h))}=${fm(-h,m)}`);}
+ }
+ if(key==='coordinates9:4'){
+  if(k===1){q=`Точка A${pt(a,'y')} лежить на прямій y=${lin(m,b)}. Знайди y.`;v=m*a+b;s=steps(`y=${m}\\cdot${p(a)}+${p(b)}=${v}`);}
+  else if(k===2){const y=m*a+b;q=`Точка A${pt('x',y)} лежить на прямій y=${lin(m,b)}. Знайди x.`;v=a;s=steps(`${m}x=${y}-${p(b)}`,`x=${F(y+'-'+p(b),m)}=${v}`);}
+  else if(k===3){const x=a+h,y=b+j,r=h*h+j*j;q=`Коло має центр C${pt(a,b)} і проходить через точку A${pt(x,y)}. Знайди квадрат радіуса.`;v=r;s=steps(`R^2=(${x}-${p(a)})^2+(${y}-${p(b)})^2`,`R^2=${h}^2+${j}^2=${v}`);}
+  else{const x=a+h,y=b+j,r=h*h+j*j;q=`Коло має центр C${pt(a,b)} і квадрат радіуса ${r}. Точка A${pt(x,'y')} лежить на колі, причому y>${b}. Знайди y.`;v=y;s=steps(`(${x}-${p(a)})^2+(y-${p(b)})^2=${r}`,`(y-${p(b)})^2=${j*j}`,`y=${b}+${j}=${v}`);}
+ }
+ if(key==='coordinates9:5'){
+  if(k===1){q=`Знайди абсцису середини відрізка AB, якщо A${pt(a,b)}, B${pt(c,d)}.`;v=R(a+c,2);s=steps(`x_M=${F(a+'+'+p(c),2)}=${fm(a+c,2)}`);}
+  else if(k===2){q=`Точка M${pt(a,b)} — середина відрізка AB, A${pt(c,d)}. Знайди ординату B.`;v=2*b-d;s=steps(`${F(d+'+y_B',2)}=${b}`,`y_B=2\\cdot${p(b)}-${p(d)}=${v}`);}
+  else if(k===3){q=`Дано A${pt(a,b)}, B${pt(a+h,b)}, C${pt(c,b+j)}. Знайди площу трикутника ABC.`;v=R(h*j,2);s=steps(`AB=${h},\\quad H=${j}`,`S=${F(h+'\\cdot'+j,2)}=${fm(h*j,2)}`);}
+  else{q=`Дано трикутник A${pt(a,b)}, B${pt(a+h,b)}, C${pt(a,b+j)}. Знайди квадрат довжини медіани, проведеної з A до BC.`;v=R(h*h+j*j,4);s=steps(`M\\left(${fm(2*a+h,2)};${fm(2*b+j,2)}\\right)`,`AM^2=${F(h+'^2+'+j+'^2',4)}=${fm(h*h+j*j,4)}`);}
+ }
+ if(key==='polygons9:2'){
+  const u=n(2,45),unit=['мм','см','дм'][n(0,2)],w=n(2,18),z=n(w+1,w+18);
+  if(k===1){q=`У квадрат зі стороною ${u} ${unit} вписано коло. Знайди його радіус у ${unit}.`;v=R(u,2);s=steps(`r=${F(u,2)}=${fm(u,2)}`);}
+  else if(k===2){q=`Діагональ квадрата дорівнює ${u} ${unit}. Знайди радіус описаного кола у ${unit}.`;v=R(u,2);s=steps(`R=${F(u,2)}=${fm(u,2)}`);}
+  else if(k===3){q=`Сторона рівностороннього трикутника дорівнює ${u} ${unit}. Знайди квадрат радіуса описаного кола у ${unit}².`;v=R(u*u,3);s=steps(`R=${F(u,'\\sqrt3')}`,`R^2=${F(u*u,3)}=${fm(u*u,3)}`);}
+  else{q=`Правильні шестикутники мають сторони ${z} см та ${w} см. Знайди різницю квадратів радіуса вписаного кола більшого шестикутника і радіуса описаного кола меншого.`;v=R(3*z*z-4*w*w,4);s=steps(`r_1=${F(z+'\\sqrt3',2)},\\quad R_2=${w}`,`r_1^2-R_2^2=${F(3*z*z,4)}-${w*w}`,`r_1^2-R_2^2=${fm(3*z*z-4*w*w,4)}`);}
+ }
+ if(key==='polygons9:3'){
+  const u=n(2,45),unit=['мм','см','дм'][n(0,2)],w=n(2,20),z=w+n(1,18);
+  if(k===1){q=`Знайди площу правильного чотирикутника зі стороною ${u} ${unit}. Відповідь запиши в ${unit}².`;v=u*u;s=steps(`S=${u}^2=${v}`);}
+  else if(k===2){q=`Площа рівностороннього трикутника зі стороною ${u} ${unit} дорівнює m√3 ${unit}². Знайди m.`;v=R(u*u,4);s=steps(`S=${F(u+'^2\\sqrt3',4)}`,`m=${fm(u*u,4)}`);}
+  else if(k===3){q=`Периметр правильного шестикутника дорівнює ${6*u} ${unit}. Його площа дорівнює m√3 ${unit}². Знайди m.`;v=R(3*u*u,2);s=steps(`a=${F(6*u,6)}=${u}`,`S=6\\cdot${F(u+'^2\\sqrt3',4)}`,`m=${fm(3*u*u,2)}`);}
+  else{q=`Із правильного шестикутника зі стороною ${z} см вирізали правильний шестикутник зі стороною ${w} см із тим самим центром і паралельними відповідними сторонами. Площа решти дорівнює m√3 см². Знайди m.`;v=R(3*(z*z-w*w),2);s=steps(`S=${F('3\\sqrt3',2)}(${z}^2-${w}^2)`,`m=${fm(3*(z*z-w*w),2)}`);}
+ }
+ if(key==='ua-curriculum:reflection'||key==='pl-curriculum:symmetry'){
+  if(k===1){q=t(`Точку A${pt(a,b)} відобразили відносно осі Oy. Знайди абсцису образу.`,`Punkt A${pt(a,b)} odbito względem osi Oy. Podaj odciętą obrazu.`);v=-a;s=steps(`A'${pt(-a,b)}`,`x'=${v}`);}
+  else if(k===2){q=t(`Точку A${pt(a,b)} відобразили відносно початку координат. Знайди суму координат образу.`,`Punkt A${pt(a,b)} odbito względem początku układu. Podaj sumę współrzędnych obrazu.`);v=-a-b;s=steps(`A'${pt(-a,-b)}`,`${-a}+${p(-b)}=${v}`);}
+  else if(k===3){q=t(`Точка A${pt(a,b)} і її образ A' симетричні відносно точки C${pt(c,d)}. Знайди ординату A'.`,`Punkt A${pt(a,b)} i jego obraz A' są symetryczne względem punktu C${pt(c,d)}. Podaj rzędną A'.`);v=2*d-b;s=steps(`y' =2\\cdot${p(d)}-${p(b)}=${v}`);}
+  else if(key==='pl-curriculum:symmetry'){q=`Odcinek AB ma końce A${pt(a,b)} oraz B${pt(a+h,b+j)}. Oblicz rzędną punktu P, czyli punktu przecięcia symetralnej AB z pionową prostą x=${a}.`;v=R(2*b*j+h*h+j*j,2*j);s=steps(`PA^2=PB^2`,`(y-${p(b)})^2=${h}^2+(y-${p(b+j)})^2`,`2\\cdot${j}(y-${p(b)})=${h*h+j*j}`,`y=${b}+${F(h*h+j*j,2*j)}=${fm(2*b*j+h*h+j*j,2*j)}`);}
+  else{q=`Точку A${pt(a,b)} відобразили відносно прямої x=${c}, а потім відносно осі Ox. Знайди суму координат кінцевого образу.`;v=2*c-a-b;s=steps(`A_1${pt(2*c-a,b)}`,`A_2${pt(2*c-a,-b)}`,`${2*c-a}+${p(-b)}=${v}`);}
+ }
+ if(key==='ua-curriculum:motion'){
+  if(k===1){q=`Точку A${pt(a,b)} перенесли на вектор ${pt(c,d)}. Знайди абсцису образу.`;v=a+c;s=steps(`x'=${a}+${p(c)}=${v}`);}
+  else if(k===2){q=`Точку A${pt(a,b)} повернули навколо початку координат на 90° проти годинникової стрілки. Знайди суму координат образу.`;v=a-b;s=steps(`A'${pt(-b,a)}`,`${-b}+${p(a)}=${v}`);}
+  else if(k===3){q=`Точку A${pt(a,b)} повернули навколо C${pt(c,d)} на 90° за годинниковою стрілкою. Знайди абсцису образу.`;v=c+b-d;s=steps(`\\overrightarrow{CA}=${pt(a-c,b-d)}`,`x'=${c}+${p(b-d)}=${v}`);}
+  else{q=`Точку A${pt(a,b)} перенесли на вектор ${pt(c,d)}, потім повернули навколо початку координат на 90° проти годинникової стрілки. Знайди суму координат кінцевого образу.`;v=a+c-b-d;s=steps(`A_1${pt(a+c,b+d)}`,`A_2${pt(-b-d,a+c)}`,`${-b-d}+${p(a+c)}=${v}`);}
+ }
+ if(key==='ua-curriculum:homothety'){
+  if(k===1){q=`Гомотетія з центром O(0;0) та коефіцієнтом ${h} переводить A${pt(a,b)} в A'. Знайди абсцису A'.`;v=h*a;s=steps(`x'=${h}\\cdot${p(a)}=${v}`);}
+  else if(k===2){q=`Гомотетія з центром O(0;0) та коефіцієнтом -${h} переводить A${pt(a,b)} в A'. Знайди суму координат A'.`;v=-h*(a+b);s=steps(`A'${pt(-h*a,-h*b)}`,`${-h*a}+${p(-h*b)}=${v}`);}
+  else if(k===3){q=`Гомотетія з центром C${pt(c,d)} та коефіцієнтом ${h} переводить A${pt(a,b)} в A'. Знайди ординату A'.`;v=d+h*(b-d);s=steps(`y'=${d}+${h}(${b}-${p(d)})=${v}`);}
+  else{q=`Гомотетія з центром C${pt(c,d)} та коефіцієнтом -${h} переводить A${pt(a,b)} в A'. Знайди квадрат відстані від A' до C.`;v=h*h*((a-c)**2+(b-d)**2);s=steps(`CA^2=(${a}-${p(c)})^2+(${b}-${p(d)})^2`,`CA'^2=${h}^2\\cdot${(a-c)**2+(b-d)**2}=${v}`);}
+ }
+ return out(q,v,s,String(v));
+});
+
+// V645: stereometry, sphere and plane equations, Polish solids.
+const authored645=new Set('sphere:0 plane:0 stereometry10:0 linesplanes10:0 linesplanes10:1 pl-curriculum:prism pl-curriculum:pyramid'.split(' '));
+const hint645=(key,t)=>key==='sphere:0'?'Застосуй рівняння сфери та формулу відстані в просторі.':key==='plane:0'?'Підстав координати в рівняння площини; вектор коефіцієнтів є нормаллю.':t('Визнач, які вершини, ребра або грані належать площині, та застосуй потрібну формулу.','Rozpoznaj podstawę, wysokość i ściany boczne; zastosuj odpowiedni wzór.');
+tier([...authored645].join(' '),({n,k,t,key})=>{
+ const nz=()=>n(0,1)?n(1,9):-n(1,9),a=nz(),b=nz(),c=nz(),h=n(2,16),j=n(2,16),u=n(3,45),p=x=>x<0?`(${x})`:String(x),pt=(x,y,z)=>`(${x}; ${y}; ${z})`,F=(x,y)=>`\\frac{${x}}{${y}}`,R=(x,y)=>frac(x,y),fm=(x,y)=>{const r=R(x,y);return r.includes('/')?F(...r.split('/')):r},steps=(...xs)=>tx558('\\begin{gathered}'+xs.join('\\\\')+'\\end{gathered}'),term=(x,v,first=false)=>`${x===1?(first?'':'+'):x===-1?'-':x>0&&!first?'+'+x:x}${v}`,eq=(x,y,z)=>term(x,'x',true)+term(y,'y')+term(z,'z'),sq=(v,x)=>`(${v}${x>0?'-'+x:'+'+(-x)})²`,sphere=(x,y,z,r)=>`${sq('x',x)}+${sq('y',y)}+${sq('z',z)}=${r}`;let q,v,s;
+ if(key==='sphere:0'){
+  if(k===1){q=`Сфера задана рівнянням ${sphere(a,b,c,h*h)}. Знайди радіус.`;v=h;s=steps(`R^2=${h*h}`,`R=\\sqrt{${h*h}}=${v}`);}
+  else if(k===2){q=`Сфера задана рівнянням ${sphere(a,b,c,h*h)}. Знайди суму координат центра.`;v=a+b+c;s=steps(`C${pt(a,b,c)}`,`${a}+${p(b)}+${p(c)}=${v}`);}
+  else if(k===3){q=`Сфера має центр C${pt(a,b,c)} і проходить через A${pt(a+h,b+j,c+1)}. Знайди квадрат радіуса.`;v=h*h+j*j+1;s=steps(`R^2=CA^2`,`R^2=${h}^2+${j}^2+1^2=${v}`);}
+  else{const r=h*h+j*j;q=`Сфера задана рівнянням ${sphere(a,b,c,r)}. Площина z=${c+j} перетинає сферу по колу. Знайди квадрат радіуса цього кола.`;v=h*h;s=steps(`d=|${c+j}-${p(c)}|=${j}`,`r^2=R^2-d^2`,`r^2=${r}-${j}^2=${v}`);}
+ }
+ if(key==='plane:0'){
+  const A=nz(),B=nz(),C=nz(),d=A*a+B*b+C*c;
+  if(k===1){q=`Точка P${pt(a,b,'z')} лежить у площині ${eq(A,B,C)}=${d}. Знайди z.`;v=c;s=steps(`${C}z=${d}-${p(A*a)}-${p(B*b)}`,`z=${F(d+'-'+p(A*a)+'-'+p(B*b),C)}=${v}`);}
+  else if(k===2){const D=d+1;q=`Точка P${pt('x',b,c)} лежить у площині ${eq(A,B,C)}=${D}. Знайди x.`;v=R(D-B*b-C*c,A);s=steps(`${A}x=${D}-${p(B*b)}-${p(C*c)}`,`x=${fm(D-B*b-C*c,A)}`);}
+  else if(k===3){q=`Площина ${eq(A,B,C)}=d проходить через точку P${pt(a,b,c)} та паралельна площині ${eq(A,B,C)}=${d+1}. Знайди d.`;v=d;s=steps(`d=${p(A)}\\cdot${p(a)}+${p(B)}\\cdot${p(b)}+${p(C)}\\cdot${p(c)}`,`d=${v}`);}
+  else{const delta=nz(),D=d+delta;q=`Знайди квадрат відстані від точки P${pt(a,b,c)} до площини ${eq(A,B,C)}=${D}.`;v=R(delta*delta,A*A+B*B+C*C);s=steps(`d^2=${F('('+p(A)+'\\cdot'+p(a)+'+'+p(B)+'\\cdot'+p(b)+'+'+p(C)+'\\cdot'+p(c)+'-'+p(D)+')^2',p(A)+'^2+'+p(B)+'^2+'+p(C)+'^2')}`,`d^2=${fm(delta*delta,A*A+B*B+C*C)}`);}
+ }
+ if(key==='stereometry10:0'){
+  const prism=n(0,1),name=prism?'призми':'піраміди',V=prism?2*u:u+1,E=prism?3*u:2*u,G=prism?u+2:u+1;
+  if(k===1){q=`Знайди кількість вершин ${u}-кутної ${name}.`;v=V;s=steps(`V=${prism?'2\\cdot'+u:u+'+1'}=${v}`);}
+  else if(k===2){q=`Кількість граней ${name} дорівнює ${G}. Знайди кількість ребер.`;v=E;s=steps(`n=${G}-${prism?2:1}=${u}`,`E=${prism?3:2}\\cdot${u}=${v}`);}
+  else if(k===3){q=`${prism?'Призма':'Піраміда'} має ${E} ребер. Знайди суму кількостей її вершин і граней.`;v=V+G;s=steps(`V-E+F=2`,`V+F=${E}+2=${v}`);}
+  else{const w=n(3,24);q=`Дано окремі ${u}-кутну призму та ${w}-кутну піраміду. На скільки сумарна кількість ребер цих тіл більша за сумарну кількість вершин?`;v=u+w-1;s=steps(`E=3\\cdot${u}+2\\cdot${w}`,`V=2\\cdot${u}+${w}+1`,`E-V=${u}+${w}-1=${v}`);}
+ }
+ if(key==='linesplanes10:0'){
+  const prism=n(0,1),name=prism?'призми':'піраміди';
+  if(k===1){q=`У ${u}-кутної ${name} скільки ${prism?'ребер':'вершин'} лежить у площині ${prism?'нижньої основи':'основи'}?`;v=u;s=steps(`N=${u}`);}
+  else if(k===2){q=`Скільки ребер ${u}-кутної ${name} перетинають площину ${prism?'нижньої основи':'основи'} рівно в одній точці?`;v=u;s=steps(`N_{\\text{бічн.}}=${u}`);}
+  else if(k===3){q=`Скільки ребер ${u}-кутної ${name} не лежать у площині ${prism?'нижньої основи':'основи'} (можуть її перетинати)?`;v=prism?2*u:u;s=steps(`N=${prism?'3\\cdot'+u+'-'+u:'2\\cdot'+u+'-'+u}=${v}`);}
+  else{const top=n(0,1),m=n(3,45);q=`У опуклій ${m}-кутній призмі з’єднали кожну пару вершин відрізком. Скільки відрізків, які не є ребрами, перетинають площину ${top?'верхньої':'нижньої'} основи рівно в одній точці?`;v=m*(m-1);s=steps(`N_{\\text{усі}}=${m}^2`,`N=${m}^2-${m}=${v}`);}
+ }
+ if(key==='linesplanes10:1'){
+  const top=n(0,1);
+  if(k===1){q=`Скільки ребер ${u}-кутної призми строго паралельні площині ${top?'верхньої':'нижньої'} основи (не лежать у ній)?`;v=u;s=steps(`N=${u}`);}
+  else if(k===2){q=`У опуклій ${u}-кутній призмі з’єднали всі пари вершин ${top?'нижньої':'верхньої'} основи. Скільки таких відрізків строго паралельні площині ${top?'верхньої':'нижньої'} основи?`;v=u*(u-1)/2;s=steps(`N=${F(u+'('+u+'-1)',2)}=${v}`);}
+  else if(k===3){q=`Пряма призма має прямокутну основу зі сторонами ${h} і ${j} см. Її висота ${h+j} см. Переріз паралельний основі проходить на відстані ${h} см від нижньої основи. Знайди площу перерізу.`;v=h*j;s=steps(`S_{\\text{пер.}}=S_{\\text{осн.}}`, `S=${h}\\cdot${j}=${v}`);}
+  else{const w=n(2,8),z=n(1,w-1),area=n(4,24);q=`Піраміда має висоту ${w*h} см і площу основи ${area*w*w} см². Площина, паралельна основі, проходить на відстані ${z*h} см від вершини. Знайди площу перерізу в см².`;v=area*z*z;s=steps(`k=${F(z*h,w*h)}=${fm(z,w)}`,`S_{\\text{пер.}}=${area*w*w}\\cdot k^2=${v}`);}
+ }
+ if(key==='pl-curriculum:prism'){
+  const l=n(2,10),w=n(2,18),H=n(2,18);
+  if(k===1){q=`Prostopadłościan ma krawędzie długości ${l}, ${w} i ${H} cm. Oblicz objętość w cm³.`;v=l*w*H;s=steps(`V=${l}\\cdot${w}\\cdot${H}=${v}`);}
+  else if(k===2){q=`Graniastosłup prosty ma podstawę prostokątną o bokach ${l} i ${w} cm oraz wysokość ${H} cm. Oblicz pole powierzchni całkowitej w cm².`;v=2*(l*w+l*H+w*H);s=steps(`P_c=2(${l}\\cdot${w}+${l}\\cdot${H}+${w}\\cdot${H})`,`P_c=${v}`);}
+  else if(k===3){q=`Graniastosłup prosty ma podstawę kwadratową o boku ${l} cm i pole powierzchni całkowitej ${2*l*l+4*l*H} cm². Oblicz wysokość w cm.`;v=H;s=steps(`${4*l}H=${2*l*l+4*l*H}-2\\cdot${l}^2`,`H=${v}`);}
+  else{q=`Podstawą graniastosłupa prostego jest trójkąt prostokątny o przyprostokątnych ${3*l} i ${4*l} cm. Wysokość graniastosłupa wynosi ${H} cm. Oblicz pole powierzchni całkowitej w cm².`;v=12*l*l+12*l*H;s=steps(`c=\\sqrt{${3*l}^2+${4*l}^2}=${5*l}`,`P_p=${F(3*l+'\\cdot'+4*l,2)}=${6*l*l}`,`P_c=2\\cdot${6*l*l}+${12*l}\\cdot${H}=${v}`);}
+ }
+ if(key==='pl-curriculum:pyramid'){
+  const l=n(1,12),H=n(2,12),w=n(2,12);
+  if(k===1){q=`Ostrosłup ma pole podstawy ${l*w} cm² i wysokość ${H} cm. Oblicz objętość w cm³.`;v=R(l*w*H,3);s=steps(`V=${F(l*w+'\\cdot'+H,3)}=${fm(l*w*H,3)}`);}
+  else if(k===2){q=`Ostrosłup prawidłowy czworokątny ma bok podstawy ${6*l} cm i wysokość ściany bocznej ${5*l+w} cm. Oblicz pole powierzchni całkowitej w cm².`;v=(6*l)**2+2*6*l*(5*l+w);s=steps(`P_c=${6*l}^2+4\\cdot${F(6*l+'\\cdot'+(5*l+w),2)}`,`P_c=${v}`);}
+  else if(k===3){q=`Ostrosłup prawidłowy czworokątny ma bok podstawy ${l} cm i objętość ${l*l*H} cm³. Oblicz wysokość w cm.`;v=3*H;s=steps(`H=${F('3\\cdot'+l*l*H,l+'^2')}=${v}`);}
+  else{const [r,z]=n(0,1)?[3*l,4*l]:[4*l,3*l],factor=n(1,4),area=4*r*5*l;q=`Ostrosłup prawidłowy czworokątny ma bok podstawy ${2*r} cm i wysokość ${z} cm. Ile cm² papieru potrzeba na ściany boczne ${factor===1?'jednego ostrosłupa':factor+' identycznych ostrosłupów'} (bez zakładek)?`;v=area*factor;s=steps(`l_b=\\sqrt{${z}^2+${r}^2}=${5*l}`,`P_b=4\\cdot${F(2*r+'\\cdot'+5*l,2)}=${area}`,`P=${factor}\\cdot${area}=${v}`);}
+
+ }
+ return out(q,v,s,String(v));
+});
+
+// V646: elementary geometry and arithmetic, Polish supplementary topics.
+const authored646=new Set('geometry:0 geometry:1 geometry:2 geometry:3 geometry:4 ua-curriculum:remainder ua-curriculum:powers pl-curriculum:triangles pl-curriculum:roman pl-curriculum:units pl-curriculum:integers'.split(' '));
+const hint646=(key,t)=>t('Запиши дані, визнач потрібну дію або формулу; перевір одиниці.','Zapisz dane, wybierz działanie lub wzór i sprawdź jednostki.');
+tier([...authored646].join(' '),({n,k,t,key})=>{
+ const a=n(2,20),b=n(2,18),c=n(2,15),d=n(2,12),e=n(1,9),steps=(...xs)=>tx558('\\begin{gathered}'+xs.join('\\\\')+'\\end{gathered}');let q,v,s;
+ if(key==='geometry:0'){
+  if(k===1){const x=n(1,89);q=t(`Два кути разом утворюють прямий кут. Один дорівнює ${x}°. Знайди другий у градусах.`,`Dwa kąty tworzą razem kąt prosty. Jeden ma ${x}°. Oblicz drugi w stopniach.`);v=90-x;s=steps(`90-${x}=${v}`);}
+  else if(k===2){q=t(`Точка C лежить між A і B. AC=${a} см, AB=${a+b} см. Знайди CB у см.`,`Punkt C leży między A i B. AC=${a} cm, AB=${a+b} cm. Oblicz CB w cm.`);v=b;s=steps(`CB=${a+b}-${a}=${v}`);}
+  else if(k===3){const x=n(1,89);q=t(`Один із суміжних кутів на ${2*x}° більший від іншого. Знайди менший кут у градусах.`,`Jeden z kątów przyległych jest o ${2*x}° większy od drugiego. Oblicz mniejszy kąt w stopniach.`);v=90-x;s=steps(`x+x+${2*x}=180`,`2x=${180-2*x}`,`x=${v}`);}
+  else{const x=n(2,25),y=n(2,12);q=t(`На відрізку AB послідовно лежать точки A, C, D, B. AC=${x} см, CD у ${y} разів довший за AC, DB на ${a} см довший за CD. Знайди AB у см.`,`Na odcinku AB punkty leżą w kolejności A, C, D, B. AC=${x} cm, CD jest ${y} razy tak długi jak AC, DB jest o ${a} cm dłuższy od CD. Oblicz AB w cm.`);v=x+2*x*y+a;s=steps(`CD=${x}\\cdot${y}=${x*y}`,`DB=${x*y}+${a}=${x*y+a}`,`AB=${x}+${x*y}+${x*y+a}=${v}`);}
+ }
+ if(key==='geometry:1'){
+  if(k===1){q=t(`Прямокутна рамка має сторони ${a} і ${b} см. Знайди периметр у см.`,`Prostokątna ramka ma boki ${a} i ${b} cm. Oblicz obwód w cm.`);v=2*(a+b);s=steps(`P=2(${a}+${b})=${v}`);}
+  else if(k===2){q=t(`Периметр прямокутника ${2*(a+b)} см, одна сторона ${a} см. Знайди другу у см.`,`Obwód prostokąta wynosi ${2*(a+b)} cm, jeden bok ma ${a} cm. Oblicz drugi w cm.`);v=b;s=steps(`${2*(a+b)}:2-${a}=${v}`);}
+  else if(k===3){q=t(`Довжина прямокутника на ${b} см більша за ширину. Периметр ${2*(2*a+b)} см. Знайди ширину у см.`,`Długość prostokąta jest o ${b} cm większa od szerokości. Obwód wynosi ${2*(2*a+b)} cm. Oblicz szerokość w cm.`);v=a;s=steps(`2x+${b}=${2*a+b}`,`x=${v}`);}
+  else{// ensure gate fits one side
+    const gate=n(1,Math.min(a,b));q=t(`Прямокутна ділянка має сторони ${a} і ${b} м. Навколо неї ставлять огорожу, залишаючи прохід шириною ${gate} м. Скільки метрів огорожі потрібно?`,`Prostokątna działka ma boki ${a} i ${b} m. Ogrodzenie ma przerwę na bramę o szerokości ${gate} m. Ile metrów ogrodzenia potrzeba?`);v=2*(a+b)-gate;s=steps(`P=2(${a}+${b})=${2*(a+b)}`,`${2*(a+b)}-${gate}=${v}`);}
+ }
+ if(key==='geometry:2'){
+  if(k===1){q=t(`Прямокутник має сторони ${a} і ${b} см. Знайди площу у см².`,`Prostokąt ma boki ${a} i ${b} cm. Oblicz pole w cm².`);v=a*b;s=steps(`S=${a}\\cdot${b}=${v}`);}
+  else if(k===2){q=t(`Площа прямокутника ${a*b} см², одна сторона ${a} см. Знайди іншу у см.`,`Pole prostokąta wynosi ${a*b} cm², jeden bok ma ${a} cm. Oblicz drugi w cm.`);v=b;s=steps(`${a*b}:${a}=${v}`);}
+  else if(k===3){q=t(`Периметр прямокутника ${2*(a+b)} см, одна сторона ${a} см. Знайди площу у см².`,`Obwód prostokąta wynosi ${2*(a+b)} cm, jeden bok ma ${a} cm. Oblicz pole w cm².`);v=a*b;s=steps(`b=${2*(a+b)}:2-${a}=${b}`,`S=${a}\\cdot${b}=${v}`);}
+  else{const x=n(2,9),l=a+x,w=b+x;q=t(`З прямокутного листа ${l} × ${w} см вирізали квадрат зі стороною ${x} см. Знайди площу решти у см².`,`Z prostokątnego arkusza ${l} × ${w} cm wycięto kwadrat o boku ${x} cm. Oblicz pole pozostałej części w cm².`);v=l*w-x*x;s=steps(`S=${l}\\cdot${w}-${x}^2`, `S=${v}`);}
+ }
+ if(key==='geometry:3'){
+  if(k===1){q=t(`До ${a} окремих кубів додали ще ${b} окремих кубів. Скільки ребер мають усі ці куби разом?`,`Do ${a} oddzielnych sześcianów dodano ${b} oddzielnych sześcianów. Ile krawędzi mają łącznie?`);v=12*(a+b);s=steps(`12\\cdot(${a}+${b})=${v}`);}
+  else if(k===2){q=t(`Скільки см² картону потрібно на поверхні ${b} окремих кубів з ребром ${a} см (без припусків)?`,`Ile cm² kartonu potrzeba na powierzchnie ${b} oddzielnych sześcianów o krawędzi ${a} cm (bez zakładek)?`);v=6*a*a*b;s=steps(`S_1=6\\cdot${a}^2=${6*a*a}`,`S=${6*a*a}\\cdot${b}=${v}`);}
+  else if(k===3){q=t(`Прямокутний паралелепіпед має ребра ${a}, ${b} і ${c} см. Знайди площу поверхні у см².`,`Prostopadłościan ma krawędzie ${a}, ${b} i ${c} cm. Oblicz pole powierzchni w cm².`);v=2*(a*b+b*c+a*c);s=steps(`S=2(${a}\\cdot${b}+${b}\\cdot${c}+${a}\\cdot${c})`,`S=${v}`);}
+  else{q=t(`Відкрита зверху прямокутна коробка має дно ${a} × ${b} см і висоту ${c} см. Скільки см² картону потрібно на дно і чотири стінки?`,`Prostokątne pudełko bez pokrywki ma dno ${a} × ${b} cm i wysokość ${c} cm. Ile cm² kartonu potrzeba na dno i cztery ściany?`);v=a*b+2*c*(a+b);s=steps(`S=${a}\\cdot${b}+2\\cdot${c}(${a}+${b})`,`S=${v}`);}
+ }
+ if(key==='geometry:4'){
+  if(k===1){q=t(`Коробка має розміри ${a} × ${b} × ${c} см. Знайди об’єм у см³.`,`Pudełko ma wymiary ${a} × ${b} × ${c} cm. Oblicz objętość w cm³.`);v=a*b*c;s=steps(`V=${a}\\cdot${b}\\cdot${c}=${v}`);}
+  else if(k===2){q=t(`Об’єм прямокутної коробки ${a*b*c} см³, дно ${a} × ${b} см. Знайди висоту у см.`,`Objętość pudełka wynosi ${a*b*c} cm³, dno ma ${a} × ${b} cm. Oblicz wysokość w cm.`);v=c;s=steps(`H=${a*b*c}:(${a}\\cdot${b})=${v}`);}
+  else if(k===3){const a=n(4,12),b=n(2,6),c=n(2,7);q=t(`Акваріум має внутрішні розміри ${10*a} × ${10*b} × ${10*c} см. Скільки літрів води вміщується до краю?`,`Akwarium ma wymiary wewnętrzne ${10*a} × ${10*b} × ${10*c} cm. Ile litrów mieści do pełna?`);v=a*b*c;s=steps(`V=${a}\\cdot${b}\\cdot${c}=${v}\\text{ dm}^3`);}
+  else{const a=n(4,12),b=n(2,6),c=n(2,7),h=n(1,c-1);q=t(`Акваріум має внутрішні розміри ${10*a} × ${10*b} × ${10*c} см. Вода досягає висоти ${10*h} см. Скільки літрів треба долити до краю?`,`Akwarium ma wymiary wewnętrzne ${10*a} × ${10*b} × ${10*c} cm. Woda sięga ${10*h} cm. Ile litrów trzeba dolać do pełna?`);v=a*b*(c-h);s=steps(`H=${c}-${h}=${c-h}\\text{ dm}`,`V=${a}\\cdot${b}\\cdot${c-h}=${v}`);}
+ }
+ if(key==='ua-curriculum:remainder'){
+  const divisor=n(3,25),quot=n(2,35),r=n(1,divisor-1),num=divisor*quot+r;
+  if(k===1){q=`Знайди остачу від ділення ${num} на ${divisor}.`;v=r;s=steps(`${num}=${divisor}\\cdot${quot}+${r}`);}
+  else if(k===2){q=`Знайди неповну частку від ділення ${num} на ${divisor}.`;v=quot;s=steps(`${num}=${divisor}\\cdot${quot}+${r}`);}
+  else if(k===3){q=`Дільник ${divisor}, неповна частка ${quot}, остача ${r}. Знайди ділене.`;v=num;s=steps(`${divisor}\\cdot${quot}+${r}=${v}`);}
+  else{const limit=num+n(1,divisor);q=`Знайди найбільше натуральне число, менше за ${limit}, яке при діленні на ${divisor} дає остачу ${r}.`;v=num;s=steps(`${limit-1}-${r}=${limit-1-r}`,`q=${quot}`,`${divisor}\\cdot${quot}+${r}=${v}`);}
+ }
+ if(key==='ua-curriculum:powers'){
+  const x=n(2,12),y=n(2,12);
+  if(k===1){const z=n(2,100);q=`Обчисли квадрат числа ${z}.`;v=z*z;s=steps(`${z}^2=${z}\\cdot${z}=${v}`);}
+  else if(k===2){q=`Обчисли ${x}³+${y}².`;v=x**3+y*y;s=steps(`${x**3}+${y*y}=${v}`);}
+  else if(k===3){q=`Обчисли (${x}+${y})²−${x}².`;v=(x+y)**2-x*x;s=steps(`${x+y}^2-${x}^2`,`${(x+y)**2}-${x*x}=${v}`);}
+  else{q=`Обчисли ${x}³−${x}²+${y}².`;v=x**3-x*x+y*y;s=steps(`${x**3}-${x*x}+${y*y}=${v}`);}
+ }
+ if(key==='pl-curriculum:triangles'){
+  const x=n(10,79),y=n(10,79);
+  if(k===1){q=`Dwa kąty trójkąta mają ${x}° i ${y}°. Oblicz trzeci w stopniach.`;v=180-x-y;s=steps(`180-${x}-${y}=${v}`);}
+  else if(k===2){const z=n(1,89);q=`Kąt przy podstawie trójkąta równoramiennego ma ${z}°. Oblicz kąt przy wierzchołku w stopniach.`;v=180-2*z;s=steps(`180-2\\cdot${z}=${v}`);}
+  else if(k===3){const z=n(1,59);// extra sign to create 80 distinct statements
+   const w=n(1,29),dir=n(0,1);q=`Kąt przy wierzchołku trójkąta równoramiennego jest o ${3*(dir?z:w)}° ${dir?'większy':'mniejszy'} od kąta przy podstawie. Oblicz kąt przy podstawie w stopniach.`;v=dir?60-z:60+w;s=steps(`3x${dir?'+':'-'}${3*(dir?z:w)}=180`,`x=${v}`);}
+  else{const base=n(20,65),off=n(1,19);q=`Jeden kąt trójkąta ma ${base}°, drugi jest od niego o ${off}° większy. Oblicz trzeci kąt w stopniach.`;v=180-2*base-off;s=steps(`180-${base}-(${base}+${off})=${v}`);}
+ }
+ if(key==='pl-curriculum:roman'){
+  const roman=x=>{let s='';for(const [v,c] of [[1000,'M'],[900,'CM'],[500,'D'],[400,'CD'],[100,'C'],[90,'XC'],[50,'L'],[40,'XL'],[10,'X'],[9,'IX'],[5,'V'],[4,'IV'],[1,'I']])while(x>=v){s+=c;x-=v;}return s;};
+  const x=n(1,100),y=n(101,999),z=n(1000,3999);
+  if(k===1){q=`Zapisz ${roman(x)} cyframi arabskimi.`;v=x;s=steps(`\\text{${roman(x)}}=${v}`);}
+  else if(k===2){q=`Zapisz ${roman(y)} cyframi arabskimi.`;v=y;s=steps(`\\text{${roman(y)}}=${v}`);}
+  else if(k===3){q=`Oblicz sumę liczb ${roman(x)} i ${roman(y)}. Wynik zapisz cyframi arabskimi.`;v=x+y;s=steps(`${x}+${y}=${v}`);}
+  else{q=`Oblicz różnicę liczb ${roman(z)} i ${roman(y)}. Wynik zapisz cyframi arabskimi.`;v=z-y;s=steps(`${z}-${y}=${v}`);}
+ }
+ if(key==='pl-curriculum:units'){
+  if(k===1){q=`Ile centymetrów ma ${a} m ${b} cm?`;v=100*a+b;s=steps(`${a}\\cdot100+${b}=${v}`);}
+  else if(k===2){q=`Ile gramów ma ${a} kg ${10*b} g?`;v=1000*a+10*b;s=steps(`${a}\\cdot1000+${10*b}=${v}`);}
+  else if(k===3){q=`Prostokąt ma wymiary ${a} dm i ${b} cm. Oblicz pole w cm².`;v=10*a*b;s=steps(`${a}\\text{ dm}=${10*a}\\text{ cm}`,`S=${10*a}\\cdot${b}=${v}`);}
+  else{q=`Prostokątna podłoga ma wymiary ${a} m i ${b} dm. Ile dm² ma jej pole?`;v=10*a*b;s=steps(`${a}\\text{ m}=${10*a}\\text{ dm}`,`S=${10*a}\\cdot${b}=${v}`);}
+ }
+ if(key==='pl-curriculum:integers'){
+  if(k===1){q=`Temperatura wynosiła −${a}°C i wzrosła o ${b}°C. Ile stopni Celsjusza wynosi teraz?`;v=b-a;s=steps(`-${a}+${b}=${v}`);}
+  else if(k===2){q=`Temperatura zmieniła się z −${a}°C na ${b}°C. O ile stopni wzrosła?`;v=a+b;s=steps(`${b}-(-${a})=${v}`);}
+  else if(k===3){q=`Temperatura wynosiła −${a}°C, wzrosła o ${b}°C, a potem spadła o ${c}°C. Ile stopni Celsjusza wynosi teraz?`;v=-a+b-c;s=steps(`-${a}+${b}-${c}=${v}`);}
+  else{q=`Po wzroście o ${b}°C i spadku o ${c}°C temperatura wyniosła −${a}°C. Ile stopni Celsjusza wynosiła na początku?`;v=-a-b+c;s=steps(`T+${b}-${c}=-${a}`,`T=-${a}-${b}+${c}=${v}`);}
+ }
+ return out(q,v,s,String(v));
+});
+
+// V647: final ten difficulty templates; exact keys and level-specific methods.
+const authored647=new Set('techpractice2:1 techpractice3:0 pl-curriculum:tangent ua-curriculum:inverse pl-curriculum:sinecosine plnumbers1:0 techpractice2:0 techpractice1:1 techpractice5:0 techpractice5:1'.split(' '));
+const hint647=(key,t)=>key==='ua-curriculum:inverse'?'Використай сталий добуток xy=k; врахуй x≠0.':({ 'techpractice2:1':'Zastosuj twierdzenie Pitagorasa lub stosunek wysokości do odległości poziomej.', 'techpractice3:0':'Przelicz moc na kW, czas na godziny; E=P·t.', 'pl-curriculum:tangent':'Promień jest prostopadły do stycznej; dla dwóch okręgów porównaj odległość środków z sumą lub różnicą promieni.', 'pl-curriculum:sinecosine':'Wybierz twierdzenie cosinusów, sinusów albo wzór na pole.', 'plnumbers1:0':'Wypisz liczby całkowite w przedziałach i wykonaj działanie na zbiorach.', 'techpractice2:0':'Zapisz pole jako funkcję kwadratową; maksimum wyznacza wierzchołek.', 'techpractice1:1':'Zapisz koszt jednostkowy i kolejne zmiany procentowe.', 'techpractice5:0':'Zapisz równanie, sprawdź dziedzinę i wyznacz niewiadomą.', 'techpractice5:1':'Wybierz wzór na pole, objętość lub średnią.'})[key];
+tier([...authored647].join(' '),({n,k,key})=>{
+ const a=n(2,20),b=n(2,18),c=n(2,15),d=n(2,12),p=n(1,9)*5,steps=(...xs)=>tx558('\\begin{gathered}'+xs.join('\\\\')+'\\end{gathered}');let q,v,s;
+ if(key==='ua-curriculum:inverse'){
+  const x=n(2,30),y=n(2,25),sg=n(0,1)?1:-1;
+  if(k===1){q=`Функція y=${x*y}/x. Знайди y при x=${x}.`;v=y;s=steps(`y=\\frac{${x*y}}{${x}}=${v}`);}
+  else if(k===2){q=`Точка (${sg*x}; ${y}) належить графіку y=k/x. Знайди k.`;v=sg*x*y;s=steps(`k=xy=${sg*x}\\cdot${y}=${v}`);}
+  else if(k===3){q=`Функція y=${x*y}/x. Знайди x, якщо y=−${y}.`;v=-x;s=steps(`x=\\frac{${x*y}}{-${y}}=${v}`);}
+  else{q=`Точка (x; ${y}x) належить графіку y=${y*x*x}/x, x>0. Знайди x.`;v=x;s=steps(`${y}x^2=${y*x*x}`,`x^2=${x*x}`,`x=${v}\\quad(x>0)`);}
+ }
+ if(key==='pl-curriculum:tangent'){
+  const R=a+b,r=a,m=n(2,10),j=n(1,m-1),h=n(1,5),X=h*(m*m-j*j),Y=h*2*m*j,Z=h*(m*m+j*j);
+  if(k===1){q=`Dwa okręgi o promieniach ${R} cm i ${r} cm są styczne zewnętrznie. Oblicz odległość środków w cm.`;v=R+r;s=steps(`d=${R}+${r}=${v}`);}
+  else if(k===2){q=`Dwa okręgi o promieniach ${R} cm i ${r} cm są styczne wewnętrznie. Oblicz odległość środków w cm.`;v=R-r;s=steps(`d=${R}-${r}=${v}`);}
+  else if(k===3){q=`Z punktu P poprowadzono styczną PT do okręgu o środku O. OP=${Z} cm, OT=${X} cm. Oblicz PT w cm.`;v=Y;s=steps(`PT^2=${Z}^2-${X}^2=${Y*Y}`,`PT=${v}`);}
+  else{q=`Z punktu P poprowadzono dwie styczne PA i PB do okręgu o środku O. OP=${Z} cm, PA=${Y} cm. Oblicz obwód czworokąta OAPB w cm.`;v=2*(X+Y);s=steps(`OA=\\sqrt{${Z}^2-${Y}^2}=${X}`,`P=2(${X}+${Y})=${v}`);}
+ }
+ if(key==='pl-curriculum:sinecosine'){
+  const m=n(2,12),j=n(1,m-1),h=n(1,4),X=h*(m*m-j*j),Y=h*2*m*j,Z=h*(m*m+j*j);
+  if(k===1){q=`Boki trójkąta mają długości ${X} cm i ${Y} cm, a kąt między nimi wynosi 90°. Oblicz trzeci bok w cm.`;v=Z;s=steps(`c^2=${X}^2+${Y}^2=${Z*Z}`,`c=${v}`);}
+  else if(k===2){q=`Boki trójkąta mają długości ${a} cm i ${b} cm, a kąt między nimi wynosi 30°. Oblicz pole w cm².`;v=frac(a*b,4);s=steps(`P=\\frac{${a}\\cdot${b}\\cdot\\sin30^\\circ}{2}`,`P=\\frac{${a*b}}{4}`);}
+  else if(k===3){const den=n(2,12),num=n(1,den-1),side=n(2,30);q=`Bok trójkąta ma długość ${side} cm, a sinus kąta naprzeciw tego boku wynosi ${num}/${den}. Oblicz promień okręgu opisanego w cm.`;v=frac(side*den,2*num);s=steps(`R=\\frac{a}{2\\sin\\alpha}`,`R=\\frac{${side*den}}{${2*num}}`);}
+  else{q=`Boki trójkąta mają długości ${a} cm i ${b} cm, a kąt między nimi wynosi 120°. Oblicz kwadrat długości trzeciego boku.`;v=a*a+b*b+a*b;s=steps(`c^2=${a}^2+${b}^2-2\\cdot${a}\\cdot${b}\\cos120^\\circ`,`c^2=${a*a}+${b*b}+${a*b}=${v}`);}
+ }
+ if(key==='plnumbers1:0'){
+  const l=n(-25,10),m=l+a,u=m+b,w=u+c;const head=`Zbiory A=[${l}; ${u}]∩ℤ i B=[${m}; ${w}]∩ℤ.`;
+  if(k===1){q=`${head} Ile elementów ma A∩B?`;v=b+1;s=steps(`|A\\cap B|=${u}-(${m})+1=${v}`);}
+  else if(k===2){q=`${head} Ile elementów ma A∪B?`;v=w-l+1;s=steps(`|A\\cup B|=${w}-(${l})+1=${v}`);}
+  else if(k===3){q=`${head} Ile elementów ma A∖B?`;v=m-l;s=steps(`|A\\setminus B|=${m}-(${l})=${v}`);}
+  else{q=`${head} Ile elementów ma (A∖B)∪(B∖A)?`;v=a+c;s=steps(`|A\\setminus B|=${a}`,`|B\\setminus A|=${c}`,`${a}+${c}=${v}`);}
+ }
+ if(key==='techpractice2:0'){
+  if(k===1){q=`Prostokąt ma obwód ${2*(a+b)} m i jeden bok ${a} m. Oblicz pole w m².`;v=a*b;s=steps(`b=${2*(a+b)}:2-${a}=${b}`,`P=${a}\\cdot${b}=${v}`);}
+  else if(k===2){const h=n(2,100);q=`Z ${4*h} m ogrodzenia należy utworzyć prostokąt. Oblicz największe możliwe pole w m².`;v=h*h;s=steps(`x=\\frac{${4*h}}4=${h}`,`P_{max}=${h}^2=${v}`);}
+  else if(k===3){const h=n(2,100);q=`Pole prostokąta opisuje funkcja P(x)=x(${2*h}−x), 0<x<${2*h}. Dla jakiego x pole jest największe?`;v=h;s=steps(`P(x)=-x^2+${2*h}x`,`x_w=\\frac{${2*h}}2=${v}`);}
+  else{const h=n(10,100);q=`Do ogrodzenia prostokątnej działki przy prostej ścianie użyto ${h} m siatki na trzy boki. Oblicz największe możliwe pole w m².`;v=frac(h*h,8);s=steps(`P(x)=x(${h}-2x)`,`x_w=\\frac{${h}}4`,`P_{max}=\\frac{${h*h}}8`);}
+ }
+ if(key==='techpractice2:1'){
+  const m=n(2,10),j=n(1,m-1),h=n(1,5),X=h*(m*m-j*j),Y=h*2*m*j,Z=h*(m*m+j*j);
+  if(k===1){q=`Różnica wysokości dwóch punktów wynosi ${X} m, a ich odległość pozioma ${Y} m. Oblicz odległość w linii prostej w m.`;v=Z;s=steps(`d=\\sqrt{${X}^2+${Y}^2}=${v}`);}
+  else if(k===2){q=`Odciąg o długości ${Z} m łączy szczyt pionowego masztu z ziemią w odległości ${X} m od podstawy. Oblicz wysokość masztu w m.`;v=Y;s=steps(`h=\\sqrt{${Z}^2-${X}^2}=${v}`);}
+  else if(k===3){q=`Droga wznosi się o ${a} m na odległości poziomej ${10*b} m. Oblicz nachylenie w procentach (podaj liczbę).`;v=frac(100*a,10*b);s=steps(`p=\\frac{${a}}{${10*b}}\\cdot100`,`p=\\frac{${10*a}}{${b}}`);}
+  else{q=`Nachylenie drogi wynosi ${p}%, a odległość pozioma ${10*b} m. Oblicz różnicę wysokości w m.`;v=frac(p*b,10);s=steps(`h=\\frac{${p}}{100}\\cdot${10*b}`,`h=\\frac{${p*b}}{10}`);}
+ }
+ if(key==='techpractice3:0'){
+  if(k===1){q=`Urządzenie o mocy ${a} kW pracuje przez ${b} h. Oblicz zużycie energii w kWh.`;v=a*b;s=steps(`E=${a}\\cdot${b}=${v}`);}
+  else if(k===2){q=`Urządzenie o mocy ${50*a} W pracuje przez ${b} h. Oblicz zużycie energii w kWh.`;v=frac(a*b,20);s=steps(`P=\\frac{${50*a}}{1000}\\text{ kW}`,`E=\\frac{${a*b}}{20}`);}
+  else if(k===3){const cents=n(50,150);q=`Urządzenie zużyło ${a*b} kWh. Cena energii wynosi ${cents} groszy za kWh. Oblicz koszt w zł.`;v=frac(a*b*cents,100);s=steps(`K=${a*b}\\cdot\\frac{${cents}}{100}`,`K=\\frac{${a*b*cents}}{100}`);}
+  else{q=`Dwa urządzenia o mocach ${100*a} W i ${100*b} W pracują jednocześnie przez ${c} h dziennie przez ${d} dni. Oblicz całkowite zużycie energii w kWh.`;v=frac((a+b)*c*d,10);s=steps(`P=\\frac{${100*a}+${100*b}}{1000}`,`E=\\frac{${a+b}}{10}\\cdot${c}\\cdot${d}`,`E=\\frac{${(a+b)*c*d}}{10}`);}
+ }
+ if(key==='techpractice1:1'){
+  if(k===1){q=`Kupiono ${a} narzędzi po ${10*b} zł za sztukę. Oblicz koszt w zł.`;v=10*a*b;s=steps(`${a}\\cdot${10*b}=${v}`);}
+  else if(k===2){q=`Cena narzędzia wynosi ${20*a} zł. Udzielono rabatu ${p}%. Oblicz cenę po rabacie w zł.`;v=20*a*(100-p)/100;s=steps(`${20*a}\\cdot\\frac{${100-p}}{100}=${v}`);}
+  else if(k===3){q=`Za ${a} m kabla zapłacono ${a*b} zł. Ile zł kosztuje ${c} m tego samego kabla?`;v=b*c;s=steps(`${a*b}:${a}=${b}`,`${b}\\cdot${c}=${v}`);}
+  else{const price=100*a,r=n(1,9)*5;q=`Cena ${price} zł wzrosła o ${p}%, a potem spadła o ${r}%. Oblicz końcową cenę w zł.`;v=frac(price*(100+p)*(100-r),10000);s=steps(`${price}\\cdot\\frac{${100+p}}{100}`,`${price}\\cdot\\frac{${100+p}}{100}\\cdot\\frac{${100-r}}{100}`,`K=${v}`);}
+ }
+ if(key==='techpractice5:0'){
+  if(k===1){q=`Rozwiąż równanie ${a}x−${b}=${a*c-b}.`;v=c;s=steps(`${a}x=${a*c}`,`x=${v}`);}
+  else if(k===2){q=`Oblicz miejsce zerowe funkcji f(x)=${a}x−${a*b}.`;v=b;s=steps(`${a}x=${a*b}`,`x=${v}`);}
+  else if(k===3){const l=a,r=a+b;q=`Podaj większy pierwiastek równania x²−${l+r}x+${l*r}=0.`;v=r;s=steps(`(x-${l})(x-${r})=0`,`x_1=${l},\\quad x_2=${r}`);}
+  else{const m=n(2,10),h=n(1,12),x=h+a,z=m*a-x;q=`Rozwiąż równanie (x+(${z}))/(x−${h})=${m}.`;v=x;s=steps(`x\\ne${h}`,`x+(${z})=${m}(x-${h})`,`${m-1}x=${m*h+z}`,`x=${v}`);}
+ }
+ if(key==='techpractice5:1'){
+  if(k===1){q=`Trójkąt ma podstawę ${a} cm i wysokość ${b} cm. Oblicz pole w cm².`;v=frac(a*b,2);s=steps(`P=\\frac{${a}\\cdot${b}}2`);}
+  else if(k===2){q=`Oblicz średnią arytmetyczną liczb ${a}, ${b}, ${c} i ${d}.`;v=frac(a+b+c+d,4);s=steps(`\\overline{x}=\\frac{${a}+${b}+${c}+${d}}4`);}
+  else if(k===3){q=`Stożek ma promień podstawy ${a} cm i wysokość ${b} cm. Oblicz V/π (V w cm³).`;v=frac(a*a*b,3);s=steps(`V=\\frac{\\pi\\cdot${a}^2\\cdot${b}}3`,`V/\\pi=\\frac{${a*a*b}}3`);}
+  else{const m=n(2,12),j=n(1,m-1),h=n(1,4),X=h*(m*m-j*j),Y=h*2*m*j,Z=h*(m*m+j*j);q=`Prostokąt ma przekątną ${Z} cm i jeden bok ${X} cm. Oblicz jego pole w cm².`;v=X*Y;s=steps(`b=\\sqrt{${Z}^2-${X}^2}=${Y}`,`P=${X}\\cdot${Y}=${v}`);}
+ }
+ return out(q,v,s,String(v));
+});
+
+// V649: Expand mathematically distinct conditions on capacity-limited levels.
+const changed649={};
+function expand649(keys,levels,fn){for(const key of keys.split(' ')){const old=T[key];if(!old)throw Error(key);changed649[key]=levels;T[key]=ctx=>levels.includes('ABCD'[ctx.k-1])?fn(ctx):old(ctx);}}
+const M649=s=>`\\(${s}\\)`;
+const R649=(q,v,...steps)=>out(q,v,steps.map(M649).join('\n'),String(v));
+expand649('ua11-integralprops:0','B',({n})=>{const a=n(2,12),b=n(2,18),v=-a*b*b;return R649(`Обчисли ${M649(`\\int_${b}^0 ${2*a}x\\,dx`)}.`,v,`[${a}x^2]_{${b}}^0`,`0-${a}\\cdot${b}^2=${v}`);});
+expand649('ua10-continuity:0','D',({n})=>{const a=n(1,20),b=n(2,12),v=2*a*b;return R649(`Функція ${M649(`f(x)=\\frac{${b}(x^2-${a*a})}{x-${a}}`)} при ${M649(`x\\ne${a}`)}, а ${M649(`f(${a})=m`)}. Знайди m, щоб функція була неперервною.`,v,`x\\ne${a}: f(x)=${b}(x+${a})`,`\\lim_{x\\to${a}}f(x)=${b}\\cdot${2*a}=${v}`,`m=${v}`);});
+expand649('pll2-arcs:0 plt2-arcs:0','C',({n})=>{const r=n(4,24),a=n(1,11)*30,v=frac(a*r*r,360),l=frac(a*r,180);return R649(`Promień koła wynosi ${r} cm, długość łuku to ${M649(`${fr558(l)}\\pi`)} cm. Oblicz pole wycinka podzielone przez π (w cm²).`,v,`\\alpha=\\frac{180\\cdot${fr558(l)}}{${r}}=${a}^\\circ`,`P/\\pi=\\frac{${a}\\cdot${r}^2}{360}=${fr558(v)}`);});
+expand649('pll2-regular:0 plt2-regular:0','ABC',({n,k})=>{const a=n(3,120);if(k===1)return R649(`Oblicz sumę kątów wewnętrznych wypukłego wielokąta o ${a} bokach (w stopniach).`,(a-2)*180,`(${a}-2)\\cdot180=${(a-2)*180}`);if(k===2){const v=frac(180*a-360,a);return R649(`Oblicz miarę kąta wewnętrznego wielokąta foremnego o ${a} bokach (w stopniach).`,v,`180-\\frac{360}{${a}}=${fr558(v)}`);}return R649(`Ile przekątnych ma wypukły wielokąt o ${a} bokach?`,a*(a-3)/2,`\\frac{${a}(${a}-3)}2=${a*(a-3)/2}`);});
+expand649('pll3-seqmono:0 plt3-seqmono:0','D',({n})=>{const t=n(3,25),a=n(1,8),v=t-1;return R649(`Dany jest ciąg ${M649(`a_n=${a}n^2-${2*a*t}n`)} dla n = 1, 2, 3, … . Ile pierwszych przejść od aₙ do aₙ₊₁ jest malejących?`,v,`a_{n+1}-a_n=${a}(2n+1-${2*t})`,`2n+1<${2*t}\\iff n\\le${v}`,`N=${v}`);});
+const ratios649=[];for(let a=1;a<=16;a++)for(let b=1;b<=16;b++)if(gcd(a,b)===1)ratios649.push([a,b]);
+expand649('pll2-cyclicquad:0 plt2-cyclicquad:0','C',({n})=>{const [a,b]=ratios649[n(0,ratios649.length-1)],v=frac(180*a,a+b);return R649(`W czworokącie wpisanym w okrąg stosunek miar przeciwległych kątów A:C wynosi ${a}:${b}. Oblicz kąt A w stopniach.`,v,`A+C=180^\\circ`,`A=\\frac{${a}}{${a}+${b}}\\cdot180^\\circ=${fr558(v)}^\\circ`);});
+expand649('pll4-sections:0 plt4-sections:0','B',({n})=>{const a=n(2,20),h=n(2,20),v=a*h;return R649(`Graniastosłup prawidłowy czworokątny ma krawędź podstawy ${a} cm i wysokość ${h} cm. Podaj współczynnik przy √2 w polu pionowego przekroju przez przekątną podstawy (w cm²).`,v,`d=${a}\\sqrt2`,`P=dH=${v}\\sqrt2`);});
+expand649('quadratic8:4','A',({n,t})=>{const a=n(1,20),b=n(-12,12),c=n(1,9),v=b===0?1:b>0?2:0;return R649(t(`Скільки різних дійсних коренів має рівняння ${M649(`${c}x^2=${c*b*a}`)}?`,`Ile różnych pierwiastków rzeczywistych ma równanie ${M649(`${c}x^2=${c*b*a}`)}?`),v,`x^2=${b*a}`,`N=${v}`);});
+expand649('ua11-realpower:0','AC',({n,k})=>{const a=n(2,15),j=n(2,14),b=j>=a?j+1:j,v=k===1?frac(a,b):frac(a**3,b**3),p=k===1?1:3;return R649(`Обчисли ${M649(`\\left(\\frac{${a*a}}{${b*b}}\\right)^{\\frac{${p}}2}`)}.`,v,`\\left(\\frac{${a}}{${b}}\\right)^${p}=${fr558(v)}`);});
+expand649('ua11-regularpoly:0','A',({n})=>{const a=n(2,16),m=n(2,12),v=6*m*a*a;return R649(`Є ${m} однакових окремих кубів, ребро кожного ${a} см. Знайди суму площ їхніх повних поверхонь (см²).`,v,`S_1=6\\cdot${a}^2=${6*a*a}`,`S=${m}\\cdot${6*a*a}=${v}`);});
+expand649('pll3-optimization:0 plt3-optimization:0','A',({n})=>{const a=n(10,125),v=frac(a*a,4);return R649(`Prostokąt ma obwód ${2*a} cm. Podaj największe możliwe pole w cm².`,v,`x+y=${a}`,`x=y=\\frac{${a}}2`,`P_{max}=\\frac{${a}^2}{4}=${fr558(v)}`);});
+expand649('pll2-pascal:0 plt2-pascal:0','C',({n})=>{const a=n(5,17),m=n(1,12),v=m*(2**a-2);return R649(`Każdy wewnętrzny element wiersza n=${a} trójkąta Pascala (bez dwóch jedynek) pomnożono przez ${m}. Oblicz sumę otrzymanych liczb.`,v,`${m}(2^{${a}}-2)=${v}`);});
+expand649('plsolid4:0 techreviewgeometry:2','B',({n})=>{const a=n(2,20),b=n(1,8),trip=[[2,3,6,7],[1,2,2,3],[1,4,8,9],[4,4,7,9],[3,4,12,13],[6,6,7,11],[2,6,9,11],[4,6,12,14]][b-1];const [x,y,z,d]=trip.map(i=>i*a);return R649(`Prostopadłościan ma krawędzie ${x}, ${y} i ${z} cm. Oblicz długość przekątnej bryły w cm.`,d,`d=\\sqrt{${x}^2+${y}^2+${z}^2}=${d}`);});
+expand649('pll2-centers:0 plt2-centers:0','ABC',({n,k})=>{const a=n(2,120);if(k===1)return R649(`Środkowa AM trójkąta ma długość ${3*a} cm. Oblicz AG w cm, gdzie G jest środkiem ciężkości.`,2*a,`AG=\\frac23\\cdot${3*a}=${2*a}`);if(k===2)return R649(`G jest środkiem ciężkości, M środkiem BC. GM=${a} cm. Oblicz AM w cm.`,3*a,`AM=3\\cdot${a}=${3*a}`);return R649(`O jest środkiem okręgu opisanego na trójkącie ABC, OA=${a} cm. Oblicz obwód tego okręgu podzielony przez π.`,2*a,`L/\\pi=2\\cdot${a}=${2*a}`);});
+expand649('pll4-combipr:0 plt4-combipr:0','ABCD',({n,k})=>{const a=n(6,25),b=n(2,6);let v,q,s;if(k===1){v=a**b-(a-1)**b;q=`Kod składa się z ${b} znaków wybieranych spośród ${a} różnych znaków, w tym litery A. Znaki mogą się powtarzać. Ile kodów zawiera co najmniej jedną literę A?`;s=`${a}^{${b}}-${a-1}^{${b}}=${v}`;}else if(k===2){v=choose562(a-2,b-2);q=`Z ${a} osób wybieramy ${b}-osobowy zespół, w którym muszą być dwie konkretne osoby. Ile zespołów można utworzyć?`;s=`${C562(a-2,b-2)}=${v}`;}else if(k===3){v=choose562(a,b)-choose562(a-2,b-2);q=`Z ${a} osób wybieramy ${b}-osobowy zespół. Dwie konkretne osoby nie mogą znaleźć się w nim jednocześnie. Ile zespołów jest możliwych?`;s=`${C562(a,b)}-${C562(a-2,b-2)}=${v}`;}else{v=b;for(let i=0;i<b-1;i++)v*=a-1-i;q=`Tworzymy ${b}-znakowy kod bez powtórzeń z ${a} różnych znaków, w tym litery A. Ile kodów zawiera literę A?`;s=`${b}\\cdot\\frac{${a-1}!}{${a-b}!}=${v}`;}return R649(q,v,s);});
+expand649('pll3-onesided:0 plt3-onesided:0','B',({n})=>{const a=n(2,12),p=n(1,20),v=2*a*p;return R649(`Oblicz ${M649(`\\lim_{x\\to${p}^+}\\frac{${a}(x^2-${p*p})}{x-${p}}`)}.`,v,`${a}(x+${p})\\to${v}`);});
+expand649('plalgebra1:1','A',({n})=>{const a=n(-60,60),b=n(-30,30);return R649(`Oblicz ${M649(`|${a}-(${b})|`)}.`,Math.abs(a-b),`|${a-b}|=${Math.abs(a-b)}`);});
+
+function make(c,source,rng){const key=keyFor(source.topic,source.unit);const k='ABCD'.indexOf(source.level)+1;const n=(lo,hi)=>lo+Math.floor(rng()*(hi-lo+1));const t=(u,p)=>c.lang==='pl'?p:u;const z=T[key]({n,k,t,key});return {...source,...z,...(authored647.has(key)?{hint:hint647(key,t)}:authored646.has(key)?{hint:hint646(key,t)}:authored645.has(key)?{hint:hint645(key,t)}:authored644.has(key)?{hint:hint644(key,t)}:authored643.has(key)?{hint:hint643(key,t)}:authored642.has(key)?{hint:hint642(key,t)}:authored641.has(key)?{hint:hint641(key,t)}:authored640.has(key)?{hint:hint640(key,t)}:authored639.has(key)?{hint:hint639(key,t)}:authored638.has(key)?{hint:hint638(key,t)}:authored637.has(key)?{hint:hint637(key,t)}:authored636.has(key)?{hint:hint636(key,t)}:authored635.has(key)?{hint:hint635(key,t)}:authored634.has(key)?{hint:hint634(key,t)}:authored633.has(key)?{hint:hint633(key,t)}:authored597.has(key)?{hint:hint597(key)}:authored596.has(key)?{hint:hint596(key)}:authored595.has(key)?{hint:hint595(key)}:authored594.has(key)?{hint:hint594(key)}:authored593.has(key)?{hint:hint593(key)}:authored592.has(key)?{hint:hint592(key)}:authored591.has(key)?{hint:hint591(key)}:authored590.has(key)?{hint:hint590(key)}:authored589.has(key)?{hint:c.lang==='pl'?'Wyznacz pochodną, zbadaj jej znak i uwzględnij końce przedziału.':hint589(key)}:authored588.has(key)?{hint:hint588(key)}:authored587.has(key)?{hint:hint587(key)}:authored586.has(key)?{hint:hint586(key)}:authored585.has(key)?{hint:hint585(key)}:authored584.has(key)?{hint:hint584(key)}:authored583.has(key)?{hint:hint583(key,t)}:(authored582.has(key)||authored581.has(key))?{hint:hint581(key,t)}:authored580.has(key)?{hint:hint580(key)}:authored579.has(key)?{hint:hint579(key)}:authored578.has(key)?{hint:hint578(key,k,t)}:authored553.has(key)?{hint:c.lang==='pl'?'Zastosuj definicję lub wzór z wybranego podtematu.':'Застосуй означення або формулу з вибраної підтеми.'}:{}),template:key,graded:graded.has(key),method:graded.has(key)?key+':'+source.level:null,generated:true,authored553:authored646.has(key)||authored645.has(key)||authored644.has(key)||authored643.has(key)||authored642.has(key)||authored641.has(key)||authored640.has(key)||authored639.has(key)||authored638.has(key)||authored637.has(key)||authored636.has(key)||authored635.has(key)||authored634.has(key)||authored633.has(key)||authored597.has(key)||authored596.has(key)||authored595.has(key)||authored594.has(key)||authored553.has(key)||authored578.has(key)||authored579.has(key)||authored580.has(key)||authored581.has(key)||authored582.has(key)||authored583.has(key)||authored584.has(key)||authored585.has(key)||authored586.has(key)||authored587.has(key)||authored588.has(key)||authored589.has(key)||authored590.has(key)||authored591.has(key)||authored592.has(key)||authored593.has(key)};}
 function build(c,count,rng=Math.random,exclude=[]){if(!Number.isInteger(count)||count<1||count>40)throw new RangeError('count must be 1–40');const src=sources(c),tasks=[],seen=new Set([...base.pool(c).map(v=>v.q),...exclude].map(q=>q.normalize('NFC').trim().replace(/\s+/g,' ')));if(!src.length)return {requested:count,available:0,tasks};const levels=c.level==='all'?[...'ABCD'].filter(l=>src.some(s=>s.level===l)):[c.level];const groups=Object.fromEntries(levels.map(l=>[l,src.filter(s=>s.level===l)]));const bags={},fail={},active=levels.slice();let cursor=0;while(active.length&&tasks.length<count){const l=active[cursor%active.length];if(!bags[l]?.length)bags[l]=groups[l].slice();const j=Math.floor(rng()*bags[l].length),s=bags[l].splice(j,1)[0],v=make(c,s,rng),q=v.q.normalize('NFC').trim().replace(/\s+/g,' ');if(seen.has(q)||!base.accepts(v.a,v)){fail[l]=(fail[l]||0)+1;if(fail[l]>=Math.max(200,count*25)){active.splice(cursor%active.length,1);if(active.length)cursor%=active.length;}continue;}fail[l]=0;seen.add(q);tasks.push(v);cursor=(cursor+1)%active.length;}return {requested:count,available:tasks.length,tasks};}
 const core={...base,sources,build,templateKeys:Object.keys(T),gradedKeys:[...graded],make,keyFor};if(node)module.exports=core;else g.MTGenerator527=core;
 })(typeof window==='undefined'?globalThis:window);

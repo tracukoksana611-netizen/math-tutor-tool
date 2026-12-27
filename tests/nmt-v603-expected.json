@@ -1,0 +1,1097 @@
+{
+  "11": [
+    {
+      "type": "multipleChoice",
+      "id": 1,
+      "answer": "Б",
+      "choice": "$x<6$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 2,
+      "answer": "В",
+      "choice": "$x\\ge4$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 3,
+      "answer": "Б",
+      "choice": "$x\\le3$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 4,
+      "answer": "В",
+      "choice": "$(-3;3)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 5,
+      "answer": "Б",
+      "choice": "$(-\\infty;2)\\cup(3;+\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 6,
+      "answer": "В",
+      "choice": "$x<-3$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 7,
+      "answer": "В",
+      "choice": "безліч"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 8,
+      "answer": "Б",
+      "choice": "$[-3;1]$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 18,
+      "answer": "Г",
+      "choice": "$(-5;\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 19,
+      "answer": "Д",
+      "choice": "$(-\\infty;24]$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 20,
+      "answer": "А",
+      "choice": "$(2;7]$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 21,
+      "answer": "Б",
+      "choice": "$-0{,}8<x<1$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 22,
+      "answer": "Б",
+      "choice": "$(-\\infty;-10]\\cup[3;\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 23,
+      "answer": "В",
+      "choice": "$(-3;5)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 24,
+      "answer": "Г",
+      "choice": "3"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 25,
+      "answer": "В",
+      "choice": "два"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 26,
+      "answer": "Г",
+      "choice": "$(-3;13)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 27,
+      "answer": "А",
+      "choice": "$(-\\infty;-7)\\cup(-1;\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 28,
+      "answer": "В",
+      "choice": "$(-0{,}25;0{,}5)$"
+    },
+    {
+      "type": "matching",
+      "id": 29,
+      "answers": {
+        "1": "А",
+        "2": "В",
+        "3": "Г",
+        "4": "Д"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 30,
+      "answers": {
+        "1": "А",
+        "2": "Б",
+        "3": "В",
+        "4": "Г"
+      }
+    }
+  ],
+  "12": [
+    {
+      "type": "multipleChoice",
+      "id": 8,
+      "answer": "А",
+      "choice": "$\\varnothing$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 9,
+      "answer": "Г",
+      "choice": "$0{,}4$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 10,
+      "answer": "Г",
+      "choice": "$0{,}4$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 11,
+      "answer": "В",
+      "choice": "$[0;4)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 12,
+      "answer": "Г",
+      "choice": "$V=\\frac{2x}{5}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 101,
+      "answer": "В",
+      "choice": "$x\\neq2$ і $x\\neq-1$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 102,
+      "answer": "В",
+      "choice": "немає розв'язків"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 103,
+      "answer": "А",
+      "choice": "$x=3$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 104,
+      "answer": "А",
+      "choice": "$0$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 105,
+      "answer": "Б",
+      "choice": "$x=-4$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 106,
+      "answer": "Б",
+      "choice": "$x=1$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 107,
+      "answer": "Б",
+      "choice": "$x=-1$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 108,
+      "answer": "А",
+      "choice": "$x=2$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 109,
+      "answer": "В",
+      "choice": "$3$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 110,
+      "answer": "Г",
+      "choice": "немає коренів"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 111,
+      "answer": "Б",
+      "choice": "$1$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 112,
+      "answer": "Г",
+      "choice": "$6$"
+    },
+    {
+      "type": "matching",
+      "id": 17,
+      "answers": {
+        "1": "А",
+        "2": "А",
+        "3": "Г",
+        "4": "Б"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 18,
+      "answers": {
+        "1": "А",
+        "2": "Б",
+        "3": "В",
+        "4": "Г"
+      }
+    }
+  ],
+  "13": [
+    {
+      "type": "multipleChoice",
+      "id": 6,
+      "answer": "Д",
+      "choice": "$(-\\infty;-3)\\cup(2;+\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 7,
+      "answer": "А",
+      "choice": "$(-\\infty;5)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 8,
+      "answer": "А",
+      "choice": "$(-\\infty;0)\\cup[3;+\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 9,
+      "answer": "Д",
+      "choice": "$(-2;3)\\cup(3;+\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 10,
+      "answer": "Г",
+      "choice": "$(5;+\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 11,
+      "answer": "В",
+      "choice": "$(-\\infty;-3)\\cup(2;+\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 101,
+      "answer": "В",
+      "choice": "$x<-2$ або $x>1$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 102,
+      "answer": "А",
+      "choice": "$0 \\leq x < 3$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 103,
+      "answer": "В",
+      "choice": "$-4<x<1$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 104,
+      "answer": "В",
+      "choice": "$-2 \\leq x < 0$ або $x \\geq 2$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 105,
+      "answer": "Г",
+      "choice": "нескінченно"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 106,
+      "answer": "В",
+      "choice": "$-3<x<1$ або $x>2$"
+    },
+    {
+      "type": "matching",
+      "id": 1,
+      "answers": {
+        "1": "А",
+        "2": "Б",
+        "3": "В",
+        "4": "Г"
+      }
+    }
+  ],
+  "14": [
+    {
+      "type": "multipleChoice",
+      "id": 7,
+      "answer": "Д",
+      "choice": "$[-1;5]$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 8,
+      "answer": "Г",
+      "choice": "$\\sqrt{2x-6}+\\sqrt{9-3x}=x$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 9,
+      "answer": "Д",
+      "choice": "$\\sqrt{x-5}+\\sqrt{4-x}=2$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 10,
+      "answer": "А",
+      "choice": "$-20$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 11,
+      "answer": "Б",
+      "choice": "$-20$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 12,
+      "answer": "Г",
+      "choice": "$\\sqrt{2x-6}+\\sqrt{x-3}=0$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 13,
+      "answer": "Д",
+      "choice": "1"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 14,
+      "answer": "В",
+      "choice": "3"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 15,
+      "answer": "А",
+      "choice": "$9$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 16,
+      "answer": "А",
+      "choice": "$\\varnothing$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 17,
+      "answer": "В",
+      "choice": "два"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 18,
+      "answer": "А",
+      "choice": "жодного"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 19,
+      "answer": "В",
+      "choice": "$2$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 101,
+      "answer": "Б",
+      "choice": "$x=1$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 102,
+      "answer": "Б",
+      "choice": "$x=4$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 103,
+      "answer": "В",
+      "choice": "$0$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 104,
+      "answer": "А",
+      "choice": "$x\\leq\\dfrac{5}{2}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 105,
+      "answer": "Б",
+      "choice": "$x=4$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 106,
+      "answer": "В",
+      "choice": "$2$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 107,
+      "answer": "А",
+      "choice": "$x=4$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 108,
+      "answer": "Б",
+      "choice": "$x\\leq0$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 109,
+      "answer": "В",
+      "choice": "$3$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 110,
+      "answer": "В",
+      "choice": "$x=1$ і $x=2$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 111,
+      "answer": "А",
+      "choice": "$x \\leq 2{,}5$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 112,
+      "answer": "В",
+      "choice": "$x=4$ або $x=-1$"
+    },
+    {
+      "type": "matching",
+      "id": 113,
+      "answers": {
+        "1": "А",
+        "2": "Б",
+        "3": "В",
+        "4": "Г"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 114,
+      "answers": {
+        "1": "Б",
+        "2": "А",
+        "3": "В"
+      }
+    }
+  ],
+  "15": [
+    {
+      "type": "multipleChoice",
+      "id": 5,
+      "answer": "Г",
+      "choice": "$[0;\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 6,
+      "answer": "В",
+      "choice": "$[25;\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 7,
+      "answer": "Д",
+      "choice": "$[0;16]$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 8,
+      "answer": "Б",
+      "choice": "$\\varnothing$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 9,
+      "answer": "Г",
+      "choice": "$[0;16)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 10,
+      "answer": "А",
+      "choice": "$(-8;\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 11,
+      "answer": "В",
+      "choice": "$[1;\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 12,
+      "answer": "Г",
+      "choice": "три"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 13,
+      "answer": "Б",
+      "choice": "$(-4;0)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 14,
+      "answer": "Г",
+      "choice": "$[-3;-1]$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 15,
+      "answer": "В",
+      "choice": "$[3;\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 16,
+      "answer": "Б",
+      "choice": "$12$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 101,
+      "answer": "А",
+      "choice": "$x>4$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 102,
+      "answer": "Б",
+      "choice": "$1\\leq x\\leq10$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 103,
+      "answer": "Б",
+      "choice": "$1<x\\leq2$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 104,
+      "answer": "А",
+      "choice": "$x\\geq-3$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 105,
+      "answer": "А",
+      "choice": "$-2\\leq x<2$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 106,
+      "answer": "Б",
+      "choice": "$|x|>1$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 107,
+      "answer": "Б",
+      "choice": "$-1\\leq x\\leq1$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 108,
+      "answer": "Б",
+      "choice": "$9$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 109,
+      "answer": "А",
+      "choice": "$1 \\leq x < 10$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 110,
+      "answer": "А",
+      "choice": "$x > 4$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 111,
+      "answer": "А",
+      "choice": "$x \\geq 4$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 112,
+      "answer": "В",
+      "choice": "$x<\\frac{1+\\sqrt{17}}2$"
+    },
+    {
+      "type": "matching",
+      "id": 201,
+      "answers": {
+        "1": "А",
+        "2": "Б",
+        "3": "В",
+        "4": "Г"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 202,
+      "answers": {
+        "1": "А",
+        "2": "Б",
+        "3": "В"
+      }
+    }
+  ],
+  "16": [
+    {
+      "type": "multipleChoice",
+      "id": 6,
+      "answer": "В",
+      "choice": "$(-1;0)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 7,
+      "answer": "В",
+      "choice": "$(-1;0]$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 8,
+      "answer": "Б",
+      "choice": "$(-5;-2]$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 9,
+      "answer": "В",
+      "choice": "$(3;4)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 10,
+      "answer": "В",
+      "choice": "$0{,}3$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 11,
+      "answer": "Д",
+      "choice": "$2$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 12,
+      "answer": "Д",
+      "choice": "$(-3;0]$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 13,
+      "answer": "А",
+      "choice": "$4$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 14,
+      "answer": "Б",
+      "choice": "$(-4;-2)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 15,
+      "answer": "Д",
+      "choice": "чотири"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 16,
+      "answer": "Б",
+      "choice": "$7$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 17,
+      "answer": "Д",
+      "choice": "$4$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 18,
+      "answer": "Г",
+      "choice": "$7$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 19,
+      "answer": "В",
+      "choice": "9"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 101,
+      "answer": "Б",
+      "choice": "$x=3$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 102,
+      "answer": "А",
+      "choice": "$x=3$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 103,
+      "answer": "Г",
+      "choice": "$x=-2$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 104,
+      "answer": "Б",
+      "choice": "$x=\\dfrac{3}{2}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 105,
+      "answer": "В",
+      "choice": "$x=\\dfrac{5}{3}$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 106,
+      "answer": "А",
+      "choice": "$x=1$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 107,
+      "answer": "Б",
+      "choice": "$x=2$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 108,
+      "answer": "Б",
+      "choice": "$x=2$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 109,
+      "answer": "Б",
+      "choice": "$2$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 110,
+      "answer": "Б",
+      "choice": "$1$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 111,
+      "answer": "В",
+      "choice": "$2$"
+    },
+    {
+      "type": "matching",
+      "id": 201,
+      "answers": {
+        "1": "А",
+        "2": "Б",
+        "3": "В",
+        "4": "Г"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 202,
+      "answers": {
+        "1": "А",
+        "2": "Г",
+        "3": "В",
+        "4": "А"
+      }
+    }
+  ],
+  "17": [
+    {
+      "type": "multipleChoice",
+      "id": 5,
+      "answer": "А",
+      "choice": "$(-\\infty;-3)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 6,
+      "answer": "Б",
+      "choice": "$(3;+\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 7,
+      "answer": "А",
+      "choice": "$(-\\infty;0)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 8,
+      "answer": "В",
+      "choice": "$(-3;+\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 9,
+      "answer": "Б",
+      "choice": "$(2;+\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 10,
+      "answer": "Б",
+      "choice": "$[4;+\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 11,
+      "answer": "Д",
+      "choice": "$(-1;0)\\cup(1;+\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 12,
+      "answer": "Г",
+      "choice": "$(\\log_4 3;+\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 13,
+      "answer": "Д",
+      "choice": "$(-\\infty;\\log_3 2)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 14,
+      "answer": "Д",
+      "choice": "$(-4;5)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 15,
+      "answer": "В",
+      "choice": "$(1;2)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 16,
+      "answer": "В",
+      "choice": "$[-\\sqrt{3};\\sqrt{3}]$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 17,
+      "answer": "А",
+      "choice": "$(-\\infty;0)\\cup(2;+\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 18,
+      "answer": "Б",
+      "choice": "$(-\\infty;-4)\\cup(4;+\\infty)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 19,
+      "answer": "Д",
+      "choice": "$[1;2]\\cup[3;+\\infty)$"
+    },
+    {
+      "type": "matching",
+      "id": 22,
+      "answers": {
+        "1": "В",
+        "2": "Г",
+        "3": "Д"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 20,
+      "answers": {
+        "1": "Б",
+        "2": "Д",
+        "3": "В",
+        "4": "А"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 21,
+      "answers": {
+        "1": "Г",
+        "2": "В",
+        "3": "Д"
+      }
+    }
+  ],
+  "18": [
+    {
+      "type": "multipleChoice",
+      "id": 5,
+      "answer": "Г",
+      "choice": "$a^c$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 6,
+      "answer": "Д",
+      "choice": "$16$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 7,
+      "answer": "В",
+      "choice": "$-32$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 8,
+      "answer": "Д",
+      "choice": "$(8;10]$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 9,
+      "answer": "Б",
+      "choice": "один"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 10,
+      "answer": "Б",
+      "choice": "$(-0{,}1;0{,}1)$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 11,
+      "answer": "Д",
+      "choice": "$8{,}5$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 12,
+      "answer": "А",
+      "choice": "$c^b$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 13,
+      "answer": "А",
+      "choice": "$2{,}5$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 110,
+      "answer": "В",
+      "choice": "$13$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 111,
+      "answer": "В",
+      "choice": "$3$"
+    },
+    {
+      "type": "multipleChoice",
+      "id": 112,
+      "answer": "Б",
+      "choice": "$2$"
+    },
+    {
+      "type": "matching",
+      "id": 113,
+      "answers": {
+        "1": "Б",
+        "2": "А",
+        "3": "Г"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 114,
+      "answers": {
+        "1": "Д",
+        "2": "Б",
+        "3": "Г",
+        "4": "В"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 14,
+      "answers": {
+        "1": "Г",
+        "2": "А",
+        "3": "Б",
+        "4": "Д"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 15,
+      "answers": {
+        "1": "Д",
+        "2": "А",
+        "3": "Г",
+        "4": "Б"
+      }
+    },
+    {
+      "type": "matching",
+      "id": 16,
+      "answers": {
+        "1": "Д",
+        "2": "В",
+        "3": "Г",
+        "4": "А"
+      }
+    }
+  ]
+}

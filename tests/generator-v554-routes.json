@@ -1,0 +1,533 @@
+[
+  {
+    "lang": "ua",
+    "grade": "10",
+    "scope": "all",
+    "topic": "functions10",
+    "unit": "3",
+    "level": "all",
+    "title": "Парність функції"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "scope": "all",
+    "topic": "rationalpower10",
+    "unit": "2",
+    "level": "all",
+    "title": "Властивості степенів"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "scope": "all",
+    "topic": "rationalpower10",
+    "unit": "3",
+    "level": "all",
+    "title": "Перетворення виразів"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "scope": "all",
+    "topic": "trigcircle10",
+    "unit": "0",
+    "level": "all",
+    "title": "Тригонометричне коло"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "scope": "all",
+    "topic": "stereometry10",
+    "unit": "0",
+    "level": "all",
+    "title": "Стереометрія"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "scope": "all",
+    "topic": "trigfunctions10",
+    "unit": "1",
+    "level": "all",
+    "title": "Значення та тотожності"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "scope": "all",
+    "topic": "trigfunctions10",
+    "unit": "2",
+    "level": "all",
+    "title": "Графіки та періодичність"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "scope": "all",
+    "topic": "trigeq10",
+    "unit": "0",
+    "level": "all",
+    "title": "Найпростіші тригонометричні рівняння"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "scope": "all",
+    "topic": "trigeq10",
+    "unit": "1",
+    "level": "all",
+    "title": "Рівняння із заміною змінної"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "scope": "all",
+    "topic": "linesplanes10",
+    "unit": "0",
+    "level": "all",
+    "title": "Прямі та площини у просторі"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "scope": "all",
+    "topic": "linesplanes10",
+    "unit": "1",
+    "level": "all",
+    "title": "Паралельність прямих і площин"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "scope": "all",
+    "topic": "perpendicular10",
+    "unit": "0",
+    "level": "all",
+    "title": "Перпендикулярність прямої та площини"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "scope": "all",
+    "topic": "spaceangles10",
+    "unit": "0",
+    "level": "all",
+    "title": "Кут між прямою та площиною"
+  },
+  {
+    "lang": "ua",
+    "grade": "10",
+    "scope": "all",
+    "topic": "spaceangles10",
+    "unit": "1",
+    "level": "all",
+    "title": "Двогранний кут"
+  },
+  {
+    "lang": "ua",
+    "grade": "11",
+    "scope": "all",
+    "topic": "prisms11",
+    "unit": "0",
+    "level": "all",
+    "title": "Многогранники"
+  },
+  {
+    "lang": "pl",
+    "grade": "L1",
+    "scope": "all",
+    "topic": "plnumbers1",
+    "unit": "0",
+    "level": "all",
+    "title": "Zbiory liczb i działania na zbiorach"
+  },
+  {
+    "lang": "pl",
+    "grade": "L2",
+    "scope": "all",
+    "topic": "plquadratic2",
+    "unit": "1",
+    "level": "all",
+    "title": "Równania, nierówności i optymalizacja"
+  },
+  {
+    "lang": "pl",
+    "grade": "L2",
+    "scope": "all",
+    "topic": "plpoly2",
+    "unit": "0",
+    "level": "all",
+    "title": "Wielomiany i rozkład na czynniki"
+  },
+  {
+    "lang": "pl",
+    "grade": "L2",
+    "scope": "all",
+    "topic": "plpoly2",
+    "unit": "1",
+    "level": "all",
+    "title": "Wyrażenia i równania wymierne"
+  },
+  {
+    "lang": "pl",
+    "grade": "L2",
+    "scope": "all",
+    "topic": "plgeo2",
+    "unit": "1",
+    "level": "all",
+    "title": "Okrąg, koło i kąty wpisane"
+  },
+  {
+    "lang": "pl",
+    "grade": "L3",
+    "scope": "all",
+    "topic": "planalytic3",
+    "unit": "2",
+    "level": "all",
+    "title": "Symetrie względem osi i początku układu"
+  },
+  {
+    "lang": "pl",
+    "grade": "L3",
+    "scope": "all",
+    "topic": "plseq3",
+    "unit": "0",
+    "level": "all",
+    "title": "Wzór ogólny i rekurencja"
+  },
+  {
+    "lang": "pl",
+    "grade": "L3",
+    "scope": "all",
+    "topic": "pllimits3",
+    "unit": "0",
+    "level": "all",
+    "title": "Granice ciągów – PR"
+  },
+  {
+    "lang": "pl",
+    "grade": "L3",
+    "scope": "all",
+    "topic": "plcalc3",
+    "unit": "1",
+    "level": "all",
+    "title": "Monotoniczność i optymalizacja – PR"
+  },
+  {
+    "lang": "pl",
+    "grade": "L4",
+    "scope": "all",
+    "topic": "plcount4",
+    "unit": "0",
+    "level": "all",
+    "title": "Reguła mnożenia i dodawania"
+  },
+  {
+    "lang": "pl",
+    "grade": "L4",
+    "scope": "all",
+    "topic": "plcount4",
+    "unit": "1",
+    "level": "all",
+    "title": "Zliczanie liczb i przypadki"
+  },
+  {
+    "lang": "pl",
+    "grade": "L4",
+    "scope": "all",
+    "topic": "plprob4",
+    "unit": "1",
+    "level": "all",
+    "title": "Zdarzenie przeciwne i suma zdarzeń"
+  },
+  {
+    "lang": "pl",
+    "grade": "L4",
+    "scope": "all",
+    "topic": "plsolid4",
+    "unit": "2",
+    "level": "all",
+    "title": "Kąty w bryłach i podobieństwo"
+  },
+  {
+    "lang": "pl",
+    "grade": "L4",
+    "scope": "all",
+    "topic": "plrotate4",
+    "unit": "1",
+    "level": "all",
+    "title": "Kula, sfera i przekroje – praktyka"
+  },
+  {
+    "lang": "pl",
+    "grade": "L4",
+    "scope": "all",
+    "topic": "plprobpr4",
+    "unit": "0",
+    "level": "all",
+    "title": "Permutacje, wariacje i kombinacje – PR"
+  },
+  {
+    "lang": "pl",
+    "grade": "L4",
+    "scope": "all",
+    "topic": "plprobpr4",
+    "unit": "1",
+    "level": "all",
+    "title": "Prawdopodobieństwo warunkowe i Bayes – PR"
+  },
+  {
+    "lang": "pl",
+    "grade": "L4",
+    "scope": "all",
+    "topic": "plprobpr4",
+    "unit": "2",
+    "level": "all",
+    "title": "Schemat Bernoullego – PR"
+  },
+  {
+    "lang": "pl",
+    "grade": "T1",
+    "scope": "all",
+    "topic": "technumbers1",
+    "unit": "0",
+    "level": "all",
+    "title": "Zbiory liczb i działania na zbiorach"
+  },
+  {
+    "lang": "pl",
+    "grade": "T1",
+    "scope": "all",
+    "topic": "techpractice1",
+    "unit": "1",
+    "level": "all",
+    "title": "Koszty, rabaty i proporcjonalność"
+  },
+  {
+    "lang": "pl",
+    "grade": "T2",
+    "scope": "all",
+    "topic": "techquadratic2",
+    "unit": "1",
+    "level": "all",
+    "title": "Równania, nierówności i optymalizacja"
+  },
+  {
+    "lang": "pl",
+    "grade": "T2",
+    "scope": "all",
+    "topic": "techpoly2",
+    "unit": "0",
+    "level": "all",
+    "title": "Wielomiany i rozkład na czynniki"
+  },
+  {
+    "lang": "pl",
+    "grade": "T2",
+    "scope": "all",
+    "topic": "techpoly2",
+    "unit": "1",
+    "level": "all",
+    "title": "Wyrażenia i równania wymierne"
+  },
+  {
+    "lang": "pl",
+    "grade": "T2",
+    "scope": "all",
+    "topic": "techgeo2",
+    "unit": "1",
+    "level": "all",
+    "title": "Okrąg, koło i kąty wpisane"
+  },
+  {
+    "lang": "pl",
+    "grade": "T2",
+    "scope": "all",
+    "topic": "techpractice2",
+    "unit": "0",
+    "level": "all",
+    "title": "Pole maksymalne i funkcja kwadratowa"
+  },
+  {
+    "lang": "pl",
+    "grade": "T3",
+    "scope": "all",
+    "topic": "techanalytic3",
+    "unit": "2",
+    "level": "all",
+    "title": "Symetrie względem osi i początku układu"
+  },
+  {
+    "lang": "pl",
+    "grade": "T3",
+    "scope": "all",
+    "topic": "techseq3",
+    "unit": "0",
+    "level": "all",
+    "title": "Wzór ogólny i rekurencja"
+  },
+  {
+    "lang": "pl",
+    "grade": "T3",
+    "scope": "all",
+    "topic": "techlimits3",
+    "unit": "0",
+    "level": "all",
+    "title": "Granice ciągów – PR"
+  },
+  {
+    "lang": "pl",
+    "grade": "T3",
+    "scope": "all",
+    "topic": "techcalc3",
+    "unit": "1",
+    "level": "all",
+    "title": "Monotoniczność i optymalizacja – PR"
+  },
+  {
+    "lang": "pl",
+    "grade": "T4",
+    "scope": "all",
+    "topic": "techcount4",
+    "unit": "0",
+    "level": "all",
+    "title": "Reguła mnożenia i dodawania"
+  },
+  {
+    "lang": "pl",
+    "grade": "T4",
+    "scope": "all",
+    "topic": "techcount4",
+    "unit": "1",
+    "level": "all",
+    "title": "Zliczanie liczb i przypadki"
+  },
+  {
+    "lang": "pl",
+    "grade": "T4",
+    "scope": "all",
+    "topic": "techprob4",
+    "unit": "1",
+    "level": "all",
+    "title": "Zdarzenie przeciwne i suma zdarzeń"
+  },
+  {
+    "lang": "pl",
+    "grade": "T4",
+    "scope": "all",
+    "topic": "techsolid4",
+    "unit": "2",
+    "level": "all",
+    "title": "Kąty w bryłach i podobieństwo"
+  },
+  {
+    "lang": "pl",
+    "grade": "T4",
+    "scope": "all",
+    "topic": "techrotate4",
+    "unit": "1",
+    "level": "all",
+    "title": "Kula, sfera i przekroje – praktyka"
+  },
+  {
+    "lang": "pl",
+    "grade": "T4",
+    "scope": "all",
+    "topic": "techprobpr4",
+    "unit": "0",
+    "level": "all",
+    "title": "Permutacje, wariacje i kombinacje – PR"
+  },
+  {
+    "lang": "pl",
+    "grade": "T4",
+    "scope": "all",
+    "topic": "techprobpr4",
+    "unit": "1",
+    "level": "all",
+    "title": "Prawdopodobieństwo warunkowe i Bayes – PR"
+  },
+  {
+    "lang": "pl",
+    "grade": "T4",
+    "scope": "all",
+    "topic": "techprobpr4",
+    "unit": "2",
+    "level": "all",
+    "title": "Schemat Bernoullego – PR"
+  },
+  {
+    "lang": "pl",
+    "grade": "T4",
+    "scope": "all",
+    "topic": "techpractice4",
+    "unit": "1",
+    "level": "all",
+    "title": "Kontrola jakości i prawdopodobieństwo"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "scope": "all",
+    "topic": "techpractice5",
+    "unit": "0",
+    "level": "all",
+    "title": "Powtórka PP: algebra i funkcje"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "scope": "all",
+    "topic": "techpractice5",
+    "unit": "1",
+    "level": "all",
+    "title": "Powtórka PP: geometria i dane"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "scope": "all",
+    "topic": "techreviewalgebra",
+    "unit": "0",
+    "level": "all",
+    "title": "Potęgi, pierwiastki i notacja wykładnicza"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "scope": "all",
+    "topic": "techreviewalgebra",
+    "unit": "3",
+    "level": "all",
+    "title": "Wyrażenia i równania wymierne"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "scope": "all",
+    "topic": "techreviewgeometry",
+    "unit": "2",
+    "level": "all",
+    "title": "Graniastosłupy i przekątne"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "scope": "all",
+    "topic": "techreviewdata",
+    "unit": "1",
+    "level": "all",
+    "title": "Reguła mnożenia i dodawania"
+  },
+  {
+    "lang": "pl",
+    "grade": "T5",
+    "scope": "all",
+    "topic": "techreviewdata",
+    "unit": "3",
+    "level": "all",
+    "title": "Prawdopodobieństwo warunkowe i Bayes – PR"
+  }
+]

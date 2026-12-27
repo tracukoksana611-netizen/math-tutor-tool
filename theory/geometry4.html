@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Тема 4. Подібні трикутники. Теорема Фалеса</title>
-<script>
+<script src="../assets/question-style-v589.js"></script><script>
 window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};
 </script>
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
@@ -19,15 +19,17 @@ p{margin:8px 0 15px} .lead{font-size:22px;color:#4c5d77}
 mjx-container{font-size:125%!important} mjx-container[display=true]{font-size:145%!important;margin:.55em 0!important}
 .cards{display:grid;grid-template-columns:1fr;gap:18px} .card{border:1px solid #d8e4f4;border-radius:20px;padding:22px;background:#fbfdff}
 .badge{display:inline-flex;width:44px;height:44px;border-radius:13px;background:#e7f1ff;color:#0967df;align-items:center;justify-content:center;font-weight:900;margin-right:10px}
-.figure{margin:18px auto;text-align:center} .figure img{width:auto;max-width:58%;max-height:390px;height:auto;border-radius:16px;object-fit:contain}
+.figure{margin:18px auto;text-align:center} .figure img{width:auto;max-width:72.5%;max-height:487.5px;height:auto;border-radius:16px;object-fit:contain}
 .note{background:#fff8dd;border:1px solid #f0d66d;border-radius:18px;padding:18px 22px}
 .practice{display:grid;gap:16px} .q{padding:20px;border:1px solid #d6e3f4;border-radius:18px;background:#fff}
 button{border:0;border-radius:12px;background:#146be0;color:#fff;font-weight:800;padding:11px 17px;cursor:pointer;font-size:16px}
 button.alt{background:#edf4ff;color:#125fc4} .answer{display:none;margin-top:12px;padding:12px 15px;background:#eafaf0;border-radius:12px}
 .quiz-option{display:block;padding:10px 12px;margin:8px 0;border:1px solid #d7e1ef;border-radius:12px;cursor:pointer} .quiz-option:hover{background:#f3f7ff}
 .result{font-weight:900;margin-top:14px} .two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-@media(max-width:760px){.figure img{max-width:82%;max-height:320px}.two{grid-template-columns:1fr}.section,.hero{padding:23px}h2{font-size:28px}}
+@media(max-width:760px){.figure img{max-width:100%;max-height:400px}.two{grid-template-columns:1fr}.section,.hero{padding:23px}h2{font-size:28px}}
 </style>
+
+<style id="mt-geometry-v602">@media screen{svg.geo{max-width:100%;height:auto;}}@media print{svg.geo{max-width:100%;}}</style>
 </head>
 <body><main>
 <section class="hero">
@@ -230,10 +232,10 @@ A_1B_1\parallel A_2B_2\parallel A_3B_3
 </main>
 <script>
 function toggle(id){const e=document.getElementById(id);e.style.display=e.style.display==='block'?'none':'block';}
-function checkQuiz(){
+function checkQuiz(){const missing=[];for(let i=1;i<=3;i++){if(!document.querySelector('input[name=q'+i+']:checked'))missing.push(i);}if(missing.length){document.getElementById('result').textContent='Заповни завдання: '+missing.join(', ')+'.';document.querySelector('input[name=q'+missing[0]+']').focus();return;}
  let s=0,total=3;
  for(let i=1;i<=total;i++){const x=document.querySelector('input[name=q'+i+']:checked');if(x&&x.value==='1')s++;}
  document.getElementById('result').textContent='Результат: '+s+' / '+total+(s===3?' — чудово!':' — переглянь пояснення й спробуй ще раз.');
 }
 </script>
-</body><link rel="stylesheet" href="/math-tutor-tool/assets/typography-v504.css"><script defer src="/math-tutor-tool/assets/typography-v504.js"></script><link rel="stylesheet" href="../assets/simple-theory-v541.css"><script defer src="../assets/simple-theory-v541.js"></script><script defer src="../assets/simple-theory-v543-data.js"></script><script defer src="../assets/simple-theory-v543.js"></script></html>
+</body><link rel="stylesheet" href="/math-tutor-tool/assets/typography-v504.css"><script defer src="/math-tutor-tool/assets/typography-v504.js"></script><link rel="stylesheet" href="../assets/simple-theory-v541.css"><script defer src="../assets/simple-theory-v541.js"></script><script defer src="../assets/simple-theory-v543-data.js"></script><script defer src="../assets/simple-theory-v543.js"></script><link rel="stylesheet" href="../assets/workbook-v589.css"><script defer src="../assets/workbook-v589.js"></script></html>

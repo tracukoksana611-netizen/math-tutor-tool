@@ -676,6 +676,8 @@ button{
     }
 }
 </style>
+
+<style id="mt-geometry-v602">@media screen{svg.geo{max-width:100%;height:auto;}}@media print{svg.geo{max-width:100%;}}</style>
 </head>
 
 <body>
@@ -926,7 +928,7 @@ button{
 </div>
 
 
-<script>
+<script src="../assets/question-style-v589.js"></script><script>
 "use strict";
 
 /* =========================
@@ -1838,7 +1840,7 @@ function classify(a,b,c,A,B,C){
         Math.abs(b-c)<tolerance
     ){
         sideType =
-            "Рівносторонній";
+            "Приблизно рівносторонній";
     }
     else if(
         Math.abs(a-b)<tolerance ||
@@ -1846,7 +1848,7 @@ function classify(a,b,c,A,B,C){
         Math.abs(a-c)<tolerance
     ){
         sideType =
-            "Рівнобедрений";
+            "Приблизно рівнобедрений";
     }
 
     const maxAngle =
@@ -1857,7 +1859,7 @@ function classify(a,b,c,A,B,C){
 
     if(Math.abs(maxAngle-90)<2){
         angleType =
-            "Прямокутний";
+            "Приблизно прямокутний";
     }
     else if(maxAngle>90){
         angleType =
@@ -2334,7 +2336,7 @@ function moveDrag(event){
     const p =
         svgPosition(event);
 
-    points[dragging] = {
+    const candidate = {
         x:
         Math.max(
             15,
@@ -2347,8 +2349,13 @@ function moveDrag(event){
             Math.min(275,p.y)
         )
     };
-
-    renderTriangle();
+    const next={...points,[dragging]:candidate};
+    const {A,B,C}=next;
+    const twiceArea=Math.abs((B.x-A.x)*(C.y-A.y)-(C.x-A.x)*(B.y-A.y));
+    if(Math.min(distance(A,B),distance(B,C),distance(A,C))>=5 && twiceArea>=10){
+        points=next;
+        renderTriangle();
+    }
 
     if(event.cancelable){
         event.preventDefault();
@@ -2443,4 +2450,4 @@ renderTriangle();
 </script>
 
 </body>
-<link rel="stylesheet" href="/math-tutor-tool/assets/typography-v504.css"><script defer src="/math-tutor-tool/assets/typography-v504.js"></script><link rel="stylesheet" href="../assets/simple-theory-v541.css"><script defer src="../assets/simple-theory-v541.js"></script><script defer src="../assets/simple-theory-v543-data.js"></script><script defer src="../assets/simple-theory-v543.js"></script><style>@media(max-width:900px){body{flex-direction:column;overflow:auto;height:auto}.main{flex:0 0 auto;width:100%;height:auto;min-width:0}.content{display:block;width:100%}.lesson{width:100%;min-width:0;overflow:visible}}</style></html>
+<link rel="stylesheet" href="/math-tutor-tool/assets/typography-v504.css"><script defer src="/math-tutor-tool/assets/typography-v504.js"></script><link rel="stylesheet" href="../assets/simple-theory-v541.css"><script defer src="../assets/simple-theory-v541.js"></script><script defer src="../assets/simple-theory-v543-data.js"></script><script defer src="../assets/simple-theory-v543.js"></script><style>@media(max-width:900px){body{flex-direction:column;overflow:auto;height:auto}.main{flex:0 0 auto;width:100%;height:auto;min-width:0}.content{display:block;width:100%}.lesson{width:100%;min-width:0;overflow:visible}}</style><link rel="stylesheet" href="../assets/workbook-v589.css"><script defer src="../assets/workbook-v589.js"></script></html>

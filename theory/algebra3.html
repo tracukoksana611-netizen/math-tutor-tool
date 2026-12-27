@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Тема 3. Цілі вирази — інтерактивний модуль</title>
-<script>
+<script src="../assets/question-style-v589.js"></script><script>
 window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']],processEscapes:true},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
 </script>
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
@@ -325,7 +325,8 @@ function check(id,ans,rid){let v=document.getElementById(id).value.trim(),r=docu
 let randA=2,randB=3;
 function newPower(){randA=1+Math.floor(Math.random()*7);randB=1+Math.floor(Math.random()*7);document.getElementById('randTask').innerHTML=`a<sup>${randA}</sup> · a<sup>${randB}</sup> = a<sup>?</sup>`;document.getElementById('randAns').value='';document.getElementById('randRes').textContent=''}
 function checkRand(){let r=document.getElementById('randRes'),ok=readNumeric(document.getElementById('randAns').value)===randA+randB;r.className='result '+(ok?'ok':'no');r.textContent=ok?'✓ Так! Показники додаємо.':'Ні. При множенні степенів з однаковою основою показники додаємо.'}
-function grade(){const key={q1:'a',q2:'b',q3:'a',q4:'b',q5:'b',q6:'a',q7:'a',q8:'b'};let s=0,miss=[];for(let q in key){let e=document.querySelector(`input[name="${q}"]:checked`);if(e&&e.value===key[q])s++;else miss.push(q.slice(1))}let t=s===8?'Відмінно!':s>=6?'Дуже добре!':s>=4?'Добре. Повтори складні місця.':'Повернися до теорії й тренажерів.';document.getElementById('score').innerHTML=`<div class="score">Результат: <b>${s}/8</b> · ${t}${miss.length?`<br><span class="mini">Перевір ще питання: ${miss.join(', ')}.</span>`:''}</div>`}
+function grade(){const missing=[];for(let i=1;i<=8;i++){if(!document.querySelector('input[name=q'+i+']:checked'))missing.push(i);}if(missing.length){document.getElementById('score').textContent='Заповни завдання: '+missing.join(', ')+'.';document.querySelector('input[name=q'+missing[0]+']').focus();return;}const key={q1:'a',q2:'b',q3:'a',q4:'b',q5:'b',q6:'a',q7:'a',q8:'b'};let s=0,miss=[];for(let q in key){let e=document.querySelector(`input[name="${q}"]:checked`);if(e&&e.value===key[q])s++;else miss.push(q.slice(1))}let t=s===8?'Відмінно!':s>=6?'Дуже добре!':s>=4?'Добре. Повтори складні місця.':'Повернися до теорії й тренажерів.';document.getElementById('score').innerHTML=`<div class="score">Результат: <b>${s}/8</b> · ${t}${miss.length?`<br><span class="mini">Перевір ще питання: ${miss.join(', ')}.</span>`:''}</div>`}
+for(const [id,res] of [['p1','r1'],['p2','r2'],['p3','r3'],['p4','r4'],['p5','r5'],['p6','r6'],['randAns','randRes']]){document.getElementById(id).addEventListener('input',()=>{const r=document.getElementById(res);r.textContent='';r.className='result'})}document.querySelectorAll('input[type=radio]').forEach(e=>e.addEventListener('change',()=>{document.getElementById('score').textContent='Відповіді змінено. Перевір тест ще раз.'}));
 newPower();
 </script>
-</body><link rel="stylesheet" href="/math-tutor-tool/assets/typography-v504.css"><script defer src="/math-tutor-tool/assets/typography-v504.js"></script><link rel="stylesheet" href="../assets/simple-theory-v541.css"><script defer src="../assets/simple-theory-v541.js"></script><script defer src="../assets/simple-theory-v543-data.js"></script><script defer src="../assets/simple-theory-v543.js"></script></html>
+</body><link rel="stylesheet" href="/math-tutor-tool/assets/typography-v504.css"><script defer src="/math-tutor-tool/assets/typography-v504.js"></script><link rel="stylesheet" href="../assets/simple-theory-v541.css"><script defer src="../assets/simple-theory-v541.js"></script><script defer src="../assets/simple-theory-v543-data.js"></script><script defer src="../assets/simple-theory-v543.js"></script><link rel="stylesheet" href="../assets/workbook-v589.css"><script defer src="../assets/workbook-v589.js"></script></html>

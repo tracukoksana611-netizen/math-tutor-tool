@@ -1,7 +1,7 @@
 <!doctype html><html lang="uk"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Тема 5. Прямокутний трикутник</title>
-<script>
+<script src="../assets/question-style-v589.js"></script><script>
 window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},chtml:{scale:1}};
 </script>
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
@@ -11,14 +11,16 @@ main{max-width:1120px;margin:auto;padding:28px 18px 70px}.hero,.section{backgrou
 .hero{background:linear-gradient(135deg,#fff,#edf5ff)}.k{font-size:14px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;color:#1267df}
 h1{font-size:clamp(35px,5vw,58px);line-height:1.05;margin:10px 0}h2{font-size:32px;margin:8px 0 18px}h3{font-size:21px;margin:5px 0 10px}p,li{font-size:17px}
 .lead{font-size:21px}.formula{background:#f1f6ff;border-left:5px solid #176ce1;border-radius:15px;padding:13px 18px;margin:13px 0;overflow-x:auto;font-size:21px}
-mjx-container{font-size:112%!important}.figure{text-align:center;margin:14px 0}.figure img{max-width:48%;max-height:330px;width:auto;height:auto;object-fit:contain;border-radius:14px}
-.figure.wide img{max-width:58%;max-height:350px}.cards{display:grid;grid-template-columns:1fr;gap:14px}.card{border:1px solid #d8e4f4;border-radius:18px;padding:18px;background:#fbfdff}
+mjx-container{font-size:112%!important}.figure{text-align:center;margin:14px 0}.figure img{max-width:60%;max-height:412.5px;width:auto;height:auto;object-fit:contain;border-radius:14px}
+.figure.wide img{max-width:72.5%;max-height:437.5px}.cards{display:grid;grid-template-columns:1fr;gap:14px}.card{border:1px solid #d8e4f4;border-radius:18px;padding:18px;background:#fbfdff}
 .note{padding:15px 18px;background:#fff8df;border:1px solid #efd676;border-radius:15px}.steps{counter-reset:s}.step{counter-increment:s;padding:12px 15px 12px 55px;position:relative;border-bottom:1px solid #e1e9f5;font-size:17px}.step:before{content:counter(s);position:absolute;left:8px;top:8px;width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:#e8f1ff;color:#1267df;font-weight:900}
 .trainer{display:grid;grid-template-columns:1fr 1fr;gap:15px}.task{border:1px solid #d8e4f4;border-radius:18px;padding:18px}.task input{width:100%;padding:11px;border:1px solid #b9c9df;border-radius:10px;font:inherit;margin:8px 0}
 button{border:0;border-radius:11px;background:#1267df;color:#fff;padding:10px 15px;font-weight:800;cursor:pointer}.ans{display:none;margin-top:10px;padding:11px;background:#eaf9f1;border-radius:11px}
 .quizq{font-size:22px;padding:20px 0;border-bottom:1px solid #dde7f4}.quizq b{font-size:23px}.quizq label{display:block;font-size:21px;padding:7px 0}.result{font-size:21px;font-weight:900;margin-top:14px}
-@media(max-width:720px){.trainer{grid-template-columns:1fr}.figure img,.figure.wide img{max-width:78%;max-height:290px}.hero,.section{padding:22px}}
-</style></head><body><main>
+@media(max-width:720px){.trainer{grid-template-columns:1fr}.figure img,.figure.wide img{max-width:97.5%;max-height:362.5px}.hero,.section{padding:22px}}
+</style>
+<style id="mt-geometry-v602">@media screen{svg.geo{max-width:100%;height:auto;}}@media print{svg.geo{max-width:100%;}}</style>
+</head><body><main>
 
 <section class="hero"><div class="k">Тема 5 · Геометрія</div><h1>Прямокутний трикутник</h1>
 <p class="lead">Властивості, кола, ознаки рівності й подібності, висоти, медіани, метричні співвідношення, теорема Піфагора та тригонометричні функції.</p></section>
@@ -99,13 +101,13 @@ button{border:0;border-radius:11px;background:#1267df;color:#fff;padding:10px 15
 
 <section class="section"><div class="k">14 · Тест</div><h2>Перевір себе</h2>
 <div class="quizq"><b>1. Яка сторона лежить проти прямого кута?</b><label><input type="radio" name="q1" value="1"> Гіпотенуза</label><label><input type="radio" name="q1" value="0"> Катет</label></div>
-<div class="quizq"><b>2. Де розташований центр описаного кола?</b><label><input type="radio" name="q2" value="1"> У середині гіпотенузи</label><label><input type="radio" name="q2" value="0"> У вершині прямого кута</label></div>
+<div class="quizq"><b>2. Де розташований центр кола, описаного навколо прямокутного трикутника?</b><label><input type="radio" name="q2" value="0"> У вершині прямого кута</label><label><input type="radio" name="q2" value="1"> У середині гіпотенузи</label></div>
 <div class="quizq"><b>3. Якщо \(c=20\), то \(m_c=\)</b><label><input type="radio" name="q3" value="1"> 10</label><label><input type="radio" name="q3" value="0"> 20</label></div>
-<div class="quizq"><b>4. Теорема Піфагора:</b><label><input type="radio" name="q4" value="1"> \(c^2=a^2+b^2\)</label><label><input type="radio" name="q4" value="0"> \(c=a+b\)</label></div>
+<div class="quizq"><b>4. Теорема Піфагора:</b><label><input type="radio" name="q4" value="0"> \(c=a+b\)</label><label><input type="radio" name="q4" value="1"> \(c^2=a^2+b^2\)</label></div>
 <div class="quizq"><b>5. Площа прямокутного трикутника:</b><label><input type="radio" name="q5" value="1"> \(S=\frac12ab\)</label><label><input type="radio" name="q5" value="0"> \(S=ab\)</label></div>
 <br><button onclick="grade()">Перевірити</button><div class="result" id="result"></div></section>
 
 </main><script>
 function show(id){let e=document.getElementById(id);e.style.display=e.style.display==='block'?'none':'block'}
-function grade(){let s=0;for(let i=1;i<=5;i++){let x=document.querySelector('input[name=q'+i+']:checked');if(x&&x.value==='1')s++}document.getElementById('result').textContent='Результат: '+s+' / 5'}
-</script></body><link rel="stylesheet" href="/math-tutor-tool/assets/typography-v504.css"><script defer src="/math-tutor-tool/assets/typography-v504.js"></script><link rel="stylesheet" href="../assets/simple-theory-v541.css"><script defer src="../assets/simple-theory-v541.js"></script><script defer src="../assets/simple-theory-v543-data.js"></script><script defer src="../assets/simple-theory-v543.js"></script></html>
+function grade(){const missing=[];for(let i=1;i<=5;i++){if(!document.querySelector('input[name=q'+i+']:checked'))missing.push(i);}if(missing.length){document.getElementById('result').textContent='Заповни завдання: '+missing.join(', ')+'.';document.querySelector('input[name=q'+missing[0]+']').focus();return;}let s=0;for(let i=1;i<=5;i++){let x=document.querySelector('input[name=q'+i+']:checked');if(x&&x.value==='1')s++}document.getElementById('result').textContent='Результат: '+s+' / 5'}
+</script></body><link rel="stylesheet" href="/math-tutor-tool/assets/typography-v504.css"><script defer src="/math-tutor-tool/assets/typography-v504.js"></script><link rel="stylesheet" href="../assets/simple-theory-v541.css"><script defer src="../assets/simple-theory-v541.js"></script><script defer src="../assets/simple-theory-v543-data.js"></script><script defer src="../assets/simple-theory-v543.js"></script><link rel="stylesheet" href="../assets/workbook-v589.css"><script defer src="../assets/workbook-v589.js"></script></html>

@@ -528,7 +528,7 @@ mjx-container{
 </style>
 
 <!-- MathJax -->
-<script>
+<script src="../assets/question-style-v589.js"></script><script>
 window.MathJax={
   tex:{
     inlineMath:[['\\(','\\)']],
@@ -1056,7 +1056,7 @@ a\cdot10^n,\qquad1\le |a|<10.
 
 <div class="hw">
 <div>
-Запишіть найменшу числову множину для чисел:
+Запишіть найменшу числову множину для чисел (у цьому курсі натуральні числа починаються з 1):
 \[
 12;\;-7;\;0;\;\frac59;\;\sqrt{11};\;2{,}75;\;\pi.
 \]
@@ -1383,6 +1383,7 @@ function buildTrainer(){
 
   `).join('');
 
+  trainerBox.oninput=e=>{const el=e.target;const m=(el.id||el.name||'').match(/^(?:tri|tr)(\d+)$/);if(m){const f=$('#trf'+m[1]);f.className='feedback';f.textContent='Відповідь ще не перевірено.'}};
   typeset([trainerBox]);
 }
 
@@ -1843,8 +1844,7 @@ function buildTest(){
 
   `).join('');
 
-  testBox.addEventListener('change',updateProgress);
-  testBox.addEventListener('input',updateProgress);
+  testBox.onchange=testBox.oninput=()=>{updateProgress();finalResult.className='feedback';finalResult.textContent='Відповіді змінено. Заверши тест для нового результату.';};
 
   typeset([testBox]);
 }
@@ -2011,4 +2011,4 @@ buildTest();
 </script>
 
 </body>
-<link rel="stylesheet" href="/math-tutor-tool/assets/typography-v504.css"><script defer src="/math-tutor-tool/assets/typography-v504.js"></script><link rel="stylesheet" href="../assets/simple-theory-v541.css"><script defer src="../assets/simple-theory-v541.js"></script><script defer src="../assets/simple-theory-v543-data.js"></script><script defer src="../assets/simple-theory-v543.js"></script></html>
+<link rel="stylesheet" href="/math-tutor-tool/assets/typography-v504.css"><script defer src="/math-tutor-tool/assets/typography-v504.js"></script><link rel="stylesheet" href="../assets/simple-theory-v541.css"><script defer src="../assets/simple-theory-v541.js"></script><script defer src="../assets/simple-theory-v543-data.js"></script><script defer src="../assets/simple-theory-v543.js"></script><link rel="stylesheet" href="../assets/workbook-v589.css"><script defer src="../assets/workbook-v589.js"></script></html>
