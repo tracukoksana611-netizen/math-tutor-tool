@@ -1,0 +1,11 @@
+PASS ua 8 quadrilaterals8 1 A 390 parallelogram
+PASS ua 8 quadrilaterals8 3 A 390 rhombusSide
+PASS ua 8 quadrilaterals8 3 C 390 rhombus
+PASS ua 11 prisms11 1 B 390 cuboid
+PASS ua 11 pyramids11 0 B 1280 pyramid
+PASS ua 11 cones11 0 C 390 cone
+PASS ua 11 sections11 1 A 390 sphereSection
+PASS ua 11 sections11 1 C 390 coneSection
+PASS pl L4 pll4-dihedral 0 A 390 pyramid
+PASS pl T4 plt4-spheres 0 D 390 sphereSection
+PASS pl L4 pll4-cones 0 D 390 coneSection

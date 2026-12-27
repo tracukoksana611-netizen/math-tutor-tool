@@ -1,0 +1,19 @@
+PASS 3280 exact independently calculated keys; 18 templates
+coordinates:2 240
+geometricprogression9:3 80
+geometry7:2 160
+pl-curriculum:circle 240
+plgeo2:1 480
+pll2-trigobtuse:0 80
+plrotate4:1 160
+plt2-trigobtuse:0 80
+polygons9:0 80
+polygons9:1 320
+polygons9:4 240
+techrotate4:1 160
+triangles9:1 320
+ua11-antirules:0 80
+ua6-volume:0 80
+ua7-righttriangle:0 160
+ua8-rootgraph:0 160
+ua8-squaregraph:0 160

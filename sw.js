@@ -1,5 +1,5 @@
 /* Math Tutor Service Worker */
-const CACHE_VERSION = 'v649';
+const CACHE_VERSION = 'v682';
 const BASE = '/math-tutor-tool/';
 const STATIC_CACHE  = `mt-static-${CACHE_VERSION}`;
 const PAGES_CACHE   = `mt-pages-${CACHE_VERSION}`;
@@ -412,6 +412,8 @@ const STATIC_ASSETS = [
   BASE + 'assets/logarithms-source-v529.webp',
   BASE + 'assets/generator-v526-core.js',
   BASE + 'assets/generator-v527-core.js',
+  BASE + 'assets/generator-diagrams-v675.js',
+  BASE + 'assets/generator-diagrams-v675.css',
   BASE + 'assets/generator-v526.js',
   BASE + 'assets/generator-v526.css',
   BASE + 'school/senior-games.html',

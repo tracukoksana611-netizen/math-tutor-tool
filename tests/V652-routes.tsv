@@ -1,0 +1,713 @@
+lang	grade	topic	unit	key	band	A	B	C	D	mixed	pp
+ua	5	natural	0	natural:0		80	80	80	80	1	0
+ua	5	natural	1	natural:1		80	80	80	80	1	0
+ua	5	natural	2	natural:2		80	80	80	80	1	0
+ua	5	natural	3	natural:3		80	80	80	80	1	0
+ua	5	natural	4	natural:4		80	80	80	80	1	0
+ua	5	natural	5	natural:5		80	80	80	80	1	0
+ua	5	natural	6	natural:6		80	80	80	80	1	0
+ua	5	fractions	0	fractions:0		80	80	80	80	1	0
+ua	5	fractions	1	fractions:1		80	80	80	80	1	0
+ua	5	fractions	2	fractions:2		80	80	80	80	1	0
+ua	5	fractions	3	fractions:3		80	80	80	80	1	0
+ua	5	fractions	4	fractions:4		80	80	80	80	1	0
+ua	5	fractions	5	fractions:5		80	80	80	80	1	0
+ua	5	decimals	0	decimals:0		80	80	80	80	1	0
+ua	5	decimals	1	decimals:1		80	80	80	80	1	0
+ua	5	decimals	2	decimals:2		80	80	80	80	1	0
+ua	5	decimals	3	decimals:3		80	80	80	80	1	0
+ua	5	decimals	4	decimals:4		80	80	80	80	1	0
+ua	5	decimals	5	decimals:5		80	80	80	80	1	0
+ua	5	geometry	0	geometry:0		80	80	80	80	1	0
+ua	5	geometry	1	geometry:1		80	80	80	80	1	0
+ua	5	geometry	2	geometry:2		80	80	80	80	1	0
+ua	5	geometry	3	geometry:3		80	80	80	80	1	0
+ua	5	geometry	4	geometry:4		80	80	80	80	1	0
+ua	5	ua-curriculum	remainder	ua-curriculum:remainder		80	80	80	80	1	0
+ua	5	ua-curriculum	mean	ua-curriculum:mean		80	80	80	80	1	0
+ua	5	ua-curriculum	powers	ua-curriculum:powers		80	80	80	80	1	0
+ua	5	ua-curriculum	bars	ua-curriculum:bars		80	80	80	80	1	0
+ua	5	ua5-formulas	0	ua5-formulas:0		80	80	80	80	1	0
+ua	5	ua5-ray	0	ua5-ray:0		80	80	80	80	1	0
+ua	5	ua5-triangletypes	0	ua5-triangletypes:0		80	80	80	80	1	0
+ua	5	ua5-anglebisector	0	ua5-anglebisector:0		80	80	80	80	1	0
+ua	6	divisibility	0	divisibility:0		80	80	80	80	1	0
+ua	6	divisibility	1	divisibility:1		80	80	80	80	1	0
+ua	6	divisibility	2	divisibility:2		80	80	80	80	1	0
+ua	6	divisibility	3	divisibility:3		80	80	80	80	1	0
+ua	6	divisibility	4	divisibility:4		80	80	80	80	1	0
+ua	6	fractions6	0	fractions6:0		80	80	80	80	1	0
+ua	6	fractions6	1	fractions6:1		80	80	80	80	1	0
+ua	6	fractions6	2	fractions6:2		80	80	80	80	1	0
+ua	6	fractions6	3	fractions6:3		80	80	80	80	1	0
+ua	6	fractions6	4	fractions6:4		80	80	80	80	1	0
+ua	6	fractions6	5	fractions6:5		80	80	80	80	1	0
+ua	6	fractions6	6	fractions6:6		80	80	80	80	1	0
+ua	6	fractions6	7	fractions6:7		80	80	80	80	1	0
+ua	6	fractions6	8	fractions6:8		80	80	80	80	1	0
+ua	6	proportions	0	proportions:0		80	80	80	80	1	0
+ua	6	proportions	1	proportions:1		80	80	80	80	1	0
+ua	6	proportions	2	proportions:2		80	80	80	80	1	0
+ua	6	proportions	3	proportions:3		80	80	80	80	1	0
+ua	6	proportions	4	proportions:4		80	80	80	80	1	0
+ua	6	proportions	5	proportions:5		80	80	80	80	1	0
+ua	6	proportions	6	proportions:6		80	80	80	80	1	0
+ua	6	proportions	7	proportions:7		80	80	80	80	1	0
+ua	6	rational	0	rational:0		80	80	80	80	1	0
+ua	6	rational	1	rational:1		80	80	80	80	1	0
+ua	6	rational	2	rational:2		80	80	80	80	1	0
+ua	6	rational	3	rational:3		80	80	80	80	1	0
+ua	6	rational	4	rational:4		80	80	80	80	1	0
+ua	6	rational	5	rational:5		80	80	80	80	1	0
+ua	6	rational	6	rational:6		80	80	80	80	1	0
+ua	6	rational	7	rational:7		80	80	80	80	1	0
+ua	6	rational	8	rational:8		80	80	80	80	1	0
+ua	6	coordinates	0	coordinates:0		80	80	80	80	1	0
+ua	6	coordinates	1	coordinates:1		80	80	80	80	1	0
+ua	6	coordinates	2	coordinates:2		80	80	80	80	1	0
+ua	6	coordinates	3	coordinates:3		80	80	80	80	1	0
+ua	6	coordinates	4	coordinates:4		80	80	80	80	1	0
+ua	6	ua-curriculum	circle	ua-curriculum:circle		80	80	80	80	1	0
+ua	6	ua-curriculum	pie	ua-curriculum:pie		80	80	80	80	1	0
+ua	6	ua-curriculum	expressions	ua-curriculum:expressions		80	80	80	80	1	0
+ua	6	ua6-periodic	0	ua6-periodic:0		80	80	80	80	1	0
+ua	6	ua6-ratio	0	ua6-ratio:0		80	80	80	80	1	0
+ua	6	ua6-volume	0	ua6-volume:0		80	80	80	80	1	0
+ua	6	ua6-sector	0	ua6-sector:0		80	80	80	80	1	0
+ua	6	ua6-lines	0	ua6-lines:0		80	80	80	80	1	0
+ua	7	algebra7	0	algebra7:0		80	80	80	80	1	0
+ua	7	algebra7	1	algebra7:1		80	80	80	80	1	0
+ua	7	algebra7	2	algebra7:2		80	80	80	80	1	0
+ua	7	algebra7	3	algebra7:3		80	80	80	80	1	0
+ua	7	algebra7	4	algebra7:4		80	80	80	80	1	0
+ua	7	algebra7	5	algebra7:5		80	80	80	80	1	0
+ua	7	equations7	0	equations7:0		80	80	80	80	1	0
+ua	7	equations7	1	equations7:1		80	80	80	80	1	0
+ua	7	equations7	2	equations7:2		80	80	80	80	1	0
+ua	7	equations7	3	equations7:3		80	80	80	80	1	0
+ua	7	equations7	4	equations7:4		80	80	80	80	1	0
+ua	7	equations7	5	equations7:5		80	80	80	80	1	0
+ua	7	functions7	0	functions7:0		80	80	80	80	1	0
+ua	7	functions7	1	functions7:1		80	80	80	80	1	0
+ua	7	functions7	2	functions7:2		80	80	80	80	1	0
+ua	7	functions7	3	functions7:3		80	80	80	80	1	0
+ua	7	functions7	4	functions7:4		80	80	80	80	1	0
+ua	7	functions7	5	functions7:5		80	80	80	80	1	0
+ua	7	geometry7	0	geometry7:0		80	80	80	80	1	0
+ua	7	geometry7	1	geometry7:1		80	80	80	80	1	0
+ua	7	geometry7	2	geometry7:2		80	80	80	80	1	0
+ua	7	geometry7	3	geometry7:3		80	80	80	80	1	0
+ua	7	geometry7	4	geometry7:4		80	80	80	80	1	0
+ua	7	geometry7	5	geometry7:5		80	80	80	80	1	0
+ua	7	geometry7	6	geometry7:6		80	80	80	80	1	0
+ua	7	geometry7	7	geometry7:7		80	80	80	80	1	0
+ua	7	geometry7	8	geometry7:8		80	80	80	80	1	0
+ua	7	ua-curriculum	tangent	ua-curriculum:tangent		80	80	80	80	1	0
+ua	7	ua-curriculum	construction	ua-curriculum:construction		80	80	80	80	1	0
+ua	7	ua-curriculum	centers	ua-curriculum:centers		80	80	80	80	1	0
+ua	7	ua-curriculum	factor	ua-curriculum:factor		80	80	80	80	1	0
+ua	7	ua7-exterior	0	ua7-exterior:0		80	80	80	80	1	0
+ua	7	ua7-righttriangle	0	ua7-righttriangle:0		80	80	80	80	1	0
+ua	8	rational8	0	rational8:0		80	80	80	80	1	0
+ua	8	rational8	1	rational8:1		80	80	80	80	1	0
+ua	8	rational8	2	rational8:2		80	80	80	80	1	0
+ua	8	rational8	3	rational8:3		80	80	80	80	1	0
+ua	8	rational8	4	rational8:4		80	80	80	80	1	0
+ua	8	rational8	5	rational8:5		80	80	80	80	1	0
+ua	8	roots8	0	roots8:0		80	80	80	80	1	0
+ua	8	roots8	1	roots8:1		80	80	80	80	1	0
+ua	8	roots8	2	roots8:2		80	80	80	80	1	0
+ua	8	roots8	3	roots8:3		80	80	80	80	1	0
+ua	8	roots8	4	roots8:4		80	80	80	80	1	0
+ua	8	roots8	5	roots8:5		80	80	80	80	1	0
+ua	8	quadratic8	0	quadratic8:0		80	80	80	80	1	0
+ua	8	quadratic8	1	quadratic8:1		80	80	80	80	1	0
+ua	8	quadratic8	2	quadratic8:2		80	80	80	80	1	0
+ua	8	quadratic8	3	quadratic8:3		80	80	80	80	1	0
+ua	8	quadratic8	4	quadratic8:4		80	80	80	80	1	0
+ua	8	quadratic8	5	quadratic8:5		80	80	80	80	1	0
+ua	8	vieta8	0	vieta8:0		80	80	80	80	1	0
+ua	8	vieta8	1	vieta8:1		80	80	80	80	1	0
+ua	8	vieta8	2	vieta8:2		80	80	80	80	1	0
+ua	8	vieta8	3	vieta8:3		80	80	80	80	1	0
+ua	8	vieta8	4	vieta8:4		80	80	80	80	1	0
+ua	8	vieta8	5	vieta8:5		80	80	80	80	1	0
+ua	8	quadrilaterals8	0	quadrilaterals8:0		80	80	80	80	1	0
+ua	8	quadrilaterals8	1	quadrilaterals8:1		80	80	80	80	1	0
+ua	8	quadrilaterals8	2	quadrilaterals8:2		80	80	80	80	1	0
+ua	8	quadrilaterals8	3	quadrilaterals8:3		80	80	80	80	1	0
+ua	8	quadrilaterals8	4	quadrilaterals8:4		80	80	80	80	1	0
+ua	8	quadrilaterals8	5	quadrilaterals8:5		80	80	80	80	1	0
+ua	8	quadrilaterals8	6	quadrilaterals8:6		80	80	80	80	1	0
+ua	8	quadrilaterals8	7	quadrilaterals8:7		80	80	80	80	1	0
+ua	8	similarity8	0	similarity8:0		80	80	80	80	1	0
+ua	8	similarity8	1	similarity8:1		80	80	80	80	1	0
+ua	8	similarity8	2	similarity8:2		80	80	80	80	1	0
+ua	8	similarity8	3	similarity8:3		80	80	80	80	1	0
+ua	8	similarity8	4	similarity8:4		80	80	80	80	1	0
+ua	8	similarity8	5	similarity8:5		80	80	80	80	1	0
+ua	8	similarity8	6	similarity8:6		80	80	80	80	1	0
+ua	8	pythagoras8	0	pythagoras8:0		80	80	80	80	1	0
+ua	8	pythagoras8	1	pythagoras8:1		80	80	80	80	1	0
+ua	8	pythagoras8	2	pythagoras8:2		80	80	80	80	1	0
+ua	8	pythagoras8	3	pythagoras8:3		80	80	80	80	1	0
+ua	8	pythagoras8	4	pythagoras8:4		80	80	80	80	1	0
+ua	8	pythagoras8	5	pythagoras8:5		80	80	80	80	1	0
+ua	8	trig8	0	trig8:0		80	80	80	80	1	0
+ua	8	trig8	1	trig8:1		80	80	80	80	1	0
+ua	8	trig8	2	trig8:2		80	80	80	80	1	0
+ua	8	trig8	3	trig8:3		80	80	80	80	1	0
+ua	8	trig8	4	trig8:4		80	80	80	80	1	0
+ua	8	trig8	5	trig8:5		80	80	80	80	1	0
+ua	8	trig8	6	trig8:6		80	80	80	80	1	0
+ua	8	areas8	0	areas8:0		80	80	80	80	1	0
+ua	8	areas8	1	areas8:1		80	80	80	80	1	0
+ua	8	areas8	2	areas8:2		80	80	80	80	1	0
+ua	8	areas8	3	areas8:3		80	80	80	80	1	0
+ua	8	areas8	4	areas8:4		80	80	80	80	1	0
+ua	8	areas8	5	areas8:5		80	80	80	80	1	0
+ua	8	areas8	6	areas8:6		80	80	80	80	1	0
+ua	8	ua-curriculum	integerpower	ua-curriculum:integerpower		80	80	80	80	1	0
+ua	8	ua-curriculum	scientific	ua-curriculum:scientific		80	80	80	80	1	0
+ua	8	ua-curriculum	inverse	ua-curriculum:inverse		80	80	80	80	1	0
+ua	8	ua-curriculum	midline	ua-curriculum:midline		80	80	80	80	1	0
+ua	8	ua-curriculum	inscribed	ua-curriculum:inscribed		80	80	80	80	1	0
+ua	8	ua-curriculum	cyclic	ua-curriculum:cyclic		80	80	80	80	1	0
+ua	8	ua-curriculum	metric	ua-curriculum:metric		80	80	80	80	1	0
+ua	8	ua8-squaregraph	0	ua8-squaregraph:0		80	80	80	80	1	0
+ua	8	ua8-rootgraph	0	ua8-rootgraph:0		80	80	80	80	1	0
+ua	9	inequalities9	0	inequalities9:0		80	80	80	80	1	0
+ua	9	inequalities9	1	inequalities9:1		80	80	80	80	1	0
+ua	9	inequalities9	2	inequalities9:2		80	80	80	80	1	0
+ua	9	inequalities9	3	inequalities9:3		80	80	80	80	1	0
+ua	9	inequalities9	4	inequalities9:4		80	80	80	80	1	0
+ua	9	linearineq9	0	linearineq9:0		80	80	80	80	1	0
+ua	9	linearineq9	1	linearineq9:1		80	80	80	80	1	0
+ua	9	linearineq9	2	linearineq9:2		80	80	80	80	1	0
+ua	9	linearineq9	3	linearineq9:3		80	80	80	80	1	0
+ua	9	linearineq9	4	linearineq9:4		80	80	80	80	1	0
+ua	9	linearineq9	5	linearineq9:5		80	80	80	80	1	0
+ua	9	quadraticfn9	0	quadraticfn9:0		80	80	80	80	1	0
+ua	9	quadraticfn9	1	quadraticfn9:1		80	80	80	80	1	0
+ua	9	quadraticfn9	2	quadraticfn9:2		80	80	80	80	1	0
+ua	9	quadraticfn9	3	quadraticfn9:3		80	80	80	80	1	0
+ua	9	quadraticfn9	4	quadraticfn9:4		80	80	80	80	1	0
+ua	9	quadraticfn9	5	quadraticfn9:5		80	80	80	80	1	0
+ua	9	quadraticineq9	0	quadraticineq9:0		80	80	80	80	1	0
+ua	9	quadraticineq9	1	quadraticineq9:1		80	80	80	80	1	0
+ua	9	quadraticineq9	2	quadraticineq9:2		80	80	80	80	1	0
+ua	9	quadraticineq9	3	quadraticineq9:3		80	80	80	80	1	0
+ua	9	quadraticineq9	4	quadraticineq9:4		80	80	80	80	1	0
+ua	9	quadraticineq9	5	quadraticineq9:5		80	80	80	80	1	0
+ua	9	systems9	0	systems9:0		80	80	80	80	1	0
+ua	9	systems9	1	systems9:1		80	80	80	80	1	0
+ua	9	systems9	2	systems9:2		80	80	80	80	1	0
+ua	9	systems9	3	systems9:3		80	80	80	80	1	0
+ua	9	systems9	4	systems9:4		80	80	80	80	1	0
+ua	9	systems9	5	systems9:5		80	80	80	80	1	0
+ua	9	arithmeticprogression9	0	arithmeticprogression9:0		80	80	80	80	1	0
+ua	9	arithmeticprogression9	1	arithmeticprogression9:1		80	80	80	80	1	0
+ua	9	arithmeticprogression9	2	arithmeticprogression9:2		80	80	80	80	1	0
+ua	9	arithmeticprogression9	3	arithmeticprogression9:3		80	80	80	80	1	0
+ua	9	arithmeticprogression9	4	arithmeticprogression9:4		80	80	80	80	1	0
+ua	9	arithmeticprogression9	5	arithmeticprogression9:5		80	80	80	80	1	0
+ua	9	geometricprogression9	0	geometricprogression9:0		80	80	80	80	1	0
+ua	9	geometricprogression9	1	geometricprogression9:1		80	80	80	80	1	0
+ua	9	geometricprogression9	2	geometricprogression9:2		80	80	80	80	1	0
+ua	9	geometricprogression9	3	geometricprogression9:3		80	80	80	80	1	0
+ua	9	geometricprogression9	4	geometricprogression9:4		80	80	80	80	1	0
+ua	9	geometricprogression9	5	geometricprogression9:5		80	80	80	80	1	0
+ua	9	coordinates9	0	coordinates9:0		80	80	80	80	1	0
+ua	9	coordinates9	1	coordinates9:1		80	80	80	80	1	0
+ua	9	coordinates9	2	coordinates9:2		80	80	80	80	1	0
+ua	9	coordinates9	3	coordinates9:3		80	80	80	80	1	0
+ua	9	coordinates9	4	coordinates9:4		80	80	80	80	1	0
+ua	9	coordinates9	5	coordinates9:5		80	80	80	80	1	0
+ua	9	vectors9	0	vectors9:0		80	80	80	80	1	0
+ua	9	vectors9	1	vectors9:1		80	80	80	80	1	0
+ua	9	vectors9	2	vectors9:2		80	80	80	80	1	0
+ua	9	vectors9	3	vectors9:3		80	80	80	80	1	0
+ua	9	vectors9	4	vectors9:4		80	80	80	80	1	0
+ua	9	vectors9	5	vectors9:5		80	80	80	80	1	0
+ua	9	vectors9	6	vectors9:6		80	80	80	80	1	0
+ua	9	triangles9	0	triangles9:0		80	80	80	80	1	0
+ua	9	triangles9	1	triangles9:1		80	80	80	80	1	0
+ua	9	triangles9	2	triangles9:2		80	80	80	80	1	0
+ua	9	triangles9	3	triangles9:3		80	80	80	80	1	0
+ua	9	triangles9	4	triangles9:4		80	80	80	80	1	0
+ua	9	triangles9	5	triangles9:5		80	80	80	80	1	0
+ua	9	polygons9	0	polygons9:0		80	80	80	80	1	0
+ua	9	polygons9	1	polygons9:1		80	80	80	80	1	0
+ua	9	polygons9	2	polygons9:2		80	80	80	80	1	0
+ua	9	polygons9	3	polygons9:3		80	80	80	80	1	0
+ua	9	polygons9	4	polygons9:4		80	80	80	80	1	0
+ua	9	polygons9	5	polygons9:5		80	80	80	80	1	0
+ua	9	statistics9	0	statistics9:0		80	80	80	80	1	0
+ua	9	statistics9	1	statistics9:1		80	80	80	80	1	0
+ua	9	statistics9	2	statistics9:2		80	80	80	80	1	0
+ua	9	statistics9	3	statistics9:3		80	80	80	80	1	0
+ua	9	statistics9	4	statistics9:4		80	80	80	80	1	0
+ua	9	statistics9	5	statistics9:5		80	80	80	80	1	0
+ua	9	ua-curriculum	reflection	ua-curriculum:reflection		80	80	80	80	1	0
+ua	9	ua-curriculum	motion	ua-curriculum:motion		80	80	80	80	1	0
+ua	9	ua-curriculum	homothety	ua-curriculum:homothety		80	80	80	80	1	0
+ua	9	ua9-ineqproduct	0	ua9-ineqproduct:0		80	80	80	80	1	0
+ua	9	ua9-sets	0	ua9-sets:0		80	80	80	80	1	0
+ua	9	ua9-sequences	0	ua9-sequences:0		80	80	80	80	1	0
+ua	9	ua9-systemmodel	0	ua9-systemmodel:0		80	80	80	80	1	0
+ua	10	functions10	0	functions10:0		80	80	80	80	1	0
+ua	10	functions10	1	functions10:1		80	80	80	80	1	0
+ua	10	functions10	2	functions10:2		80	80	80	80	1	0
+ua	10	functions10	3	functions10:3		80	80	80	80	1	0
+ua	10	functions10	4	functions10:4		80	80	80	80	1	0
+ua	10	functions10	5	functions10:5		80	80	80	80	1	0
+ua	10	power10	0	power10:0		80	80	80	80	1	0
+ua	10	power10	1	power10:1		80	80	80	80	1	0
+ua	10	power10	2	power10:2		80	80	80	80	1	0
+ua	10	power10	3	power10:3		80	80	80	80	1	0
+ua	10	power10	4	power10:4		80	80	80	80	1	0
+ua	10	power10	5	power10:5		80	80	80	80	1	0
+ua	10	roots10	0	roots10:0		80	80	80	80	1	0
+ua	10	roots10	1	roots10:1		80	80	80	80	1	0
+ua	10	roots10	2	roots10:2		80	80	80	80	1	0
+ua	10	roots10	3	roots10:3		80	80	80	80	1	0
+ua	10	roots10	4	roots10:4		80	80	80	80	1	0
+ua	10	roots10	5	roots10:5		80	80	80	80	1	0
+ua	10	rationalpower10	0	rationalpower10:0		80	80	80	80	1	0
+ua	10	rationalpower10	1	rationalpower10:1		80	80	80	80	1	0
+ua	10	rationalpower10	2	rationalpower10:2		80	80	80	80	1	0
+ua	10	rationalpower10	3	rationalpower10:3		80	80	80	80	1	0
+ua	10	rationalpower10	4	rationalpower10:4		80	80	80	80	1	0
+ua	10	rationalpower10	5	rationalpower10:5		80	80	80	80	1	0
+ua	10	trigcircle10	0	trigcircle10:0		80	80	80	80	1	0
+ua	10	stereometry10	0	stereometry10:0		80	80	80	80	1	0
+ua	10	distances	0	distances:0		80	80	80	80	1	0
+ua	10	sphere	0	sphere:0		80	80	80	80	1	0
+ua	10	plane	0	plane:0		80	80	80	80	1	0
+ua	10	trigfunctions10	0	trigfunctions10:0		80	80	80	80	1	0
+ua	10	trigfunctions10	1	trigfunctions10:1		80	80	80	80	1	0
+ua	10	trigfunctions10	2	trigfunctions10:2		80	80	80	80	1	0
+ua	10	trigeq10	0	trigeq10:0		80	80	80	80	1	0
+ua	10	trigeq10	1	trigeq10:1		80	80	80	80	1	0
+ua	10	derivative10	0	derivative10:0		80	80	80	80	1	0
+ua	10	derivative10	1	derivative10:1		80	80	80	80	1	0
+ua	10	linesplanes10	0	linesplanes10:0		80	80	80	80	1	0
+ua	10	linesplanes10	1	linesplanes10:1		80	80	80	80	1	0
+ua	10	perpendicular10	0	perpendicular10:0		80	80	80	80	1	0
+ua	10	perpendicular10	1	perpendicular10:1		80	80	80	80	1	0
+ua	10	spaceangles10	0	spaceangles10:0		80	80	80	80	1	0
+ua	10	spaceangles10	1	spaceangles10:1		80	80	80	80	1	0
+ua	10	spacevectors10	0	spacevectors10:0		80	80	80	80	1	0
+ua	10	spacevectors10	1	spacevectors10:1		80	80	80	80	1	0
+ua	10	ua-curriculum	monotonic	ua-curriculum:monotonic		80	80	80	80	1	0
+ua	10	ua-curriculum	optimization	ua-curriculum:optimization		80	80	80	80	1	0
+ua	10	ua10-continuity	0	ua10-continuity:0		80	80	80	80	1	0
+ua	10	ua10-stereoaxioms	0	ua10-stereoaxioms:0		80	80	80	80	1	0
+ua	11	exponential11	0	exponential11:0		80	80	80	80	1	0
+ua	11	logarithm11	0	logarithm11:0		80	80	80	80	1	0
+ua	11	expeq11	0	expeq11:0		80	80	80	80	1	0
+ua	11	expeq11	1	expeq11:1		80	80	80	80	1	0
+ua	11	logeq11	0	logeq11:0		80	80	80	80	1	0
+ua	11	logeq11	1	logeq11:1		80	80	80	80	1	0
+ua	11	antiderivative11	0	antiderivative11:0		80	80	80	80	1	0
+ua	11	integral11	0	integral11:0		80	80	80	80	1	0
+ua	11	integral11	1	integral11:1		80	80	80	80	1	0
+ua	11	probability11	0	probability11:0		80	80	80	80	1	0
+ua	11	probability11	1	probability11:1		80	80	80	80	1	0
+ua	11	probability11	2	probability11:2		80	80	80	80	1	0
+ua	11	prisms11	0	prisms11:0		80	80	80	80	1	0
+ua	11	prisms11	1	prisms11:1		80	80	80	80	1	0
+ua	11	pyramids11	0	pyramids11:0		80	80	80	80	1	0
+ua	11	pyramids11	1	pyramids11:1		80	80	80	80	1	0
+ua	11	cylinder11	0	cylinder11:0		80	80	80	80	1	0
+ua	11	cones11	0	cones11:0		80	80	80	80	1	0
+ua	11	cones11	1	cones11:1		80	80	80	80	1	0
+ua	11	balls11	0	balls11:0		80	80	80	80	1	0
+ua	11	sections11	0	sections11:0		80	80	80	80	1	0
+ua	11	sections11	1	sections11:1		80	80	80	80	1	0
+ua	11	ua-curriculum	counting	ua-curriculum:counting		80	80	80	80	1	0
+ua	11	ua-curriculum	statistics	ua-curriculum:statistics		80	80	80	80	1	0
+ua	11	ua11-antirules	0	ua11-antirules:0		80	80	80	80	1	0
+ua	11	ua11-realpower	0	ua11-realpower:0		80	80	80	80	1	0
+ua	11	ua11-integralprops	0	ua11-integralprops:0		80	80	80	80	1	0
+ua	11	ua11-regularpoly	0	ua11-regularpoly:0		80	80	80	80	1	0
+ua	11	ua11-setops	0	ua11-setops:0		80	80	80	80	1	0
+pl	5	natural	0	natural:0		80	80	80	80	1	0
+pl	5	natural	1	natural:1		80	80	80	80	1	0
+pl	5	natural	2	natural:2		80	80	80	80	1	0
+pl	5	natural	3	natural:3		80	80	80	80	1	0
+pl	5	natural	4	natural:4		80	80	80	80	1	0
+pl	5	natural	6	natural:6		80	80	80	80	1	0
+pl	5	fractions	0	fractions:0		80	80	80	80	1	0
+pl	5	fractions	1	fractions:1		80	80	80	80	1	0
+pl	5	fractions	2	fractions:2		80	80	80	80	1	0
+pl	5	fractions	4	fractions:4		80	80	80	80	1	0
+pl	5	fractions	5	fractions:5		80	80	80	80	1	0
+pl	5	decimals	0	decimals:0		80	80	80	80	1	0
+pl	5	decimals	2	decimals:2		80	80	80	80	1	0
+pl	5	decimals	3	decimals:3		80	80	80	80	1	0
+pl	5	decimals	4	decimals:4		80	80	80	80	1	0
+pl	5	geometry	0	geometry:0		80	80	80	80	1	0
+pl	5	geometry	1	geometry:1		80	80	80	80	1	0
+pl	5	geometry	2	geometry:2		80	80	80	80	1	0
+pl	5	geometry	3	geometry:3		80	80	80	80	1	0
+pl	5	geometry	4	geometry:4		80	80	80	80	1	0
+pl	5	pl-curriculum	roman	pl-curriculum:roman		80	80	80	80	1	0
+pl	5	pl-curriculum	units	pl-curriculum:units		80	80	80	80	1	0
+pl	5	pl-curriculum	integers	pl-curriculum:integers		80	80	80	80	1	0
+pl	5	pl-curriculum	triangles	pl-curriculum:triangles		80	80	80	80	1	0
+pl	5	pl-curriculum	mean	pl-curriculum:mean		80	80	80	80	1	0
+pl	5	pl5-rounding	0	pl5-rounding:0		80	80	80	80	1	0
+pl	5	pl5-angles	0	pl5-angles:0		80	80	80	80	1	0
+pl	5	pl5-quadrilaterals	0	pl5-quadrilaterals:0		80	80	80	80	1	0
+pl	5	pl5-measure	0	pl5-measure:0		80	80	80	80	1	0
+pl	5	pl5-calendar	0	pl5-calendar:0		80	80	80	80	1	0
+pl	6	divisibility	0	divisibility:0		80	80	80	80	1	0
+pl	6	divisibility	1	divisibility:1		80	80	80	80	1	0
+pl	6	divisibility	2	divisibility:2		80	80	80	80	1	0
+pl	6	divisibility	3	divisibility:3		80	80	80	80	1	0
+pl	6	divisibility	4	divisibility:4		80	80	80	80	1	0
+pl	6	fractions6	0	fractions6:0		80	80	80	80	1	0
+pl	6	fractions6	1	fractions6:1		80	80	80	80	1	0
+pl	6	fractions6	2	fractions6:2		80	80	80	80	1	0
+pl	6	fractions6	3	fractions6:3		80	80	80	80	1	0
+pl	6	fractions6	4	fractions6:4		80	80	80	80	1	0
+pl	6	fractions6	5	fractions6:5		80	80	80	80	1	0
+pl	6	fractions6	6	fractions6:6		80	80	80	80	1	0
+pl	6	fractions6	7	fractions6:7		80	80	80	80	1	0
+pl	6	fractions6	8	fractions6:8		80	80	80	80	1	0
+pl	6	proportions	1	proportions:1		80	80	80	80	1	0
+pl	6	proportions	4	proportions:4		80	80	80	80	1	0
+pl	6	proportions	5	proportions:5		80	80	80	80	1	0
+pl	6	proportions	6	proportions:6		80	80	80	80	1	0
+pl	6	proportions	7	proportions:7		80	80	80	80	1	0
+pl	6	rational	0	rational:0		80	80	80	80	1	0
+pl	6	rational	1	rational:1		80	80	80	80	1	0
+pl	6	rational	2	rational:2		80	80	80	80	1	0
+pl	6	rational	3	rational:3		80	80	80	80	1	0
+pl	6	rational	4	rational:4		80	80	80	80	1	0
+pl	6	rational	5	rational:5		80	80	80	80	1	0
+pl	6	rational	6	rational:6		80	80	80	80	1	0
+pl	6	rational	7	rational:7		80	80	80	80	1	0
+pl	6	rational	8	rational:8		80	80	80	80	1	0
+pl	6	coordinates	0	coordinates:0		80	80	80	80	1	0
+pl	6	coordinates	1	coordinates:1		80	80	80	80	1	0
+pl	6	coordinates	2	coordinates:2		80	80	80	80	1	0
+pl	6	coordinates	3	coordinates:3		80	80	80	80	1	0
+pl	6	coordinates	4	coordinates:4		80	80	80	80	1	0
+pl	6	pl-curriculum	speed	pl-curriculum:speed		80	80	80	80	1	0
+pl	6	pl-curriculum	time	pl-curriculum:time		80	80	80	80	1	0
+pl	6	pl-curriculum	volume	pl-curriculum:volume		80	80	80	80	1	0
+pl	6	pl-curriculum	charts	pl-curriculum:charts		80	80	80	80	1	0
+pl	6	pl-curriculum	scale	pl-curriculum:scale		80	80	80	80	1	0
+pl	6	pl6-rounding	0	pl6-rounding:0		80	80	80	80	1	0
+pl	6	pl6-constructions	0	pl6-constructions:0		80	80	80	80	1	0
+pl	6	pl6-motion	0	pl6-motion:0		80	80	80	80	1	0
+pl	7	algebra7	0	algebra7:0		80	80	80	80	1	0
+pl	7	algebra7	1	algebra7:1		80	80	80	80	1	0
+pl	7	algebra7	2	algebra7:2		80	80	80	80	1	0
+pl	7	algebra7	3	algebra7:3		80	80	80	80	1	0
+pl	7	algebra7	4	algebra7:4		80	80	80	80	1	0
+pl	7	equations7	0	equations7:0		80	80	80	80	1	0
+pl	7	equations7	1	equations7:1		80	80	80	80	1	0
+pl	7	equations7	2	equations7:2		80	80	80	80	1	0
+pl	7	equations7	3	equations7:3		80	80	80	80	1	0
+pl	7	equations7	5	equations7:5		80	80	80	80	1	0
+pl	7	geometry7	0	geometry7:0		80	80	80	80	1	0
+pl	7	geometry7	1	geometry7:1		80	80	80	80	1	0
+pl	7	geometry7	2	geometry7:2		80	80	80	80	1	0
+pl	7	geometry7	3	geometry7:3		80	80	80	80	1	0
+pl	7	geometry7	4	geometry7:4		80	80	80	80	1	0
+pl	7	geometry7	5	geometry7:5		80	80	80	80	1	0
+pl	7	geometry7	6	geometry7:6		80	80	80	80	1	0
+pl	7	geometry7	7	geometry7:7		80	80	80	80	1	0
+pl	7	geometry7	8	geometry7:8		80	80	80	80	1	0
+pl	7	roots8	0	roots8:0		80	80	80	80	1	0
+pl	7	roots8	1	roots8:1		80	80	80	80	1	0
+pl	7	roots8	2	roots8:2		80	80	80	80	1	0
+pl	7	roots8	3	roots8:3		80	80	80	80	1	0
+pl	7	proportions	0	proportions:0		80	80	80	80	1	0
+pl	7	proportions	2	proportions:2		80	80	80	80	1	0
+pl	7	proportions	4	proportions:4		80	80	80	80	1	0
+pl	7	proportions	5	proportions:5		80	80	80	80	1	0
+pl	7	proportions	6	proportions:6		80	80	80	80	1	0
+pl	7	proportions	7	proportions:7		80	80	80	80	1	0
+pl	7	pl-curriculum	roots	pl-curriculum:roots		80	80	80	80	1	0
+pl	7	pl-curriculum	scientific	pl-curriculum:scientific		80	80	80	80	1	0
+pl	7	pl-curriculum	prism	pl-curriculum:prism		80	80	80	80	1	0
+pl	7	pl-curriculum	data	pl-curriculum:data		80	80	80	80	1	0
+pl	7	pl7-powers	0	pl7-powers:0		80	80	80	80	1	0
+pl	7	pl7-rootestimate	0	pl7-rootestimate:0		80	80	80	80	1	0
+pl	7	pl7-arithproof	0	pl7-arithproof:0		80	80	80	80	1	0
+pl	8	pythagoras8	0	pythagoras8:0		80	80	80	80	1	0
+pl	8	pythagoras8	1	pythagoras8:1		80	80	80	80	1	0
+pl	8	pythagoras8	2	pythagoras8:2		80	80	80	80	1	0
+pl	8	pythagoras8	3	pythagoras8:3		80	80	80	80	1	0
+pl	8	pythagoras8	4	pythagoras8:4		80	80	80	80	1	0
+pl	8	pythagoras8	5	pythagoras8:5		80	80	80	80	1	0
+pl	8	areas8	0	areas8:0		80	80	80	80	1	0
+pl	8	areas8	1	areas8:1		80	80	80	80	1	0
+pl	8	areas8	2	areas8:2		80	80	80	80	1	0
+pl	8	areas8	3	areas8:3		80	80	80	80	1	0
+pl	8	areas8	4	areas8:4		80	80	80	80	1	0
+pl	8	areas8	5	areas8:5		80	80	80	80	1	0
+pl	8	areas8	6	areas8:6		80	80	80	80	1	0
+pl	8	coordinates	0	coordinates:0		80	80	80	80	1	0
+pl	8	coordinates	1	coordinates:1		80	80	80	80	1	0
+pl	8	coordinates	2	coordinates:2		80	80	80	80	1	0
+pl	8	coordinates	3	coordinates:3		80	80	80	80	1	0
+pl	8	coordinates	4	coordinates:4		80	80	80	80	1	0
+pl	8	statistics9	0	statistics9:0		80	80	80	80	1	0
+pl	8	statistics9	1	statistics9:1		80	80	80	80	1	0
+pl	8	statistics9	2	statistics9:2		80	80	80	80	1	0
+pl	8	statistics9	3	statistics9:3		80	80	80	80	1	0
+pl	8	statistics9	4	statistics9:4		80	80	80	80	1	0
+pl	8	statistics9	5	statistics9:5		80	80	80	80	1	0
+pl	8	roots8	0	roots8:0		80	80	80	80	1	0
+pl	8	roots8	1	roots8:1		80	80	80	80	1	0
+pl	8	roots8	2	roots8:2		80	80	80	80	1	0
+pl	8	roots8	3	roots8:3		80	80	80	80	1	0
+pl	8	equations7	0	equations7:0		80	80	80	80	1	0
+pl	8	equations7	1	equations7:1		80	80	80	80	1	0
+pl	8	equations7	2	equations7:2		80	80	80	80	1	0
+pl	8	equations7	3	equations7:3		80	80	80	80	1	0
+pl	8	equations7	5	equations7:5		80	80	80	80	1	0
+pl	8	proportions	0	proportions:0		80	80	80	80	1	0
+pl	8	proportions	1	proportions:1		80	80	80	80	1	0
+pl	8	proportions	2	proportions:2		80	80	80	80	1	0
+pl	8	proportions	4	proportions:4		80	80	80	80	1	0
+pl	8	proportions	5	proportions:5		80	80	80	80	1	0
+pl	8	proportions	6	proportions:6		80	80	80	80	1	0
+pl	8	proportions	7	proportions:7		80	80	80	80	1	0
+pl	8	pl-curriculum	circle	pl-curriculum:circle		80	80	80	80	1	0
+pl	8	pl-curriculum	symmetry	pl-curriculum:symmetry		80	80	80	80	1	0
+pl	8	pl-curriculum	pyramid	pl-curriculum:pyramid		80	80	80	80	1	0
+pl	8	pl-curriculum	probability	pl-curriculum:probability		80	80	80	80	1	0
+pl	8	pl-curriculum	tangent	pl-curriculum:tangent		80	80	80	80	1	0
+pl	8	pl8-powers	0	pl8-powers:0		80	80	80	80	1	0
+pl	8	pl8-rootestimate	0	pl8-rootestimate:0		80	80	80	80	1	0
+pl	8	pl8-geoproof	0	pl8-geoproof:0		80	80	80	80	1	0
+pl	L1	plnumbers1	0	plnumbers1:0		80	80	80	80	1	1
+pl	L1	plnumbers1	1	plnumbers1:1		80	80	80	80	1	1
+pl	L1	plnumbers1	2	plnumbers1:2		80	80	80	80	1	1
+pl	L1	plnumbers1	3	plnumbers1:3		80	80	80	80	1	1
+pl	L1	plalgebra1	0	plalgebra1:0		80	80	80	80	1	1
+pl	L1	plalgebra1	1	plalgebra1:1	PP	80	80	80	80	1	1
+pl	L1	plalgebra1	2	plalgebra1:2		80	80	80	80	1	1
+pl	L1	plfunctions1	0	plfunctions1:0		80	80	80	80	1	1
+pl	L1	plfunctions1	1	plfunctions1:1		80	80	80	80	1	1
+pl	L1	plfunctions1	2	plfunctions1:2		80	80	80	80	1	1
+pl	L1	pl-curriculum	planimetry	pl-curriculum:planimetry	PP	80	80	80	80	1	1
+pl	L1	pll1-abspr	0	pll1-abspr:0	PR	80	80	80	80	1	1
+pl	L1	pll1-inverse	0	pll1-inverse:0	PP	80	80	80	80	1	1
+pl	L1	pll1-piecewise	0	pll1-piecewise:0	PP	80	80	80	80	1	1
+pl	L2	plquadratic2	0	plquadratic2:0		80	80	80	80	1	1
+pl	L2	plquadratic2	1	plquadratic2:1		80	80	80	80	1	1
+pl	L2	plpoly2	0	plpoly2:0		80	80	80	80	1	1
+pl	L2	plpoly2	1	plpoly2:1		80	80	80	80	1	1
+pl	L2	plgeo2	0	plgeo2:0		80	80	80	80	1	1
+pl	L2	plgeo2	1	plgeo2:1		80	80	80	80	1	1
+pl	L2	plgeo2	2	plgeo2:2		80	80	80	80	1	1
+pl	L2	pl-curriculum	sinecosine	pl-curriculum:sinecosine	PP	80	80	80	80	1	1
+pl	L2	pll2-vieteparam	0	pll2-vieteparam:0	PR	80	80	80	80	1	1
+pl	L2	pll2-horner	0	pll2-horner:0	PR	80	80	80	80	1	1
+pl	L2	pll2-polyineq	0	pll2-polyineq:0	PR	80	80	80	80	1	1
+pl	L2	pll2-radians	0	pll2-radians:0	PR	80	80	80	80	1	1
+pl	L2	pll2-trigreduce	0	pll2-trigreduce:0	PR	80	80	80	80	1	1
+pl	L2	pll2-trigeqpr	0	pll2-trigeqpr:0	PR	80	80	80	80	1	1
+pl	L2	pll2-pascal	0	pll2-pascal:0	PR	80	80	80	80	1	1
+pl	L2	pll2-rationalineq	0	pll2-rationalineq:0	PR	80	80	80	80	1	1
+pl	L2	pll2-nonlinear	0	pll2-nonlinear:0	PR	80	80	80	80	1	1
+pl	L2	pll2-thales	0	pll2-thales:0	PP	80	80	80	80	1	1
+pl	L2	pll2-centers	0	pll2-centers:0	PP	80	80	80	80	1	1
+pl	L2	pll2-regular	0	pll2-regular:0	PP	80	80	80	80	1	1
+pl	L2	pll2-arcs	0	pll2-arcs:0	PP	80	80	80	80	1	1
+pl	L2	pll2-cyclicquad	0	pll2-cyclicquad:0	PR	80	80	80	80	1	1
+pl	L2	pll2-thalesconverse	0	pll2-thalesconverse:0	PR	80	80	80	80	1	1
+pl	L2	pll2-trigobtuse	0	pll2-trigobtuse:0	PP	80	80	80	80	1	1
+pl	L3	plexp3	0	plexp3:0	PP	80	80	80	80	1	1
+pl	L3	plexp3	1	plexp3:1	PP	80	80	80	80	1	1
+pl	L3	plexp3	2	plexp3:2	PP	80	80	80	80	1	1
+pl	L3	planalytic3	0	planalytic3:0	PP	80	80	80	80	1	1
+pl	L3	planalytic3	1	planalytic3:1	PP	80	80	80	80	1	1
+pl	L3	planalytic3	2	planalytic3:2	PP	80	80	80	80	1	1
+pl	L3	plseq3	0	plseq3:0	PP	80	80	80	80	1	1
+pl	L3	plseq3	1	plseq3:1	PP	80	80	80	80	1	1
+pl	L3	plseq3	2	plseq3:2	PP	80	80	80	80	1	1
+pl	L3	plseq3	3	plseq3:3	PP	80	80	80	80	1	1
+pl	L3	pllimits3	0	pllimits3:0	PR	80	80	80	80	1	1
+pl	L3	pllimits3	1	pllimits3:1	PR	80	80	80	80	1	1
+pl	L3	plstats3	0	plstats3:0	PP	80	80	80	80	1	1
+pl	L3	plcalc3	0	plcalc3:0	PR	80	80	80	80	1	1
+pl	L3	plcalc3	1	plcalc3:1	PR	80	80	80	80	1	1
+pl	L3	pll3-vectors	0	pll3-vectors:0	PR	80	80	80	80	1	1
+pl	L3	pll3-radians	0	pll3-radians:0	PR	80	80	80	80	1	1
+pl	L3	pll3-trigreduce	0	pll3-trigreduce:0	PR	80	80	80	80	1	1
+pl	L3	pll3-trigeqpr	0	pll3-trigeqpr:0	PR	80	80	80	80	1	1
+pl	L3	pll3-trigparam	0	pll3-trigparam:0	PR	80	80	80	80	1	1
+pl	L3	pll3-linecircle	0	pll3-linecircle:0	PR	80	80	80	80	1	1
+pl	L3	pll3-twocircles	0	pll3-twocircles:0	PR	80	80	80	80	1	1
+pl	L3	pll3-tangent	0	pll3-tangent:0	PR	80	80	80	80	1	1
+pl	L3	pll3-geoparam	0	pll3-geoparam:0	PR	80	80	80	80	1	1
+pl	L3	pll3-onesided	0	pll3-onesided:0	PR	80	80	80	80	1	1
+pl	L3	pll3-darboux	0	pll3-darboux:0	PR	80	80	80	80	1	1
+pl	L3	pll3-derivprod	0	pll3-derivprod:0	PR	80	80	80	80	1	1
+pl	L3	pll3-derivquot	0	pll3-derivquot:0	PR	80	80	80	80	1	1
+pl	L3	pll3-derivchain	0	pll3-derivchain:0	PR	80	80	80	80	1	1
+pl	L3	pll3-expreq	0	pll3-expreq:0	PR	80	80	80	80	1	1
+pl	L3	pll3-logeq	0	pll3-logeq:0	PR	80	80	80	80	1	1
+pl	L3	pll3-logineq	0	pll3-logineq:0	PR	80	80	80	80	1	1
+pl	L3	pll3-composition	0	pll3-composition:0	PR	80	80	80	80	1	1
+pl	L3	pll3-absgraph	0	pll3-absgraph:0	PR	80	80	80	80	1	1
+pl	L3	pll3-transform	0	pll3-transform:0	PP	80	80	80	80	1	1
+pl	L3	pll3-monotonic	0	pll3-monotonic:0	PR	80	80	80	80	1	1
+pl	L3	pll3-optimization	0	pll3-optimization:0	PR	80	80	80	80	1	1
+pl	L3	pll3-seqmono	0	pll3-seqmono:0	PP	80	80	80	80	1	1
+pl	L3	pll3-weightedmean	0	pll3-weightedmean:0	PP	80	80	80	80	1	1
+pl	L4	plcount4	0	plcount4:0	PP	80	80	80	80	1	1
+pl	L4	plcount4	1	plcount4:1	PP	80	80	80	80	1	1
+pl	L4	plprob4	0	plprob4:0	PP	80	80	80	80	1	1
+pl	L4	plprob4	1	plprob4:1	PP	80	80	80	80	1	1
+pl	L4	plsolid4	0	plsolid4:0	PP	80	80	80	80	1	1
+pl	L4	plsolid4	1	plsolid4:1	PP	80	80	80	80	1	1
+pl	L4	plsolid4	2	plsolid4:2	PP	80	80	80	80	1	1
+pl	L4	plrotate4	0	plrotate4:0	PP	80	80	80	80	1	1
+pl	L4	plrotate4	1	plrotate4:1	PP	80	80	80	80	1	1
+pl	L4	plprobpr4	0	plprobpr4:0	PR	80	80	80	80	1	1
+pl	L4	plprobpr4	1	plprobpr4:1	PR	80	80	80	80	1	1
+pl	L4	plprobpr4	2	plprobpr4:2	PR	80	80	80	80	1	1
+pl	L4	pll4-binomial	0	pll4-binomial:0	PR	80	80	80	80	1	1
+pl	L4	pll4-combipr	0	pll4-combipr:0	PR	80	80	80	80	1	1
+pl	L4	pll4-totalprob	0	pll4-totalprob:0	PR	80	80	80	80	1	1
+pl	L4	pll4-lineplane	0	pll4-lineplane:0	PP	80	80	80	80	1	1
+pl	L4	pll4-dihedral	0	pll4-dihedral:0	PP	80	80	80	80	1	1
+pl	L4	pll4-sections	0	pll4-sections:0	PR	80	80	80	80	1	1
+pl	L4	pll4-cones	0	pll4-cones:0	PP	80	80	80	80	1	1
+pl	L4	pll4-spheres	0	pll4-spheres:0	PP	80	80	80	80	1	1
+pl	L4	pll4-perpendiculars	0	pll4-perpendiculars:0	PR	80	80	80	80	1	1
+pl	T1	technumbers1	0	plnumbers1:0	PP	80	80	80	80	1	1
+pl	T1	technumbers1	1	plnumbers1:1	PP	80	80	80	80	1	1
+pl	T1	technumbers1	2	plnumbers1:2	PP	80	80	80	80	1	1
+pl	T1	technumbers1	3	plnumbers1:3	PP	80	80	80	80	1	1
+pl	T1	techalgebra1	0	plalgebra1:0	PP	80	80	80	80	1	1
+pl	T1	techalgebra1	1	plalgebra1:1	PP	80	80	80	80	1	1
+pl	T1	techalgebra1	2	plalgebra1:2	PP	80	80	80	80	1	1
+pl	T1	techfunctions1	0	plfunctions1:0	PP	80	80	80	80	1	1
+pl	T1	techfunctions1	1	plfunctions1:1	PP	80	80	80	80	1	1
+pl	T1	techfunctions1	2	plfunctions1:2	PP	80	80	80	80	1	1
+pl	T1	techpractice1	0	techpractice1:0	PP	80	80	80	80	1	1
+pl	T1	techpractice1	1	techpractice1:1	PP	80	80	80	80	1	1
+pl	T1	pl-curriculum	planimetry	pl-curriculum:planimetry	PP	80	80	80	80	1	1
+pl	T1	plt1-abspr	0	plt1-abspr:0	PR	80	80	80	80	1	1
+pl	T1	plt1-inverse	0	plt1-inverse:0	PP	80	80	80	80	1	1
+pl	T1	plt1-piecewise	0	plt1-piecewise:0	PP	80	80	80	80	1	1
+pl	T2	techquadratic2	0	plquadratic2:0	PP	80	80	80	80	1	1
+pl	T2	techquadratic2	1	plquadratic2:1	PP	80	80	80	80	1	1
+pl	T2	techpoly2	0	plpoly2:0	PP	80	80	80	80	1	1
+pl	T2	techpoly2	1	plpoly2:1	PP	80	80	80	80	1	1
+pl	T2	techgeo2	0	plgeo2:0	PP	80	80	80	80	1	1
+pl	T2	techgeo2	1	plgeo2:1	PP	80	80	80	80	1	1
+pl	T2	techgeo2	2	plgeo2:2	PP	80	80	80	80	1	1
+pl	T2	techpractice2	0	techpractice2:0	PP	80	80	80	80	1	1
+pl	T2	techpractice2	1	techpractice2:1	PP	80	80	80	80	1	1
+pl	T2	pl-curriculum	sinecosine	pl-curriculum:sinecosine	PP	80	80	80	80	1	1
+pl	T2	plt2-vieteparam	0	plt2-vieteparam:0	PR	80	80	80	80	1	1
+pl	T2	plt2-horner	0	plt2-horner:0	PR	80	80	80	80	1	1
+pl	T2	plt2-polyineq	0	plt2-polyineq:0	PR	80	80	80	80	1	1
+pl	T2	plt2-radians	0	plt2-radians:0	PR	80	80	80	80	1	1
+pl	T2	plt2-trigreduce	0	plt2-trigreduce:0	PR	80	80	80	80	1	1
+pl	T2	plt2-trigeqpr	0	plt2-trigeqpr:0	PR	80	80	80	80	1	1
+pl	T2	plt2-pascal	0	plt2-pascal:0	PR	80	80	80	80	1	1
+pl	T2	plt2-rationalineq	0	plt2-rationalineq:0	PR	80	80	80	80	1	1
+pl	T2	plt2-nonlinear	0	plt2-nonlinear:0	PR	80	80	80	80	1	1
+pl	T2	plt2-thales	0	plt2-thales:0	PP	80	80	80	80	1	1
+pl	T2	plt2-centers	0	plt2-centers:0	PP	80	80	80	80	1	1
+pl	T2	plt2-regular	0	plt2-regular:0	PP	80	80	80	80	1	1
+pl	T2	plt2-arcs	0	plt2-arcs:0	PP	80	80	80	80	1	1
+pl	T2	plt2-cyclicquad	0	plt2-cyclicquad:0	PR	80	80	80	80	1	1
+pl	T2	plt2-thalesconverse	0	plt2-thalesconverse:0	PR	80	80	80	80	1	1
+pl	T2	plt2-trigobtuse	0	plt2-trigobtuse:0	PP	80	80	80	80	1	1
+pl	T3	techexp3	0	plexp3:0	PP	80	80	80	80	1	1
+pl	T3	techexp3	1	plexp3:1	PP	80	80	80	80	1	1
+pl	T3	techexp3	2	plexp3:2	PP	80	80	80	80	1	1
+pl	T3	techanalytic3	0	planalytic3:0	PP	80	80	80	80	1	1
+pl	T3	techanalytic3	1	planalytic3:1	PP	80	80	80	80	1	1
+pl	T3	techanalytic3	2	planalytic3:2	PP	80	80	80	80	1	1
+pl	T3	techseq3	0	plseq3:0	PP	80	80	80	80	1	1
+pl	T3	techseq3	1	plseq3:1	PP	80	80	80	80	1	1
+pl	T3	techseq3	2	plseq3:2	PP	80	80	80	80	1	1
+pl	T3	techseq3	3	plseq3:3	PP	80	80	80	80	1	1
+pl	T3	techlimits3	0	techlimits3:0	PR	80	80	80	80	1	1
+pl	T3	techlimits3	1	techlimits3:1	PR	80	80	80	80	1	1
+pl	T3	techstats3	0	plstats3:0	PP	80	80	80	80	1	1
+pl	T3	techcalc3	0	plcalc3:0	PR	80	80	80	80	1	1
+pl	T3	techcalc3	1	plcalc3:1	PR	80	80	80	80	1	1
+pl	T3	techpractice3	0	techpractice3:0	PP	80	80	80	80	1	1
+pl	T3	techpractice3	1	techpractice3:1	PP	80	80	80	80	1	1
+pl	T3	plt3-vectors	0	plt3-vectors:0	PR	80	80	80	80	1	1
+pl	T3	plt3-radians	0	plt3-radians:0	PR	80	80	80	80	1	1
+pl	T3	plt3-trigreduce	0	plt3-trigreduce:0	PR	80	80	80	80	1	1
+pl	T3	plt3-trigeqpr	0	plt3-trigeqpr:0	PR	80	80	80	80	1	1
+pl	T3	plt3-trigparam	0	plt3-trigparam:0	PR	80	80	80	80	1	1
+pl	T3	plt3-linecircle	0	plt3-linecircle:0	PR	80	80	80	80	1	1
+pl	T3	plt3-twocircles	0	plt3-twocircles:0	PR	80	80	80	80	1	1
+pl	T3	plt3-tangent	0	plt3-tangent:0	PR	80	80	80	80	1	1
+pl	T3	plt3-geoparam	0	plt3-geoparam:0	PR	80	80	80	80	1	1
+pl	T3	plt3-onesided	0	plt3-onesided:0	PR	80	80	80	80	1	1
+pl	T3	plt3-darboux	0	plt3-darboux:0	PR	80	80	80	80	1	1
+pl	T3	plt3-derivprod	0	plt3-derivprod:0	PR	80	80	80	80	1	1
+pl	T3	plt3-derivquot	0	plt3-derivquot:0	PR	80	80	80	80	1	1
+pl	T3	plt3-derivchain	0	plt3-derivchain:0	PR	80	80	80	80	1	1
+pl	T3	plt3-expreq	0	plt3-expreq:0	PR	80	80	80	80	1	1
+pl	T3	plt3-logeq	0	plt3-logeq:0	PR	80	80	80	80	1	1
+pl	T3	plt3-logineq	0	plt3-logineq:0	PR	80	80	80	80	1	1
+pl	T3	plt3-composition	0	plt3-composition:0	PR	80	80	80	80	1	1
+pl	T3	plt3-absgraph	0	plt3-absgraph:0	PR	80	80	80	80	1	1
+pl	T3	plt3-transform	0	plt3-transform:0	PP	80	80	80	80	1	1
+pl	T3	plt3-monotonic	0	plt3-monotonic:0	PR	80	80	80	80	1	1
+pl	T3	plt3-optimization	0	plt3-optimization:0	PR	80	80	80	80	1	1
+pl	T3	plt3-seqmono	0	plt3-seqmono:0	PP	80	80	80	80	1	1
+pl	T3	plt3-weightedmean	0	plt3-weightedmean:0	PP	80	80	80	80	1	1
+pl	T4	techcount4	0	techcount4:0	PP	80	80	80	80	1	1
+pl	T4	techcount4	1	techcount4:1	PP	80	80	80	80	1	1
+pl	T4	techprob4	0	plprob4:0	PP	80	80	80	80	1	1
+pl	T4	techprob4	1	plprob4:1	PP	80	80	80	80	1	1
+pl	T4	techsolid4	0	plsolid4:0	PP	80	80	80	80	1	1
+pl	T4	techsolid4	1	plsolid4:1	PP	80	80	80	80	1	1
+pl	T4	techsolid4	2	plsolid4:2	PP	80	80	80	80	1	1
+pl	T4	techrotate4	0	plrotate4:0	PP	80	80	80	80	1	1
+pl	T4	techrotate4	1	techrotate4:1	PP	80	80	80	80	1	1
+pl	T4	techprobpr4	0	techprobpr4:0	PR	80	80	80	80	1	1
+pl	T4	techprobpr4	1	techprobpr4:1	PR	80	80	80	80	1	1
+pl	T4	techprobpr4	2	techprobpr4:2	PR	80	80	80	80	1	1
+pl	T4	techpractice4	0	techpractice4:0	PP	80	80	80	80	1	1
+pl	T4	techpractice4	1	techpractice4:1	PP	80	80	80	80	1	1
+pl	T4	plt4-binomial	0	plt4-binomial:0	PR	80	80	80	80	1	1
+pl	T4	plt4-combipr	0	plt4-combipr:0	PR	80	80	80	80	1	1
+pl	T4	plt4-totalprob	0	plt4-totalprob:0	PR	80	80	80	80	1	1
+pl	T4	plt4-lineplane	0	plt4-lineplane:0	PP	80	80	80	80	1	1
+pl	T4	plt4-dihedral	0	plt4-dihedral:0	PP	80	80	80	80	1	1
+pl	T4	plt4-sections	0	plt4-sections:0	PR	80	80	80	80	1	1
+pl	T4	plt4-cones	0	plt4-cones:0	PP	80	80	80	80	1	1
+pl	T4	plt4-spheres	0	plt4-spheres:0	PP	80	80	80	80	1	1
+pl	T4	plt4-perpendiculars	0	plt4-perpendiculars:0	PR	80	80	80	80	1	1
+pl	T5	techpractice5	0	techpractice5:0	PP	80	80	80	80	1	1
+pl	T5	techpractice5	1	techpractice5:1	PP	80	80	80	80	1	1
+pl	T5	techpractice5	2	techpractice5:2	PR	80	80	80	80	1	1
+pl	T5	techreviewalgebra	0	techreviewalgebra:0	PP	80	80	80	80	1	1
+pl	T5	techreviewalgebra	1	techreviewalgebra:1	PP	80	80	80	80	1	1
+pl	T5	techreviewalgebra	2	techreviewalgebra:2	PP	80	80	80	80	1	1
+pl	T5	techreviewalgebra	3	techreviewalgebra:3	PP	80	80	80	80	1	1
+pl	T5	techreviewfunctions	0	techreviewfunctions:0	PP	80	80	80	80	1	1
+pl	T5	techreviewfunctions	1	techreviewfunctions:1	PP	80	80	80	80	1	1
+pl	T5	techreviewfunctions	2	techreviewfunctions:2	PP	80	80	80	80	1	1
+pl	T5	techreviewfunctions	3	techreviewfunctions:3	PP	80	80	80	80	1	1
+pl	T5	techreviewfunctions	4	techreviewfunctions:4	PP	80	80	80	80	1	1
+pl	T5	techreviewgeometry	0	techreviewgeometry:0	PP	80	80	80	80	1	1
+pl	T5	techreviewgeometry	1	techreviewgeometry:1	PP	80	80	80	80	1	1
+pl	T5	techreviewgeometry	2	techreviewgeometry:2	PP	80	80	80	80	1	1
+pl	T5	techreviewgeometry	3	techreviewgeometry:3	PP	80	80	80	80	1	1
+pl	T5	techreviewdata	0	techreviewdata:0	PP	80	80	80	80	1	1
+pl	T5	techreviewdata	1	techreviewdata:1	PP	80	80	80	80	1	1
+pl	T5	techreviewdata	2	techreviewdata:2	PP	80	80	80	80	1	1
+pl	T5	techreviewdata	3	techreviewdata:3	PR	80	80	80	80	1	1

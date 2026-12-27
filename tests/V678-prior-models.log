@@ -1,0 +1,6 @@
+=== V675
+{"scanned":7216,"drawn":1280,"types":{"rectangle":80,"trapezoid":80,"rightTriangle":640,"segment":280,"cylinder":120,"disk":40,"annulus":40},"routes":10}
+=== V676
+{"scanned":9496,"preserved":0,"drawn":2920,"types":{"parallelogram":80,"rectangle":80,"rhombusSide":40,"rhombus":80,"trapezoid":80,"rightTriangle":640,"segment":280,"cuboid":160,"pyramid":400,"cylinder":120,"cone":440,"sphereSection":320,"coneSection":120,"disk":40,"annulus":40},"routes":25}
+=== V677
+{"scanned":12232,"preserved":2920,"graphs":1880,"checks":315840,"types":{"quadraticGraph":1480,"linearGraph":400},"routes":17}

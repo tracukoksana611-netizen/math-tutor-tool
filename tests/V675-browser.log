@@ -1,0 +1,8 @@
+PASS ua 8 pythagoras8 0 A 390 rightTriangle
+PASS pl 8 pythagoras8 0 A 1280 rightTriangle
+PASS ua 9 coordinates9 0 B 390 segment
+PASS ua 8 quadrilaterals8 5 A 1280 trapezoid
+PASS ua 11 cylinder11 0 B 390 cylinder
+PASS ua 8 quadrilaterals8 2 A 390 rectangle
+PASS pl 8 pl-curriculum circle A 390 disk
+PASS pl 8 pl-curriculum circle C 390 annulus

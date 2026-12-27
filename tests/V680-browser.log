@@ -1,0 +1,11 @@
+PASS ua 5 ua-curriculum bars A 390 statisticsBars
+PASS ua 5 ua-curriculum bars D 1280 statisticsBars
+PASS ua 6 ua-curriculum pie A 390 statisticsPie
+PASS ua 6 ua-curriculum pie C 390 statisticsPie
+PASS ua 6 ua-curriculum pie D 1280 statisticsPie
+PASS pl 6 pl-curriculum charts C 390 statisticsLine
+PASS pl 6 pl-curriculum charts B 1280 statisticsBars
+PASS ua 9 statistics9 4 C 390 statisticsTable
+PASS pl 8 statistics9 5 C 390 statisticsBars
+PASS pl L3 plstats3 0 D 390 statisticsTable
+PASS ua 9 statistics9 4 D 390 None

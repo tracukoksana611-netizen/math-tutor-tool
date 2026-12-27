@@ -1,0 +1,21 @@
+PASS 14400 exact answers, 71040 evaluated expressions, 20 template/level combinations
+fractions6:1:A 480
+fractions6:1:B 480
+fractions6:1:C 480
+fractions6:1:D 480
+fractions6:7:A 480
+fractions6:7:B 480
+fractions6:7:C 480
+fractions6:7:D 480
+proportions:0:A 720
+proportions:0:B 720
+proportions:0:C 720
+proportions:0:D 720
+proportions:5:A 960
+proportions:5:B 960
+proportions:5:C 960
+proportions:5:D 960
+proportions:6:A 960
+proportions:6:B 960
+proportions:6:C 960
+proportions:6:D 960

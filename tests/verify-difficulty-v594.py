@@ -16,7 +16,7 @@ def solve(r):
   if l=='C':a,b,c=g;return (a+b)*c
   a,b,c,d=g;return a*b+b*c+d
  if k in ['plcount4:1','techcount4:1']:
-  b,z,a=g;digits=range(z,a+1)
+  b,*ds=g;digits=range(ds[0],ds[1]+1) if "od " in q else ds
   # Independently enumerate feasible first digits, and count remaining slots.
   return sum((len(digits)**(b-1) if l in 'AC' else math.perm(len(digits)-1,b-1)) for t in digits if t!=0)
  if k in ['plprob4:0','techreviewdata:2']:

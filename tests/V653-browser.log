@@ -1,0 +1,4 @@
+PASS power10 A 390 solution SVGs 2
+PASS roots10 B 1280 solution SVGs 4
+PASS pll4-totalprob B 390 solution SVGs 4
+PASS plt3-vectors C 1280 solution SVGs 1

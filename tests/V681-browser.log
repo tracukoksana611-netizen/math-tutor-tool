@@ -1,0 +1,4 @@
+PASS reload, stroke, text, isolation, undo, answers, variant ua new 390
+PASS reload, stroke, text, isolation, undo, answers, variant pl new 1280
+PASS reload, stroke, text, isolation, undo, answers, variant ua bank 1280
+PASS corrupt record and quota failure

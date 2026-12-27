@@ -1,0 +1,12 @@
+PASS 2640 exact answers, 8880 numeric equality expressions, 11 template/level combinations
+pll3-vectors:0:C 240
+pll4-totalprob:0:B 240
+plt3-vectors:0:C 240
+plt4-totalprob:0:B 240
+power10:1:A 240
+power10:2:A 240
+power10:3:A 240
+rationalpower10:0:B 240
+rationalpower10:1:B 240
+roots10:1:A 240
+roots10:1:B 240

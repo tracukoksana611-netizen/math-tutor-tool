@@ -1,0 +1,6 @@
+PASS ua 10 trigfunctions10 2 A 390 sin
+PASS ua 10 trigfunctions10 2 B 1280 tan
+PASS ua 10 trigfunctions10 2 D 390 cos2
+PASS ua 10 trigcircle10 0 A 390 None
+PASS pl L2 pll2-trigreduce 0 A 390 None
+PASS pl T3 plt3-trigparam 0 B 1280 None
