@@ -14,3 +14,11 @@ function init(){if(global.top!==global.self)return;if(d.getElementById('mt-type5
 global.addEventListener('storage',e=>{if(e.key===key||e.key===null){current=read(storage);render()}});
 if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })(typeof window==='undefined'?globalThis:window);
+
+/* MT-GA4-OPT-IN: shared loader, no remote analytics before consent. */
+(function(){
+  if(typeof document==='undefined'||typeof window==='undefined'||window.top!==window.self)return;
+  if(location.hostname!=='tracukoksana611-netizen.github.io'||!location.pathname.startsWith('/math-tutor-tool/')||location.pathname.startsWith('/math-tutor-tool/teacher/'))return;
+  if(document.querySelector('script[data-mt-ga4-loader]'))return;
+  const s=document.createElement('script');s.src='/math-tutor-tool/assets/analytics-ga4-optin.js';s.defer=true;s.dataset.mtGa4Loader='1';document.head.append(s);
+})();
