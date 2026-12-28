@@ -1,0 +1,39 @@
+=== tests/simple-theory-v542.cjs
+{ main: 158, extra: 23, routes: 339, versions: 339 }
+=== tests/game-audio-v548.cjs
+2550 progress classifications; mute, volume, persistence, async cancellation, integration, cache PASS
+=== tests/generator-v549.cjs
+{
+  total: 712,
+  covered: 712,
+  missing: 0,
+  supplemental: 48,
+  paired: 48,
+  templateKeys: 552,
+  gradedKeys: 552
+}
+=== tests/game-ui-v547.cjs
+1377 milestone states; scoped styles, accessibility, reset, integration and cache PASS
+=== tests/simple-theory-v543.cjs
+{
+  concepts: 68,
+  languageVersions: 136,
+  schoolAndMaturaBindings: 213,
+  nmt: 50
+}
+=== tests/simple-theory-v541.cjs
+{ keys: 60, extra: 17, routes: 133, languageVersions: 137 }
+=== tests/layout-v539.cjs
+PASS V539: scoped memory board, grade labels, mnemonic icon, reading layout, cache
+=== tests/solutions-v545.cjs
+{
+  records: 522,
+  languageBindings: 1044,
+  missingRecords: 0,
+  gameNew: 728,
+  gameExisting: 3416
+}
+=== tests/questions-v544.cjs
+{"scanned":8560,"expanded":1690,"uniqueLanguagePrompts":992,"gameExpanded":620,"perLanguage":{"ua":794,"pl":896},"seniorVersions":46,"seniorMissions":24}
+=== tests/visual-v546.cjs
+16 SVG, 38 routes, 76 isolated DOM cases; idempotence, captions, cache, source preservation and mathematical examples PASS

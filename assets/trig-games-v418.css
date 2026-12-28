@@ -1,1 +1,23 @@
 #trigGames .tg-head{background:#245e50;color:#fff9e8;padding:22px;border-radius:16px;margin-bottom:16px}#trigGames .tg-head h2{margin:4px 0}#trigGames .tg-controls{margin:12px 0}#trigGames .tg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:12px;margin:16px 0}#trigGames .tg-grid button{min-height:84px;font:600 24px Georgia,serif;background:#f4ead3;border:2px solid #c8b58c;transition:background .15s,transform .15s}#trigGames .tg-grid button:not(:disabled):hover{transform:translateY(-2px);background:#dcebdd}#trigGames .tg-grid .closed{background:#245e50;color:#f5d394;font-size:36px}#trigGames .tg-grid .matched{background:#c9e8d5;color:#245e50}#trigGames button:disabled{cursor:default;opacity:.65}#trigGames .tg-question,#trigGames .tg-win{background:#edf3e7;padding:20px;border-radius:14px;text-align:center;font:600 32px Georgia,serif}#trigGames progress{width:100%;accent-color:#27856c;height:18px}#trigGames .tg-stars{text-align:center;font-size:30px;letter-spacing:7px}#trigGames .tg-status{font-weight:600}@media print{#trigGames{display:none}}
+
+/* V683 — formula cards and separated live graph controls */
+#theory .mt683-formgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;align-items:stretch}
+#theory .mt683-mathbox{background:#eff7fa;border:1px solid #d2e3e7;padding:18px;border-radius:13px;margin:18px 0;overflow-x:auto;text-align:center;min-width:0}
+#theory .mt683-formgrid .mt683-mathbox{margin:0 0 18px}
+.mt683-formlabel{font:650 13px/1.5 system-ui,sans-serif;color:#326472;letter-spacing:.025em;margin-bottom:10px;text-align:start}
+#theory .mt683-mathbox math{font-size:clamp(20px,3vw,26px);font-weight:400}
+#theory .mt683-note{border-left:3px solid #b68b40;padding:10px 14px;background:#fff9eb;border-radius:6px;max-width:100%}
+#trigGraphs .mt683-graph-intro,#trigGraphs #ggFormula,#trigInequalities #tiResult{background:#eff7fa;border:1px solid #cde2e4;border-radius:12px;padding:16px;margin-block:18px;overflow-x:auto;text-align:center;font-weight:500;}
+#trigGraphs #ggControls{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin:20px 0}
+#trigGraphs #ggControls label{display:flex;flex-direction:column;gap:10px;padding:16px;min-width:0;background:#f3f8fb;border:1px solid #d5e4eb;border-top:4px solid #418aa5;}
+#trigGraphs #ggControls label:nth-child(2){border-top-color:#8064ac}
+#trigGraphs #ggControls label:nth-child(3){border-top-color:#278a74}
+#trigGraphs #ggControls label:nth-child(4){border-top-color:#b58640}
+#trigGraphs .mt683-ctrl-help{font-size:14px;font-weight:400;line-height:1.55;color:#425b67}
+#trigInequalities #tiResult{font-size:clamp(19px,3vw,26px);font-weight:400}
+#trigInequalities #tiResult math{font-size:1em}
+#trigInequalities #tiPeriod{line-height:1.7;margin-block:1rem}
+@media print{#theory .mt683-mathbox,#trigGraphs #ggFormula,#trigInequalities #tiResult{background:white;border-color:#aaa;break-inside:avoid}}
+
+html[data-mt-font][data-mt-font-scope="static"] body #theory .mt683-formgrid .mt683-mathbox{margin:0;min-width:0}
+#theory .mt683-formgrid{margin-block:18px}

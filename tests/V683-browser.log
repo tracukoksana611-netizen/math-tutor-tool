@@ -1,0 +1,9 @@
+PASS ua mnemonics 390
+PASS ua trigcircle10 390
+PASS ua mnemonics 1280
+PASS ua trigcircle10 1280
+PASS pl mnemonics 390
+PASS pl trigcircle10 390
+PASS pl mnemonics 1280
+PASS pl trigcircle10 1280
+TOTAL 8 8

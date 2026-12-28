@@ -1,0 +1,7 @@
+PASS 20 independent arithmetic checks; unique results and tile positions
+PASS ua 390: wrong/correct, hints, reinitialization with emulated storage, 20 tiles, image, language, reset, no overflow
+PASS pl 390: wrong/correct, hints, reinitialization with emulated storage, 20 tiles, image, language, reset, no overflow
+PASS ua 1280: wrong/correct, hints, reinitialization with emulated storage, 20 tiles, image, language, reset, no overflow
+PASS pl 1280: wrong/correct, hints, reinitialization with emulated storage, 20 tiles, image, language, reset, no overflow
+PASS storage blocked: warning and game continues
+PASS navigation link and language selection (isolated markup)

@@ -1,5 +1,5 @@
 /* Math Tutor Service Worker */
-const CACHE_VERSION = 'v682-ga4-1';
+const CACHE_VERSION = 'v713-ga4-1';
 const BASE = '/math-tutor-tool/';
 const STATIC_CACHE  = `mt-static-${CACHE_VERSION}`;
 const PAGES_CACHE   = `mt-pages-${CACHE_VERSION}`;
@@ -658,6 +658,9 @@ const STATIC_ASSETS = [
   BASE + 'nmt-2026.html',
   BASE + 'nmt-viewer.html',
   BASE + 'school/games.html',
+  BASE + 'school/mosaic.html',
+  BASE + 'school/mosaic-generator.html',
+  BASE + 'assets/mosaic-link-v687.js',
   BASE + 'assets/games-v458.js',
   BASE + 'assets/games-v458.css',
   BASE + 'school/distances.html',

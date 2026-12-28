@@ -1,0 +1,5 @@
+PASS ua 390 frac C: choices, wrong/correct, hints, restore, complete, language, repeat, new seed
+PASS pl 390 logs B: choices, wrong/correct, hints, restore, complete, language, repeat, new seed
+PASS ua 1280 geometry C: choices, wrong/correct, hints, restore, complete, language, repeat, new seed
+PASS pl 1280 quadratic C: choices, wrong/correct, hints, restore, complete, language, repeat, new seed
+PASS blocked storage

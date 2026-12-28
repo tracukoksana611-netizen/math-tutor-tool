@@ -5,3 +5,14 @@
 @media print{.mt589-notebook{border:0;border-radius:0;padding:0;margin:5mm 0 3mm;background:#fff!important;box-shadow:none!important}.mt589-tools,.mt589-note,.mt589-writing{display:none!important}.mt589-notebook .mt589-printtext{display:block}.mt589-paper{height:42mm!important;border:1px solid #aebfd3!important;background-color:#fff!important;background-image:linear-gradient(to right,#d5e4f2 1px,transparent 1px),linear-gradient(to bottom,#d5e4f2 1px,transparent 1px)!important;background-size:5mm 5mm!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}.mt589-paper svg{display:block!important}.mt589-wide .mt589-paper{height:75mm!important}.mt589-notebook.mt589-game{display:none!important}}
 
 @media screen{.mt589-notebook:not(.mt589-textmode) .mt589-printtext{display:block;pointer-events:none;z-index:2;overflow:hidden}.mt589-notebook.mt589-textmode .mt589-printtext{display:none}}
+
+/* V689: readable touch controls; preserve paper grid and stored stroke coordinates. */
+@media screen {
+.mt589-notebook{padding:clamp(10px,2vw,18px);margin-block:18px 24px;border-color:#b9d1df;border-radius:16px;box-shadow:0 4px 14px #214f7d0b}
+.mt589-tools{gap:8px;margin-bottom:12px}
+.mt589-title{font-size:16px;line-height:1.4;color:#23455b}
+.mt589-notebook button.mt589-button{font-size:14px!important;min-height:44px!important;padding:8px 12px!important;border-radius:9px!important}
+.mt589-notebook .mt589-button[aria-pressed=true]{background:#d9efeb!important;border-color:#168b87!important;color:#164e48!important}
+.mt589-paper{border-radius:8px;border-color:#9eb8ce}
+.mt589-note{font-size:13px;line-height:1.5;margin-top:8px}
+}

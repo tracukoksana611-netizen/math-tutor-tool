@@ -1,0 +1,9 @@
+/* V709: archive-only presentation, no changes to question data. */
+.choices,.options,.opts {display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:9px;min-width:0}
+.choices>label,.options>label,.opts>label {min-width:0;max-width:100%;overflow-wrap:break-word;line-height:1.55;box-sizing:border-box}
+.choices>label input[type=radio],.options>label input[type=radio],.opts>label input[type=radio]{flex-shrink:0}
+.choices>label>span,.options>label>span,.opts>label>span{min-width:0;max-width:100%}
+mjx-container[display="true"]{max-width:100%;overflow-x:auto;overflow-y:hidden;padding-block:.18em}
+.choices mjx-container,.options mjx-container,.opts mjx-container{font-size:112%!important;max-width:100%}
+.choices mjx-container[display="true"],.options mjx-container[display="true"],.opts mjx-container[display="true"]{text-align:left!important;margin:.35em 0!important}
+@media print{.choices,.options,.opts{gap:4px}.choices>label,.options>label,.opts>label{break-inside:avoid}mjx-container[display="true"]{overflow:visible}}
