@@ -35,7 +35,9 @@ function specialMath575(raw){
  return raw.replace(/\s/g,'').split(/(\|[^|]+\|)/).filter(Boolean).map(t=>t.startsWith('|')?tag('mo','|')+parse(t.slice(1,-1))+tag('mo','|'):parse(t)).join('');
 }
 function formatNamed575(raw){const s=String(raw);let pos=0,out='';for(const m of s.matchAll(namedRe575)){let body;try{body=namedMath575(m[0]);}catch{continue;}out+=formatLegacy(s.slice(pos,m.index))+math575(m[0],body);pos=m.index+m[0].length;}return out+formatLegacy(s.slice(pos));}
-function formatPlain(raw){const s=String(raw);let pos=0,out='';for(const m of s.matchAll(special575)){let body;try{body=specialMath575(m[0]);}catch{continue;}out+=formatNamed575(s.slice(pos,m.index))+math575(m[0],body);pos=m.index+m[0].length;}return out+formatNamed575(s.slice(pos));}
+function formatPlain716(raw){const s=String(raw);let pos=0,out='';for(const m of s.matchAll(special575)){let body;try{body=specialMath575(m[0]);}catch{continue;}out+=formatNamed575(s.slice(pos,m.index))+math575(m[0],body);pos=m.index+m[0].length;}return out+formatNamed575(s.slice(pos));}
+// V716: split prose sentences only, not decimals or explicit TeX.
+function formatPlain(raw){return String(raw).split(/(?<=[.!?]) +(?=[А-ЯІЇЄҐA-ZĄĆĘŁŃÓŚŹŻ])/u).map(formatPlain716).join('<br class="mt716-sentence">');}
 // V558: preserve explicitly authored TeX as a single text span for the local LaTeX renderer.
 function format(raw){const s=direct589(raw);let pos=0,out='';for(const m of s.matchAll(/\\\([^\n]*?\\\)|\\\[[\s\S]*?\\\]/g)){out+=formatPlain(s.slice(pos,m.index))+esc(m[0]);pos=m.index+m[0].length;}return out+formatPlain(s.slice(pos));}
 function append(parent,raw){const t=parent.ownerDocument.createElement('template');t.innerHTML=format(raw);parent.append(t.content);return parent;}

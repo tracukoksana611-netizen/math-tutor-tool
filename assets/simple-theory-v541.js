@@ -80,10 +80,24 @@ function el(tag,cls,text){const n=d.createElement(tag);if(cls)n.className=cls;if
 function math(tag,cls,text){const n=el(tag,cls);if(g.MTMath399?.append)g.MTMath399.append(n,String(text));else n.textContent=text;return n;}
 const root=el('div','mt541');root.dataset.topic=key;root.setAttribute('lang',pl?'pl':'uk');
 const intro=el('section','mt684-concept');intro.append(el('h4','mt541-heading',T('Пояснення простими словами','Wyjaśnienie prostymi słowami')),math('p','mt541-intro',data.intro));root.append(intro);
+// V717: optional multi-paragraph bilingual explanations, never interpreted as HTML.
+if(Array.isArray(data.details717))for(const paragraph of data.details717)intro.append(math('p','mt717-paragraph',paragraph));
+if(Array.isArray(data.properties717)&&data.properties717.length){const facts=el('section','mt717-facts');facts.append(el('h4','',T('Ключові властивості','Najważniejsze własności')));const list=el('ul','mt717-facts-list');for(const fact of data.properties717)list.append(math('li','',fact));facts.append(list);root.append(facts);}
+
 if(data.formula684?.length){const box=el('section','mt684-rule');box.append(el('h4','',T('Ключова формула','Kluczowy wzór')));for(const source of data.formula684){const line=el('div','mt684-equation');try{const m=d.createElementNS('http://www.w3.org/1998/Math/MathML','math');m.setAttribute('class','mt-math399');m.setAttribute('display','block');m.setAttribute('aria-label',source);m.innerHTML=g.MTMath399.parse(source);line.append(m);}catch(_){line.textContent=source;}box.append(line);}if(data.why684)box.append(math('p','mt684-why',data.why684));root.append(box);}
 scene686(root,key,lang);
 model685(root,key,lang);
 mnemonic=data.mnemonic||mnemonic;if(mnemonic){const mem=el('div','mt541-memory');mem.append(el('strong','',T('Запам’ятай','Zapamiętaj')),math('p','',mnemonic));root.append(mem);}
+// V717: three additional, explicit difficulty levels for curated trigonometry only.
+if(Array.isArray(data.examples717)&&data.examples717.length){
+  const gallery=el('section','mt717-gallery');gallery.append(el('h4','',T('Три рівні — три розв’язані приклади','Trzy poziomy — trzy rozwiązane przykłady')));
+  for(const item of data.examples717){if(!item||!Array.isArray(item.steps))continue;
+    const card=el('article','mt717-card');card.append(el('div','mt717-level',T('Рівень ','Poziom ')+item.level));
+    card.append(math('p','mt717-question',item.question));
+    const steps=el('ol','mt717-steps');for(const step of item.steps)steps.append(math('li','',step));card.append(steps);
+    card.append(math('p','mt717-answer',item.answer));gallery.append(card);
+  }root.append(gallery);
+}
 const example=el('div','mt541-worked');example.append(el('h4','',T('Розберімо приклад крок за кроком','Rozwiążmy przykład krok po kroku')),math('p','mt541-question',data.question));
 const steps=el('ol','mt541-steps');for(const s of data.steps)steps.append(math('li','',s));example.append(steps);root.append(example);
 if(data.mistake){const mistake=el('div','mt541-mistake');mistake.append(el('strong','',T('Не переплутай','Uważaj na błąd')),math('p','',data.mistake));root.append(mistake);}
