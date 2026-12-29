@@ -1,5 +1,5 @@
 /* Math Tutor Service Worker */
-const CACHE_VERSION = 'v765-ga4-1';
+const CACHE_VERSION = 'v779-ga4-1';
 const BASE = '/math-tutor-tool/';
 const STATIC_CACHE  = `mt-static-${CACHE_VERSION}`;
 const PAGES_CACHE   = `mt-pages-${CACHE_VERSION}`;

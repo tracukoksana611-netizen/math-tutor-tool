@@ -33,3 +33,5 @@
 
 /* V525 audit: semantic card labels and compact answer column. */
 #board .tile .cardRole525{display:block;font-size:11px;line-height:1.2;font-weight:650;letter-spacing:.03em;color:#3e6269}#board .tile:focus-visible,#restart:focus-visible{outline:3px solid #e6a84b;outline-offset:3px}#key .keyHint525{display:block;font-size:.88em;color:#405963;margin:.25em 0;white-space:normal}#key>div{padding:.5em 0;border-bottom:1px solid #d5e0e7;overflow-wrap:anywhere}#seniorGames524[hidden]{display:none!important}.hint523 details{margin-top:8px}#board .tile>span{min-width:0;overflow-wrap:anywhere}
+
+#mt766-catalog{margin:16px 0;padding:14px;border:1px solid #cddce3;border-radius:14px}#mt766-catalog summary{font-weight:700;cursor:pointer}.mt766-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:8px;margin-top:12px}.mt766-cards a{padding:10px 12px;border:1px solid #cddce3;border-radius:10px;color:var(--ink);text-decoration:none;background:var(--paper)}.mt766-cards a[aria-current=true]{border:2px solid var(--accent)}

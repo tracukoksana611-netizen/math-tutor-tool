@@ -33,3 +33,23 @@
 .mt541 .mt717-card math{font-size:1.16em}
 @media (max-width:500px){.mt541 .mt717-facts,.mt541 .mt717-gallery{padding:13px}.mt541 .mt717-card{padding:12px}}
 @media print{.mt541 .mt717-facts,.mt541 .mt717-gallery,.mt541 .mt717-card{background:#fff!important;box-shadow:none!important}.mt541 .mt717-gallery{break-inside:auto}}
+
+/* V771 — shared theory design; no content or interaction changes */
+@media screen {
+.mt541{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:clamp(1rem,1.5vw,1.09rem);line-height:1.75;gap:18px;max-width:100%;}
+.mt541>.mt684-concept,.mt541>.mt684-rule,.mt541>.mt684-quick,.mt541>.mt541-worked,.mt541>.mt541-memory,.mt541>.mt541-mistake,.mt541>.mt541-check,.mt541>.mt717-facts,.mt541>.mt717-gallery{border-radius:18px;border-inline-start:4px solid var(--mt771-accent,#397b91);box-shadow:0 3px 14px #18394a0a;}
+.mt541>.mt684-concept{--mt771-accent:#397b91;background:#fff;}
+.mt541>.mt684-rule{--mt771-accent:#4166a0;background:#f1f6ff;}
+.mt541>.mt541-worked,.mt541>.mt717-gallery{--mt771-accent:#397b91;background:#f7fbff;}
+.mt541>.mt541-memory{--mt771-accent:#a36c13;background:#fff9eb;}
+.mt541>.mt541-mistake{--mt771-accent:#ad5036;background:#fff5f0;}
+.mt541>.mt684-quick,.mt541>.mt541-check,.mt541>.mt717-facts{--mt771-accent:#237b61;background:#f2faf6;}
+.mt541 h4{font-size:clamp(1.12rem,2vw,1.36rem)!important;letter-spacing:-.015em;font-weight:750;color:#19384b;}
+.mt541 p{line-height:1.75;max-inline-size:76ch;}
+.mt541 .mt684-equation,.mt541 .mt686-formula{border-radius:12px;background:#fff;padding:clamp(10px,2vw,18px);}
+.mt541 .mt541-steps>li,.mt541 .mt717-card{border-radius:12px;background:#fff;}
+.mt541 .mt541-steps>li::marker{color:#176d62;}
+.mt541 :is(button,input,summary):focus-visible{outline:3px solid #2878a0;outline-offset:3px;}
+.mt541 .mt686-picture svg{max-height:280px;}
+@media(max-width:500px){.mt541{gap:12px}.mt541>.mt684-concept,.mt541>.mt684-rule,.mt541>.mt541-worked,.mt541>.mt541-memory,.mt541>.mt541-mistake,.mt541>.mt684-quick,.mt541>.mt541-check{padding:14px;}}
+}
