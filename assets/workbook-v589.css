@@ -16,3 +16,6 @@
 .mt589-paper{border-radius:8px;border-color:#9eb8ce}
 .mt589-note{font-size:13px;line-height:1.5;margin-top:8px}
 }
+
+/* V762: larger writing area, preserve grid and print dimensions. */
+@media screen{.mt589-notebook:not(.mt589-game) .mt589-paper{height:240px}.mt589-notebook:not(.mt589-game).mt589-wide .mt589-paper{height:400px}}

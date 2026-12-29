@@ -4,15 +4,15 @@ const direct589=raw=>((typeof module!=='undefined'&&module.exports)?require('./q
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const row=s=>'<mrow>'+s+'</mrow>', tag=(t,s)=>'<'+t+'>'+s+'</'+t+'>';
 const supers={'⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁻':'−','⁺':'+','ⁿ':'n','ˣ':'x'};
-const subs={'₀':'0','₁':'1','₂':'2','₃':'3','₄':'4','₅':'5','₆':'6','₇':'7','₈':'8','₉':'9'};
-function parse(s){let i=0;const peek=()=>s[i];function atom(){if(s.startsWith('log_',i)){i+=4;let b=atom();return {v:tag('msub','<mi mathvariant="normal">log</mi>'+(b.bare||b.v))};}let c=s[i++],v;if(c==='('){v=seq(')');if(s[i++]!==')')throw Error('paren');return {v:row('<mo>(</mo>'+v+'<mo>)</mo>'),bare:row(v)};}if(c==='√'||c==='∛'||c==='∜'){let a=atom();v=c==='√'?tag('msqrt',a.bare||a.v):tag('mroot',(a.bare||a.v)+tag('mn',c==='∛'?'3':'4'));}else if(/[0-9]/.test(c)){while(/[0-9]/.test(s[i]||'')||/[.,]/.test(s[i]||'')&&/[0-9]/.test(s[i+1]||''))c+=s[i++];v=tag('mn',esc(c));}else if(/[a-zA-Zαβγπ]/.test(c))v=tag('mi',esc(c));else throw Error('atom');return {v};}function signedAtom(){let sign='';if(['+','-','−'].includes(peek()))sign=s[i++];let a=atom();return sign?{v:row(tag('mo',sign==='-'?'−':sign)+a.v)}:a;}function power(){let a=atom();if(peek()==='_'){i++;let b=atom();a={v:tag('msub',a.v+(b.bare||b.v))};}else if(subs[peek()]){let n='';while(subs[peek()])n+=subs[s[i++]];a={v:tag('msub',a.v+tag('mn',n))};}if(peek()==='^'){i++;let b=signedAtom();a={v:tag('msup',a.v+(b.bare||b.v))};}else if(supers[peek()]){let p='';while(supers[peek()])p+=supers[s[i++]];a={v:tag('msup',a.v+tag('mn',esc(p)))};}return a;}function seq(end){let out='';while(i<s.length&&peek()!==end){let c=peek();if(/[+−\-×·*÷:=<>≤≥≠≈;,[\]∞]/.test(c)){out+=tag('mo',esc(c==='-'?'−':c==='*'?'·':c==='÷'?':':c));i++;continue;}let a=power();if(peek()==='/'){i++;let sign='';if(['+','-','−'].includes(peek()))sign=s[i++];let b=power();if(sign)b={v:row(tag('mo',sign==='-'?'−':sign)+b.v)};if(peek()==='/'||/^[a-zA-Zαβγπ√∛∜(0-9]$/.test(peek()||''))throw Error('ambiguous fraction');a={v:tag('mfrac',(a.bare||a.v)+(b.bare||b.v))};}out+=a.v;}return out;}let out=seq();if(i!==s.length)throw Error('tail');return out;}
+const subs={'₀':'0','₁':'1','₂':'2','₃':'3','₄':'4','₅':'5','₆':'6','₇':'7','₈':'8','₉':'9','ₚ':'p','ₙ':'n','ₐ':'a','ₑ':'e','ₕ':'h','ᵢ':'i','ⱼ':'j','ₖ':'k','ₗ':'l','ₘ':'m','ₒ':'o','ᵣ':'r','ₛ':'s','ₜ':'t','ᵤ':'u','ᵥ':'v','ₓ':'x'};
+function parse(s){let i=0;const peek=()=>s[i];function atom(){if(s.startsWith('log_',i)){i+=4;let b=atom();return {v:tag('msub','<mi mathvariant="normal">log</mi>'+(b.bare||b.v))};}let c=s[i++],v;if(c==='('){v=seq(')');if(s[i++]!==')')throw Error('paren');return {v:row('<mo>(</mo>'+v+'<mo>)</mo>'),bare:row(v)};}if(c==='{'){v=seq('}');if(s[i++]!=='}')throw Error('group');return {v:row(v),bare:row(v)};}if(c==='√'||c==='∛'||c==='∜'){let a=atom();v=c==='√'?tag('msqrt',a.bare||a.v):tag('mroot',(a.bare||a.v)+tag('mn',c==='∛'?'3':'4'));}else if(/[0-9]/.test(c)){while(/[0-9]/.test(s[i]||'')||/[.,]/.test(s[i]||'')&&/[0-9]/.test(s[i+1]||''))c+=s[i++];v=tag('mn',esc(c));}else if(/[a-zA-Zαβγπ]/.test(c))v=tag('mi',esc(c));else throw Error('atom');return {v};}function signedAtom(){let sign='';if(['+','-','−'].includes(peek()))sign=s[i++];let a=atom();return sign?{v:row(tag('mo',sign==='-'?'−':sign)+a.v)}:a;}function power(){let a=atom();if(peek()==='_'){i++;let b=atom();a={v:tag('msub',a.v+(b.bare||b.v))};}else if(subs[peek()]){let n='';while(subs[peek()])n+=subs[s[i++]];a={v:tag('msub',a.v+tag(/^\d+$/.test(n)?'mn':'mi',esc(n)))};}if(peek()==='^'){i++;let b=signedAtom();a={v:tag('msup',a.v+(b.bare||b.v))};}else if(supers[peek()]){let p='';while(supers[peek()])p+=supers[s[i++]];a={v:tag('msup',a.v+tag(/^\d+$/.test(p)?'mn':/^[a-z]$/.test(p)?'mi':'mrow',/^[a-z0-9]+$/.test(p)?esc(p):[...p].map(c=>tag(/[0-9]/.test(c)?'mn':/[a-z]/.test(c)?'mi':'mo',esc(c))).join('')))};}return a;}function seq(end){let out='';while(i<s.length&&peek()!==end){let c=peek();if(/[+−\-×·*÷:=<>≤≥≠≈;,[\]∞]/.test(c)){out+=tag('mo',esc(c==='-'?'−':c==='*'?'·':c==='÷'?':':c));i++;continue;}let a=power();if(peek()==='/'){i++;let sign='';if(['+','-','−'].includes(peek()))sign=s[i++];let b=power();if(sign)b={v:row(tag('mo',sign==='-'?'−':sign)+b.v)};if(peek()==='/'||/^[a-zA-Zαβγπ√∛∜({0-9]$/.test(peek()||''))throw Error('ambiguous fraction');a={v:tag('mfrac',(a.bare||a.v)+(b.bare||b.v))};}out+=a.v;}return out;}let out=seq();if(i!==s.length)throw Error('tail');return out;}
 // Do not consume Cyrillic or Polish prose, or plain words. Preserve ambiguous expressions unchanged.
-const candidates=/(?<![\p{L}\p{N}_/])(?:[0-9a-zA-Zαβγπ√∛∜(\[−+\-][0-9a-zA-Zαβγπ√∛∜()\[\]⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺ⁿˣ₀₁₂₃₄₅₆₇₈₉_^/.,;∞+−\-×·*÷:=<>≤≥≠≈]*(?:[ \t]*[+−\-×·*÷:=<>≤≥≠≈/][ \t]*[0-9a-zA-Zαβγπ√∛∜()\[\]⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺ⁿˣ₀₁₂₃₄₅₆₇₈₉_^/.,;∞+−\-×·*÷:=<>≤≥≠≈]+)*)(?![\p{L}\p{N}_/])/gu;
-function formatLegacy(raw){let s=String(raw),out='',last=0;for(const m of s.matchAll(candidates)){let t=m[0],tail='',start=m.index;const lead=t.match(/^[a-zA-Z]{2,}[ \t]+(?=[−+\-])/);if(lead){start+=lead[0].length;t=t.slice(lead[0].length);}while(/[.,;]$/.test(t)){tail=t.slice(-1)+tail;t=t.slice(0,-1);}if(!/[0-9√∛∜⁰¹²³⁴⁵⁶⁷⁸⁹ⁿˣ₀₁₂₃₄₅₆₇₈₉^/_=<>≤≥≠]/.test(t)||!/[√∛∜⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉_^/+=<>≤≥≠≈×·÷−-]/.test(t)||/[a-zA-Z]{2,}/.test(t.replace(/log_/g,'').replace(/(?:ax|bx|kx|xy|ab|uv|bc|ac)(?![a-zA-Z])/g,'a')))continue;let math;try{math=parse(t.replace(/\s/g,''));}catch{continue;}out+=esc(s.slice(last,start))+'<math class="mt-math399" xmlns="http://www.w3.org/1998/Math/MathML" aria-label="'+esc(t)+'">'+row(math)+'</math>'+esc(tail);last=m.index+m[0].length;}return out+esc(s.slice(last));}
+const candidates=/(?<![\p{L}\p{N}_/])(?:[0-9a-zA-Zαβγπ√∛∜(\[−+\-][0-9a-zA-Zαβγπ√∛∜(){}\[\]⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺ⁿˣ₀₁₂₃₄₅₆₇₈₉ₚₙₐₑₕᵢⱼₖₗₘₒᵣₛₜᵤᵥₓ_^/.,;∞+−\-×·*÷:=<>≤≥≠≈]*(?:[ \t]*[+−\-×·*÷:=<>≤≥≠≈/][ \t]*[0-9a-zA-Zαβγπ√∛∜(){}\[\]⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺ⁿˣ₀₁₂₃₄₅₆₇₈₉ₚₙₐₑₕᵢⱼₖₗₘₒᵣₛₜᵤᵥₓ_^/.,;∞+−\-×·*÷:=<>≤≥≠≈]+)*)(?![\p{L}\p{N}_/])/gu;
+function formatLegacy(raw){let s=String(raw),out='',last=0;for(const m of s.matchAll(candidates)){let t=m[0],tail='',start=m.index;const lead=t.match(/^[a-zA-Z]{2,}[ \t]+(?=[−+\-])/);if(lead){start+=lead[0].length;t=t.slice(lead[0].length);}while(/[.,;]$/.test(t)){tail=t.slice(-1)+tail;t=t.slice(0,-1);}if(!/[0-9√∛∜⁰¹²³⁴⁵⁶⁷⁸⁹ⁿˣ₀₁₂₃₄₅₆₇₈₉ₚₙₐₑₕᵢⱼₖₗₘₒᵣₛₜᵤᵥₓ^/_=<>≤≥≠]/.test(t)||!/[√∛∜⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉ₚₙₐₑₕᵢⱼₖₗₘₒᵣₛₜᵤᵥₓ_^/+=<>≤≥≠≈×·÷−-]/.test(t)||/[a-zA-Z]{2,}/.test(t.replace(/log_/g,'').replace(/(?:ax|bx|kx|xy|ab|uv|bc|ac)(?![a-zA-Z])/g,'a')))continue;let math;try{math=parse(t.replace(/\s/g,''));}catch{continue;}out+=esc(s.slice(last,start))+'<math class="mt-math399" xmlns="http://www.w3.org/1998/Math/MathML" aria-label="'+esc(t)+'">'+row(math)+'</math>'+esc(tail);last=m.index+m[0].length;}return out+esc(s.slice(last));}
 // V575: explicit, bounded patterns for named functions, absolute values and definite integrals.
 // A matched expression is consumed as a whole; unsupported syntax remains with the conservative legacy formatter.
 const fn575=String.raw`(?:sin|cos|tg|ctg|tan|cot|ln|log)`;
-const base575=String.raw`(?:_\([0-9]+\/[0-9]+\)|_[0-9a-z]+|[₀₁₂₃₄₅₆₇₈₉]+)`;
+const base575=String.raw`(?:_\([0-9]+\/[0-9]+\)|_[0-9a-z]+|[₀₁₂₃₄₅₆₇₈₉ₚₙₐₑₕᵢⱼₖₗₘₒᵣₛₜᵤᵥₓ]+)`;
 const arg575=String.raw`(?:\([^()\n]{1,70}\)|[−+\-]?(?:[0-9]+(?:[.,][0-9]+)?°?|[a-zA-Zαβγπ]))`;
 const named575=String.raw`${fn575}(?:${base575})?(?:[²³])?\s*${arg575}`;
 const namedRe575=new RegExp(String.raw`(?<![\p{L}\p{N}_])(?:${named575})(?:[ \t]*\/[ \t]*(?:${named575}))?(?![\p{L}\p{N}_])`,'gu');
@@ -21,7 +21,7 @@ function namedMath575(raw){
  if(ratio)return tag('mfrac',row(namedMath575(ratio[1]))+row(namedMath575(ratio[2])));
  const m=raw.match(new RegExp(String.raw`^(${fn575})(${base575})?([²³])?\s*(${arg575})$`,'u'));if(!m)throw Error('function');
  let f='<mi mathvariant="normal">'+m[1]+'</mi>';
- if(m[2]){if(m[1]!=='log')throw Error('base');let b=m[2].replace(/^_/,'').replace(/[₀₁₂₃₄₅₆₇₈₉]/g,c=>subs[c]);if(b.startsWith('('))b=b.slice(1,-1);f=tag('msub',f+row(parse(b)));
+ if(m[2]){if(m[1]!=='log')throw Error('base');let b=m[2].replace(/^_/,'').replace(/[₀₁₂₃₄₅₆₇₈₉ₚₙₐₑₕᵢⱼₖₗₘₒᵣₛₜᵤᵥₓ]/g,c=>subs[c]);if(b.startsWith('('))b=b.slice(1,-1);f=tag('msub',f+row(parse(b)));
  }
  if(m[3])f=tag('msup',f+tag('mn',supers[m[3]]));
  let a=m[4],degree=a.endsWith('°');if(degree)a=a.slice(0,-1);let x=parse(a.replace(/\s/g,''));if(degree)x=tag('msup',row(x)+tag('mo','°'));
@@ -36,10 +36,40 @@ function specialMath575(raw){
 }
 function formatNamed575(raw){const s=String(raw);let pos=0,out='';for(const m of s.matchAll(namedRe575)){let body;try{body=namedMath575(m[0]);}catch{continue;}out+=formatLegacy(s.slice(pos,m.index))+math575(m[0],body);pos=m.index+m[0].length;}return out+formatLegacy(s.slice(pos));}
 function formatPlain716(raw){const s=String(raw);let pos=0,out='';for(const m of s.matchAll(special575)){let body;try{body=specialMath575(m[0]);}catch{continue;}out+=formatNamed575(s.slice(pos,m.index))+math575(m[0],body);pos=m.index+m[0].length;}return out+formatNamed575(s.slice(pos));}
-// V716: split prose sentences only, not decimals or explicit TeX.
-function formatPlain(raw){return String(raw).split(/(?<=[.!?]) +(?=[А-ЯІЇЄҐA-ZĄĆĘŁŃÓŚŹŻ])/u).map(formatPlain716).join('<br class="mt716-sentence">');}
-// V558: preserve explicitly authored TeX as a single text span for the local LaTeX renderer.
-function format(raw){const s=direct589(raw);let pos=0,out='';for(const m of s.matchAll(/\\\([^\n]*?\\\)|\\\[[\s\S]*?\\\]/g)){out+=formatPlain(s.slice(pos,m.index))+esc(m[0]);pos=m.index+m[0].length;}return out+formatPlain(s.slice(pos));}
+// V727: split before rendering, protecting explicit TeX and common abbreviations.
+function split727(raw){
+ const s=String(raw), parts=[]; let start=0;
+ const protectedSpans=Array.from(s.matchAll(/\\\([^\n]*?\\\)|\\\[[\s\S]*?\\\]/g),m=>[m.index,m.index+m[0].length]);
+ for(const m of s.matchAll(/([.!?])([ \t]+)(?=[А-ЯІЇЄҐA-ZĄĆĘŁŃÓŚŹŻ])/gu)){
+  const i=m.index;if(protectedSpans.some(([a,b])=>i>=a&&i<b))continue;
+  if(m[1]==='.'&&/(?:\b(?:np|tj|itd|itp|dr|prof|rys|zad|str|cm|mm|kg|m)|(?:^|\s)(?:напр|рис|стор|см|мм|кг|м|р|ім|див|[A-ZА-ЯІЇЄҐ]))$/iu.test(s.slice(start,i)))continue;
+  parts.push(s.slice(start,i+1));start=i+m[0].length;
+ }
+ parts.push(s.slice(start));return parts;
+}
+// V759: bounded whole-expression patterns; leave unsupported prose to existing formatter.
+const whole759=new RegExp(String.raw`(?<![\p{L}\p{N}_])(?:${named575})(?:[ \t]*[+−\-][ \t]*(?:${named575}))+(?:[ \t]*=[ \t]*[0-9]+(?:[.,][0-9]+)?)?(?![\p{L}\p{N}_])|(?<![\p{L}\p{N}_])[a-zA-Z][′']{1,2}\([a-zA-Z]\)[ \t]*=[ \t]*[0-9a-zA-Z²³⁴⁵⁶⁷⁸⁹^{}()+−\-*/·×.]+(?![\p{L}\p{N}_])|∫_([−\-]?\d+)\^([−\-]?\d+)[ \t]+[0-9a-zA-Z²³⁴⁵⁶⁷⁸⁹^{}()+−\-*/·×. \t]+?[ \t]+d[a-zA-Z](?![\p{L}\p{N}])|(?<![\p{L}\p{N}./])\d+[ \t]+\d+/[1-9]\d*(?![\p{L}\p{N}/])`,'gu');
+function wholeMath759(t){
+ let m=t.match(/^∫_([−\-]?\d+)\^([−\-]?\d+)\s+(.+?)\s+d([a-zA-Z])$/u);
+ if(m)return tag('msubsup',tag('mo','∫')+row(parse(m[1]))+row(parse(m[2])))+parse(m[3].replace(/\s/g,''))+tag('mi','d')+tag('mi',m[4]);
+ m=t.match(/^([a-zA-Z])([′']{1,2})\(([a-zA-Z])\)\s*=\s*(.+)$/u);
+ if(m)return tag('msup',tag('mi',m[1])+tag('mo',m[2].replace(/'/g,'′')))+parse('('+m[3]+')='+m[4].replace(/\s/g,''));
+ m=t.match(/^(\d+)\s+(\d+)\/([1-9]\d*)$/);
+ if(m){if(BigInt(m[2])>=BigInt(m[3]))throw Error('not mixed');return tag('mn',m[1])+tag('mfrac',tag('mn',m[2])+tag('mn',m[3]));}
+ let pos=0,out='';for(const n of t.matchAll(namedRe575)){out+=parse(t.slice(pos,n.index).replace(/\s/g,''))+namedMath575(n[0]);pos=n.index+n[0].length;}return out+parse(t.slice(pos).replace(/\s/g,''));
+}
+function formatPlain(raw){const s=String(raw);let pos=0,out='';for(const m of s.matchAll(whole759)){let body;try{body=wholeMath759(m[0]);}catch{continue;}out+=formatPlain716(s.slice(pos,m.index))+math575(m[0],body);pos=m.index+m[0].length;}return out+formatPlain716(s.slice(pos));}
+function formatSegment727(s){let pos=0,out='';for(const m of s.matchAll(/\\\([^\n]*?\\\)|\\\[[\s\S]*?\\\]/g)){out+=formatPlain(s.slice(pos,m.index))+esc(m[0]);pos=m.index+m[0].length;}return out+formatPlain(s.slice(pos));}
+// V760: explicit standalone systems; do not infer systems from arbitrary prose.
+function system760(raw){
+ const s=String(raw).trim();
+ const m=s.match(/^\{([\s\S]+)\}$/u); if(!m)return null;
+ const lines=m[1].split(/;|\r?\n/).map(x=>x.trim()).filter(Boolean);
+ if(lines.length<2||lines.length>6)return null;
+ if(!lines.every(x=>/^[0-9a-zA-Zαβγπ√∛∜(){}^²³⁰¹⁴⁵⁶⁷⁸⁹⁻+−\-×·*÷/.,\s=<>≤≥]+$/u.test(x)&&/[=<>≤≥]/u.test(x)&&/[a-zA-Z]/.test(x)))return null;
+ try{return math575(s,'<mo fence="true" stretchy="true">{</mo><mtable columnalign="left" rowspacing="0.35em">'+lines.map(x=>tag('mtr',tag('mtd',row(parse(x.replace(/\s/g,'')))))).join('')+'</mtable>');}catch{return null;}
+}
+function format(raw){const system=system760(raw);if(system!==null)return system;return split727(direct589(raw)).map(formatSegment727).join('<br class="mt716-sentence mt727-sentence">');}
 function append(parent,raw){const t=parent.ownerDocument.createElement('template');t.innerHTML=format(raw);parent.append(t.content);return parent;}
 // V544: conservative, bilingual presentation of task prompts. Never changes source questions or answer keys.
 function question(raw,lang='ua'){
@@ -65,9 +95,9 @@ function question(raw,lang='ua'){
  [/^Odległość A=(.+?), B=(.+?)\?$/u,'W układzie współrzędnych dane są punkty A=$1 i B=$2. Oblicz odległość między nimi.'],
  [/^Podaj r okręgu (.+?)\.$/u,'Okrąg jest opisany równaniem $1. Wyznacz jego promień r.'],
  [/^Podaj y obrazu (.+?) względem (OX|OY)\.$/u,'Punkt $1 odbito symetrycznie względem osi $2. Podaj współrzędną y otrzymanego punktu.'],
- [/^(a_n=.+?)\. Oblicz (a[₀₁₂₃₄₅₆₇₈₉]+)\.$/u,'Ciąg określony jest wzorem $1. Oblicz jego wyraz $2.'],
- [/^(a[₁_1]+\s*=.+?),\s*r=(.+?)\. Oblicz (a[₀₁₂₃₄₅₆₇₈₉_\d]+)\.$/u,'W ciągu arytmetycznym $1, a różnica r=$2. Wyznacz wyraz $3.'],
- [/^(a[₁_1]+\s*=.+?),\s*q=(.+?)\. Oblicz (a[₀₁₂₃₄₅₆₇₈₉_\d]+)\.$/u,'W ciągu geometrycznym $1, a iloraz q=$2. Wyznacz wyraz $3.'],
+ [/^(a_n=.+?)\. Oblicz (a[₀₁₂₃₄₅₆₇₈₉ₚₙₐₑₕᵢⱼₖₗₘₒᵣₛₜᵤᵥₓ]+)\.$/u,'Ciąg określony jest wzorem $1. Oblicz jego wyraz $2.'],
+ [/^(a[₁_1]+\s*=.+?),\s*r=(.+?)\. Oblicz (a[₀₁₂₃₄₅₆₇₈₉ₚₙₐₑₕᵢⱼₖₗₘₒᵣₛₜᵤᵥₓ_\d]+)\.$/u,'W ciągu arytmetycznym $1, a różnica r=$2. Wyznacz wyraz $3.'],
+ [/^(a[₁_1]+\s*=.+?),\s*q=(.+?)\. Oblicz (a[₀₁₂₃₄₅₆₇₈₉ₚₙₐₑₕᵢⱼₖₗₘₒᵣₛₜᵤᵥₓ_\d]+)\.$/u,'W ciągu geometrycznym $1, a iloraz q=$2. Wyznacz wyraz $3.'],
  [/^Oblicz (log_.+?)\.$/u,'Oblicz dokładną wartość logarytmu: $1.'],
  [/^Oblicz ∫ od (.+?) do (.+?) (.+?) dx\.$/u,'Dana jest całka oznaczona ∫ od $1 do $2 $3 dx. Oblicz jej wartość.'],
  [/^Uczciwa kostka: prawdopodobieństwo wyrzucenia (.+?)\?$/u,'Rzucamy jeden raz uczciwą kostką do gry. Jakie jest prawdopodobieństwo wyrzucenia $1?'],
@@ -248,3 +278,10 @@ g.MTMath399={format,parse,append,question:(raw,lang)=>direct589(question(raw,lan
 
 /* V551: load the local LaTeX renderer only on browser pages using this shared formatter. */
 if(typeof document!=='undefined'&&document.currentScript?.src&&!document.querySelector('script[data-mt-latex551],script[src$="latex-v551.js"]')){const s=document.createElement('script');s.src=new URL('latex-v551.js',document.currentScript.src).href;s.dataset.mtLatex551='1';s.defer=true;document.head.append(s);}
+
+/* V728: scoped responsive sizing; do not resize geometry drawings. */
+if(typeof document!=='undefined'){
+ const style=document.createElement('style');style.id='mt728-compact-graphs';
+ style.textContent=`#trigGraphs #ggPlot{width:60%;max-width:432px;height:auto;margin-inline:auto} #trigEquations #eqCircle{width:60%;max-width:288px;height:auto;margin-inline:auto} #model552 #circle{width:60%;max-width:252px;height:auto;margin-inline:auto} #trigInequalities #tiCircle,#trigInequalities #tiGraph{width:60%;max-width:280px;height:auto;margin-inline:auto} @media(max-width:600px){#trigGraphs #ggPlot,#trigEquations #eqCircle,#model552 #circle,#trigInequalities #tiCircle,#trigInequalities #tiGraph{width:100%;max-width:100%}}`;
+ if(!document.getElementById(style.id))document.head.append(style);
+}
