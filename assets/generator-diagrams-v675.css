@@ -3,3 +3,9 @@
 .mt678-explorer{margin:12px 0;padding:10px;border:1px solid #d5e4ec;border-radius:12px;background:#fff;color:#29465e;max-width:100%;min-width:0}.mt678-explorer summary{cursor:pointer;font-weight:650}.mt678-explorer label{display:block;margin:10px 0}.mt678-explorer input[type=range]{display:block;width:100%;min-width:0;accent-color:#315e9d}.mt678-explorer select{display:block;max-width:100%}.mt678-explorer svg{display:block;width:100%;max-width:460px;margin:6px auto;height:auto}.mt678-values{overflow-wrap:anywhere;font-size:1rem}@media print{.mt678-explorer{display:none!important}}
 
 .mt680-data-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:1rem;color:#29465e}.mt680-data-table th,.mt680-data-table td{border:1px solid #c3cfda;text-align:center;padding:5px 8px;overflow-wrap:anywhere}.mt680-data-table th{background:#edf4fd;font-weight:650}.mt680-data-table tbody tr:nth-child(even){background:#f7faff}.g529list .mt680-data-table{font-size:9pt}.g529list .mt680-data-table th,.g529list .mt680-data-table td{padding:1mm}
+
+/* V784: screen only; preserve worksheet print sizing. */
+@media screen{.g526task>.mt675-diagram{box-sizing:border-box;max-width:540px;padding:8px}.g526task>.mt675-diagram>svg{width:100%;height:auto;max-height:none}.mt678-explorer>svg{max-width:540px;height:auto}}
+
+/* V786 */
+@media screen and (max-width:600px){.g526task>.mt675-diagram{min-width:0;max-width:100%;padding:4px;}.mt678-explorer>svg{max-width:100%;height:auto;}}

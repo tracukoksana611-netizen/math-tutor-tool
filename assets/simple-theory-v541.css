@@ -53,3 +53,18 @@
 .mt541 .mt686-picture svg{max-height:280px;}
 @media(max-width:500px){.mt541{gap:12px}.mt541>.mt684-concept,.mt541>.mt684-rule,.mt541>.mt541-worked,.mt541>.mt541-memory,.mt541>.mt541-mistake,.mt541>.mt684-quick,.mt541>.mt541-check{padding:14px;}}
 }
+
+/* V785: scoped theory illustration sizing, screen only */
+@media screen {
+.mt541 .mt685-view{width:100%;max-width:560px;box-sizing:border-box;justify-self:center;}
+.mt541 .mt685-view svg{width:100%;height:auto;max-height:none;}
+.mt541 .mt686-picture{width:100%;max-width:460px;justify-self:center;}
+.mt541 .mt686-picture svg{width:100%;height:auto;max-height:none;}
+@media (min-width:681px) and (max-width:900px){.mt541 .mt685-layout,.mt541 .mt686-scene{grid-template-columns:minmax(0,1fr);}}
+}
+
+/* V786: responsive theory containers */
+@media screen {
+.mt541 :is(.mt685-layout,.mt686-scene,.mt685-view,.mt686-picture){min-width:0;box-sizing:border-box;}
+@media(max-width:680px){.mt541 :is(.mt685-layout,.mt686-scene){grid-template-columns:minmax(0,1fr);}.mt541 :is(.mt685-view,.mt686-picture){max-width:100%;}}
+}

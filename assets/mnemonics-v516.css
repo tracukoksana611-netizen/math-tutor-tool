@@ -36,3 +36,12 @@ html[data-mt-font] body .mt-memo-card .mt-memo-phrase,.mt-memo-card .mt-memo-phr
 .mt-memo-card .mt-memo-link:focus-visible{outline:3px solid #087f83;outline-offset:3px}
 }
 @media print{.mt-memo-card .mt683-memo-example{background:white;border-color:#aaa}}
+
+/* V785: scoped theory illustration sizing, screen only */
+@media screen {
+.mt-memo-card .mt-memo-diagram{width:100%;max-width:360px;height:auto;max-height:none;align-self:center;}
+.mt-memo-card .mt-memo-visual{width:100%;max-width:320px;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;align-self:center;}
+}
+
+/* V786 */
+@media screen and (max-width:600px){.mt-memo-grid{grid-template-columns:minmax(0,1fr);}.mt-memo-card{min-width:0;}.mt-memo-card :is(.mt-memo-diagram,.mt-memo-visual){max-width:100%;}}
