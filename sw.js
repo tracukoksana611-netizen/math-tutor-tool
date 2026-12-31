@@ -1,11 +1,13 @@
 /* Math Tutor Service Worker */
-const CACHE_VERSION = 'v787-ga4-1';
+const CACHE_VERSION = 'v852-ga4-1';
 const BASE = '/math-tutor-tool/';
 const STATIC_CACHE  = `mt-static-${CACHE_VERSION}`;
 const PAGES_CACHE   = `mt-pages-${CACHE_VERSION}`;
 const ASSETS_CACHE  = `mt-assets-${CACHE_VERSION}`;
 
 const STATIC_ASSETS = [
+  BASE + 'assets/background-v806/junior.webp',
+  BASE + 'assets/background-v806/senior.webp',
   BASE + 'assets/analytics-ga4-optin.js',
   BASE + 'assets/question-style-v589.js',
   BASE + 'assets/workbook-v589.js',

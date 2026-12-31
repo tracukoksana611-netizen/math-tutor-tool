@@ -39,3 +39,31 @@ body.mt-school{background:radial-gradient(ellipse at 8% 0,#f6e5c7,transparent 43
 @media(max-width:600px){.mt-school .mt-exercise-intro{gap:10px;padding:10px 12px}.mt-exercise-intro img{width:76px;height:68px}.mt-exercise-intro small{font-size:13px}.mt-school #practice nav button[data-mt-level]{flex:1 1 60px;min-height:58px;font-size:22px!important;padding:8px 4px}.mt-school #practice nav button[data-mt-level]::after{font-size:10px}.mt-school :is(#practice,#quiz) form button{width:100%}.mt-school :is(#practice,#quiz) form input{width:100%;font-size:22px!important}.mt-school :is(#practice,#game,#quiz) .formula{font-size:20px!important;padding:18px!important}}
 @media print{.mt-exercise-intro{display:none!important}.mt-school :is(#practice,#quiz,#game){display:none!important}}
 @media(prefers-reduced-motion:reduce){.mt-school button.primary:active{transform:none}}
+
+/* V805: full-width screen layout */
+@media screen {body.mt-school main,body.mt-teacher main{width:100%;max-width:none;box-sizing:border-box;padding-inline:clamp(12px,2vw,32px);}}
+
+/* V806: locally hosted decorative background, screen only */
+@media screen{body.mt-school,body.mt-teacher{background-color:#edf6f7;background-image:linear-gradient(180deg,rgba(247,252,253,.38),rgba(247,252,253,.65)),url("background-v806/junior.webp");background-position:center top;background-size:cover;background-repeat:no-repeat;background-attachment:fixed;}body.mt-school:is([data-age-grade="7"],[data-age-grade="8"],[data-age-grade="9"],[data-age-grade="10"],[data-age-grade="11"],[data-age-grade="12"]),body.mt-teacher{background-image:linear-gradient(180deg,rgba(247,252,253,.38),rgba(247,252,253,.65)),url("background-v806/senior.webp");}}
+@media screen and (max-width:680px){body.mt-school,body.mt-teacher{background-attachment:scroll;background-size:auto 100vh;}}
+@media print{body.mt-school,body.mt-teacher{background:white!important;}}
+
+/* V851: consistent lesson typography, without scaling diagrams or canvas. */
+@media screen {
+body.mt-school {--ui:"Avenir Next",system-ui,sans-serif;--mt851-text:20px;--mt851-h1:32px;--mt851-h2:27px;--mt851-h3:23px;--mt851-control:17px;--mt851-caption:16px;font-family:var(--ui)!important;font-size:var(--mt851-text)!important;line-height:1.65!important}
+body.mt-school main,body.mt-school main :is(section,article,div,p,li,ol,ul,td,th,dd,dt,blockquote,summary,label,strong,b,em,span):not(svg *):not(mjx-container *):not(.MathJax *):not(.katex *) {font-size:var(--mt851-text)!important;line-height:1.65}
+body.mt-school main :is(h1,#hero h1){font-size:var(--mt851-h1)!important;line-height:1.25!important}
+body.mt-school main h2{font-size:var(--mt851-h2)!important;line-height:1.3!important}
+body.mt-school main :is(h3,h4,h5,h6){font-size:var(--mt851-h3)!important;line-height:1.4!important}
+body.mt-school main :is(button,input,select,textarea,.btn,nav a,button span,.btn span,nav a span){font-size:var(--mt851-control)!important;line-height:1.45!important;max-width:100%;box-sizing:border-box}
+body.mt-school main :is(button,.btn,nav a){white-space:normal;overflow-wrap:anywhere;height:auto!important}
+body.mt-school main :is(small,figcaption,.mt839-kicker,.mt846-step p,.mt-exercise-intro small){font-size:var(--mt851-caption)!important;line-height:1.5!important}
+body.mt-school main :is(.formula,.mt841-equation,.mt-memo-formula){font-size:21px!important;line-height:1.65!important;overflow-wrap:anywhere}
+body.mt-school main mjx-container{font-size:105%!important;max-width:100%}
+body.mt-school main :is(.mt848-tools,.mt849-levels){flex-wrap:wrap;gap:8px}
+body.mt-school main #practice nav button[data-mt-level]::after{font-size:14px!important}
+@media(max-width:600px){body.mt-school{--mt851-text:18px;--mt851-h1:28px;--mt851-h2:25px;--mt851-h3:21px;--mt851-control:16px;--mt851-caption:15px}body.mt-school main :is(.formula,.mt841-equation,.mt-memo-formula){font-size:19px!important}}
+}
+
+/* V852: workshop icon, scoped to school headings */
+body.mt-school #variety402>h3::before,body.mt-school .mt849-practice h3:has(+.mt849-workshop)::before{content:"";display:inline-block;width:64px;height:44px;background:url("lesson-art/workshop-v852.webp") center/contain no-repeat;vertical-align:middle;margin-inline-end:12px;border-radius:8px}

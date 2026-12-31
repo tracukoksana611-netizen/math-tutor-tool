@@ -68,3 +68,78 @@
 .mt541 :is(.mt685-layout,.mt686-scene,.mt685-view,.mt686-picture){min-width:0;box-sizing:border-box;}
 @media(max-width:680px){.mt541 :is(.mt685-layout,.mt686-scene){grid-template-columns:minmax(0,1fr);}.mt541 :is(.mt685-view,.mt686-picture){max-width:100%;}}
 }
+
+/* V789 — cylinder-elegant inspired shared theory, screen only. */
+@media screen {
+.mt541{--mt789-ink:#172b44;--mt789-muted:#52647a;--mt789-teal:#087f82;--mt789-line:#dce7ef;box-sizing:border-box;width:100%;max-width:1000px;margin:24px auto;padding:clamp(14px,3vw,32px);background:#fff;border:1px solid var(--mt789-line);border-radius:24px;color:var(--mt789-ink);font-family:"Avenir Next","Segoe UI",Lato,"Trebuchet MS",system-ui,sans-serif;font-size:clamp(16px,1.9vw,17px);line-height:1.75;gap:24px;box-shadow:0 12px 40px #18394c0c;}
+.mt541 > :is(.mt684-concept,.mt684-rule,.mt684-quick,.mt541-worked,.mt541-memory,.mt541-mistake,.mt541-check,.mt717-facts,.mt717-gallery,.mt685-model,.mt686-scene){border:1px solid var(--mt789-line);border-radius:18px;box-shadow:none;padding:clamp(14px,2.4vw,24px);color:var(--mt789-ink);}
+.mt541 h4{font-family:inherit;font-size:clamp(20px,3vw,25px)!important;line-height:1.27;color:#155b65;letter-spacing:-.02em;}
+.mt541 p{line-height:1.75;max-width:76ch;}
+.mt541 > .mt684-concept{background:#fff;}.mt541 > .mt684-rule{background:#effaf8;border-color:#c7e9e4;}.mt541 > .mt541-worked,.mt541 > .mt717-gallery{background:#eff5ff;border-color:#d6e4ff;}.mt541 > .mt541-memory{background:#fff8e9;border-inline-start:4px solid #e6a23c;}.mt541 > .mt541-mistake{background:#fff1e8;border-color:#ecd0bc;}.mt541 > .mt684-quick,.mt541 > .mt541-check,.mt541 > .mt685-model{background:#f8fafc;}
+.mt541 :is(.mt684-equation,.mt686-formula){font-size:clamp(20px,3vw,28px);color:var(--mt789-teal);border:1px solid #d5e9e7;background:#fff;overflow-x:auto;}
+.mt541 :is(.mt684-equation,.mt686-formula) math{font-size:1em;}
+.mt541 .mt685-view{max-width:520px;}.mt541 .mt685-view svg{max-height:300px;object-fit:contain;}.mt541 .mt686-picture{max-width:440px;}.mt541 .mt686-picture svg{max-height:300px;object-fit:contain;}
+.mt541 .mt685-control input{accent-color:var(--mt789-teal);}.mt541 .mt685-kicker,.mt541 .mt686-kicker{color:var(--mt789-teal);letter-spacing:.12em;}
+@media(max-width:640px){.mt541{padding:12px;border-radius:14px;gap:16px;}.mt541 > :is(.mt684-concept,.mt684-rule,.mt684-quick,.mt541-worked,.mt541-memory,.mt541-mistake,.mt541-check,.mt717-facts,.mt717-gallery,.mt685-model,.mt686-scene){padding:14px;}.mt541 :is(.mt685-layout,.mt686-scene){grid-template-columns:minmax(0,1fr);}}
+}
+
+.mt541 .mt796-photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),320px));gap:16px;justify-content:center}.mt541 .mt796-photo{margin:0;min-width:0}.mt541 .mt796-photo img{display:block;width:100%;height:auto;max-height:240px;object-fit:contain;border-radius:12px}.mt541 .mt796-photo figcaption{font-size:.9rem;line-height:1.5;margin-top:8px}
+
+/* V805: full-width screen layout */
+@media screen {
+.mt541{width:100%;max-width:none;margin-inline:0;min-width:0;box-sizing:border-box;}
+.mt541 > *{min-width:0;max-width:100%;box-sizing:border-box;}
+.mt541 .mt685-view svg,.mt541 .mt686-picture svg{max-height:300px;}
+@media(min-width:1000px){.mt541 .mt685-layout,.mt541 .mt686-scene{grid-template-columns:minmax(0,1fr) minmax(0,1fr);}.mt541 .mt717-gallery{grid-template-columns:repeat(2,minmax(0,1fr));}.mt541 .mt717-gallery>h4{grid-column:1/-1;}}
+@media(max-width:640px){.mt541 .mt717-gallery{grid-template-columns:minmax(0,1fr);}}
+}
+
+/* V833: compact theory, unified photo gallery and accessible labs. */
+@media screen {
+.mt541{max-width:1000px;margin:20px auto;padding:clamp(12px,2.5vw,28px);font-size:16px;line-height:1.65;gap:18px;}
+.mt541 h4{font-size:clamp(18px,2.2vw,22px)!important;line-height:1.35;}
+.mt541 p{margin-block:0 12px;overflow-wrap:break-word;}
+.mt541 .mt796-real-life{padding:16px;border:1px solid #dce7ef;border-radius:18px;background:#f8fbfc;}
+.mt541 .mt796-photos{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),280px));gap:14px;}
+.mt541 .mt796-photo img{max-height:200px;width:100%;height:auto;object-fit:contain;}
+.mt541 .mt796-photo figcaption{color:#52647a;font-size:14px;line-height:1.5;}
+.mt541 .mt685-model>svg{display:block;width:100%;max-width:440px;height:auto;max-height:280px;margin:12px auto;}
+.mt541 .mt685-model>label{display:grid;gap:8px;}
+.mt541 .mt685-model>label input[type=range]{width:100%;accent-color:#087f82;min-height:32px;}
+.mt541 :is(.mt684-equation,.mt686-formula){font-size:clamp(18px,2.5vw,24px);max-width:100%;overflow-x:auto;}
+.mt541 .mt541-steps>li{margin-block:8px;}
+@media(max-width:640px){.mt541{padding:12px;gap:14px;}.mt541 .mt796-real-life{padding:12px;}.mt541 .mt796-photo img{max-height:180px;}}
+}
+@media print{.mt541 .mt796-photo img{max-height:42mm;}.mt541 .mt685-model>label{display:none;}.mt541 .mt685-model>svg{max-height:50mm;}.mt541 .mt796-photo{break-inside:avoid;}}
+
+/* V836: contextual illustrations, no trailing photo gallery. */
+.mt541{font-family:"Avenir Next",Avenir,system-ui,sans-serif;}
+.mt541 .mt836-illustrated{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,240px);column-gap:22px;align-items:start;}
+.mt541 .mt836-illustrated> :not(.mt836-visuals){grid-column:1;}
+.mt541 .mt836-illustrated>h4{grid-column:1/-1;}
+.mt541 .mt836-visuals{grid-column:2;grid-row:2;display:flex;flex-direction:column;gap:12px;min-width:0;}
+.mt541 .mt836-visuals figure{margin:0;min-width:0;}
+.mt541 .mt836-visuals img{display:block;width:100%;height:auto;max-height:190px;object-fit:contain;border-radius:12px;}
+.mt541 .mt836-visuals figcaption{font-size:13px;line-height:1.45;margin-top:6px;}
+@media(max-width:680px){.mt541 .mt836-illustrated{display:block;}.mt541 .mt836-visuals{margin-top:12px;}.mt541 .mt836-visuals img{max-height:170px;}}
+@media print{.mt541 .mt836-illustrated{display:block;}.mt541 .mt836-visuals{display:flex;flex-direction:row;flex-wrap:wrap;}.mt541 .mt836-visuals figure{max-width:45%;break-inside:avoid;}}
+
+.mt838-lesson{margin:18px 0;padding:18px;border:1px solid #dce7ef;border-radius:18px;background:#fff;color:#172b44}.mt838-lesson svg{display:block;width:100%;max-height:230px}.mt838-lesson label{display:block;margin:10px 0}.mt838-lesson input[type=range]{width:85%}.mt838-rule{padding:12px 0;border-top:1px solid #dce7ef;display:flow-root}.mt838-rule .mt796-photo{float:right;max-width:35%;margin:0 0 8px 12px}.mt838-choice{display:block;margin:8px 0;padding:8px 16px;border:1px solid #dce7ef;border-radius:8px;background:#f5fafb;color:#172b44}.mt838-result{text-align:center;font-weight:700;color:#087f82}@media(max-width:600px){.mt838-rule .mt796-photo{float:none;max-width:100%;margin:8px 0}}
+
+.mt839-host{background:transparent!important;padding:0!important;border:0!important;box-shadow:none!important}.mt541.mt839{max-width:900px;margin:0 auto;padding:24px!important;border:0!important;box-shadow:none!important;background:#fff!important;font-family:Avenir Next,system-ui,sans-serif;font-size:16px;line-height:1.65;color:#172b44}.mt839 h2{font-size:26px;color:#087f82;line-height:1.2}.mt839 h3{font-size:19px;color:#087f82;margin:0 0 10px}.mt839-kicker{font-size:12px;letter-spacing:1px;color:#52647a}.mt839-section{border:0!important;border-top:1px solid #dce7ef!important;border-radius:0!important;padding:20px 0!important;margin:0!important;background:transparent!important}.mt839 svg{display:block;width:100%;max-height:190px;margin:12px auto}.mt839-row{display:grid;grid-template-columns:1fr 180px;gap:18px;align-items:center}.mt839 figure{margin:0}.mt839 img{width:100%;height:150px;object-fit:contain}.mt839 figcaption{font-size:12px;text-align:center}.mt839-choice{display:block;margin:8px 0;padding:9px 14px;border:1px solid #dce7ef;border-radius:8px;background:#f5fafb;color:#172b44}.mt839 input[type=range]{width:100%}@media(max-width:600px){.mt541.mt839{padding:14px!important}.mt839-row{grid-template-columns:1fr}.mt839 figure{max-width:180px}}
+
+.mt541.mt839.mt840{width:100%!important;max-width:900px!important;box-sizing:border-box!important;margin-inline:auto!important}.mt840 .mt839-section{display:block!important;min-height:0!important}.mt840 .mt839-row{display:grid!important;grid-template-columns: minmax(0,1fr) minmax(0,1fr)!important;gap:16px!important;align-items:center!important}.mt840 .mt840-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.mt840 figure{margin:0!important;min-height:0!important}.mt840 figure img{display:block!important;width:100%!important;height:180px!important;max-height:180px!important;object-fit:cover!important;border-radius:12px!important}.mt840 svg{width:100%!important;max-width:560px!important;height:180px!important;max-height:180px!important;min-height:0!important}.mt840 p{margin:8px 0!important;min-height:0!important}.mt840 figcaption{margin:6px 0!important}@media(max-width:600px){.mt840 .mt839-row,.mt840 .mt840-grid{grid-template-columns:1fr!important}}
+
+/* V841: distinguish mathematical glyph SVG from drawings */
+.mt840 svg:not(.mt841-diagram),.mt541 mjx-container svg,.mt541 .MathJax svg{width:revert!important;height:revert!important;max-width:100%!important;max-height:none!important;min-height:0!important;display:inline-block!important;margin:0!important;vertical-align:middle!important}.mt541 mjx-container{font-size:100%!important;max-width:100%!important}.mt541 mjx-container svg[width]{width:revert!important;height:revert!important}.mt840 .mt841-diagram{display:block!important;width:100%!important;max-width:460px!important;height:auto!important;max-height:185px!important;margin:12px auto!important}.mt541.mt839.mt840{font-size:16px!important;line-height:1.6!important}.mt840 h3{font-size:20px!important;line-height:1.35!important;margin:0 0 12px!important}.mt840 .mt839-section{padding:16px 0!important;margin:0!important}.mt840 .mt839-choice{font:500 15px/1.4 Avenir Next,system-ui,sans-serif!important;color:#172b44!important;background:#fff!important;border:1px solid #d5e0e6!important;border-radius:10px!important;padding:10px 14px!important;min-height:0!important;height:auto!important;box-shadow:none!important;text-align:left!important;margin:4px 0!important}.mt840 .mt839-choice:hover,.mt840 .mt839-choice:focus{border-color:#087f82!important;background:#eef8f7!important}.mt840 .mt841-quiz .mt839-choice{display:block!important;width:min(100%,420px)!important}.mt840 .mt841-ref{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px!important}.mt840 .mt841-ref h3,.mt840 .mt841-ref p{grid-column:1/-1}.mt840 .mt841-ref button{text-align:center!important;width:100%!important}.mt840 .mt841-equation{font:500 17px/1.6 Georgia,serif!important;text-align:center;padding:12px;background:#f4f8fa;border-radius:10px;overflow-wrap:anywhere}.mt840 .mt839-row{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)!important;gap:14px!important}.mt840 .mt839-row img{object-fit:contain!important;height:150px!important}@media(max-width:600px){.mt840 .mt841-ref,.mt840 .mt839-row{grid-template-columns:1fr!important}}
+
+.mt839 .mt842-dialogue{display:grid!important;grid-template-columns:110px 1fr;gap:16px;align-items:center;background:#eef7f7;padding:12px;border-radius:16px}.mt839 .mt842-dialogue img{width:110px!important;height:auto!important;border-radius:12px}.mt839 .mt842-controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.mt839 .mt842-control{display:grid;gap:5px;font-size:15px}.mt839 .mt842-control input{width:100%!important}.mt839 .mt842-lab svg.mt841-diagram{max-width:460px!important;height:auto!important}.mt839 .mt839-row svg.mt841-diagram{width:100%!important;max-width:340px!important;height:auto!important}
+
+#theory.mt843-legacy{display:none!important}.mt843-workshop .mt507-mistake[hidden],.mt843-workshop .mt507-reflection[hidden]{display:none!important}body:has(.mt843-workshop) #mt-memo-lesson .mt-memo-grid{align-items:start!important;grid-auto-rows:auto!important}body:has(.mt843-workshop) #mt-memo-lesson .mt-memo-card{min-height:0!important;height:auto!important;display:flex!important;flex-direction:column;gap:10px}body:has(.mt843-workshop) #mt-memo-lesson .mt-memo-formula{margin-top:0!important}body:has(.mt843-workshop) #mt-memo-lesson .mt-memo-diagram{max-height:150px!important;width:100%!important}
+
+.mt839 .mt846-explain{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center;background:#f3f8fa;border:1px solid #dce7ef;border-radius:18px;padding:18px;margin:16px 0}.mt839 .mt846-visual{display:flex;gap:8px;align-items:center;justify-content:center;min-width:0}.mt839 .mt846-visual img{width:100%;max-width:320px;height:auto;object-fit:contain;border-radius:12px}.mt839 .mt846-step{flex:1;min-width:0;text-align:center;background:white;border-radius:10px;padding:6px}.mt839 .mt846-step svg{width:100%!important;height:auto!important;max-height:110px}.mt839 .mt846-step p{font-size:12px!important;line-height:1.35}.mt839 .mt846-words h4{color:#087f82;margin:0 0 8px}.mt839 .mt846-words p{margin:0;line-height:1.6}@media(max-width:700px){.mt839 .mt846-explain{grid-template-columns:1fr}}
+
+@media screen{body.mt-school main .mt541.mt839.mt840,body.mt-school main .mt847,body.mt-school main .mt849-practice{font-size:var(--mt851-text,20px)!important;line-height:1.65!important}body.mt-school main .mt847-card .mt847-grid p,body.mt-school main .mt850-lines,body.mt-school main .mt847-card p{font-size:var(--mt851-text,20px)!important;line-height:1.65!important}body.mt-school main .mt840 .mt839-choice,body.mt-school main .mt847-card button,body.mt-school main .mt847-card input{font-size:var(--mt851-control,17px)!important}body.mt-school main .mt844-board .mt844-card .mt-memo-phrase{font-size:var(--mt851-text,20px)!important}body.mt-school main .mt844-board .mt844-card .mt-memo-head h3{font-size:var(--mt851-h3,23px)!important}}
+
+/* V852: enlarge only geometry diagrams, not formula SVGs */
+.mt839 .mt839-row svg.mt841-diagram{max-width:408px!important;max-height:222px!important}.mt839 .mt842-lab svg.mt841-diagram{max-width:552px!important;max-height:222px!important}.mt847 .mt847-grid{grid-template-columns:minmax(0,1fr) minmax(168px,312px)}.mt847 .mt847-grid>svg{max-height:192px!important}@media(max-width:650px){.mt847 .mt847-grid{grid-template-columns:1fr}}

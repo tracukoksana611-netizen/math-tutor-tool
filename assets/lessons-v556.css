@@ -2,3 +2,11 @@
 
 @media print{body.print-homework #hero,body.print-homework #theory{display:none!important}body.print-homework #homework{display:block!important}}
 button,a.action{min-height:44px}
+
+/* V805: full-width screen layout */
+@media screen {main{width:100%;max-width:none;box-sizing:border-box;padding-inline:clamp(12px,2vw,32px);}}
+
+/* V806: locally hosted decorative background, screen only */
+@media screen{body{background-color:#edf6f7;background-image:linear-gradient(180deg,rgba(247,252,253,.38),rgba(247,252,253,.65)),url("background-v806/junior.webp");background-position:center top;background-size:cover;background-repeat:no-repeat;background-attachment:fixed;}body{background-image:linear-gradient(180deg,rgba(247,252,253,.38),rgba(247,252,253,.65)),url("background-v806/senior.webp");}}
+@media screen and (max-width:680px){body{background-attachment:scroll;background-size:auto 100vh;}}
+@media print{body{background:white!important;}}
