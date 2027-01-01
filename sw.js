@@ -1,5 +1,5 @@
 /* Math Tutor Service Worker */
-const CACHE_VERSION = 'v860-navigation-1';
+const CACHE_VERSION = 'v860-navigation-1-labs-v1034-l10n';
 const BASE = '/math-tutor-tool/';
 const STATIC_CACHE  = `mt-static-${CACHE_VERSION}`;
 const PAGES_CACHE   = `mt-pages-${CACHE_VERSION}`;
